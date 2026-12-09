@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T21:30:18+09:00",
-  "count": 46,
+  "updated_at": "2026-12-10T08:35:35+09:00",
+  "count": 49,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -163,6 +163,16 @@
       "description": "발표시각: 22:30 KST · 예상: 3.7% · 이전: 3.7%",
       "url": "https://www.forexfactory.com/calendar",
       "origin": "forexfactory"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "미국 연준 12월 FOMC 정례회의 결과 발표 및 금리 결정",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국 연방준비제도(Fed)의 12월 연방공개시장위원회(FOMC) 정례회의 결과 및 기준금리 결정",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448482?sid=105",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-10-c0911a3cc782"
     },
     {
       "id": "ant-2026-12-10-9420a4621b11",
@@ -371,6 +381,28 @@
       "importance": "medium",
       "description": "카카오게임즈 오딘Q 지역별 사전예약 시작 출처 : ssi_game 카카오게임즈가 2026년 12월 29일부터 한국·대만·일본에서 '오딘Q' 사전예약을 시작한다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_117d438f34a14adcd3e74ca1?d=2026-12-29&t=293490",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-30-87802dfaf983",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "MBN·손오공·서울경제진흥원, 2026 서울콘 아트토이 페어 개최",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "MBN· 손오공 ·서울경제진흥원, 2026 서울콘 아트토이 페어 개최 출처 : valjuman MBN·손오공·서울경제진흥원이 2026년 12월 30일 서울 DDP 아트홀에서 서울콘 아트토이 페어를 공동 개최한다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_c7e98565875df8e49520c002?d=2026-12-30&t=066910",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-30-f67dba6a5b2d",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "국내 증시 폐장일 · 2026년 마지막 거래일",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "시장 전체 출처 : 한국거래소 휴장일 2026년 코스피·코스닥의 마지막 정규장 거래일입니다. 12월 31일(목)은 연말 휴장이며, 2027년 개장일(첫 거래일)은 1월 4일(월)입니다.",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_session_close_2026-12-30?d=2026-12-30",
       "origin": "antwiki"
     },
     {

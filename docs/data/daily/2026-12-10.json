@@ -1,0 +1,788 @@
+{
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T08:34:41+09:00",
+  "stages": {
+    "pre_market": {
+      "completed": true,
+      "updated_at": "2026-12-10T08:32:51+09:00"
+    },
+    "regular_close": {
+      "completed": false,
+      "updated_at": null
+    },
+    "after_market": {
+      "completed": false,
+      "updated_at": null
+    },
+    "final_close": {
+      "completed": false,
+      "updated_at": null
+    }
+  },
+  "market_status": {
+    "kr_open": true,
+    "kr_last_trading_date": "2026-12-10",
+    "kr_market_status": "PREOPEN",
+    "holiday_notice": ""
+  },
+  "indices": {
+    "kospi200_night_futures": {
+      "name": "코스피200 야간선물",
+      "contract": "F 2703",
+      "close": 820.35,
+      "change": 17.2,
+      "change_pct": 2.14,
+      "regular_close": 803.15,
+      "observed_at": "2026-12-10T06:00:01+09:00",
+      "captured_at": "2026-12-10T08:32:54+09:00",
+      "source": "hangon",
+      "url": "https://hangon.co.kr/kospi-night-futures"
+    },
+    "snapshots": [
+      {
+        "key": "nasdaq_futures",
+        "name": "나스닥100 선물",
+        "symbol": "NQ=F",
+        "market": "US_FUT",
+        "unit": "pt",
+        "close": 26993.5,
+        "change": 280.5,
+        "change_pct": 1.05,
+        "trade_date": "2026-12-09"
+      },
+      {
+        "key": "sp500_futures",
+        "name": "S&P500 선물",
+        "symbol": "ES=F",
+        "market": "US_FUT",
+        "unit": "pt",
+        "close": 7290.0,
+        "change": 28.5,
+        "change_pct": 0.39,
+        "trade_date": "2026-12-09"
+      },
+      {
+        "key": "nasdaq",
+        "name": "나스닥 종합",
+        "symbol": "^IXIC",
+        "market": "US",
+        "unit": "pt",
+        "close": 24063.38,
+        "change": 37.27,
+        "change_pct": 0.16,
+        "trade_date": "2026-12-09"
+      },
+      {
+        "key": "sp500",
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "market": "US",
+        "unit": "pt",
+        "close": 7258.07,
+        "change": 0.99,
+        "change_pct": 0.01,
+        "trade_date": "2026-12-09"
+      },
+      {
+        "key": "dow",
+        "name": "다우존스",
+        "symbol": "^DJI",
+        "market": "US",
+        "unit": "pt",
+        "close": 50735.17,
+        "change": -3.63,
+        "change_pct": -0.01,
+        "trade_date": "2026-12-09"
+      },
+      {
+        "key": "sox",
+        "name": "필라델피아 반도체",
+        "symbol": "^SOX",
+        "market": "US",
+        "unit": "pt",
+        "close": 9228.14,
+        "change": 294.32,
+        "change_pct": 3.29,
+        "trade_date": "2026-12-09"
+      },
+      {
+        "key": "kospi",
+        "name": "코스피",
+        "symbol": "^KS11",
+        "market": "KR",
+        "unit": "pt",
+        "close": 5260.88,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "trade_date": "2026-12-10"
+      },
+      {
+        "key": "kosdaq",
+        "name": "코스닥",
+        "symbol": "^KQ11",
+        "market": "KR",
+        "unit": "pt",
+        "close": 724.63,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "trade_date": "2026-12-10"
+      },
+      {
+        "key": "usdkrw",
+        "name": "원/달러 환율",
+        "symbol": "KRW=X",
+        "market": "FX",
+        "unit": "원",
+        "close": 1317.77,
+        "change": 6.06,
+        "change_pct": 0.46,
+        "trade_date": "2026-12-09"
+      },
+      {
+        "key": "wti",
+        "name": "WTI 원유",
+        "symbol": "CL=F",
+        "market": "CMDTY",
+        "unit": "$",
+        "close": 82.35,
+        "change": 0.06,
+        "change_pct": 0.07,
+        "trade_date": "2026-12-09"
+      }
+    ],
+    "updated_at": "2026-12-10T08:32:54+09:00"
+  },
+  "us_stocks": {
+    "captured_at": "2026-12-10T08:32:54+09:00",
+    "m8": [
+      {
+        "symbol": "AAPL",
+        "name": "애플",
+        "close": 352.27,
+        "change": -1.78,
+        "change_pct": -0.5,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/AAPL",
+        "news": [
+          {
+            "title": "Micron Looks ‘Eerily’ Like Apple Before Its Stock Buybacks - Barron's",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tWlFuVzFmRTd0eGRoQ3RvbTVsLTA0UTVPZk5WY01rTjladTl4czRRS2ZnUVVkcUdaX0hOUEpYclR2a3oxSlJSdVR1UFIwTnNILV9iVEN5Z3paZTJ2OHFJckJQVDY4QlQ1OXhuUEZMTmlIc3kwZzhxWA?oc=5",
+            "source": "Barron's"
+          },
+          {
+            "title": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVC0zV2tNcmw2RUlTaHFvVHp0Zlptd1M1UEpMcjN6WkJvdjA0S0JEYVBRdHpqSFBEelhXa1JHMkFRajFmLXg1Z3lZTVdZQ1VNaWRZNWZDMWV6U282OEpDaGZEblpzYlRrSkdlSVpkSU5xSDBuNkR0MDBsS0xBOG1wTTNPMHk4Q29WRDlnaFd4ZDQ4QUk0R05YczdMVW1JdFh6MDNoNk5KT3BtUDhtSi1rdTM3N2JpbXo5a2h4ckw1OGoyUQ?oc=5",
+            "source": "24/7 Wall St."
+          }
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "마이크로소프트",
+        "close": 457.89,
+        "change": -18.99,
+        "change_pct": -3.98,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/MSFT",
+        "news": [
+          {
+            "title": "Microsoft Stock (NASDAQ:MSFT) Sinks as it Warns About New AI-Only Language: Neuralese - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMTRLTXQ2S1hTV3Z3WDBHd1dyR3pfWVBBVmxGek0xZ3pZR3RwcU4zRlQtRmhUUnJVSEZ2eWEzMjEzM3dQOHU2QmQzbXNjV09PZHJEWm1JSF9TNTc0dGFFRVpnVUZsM0xZNllwTEpoQjRMOVl3aDFRYXg4Q2sxTjE3Q2dCUE1vMi1nSkQ0aVlBejZvdmc2Z1Njak9POTBfV1JSbWlYanVqSFNsM0pselR6UA?oc=5",
+            "source": "TipRanks"
+          },
+          {
+            "title": "Microsoft Stock Jumps: What's Happening? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaG9LRFo3THFDdlJRV2FDMmhjR05vMzZNNFB6RFp5UkpQN2J4emk2M2JSWUpPZVNuQUU5NW1uVmJIZTVTZncyczd1TTlJeXB1dlE2bXV2NWF0dmlVb1ppRWRzZUtPdUljc0ozQnZYR2RaQkNuYVg5cWcxaWlPbzVkLXZQOVNqc3ZaNFF4WWFHdnd5OGNMOGkwTEt1Z1ZsZWc?oc=5",
+            "source": "Benzinga"
+          }
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "name": "엔비디아",
+        "close": 132.82,
+        "change": 2.96,
+        "change_pct": 2.28,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/NVDA",
+        "news": [
+          {
+            "title": "한화證 “ 엔비디아 , 주가 저평가…반등 열쇠는 이익 성장·주주환원\"",
+            "url": "https://n.news.naver.com/mnews/article/366/0001210634?sid=101",
+            "source": "biz.chosun.com"
+          }
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "아마존",
+        "close": 257.55,
+        "change": -1.88,
+        "change_pct": -0.72,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/AMZN",
+        "news": [
+          {
+            "title": "Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump - Barron's",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVZLM1ZCQjdQZVZWMkk4c2NzY2ZfMjItTzdQWjZBY01BbzVBY1pSdzNKWWFSb0ZPMTNVTTJSeXBNTTlSUjRjLUZ6WkpBbllQQWRMd1UxRUFCaXZBczdqdDczVG1NR3NhM2hXTnJaZkJWY01ISGpfQTBNTWNXbk5EYQ?oc=5",
+            "source": "Barron's"
+          },
+          {
+            "title": "Amazon: AWS Demand Is Not The Problem, Cash Payback Is - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPenhLUHF2ZUw1QW1pUDJDRnFOVC1hY2VhbElxSGpGU0RQSXJPT3E2VnY5SVZvblY4YkxndVUzWnRZdzZhRGpCT3pTQlo0OW9ZT1BtRGdiTzVNaUM4YWR2aEpkd1UwbmFzdVFveENsUnRzS3lOYkoyY0RUOWhuTG5wUzA4MGVZN0NVMnlyYm9mRDQ5TVFvS3ZYMQ?oc=5",
+            "source": "Seeking Alpha"
+          }
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "알파벳 A",
+        "close": 282.54,
+        "change": -2.01,
+        "change_pct": -0.71,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/GOOGL",
+        "news": [
+          {
+            "title": "Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWdiSllpQ1hOMGsxU24xU0YwZy1IbHNoZEN5eHFkSEFXSXJUcmk5OVdhdXkxYzhQc19BRVFLLUttWkQxZUZoaVJ5LV9HSWJJNnpNdDhOOXRBZzhtMkhkUkc1RkgxWUNMdkV5VHFTSngyV1dfWEthTHduX0pVeXRtcUs1MndmZHNVeW5oV0ZjSFlCVzJ1cjRZZTh6QQ?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today. - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdngxanVuTkI0US1ibkpPUDh3VTM2OUd1bHloa2w2eTVXZjl3M3Y5QnE0M1hacU9VNE92dUtUVG1TSTJWS05NY3F3dS1jeWRKVVdrdnBfWURBQkpsN1FnbEd3RkdvZ3UzS2ZQamxCay11WmdIRVNnU0x0NUQzc0xuWnBCZU1fMHo1OW9HT1JOUFlyNUg0WlA3ZU9jcEE1blVvbkdtTWFqaw?oc=5",
+            "source": "The Motley Fool"
+          }
+        ]
+      },
+      {
+        "symbol": "META",
+        "name": "메타",
+        "close": 651.17,
+        "change": -9.45,
+        "change_pct": -1.43,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/META",
+        "news": [
+          {
+            "title": "메타 바이오메드 이사회, 지투지바이오 공개매수 반대 의견 표명",
+            "url": "https://www.the-stock.kr/news/articleView.html?idxno=34047",
+            "source": "the-stock.kr"
+          }
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "테슬라",
+        "close": 349.02,
+        "change": -15.68,
+        "change_pct": -4.3,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/TSLA",
+        "news": [
+          {
+            "title": "머스크, 1조달러 보상 도전… 테슬라 시총 8조5000억달러 목표",
+            "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010003965",
+            "source": "asiatoday.co.kr"
+          }
+        ]
+      },
+      {
+        "symbol": "AVGO",
+        "name": "브로드컴",
+        "close": 316.37,
+        "change": 4.33,
+        "change_pct": 1.39,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/AVGO",
+        "news": [
+          {
+            "title": "[넥스트-샷] 금리 올려도 칩은 못 참아···마이크론 11% 뛰고 브로드컴 ...",
+            "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262157",
+            "source": "womaneconomy.co.kr"
+          }
+        ]
+      }
+    ],
+    "semiconductors": [
+      {
+        "symbol": "MU",
+        "name": "마이크론",
+        "close": 739.08,
+        "change": 73.93,
+        "change_pct": 11.11,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/MU",
+        "news": [
+          {
+            "title": "[넥스트-샷] 금리 올려도 칩은 못 참아··· 마이크론 11% 뛰고 브로드컴...",
+            "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262157",
+            "source": "womaneconomy.co.kr"
+          }
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "name": "TSMC",
+        "close": 341.43,
+        "change": 3.79,
+        "change_pct": 1.12,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/TSM",
+        "news": [
+          {
+            "title": "TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2FSelMteDZvaE9vV1NKSVNOZ25XVjFoY0dmbGFmTGJZbWgxVmoyNTZSYmlUVGI2bzJOUGZ5cWc5bk5vaF9PTlhjbk5jdW9DTGRNUXYwbV9INEI1QlAtZFN3UmxtRGZfYU5Jdm5aZ3hHcV9oc0dhWHJtN0RZMlNfbTJsZjRrVkpyekxsVHFJNy0?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x - TIKR.com",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeFdJSVIzMy1oQnhkNmFLMm5lZUpkcmlCTG9jckszMFhZM2JtSHlINHpTMFJsQTRnQzB2ejliQldKRDdGSVkwdzFOVkZ5VlVDUGRhMV9KRDdUeHZXdFRiNU45aU4yUlY1aU1yVk04Ul9zeE4wX2ppRVFEdU9jNXNET2VSYlBtN1dHbTB0M0pRMXpQSDIzdGFyRktOREg2U0Z1cUxobHFEZW96ZC1hSDFCWTg3UlFGUFo3YmFBMlN5TG5Sa3NvRTJEb0Y2RFlYWVRMRjQ5MmJobTVaaURZUmF4aTFCdW9xVmdDNVlSMzMxUlZzN3o0RjFQejRuMA?oc=5",
+            "source": "TIKR.com"
+          }
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "close": 437.85,
+        "change": 18.89,
+        "change_pct": 4.51,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/AMD",
+        "news": [
+          {
+            "title": "Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSy0wNVpqZENCRDJkMXJ3TC1JS3JQRHpDcldwalNuWXpsalh1NGhBRTR3WDktWU5tQndkVGd0SUVmdk5sY19pZ3B6TC1FR2tyVkpCZkVCNUZ6YXU5NW1IRVdGTXZBT2pmLVVuZ1hOYkdpbklPSXlLaTdLci1aWmZWc1dFelZTNzE5VmZkMkJ6VTR5aGEzR203T0NxcmRxQWpsU2xFazN1UWxjR3FGU2tuLW5NUXVpZw?oc=5",
+            "source": "24/7 Wall St."
+          },
+          {
+            "title": "Prediction: AMD Stock May Have More Upside Than Wall Street Expects - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVhUcm9NdUxIR1hXMWd5OUJUaUxHVW5CTG9xbEdnUHVqdXhiYnZULUdQUk5RVjVEbkNwS3l6eVhNeWNjTXZsVk9NZURaOS1ibjdOZFNEUkIyZm5XWUFHODFHaUoyQnlXWWFsY3JuREx0OWdlRDEwdENwLVZhcWZMMUFINHNRakE2TlkteDA3RzdfUU1TeFplcTlB?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
+      },
+      {
+        "symbol": "ASML",
+        "name": "ASML",
+        "close": 1309.24,
+        "change": -20.33,
+        "change_pct": -1.53,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/ASML",
+        "news": [
+          {
+            "title": "Stocks to Watch: Nvidia, ASML, Lululemon - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaTRlOW83ckRaYUZYcG9iaHFMNTEyQ2taOERxWlRpSTNxN3FlYnJGRU8tMUpocWJUTnBWRGxLazVJUXM0VHBOOHhwMXJ5cEZBS0FHS3hucHZJbFFmOE1USkxVX25mVEhGNzB2QjVlbUlGUU5vTjdJLVJvTFVoWk4wQmJXUUl0c1ZOcDczUkFBNzhDSlVua2FmRkdLRkRSeHlYT2R2a0NNNUJwalBJby1Hb1JaRGExNU5Nbk9ycUc0SFhGLWY0RzBkM2s3cUJmdU0?oc=5",
+            "source": "WSJ"
+          },
+          {
+            "title": "ASML Stock And 2 Chip Equipment Picks As US Export Rules Tighten - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0RMVW85T25TT2htTER5VG4zN0ZHb2hscFFOaVdfYVk5dWlWMGREYm1DTUZQMUFWdEd6N0lzZnVUVFZFbnd6VndOUEFyVks0ZWVyeng4MGVQR1lEVHVCSlFjZTFHZmlWV3hzZVQ3R3puRUpOcXYzaHNfempzNFpzU2tzNjQ4TlR1UFk0RnJZX3hKUQ?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "symbol": "PLTR",
+        "name": "팔란티어",
+        "close": 188.41,
+        "change": 3.99,
+        "change_pct": 2.16,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/PLTR",
+        "news": [
+          {
+            "title": "Palantir Stock Slips in Overnight Trading After Tuesday's Rally - State Street SPDR S&P 500 ETF Trust (AR - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZm05UUltT0Z2WmtqRWVtam9zcERoaHFGSktlWGMwOFZvZ3BvUW52MW9yNGRpckRPQmEzTmJKR2ZPcXpxXzM5NzVTWFVrUk9KbGFTclJ0Y2pBTTcwSVR4TTZFSXM4WWdQTlEwQkt4LVItQ3VHaWRzM2RCNlFTUUFPbUpYZFBMUFBjRV8zS2dTXy1oOW5PSWVuRUwwZjJMd25CTnB0emlR?oc=5",
+            "source": "Benzinga"
+          },
+          {
+            "title": "$10,000 in Meta Stock vs. $10,000 in PLTR: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFNqelVUZHJpOTZla0RWRy13d3R2M0REZEpxbXc2dF9aTmdFQTNUWkhPS0pDalMtNjdxaS1qbTZuOVkwOFNpMGh6dUlCTVV0VDNzd0tOYW1sSWlzSlN1YWhHczNoeDBVUXBDM19JSmFLaktqOFh2Yk9MbzlETTF0SHAxOFVLY2p2VnE0cFQ2bnpBWGE0Smk3dVlmYnJpQ245SkU2Mi1mUTJidU5pc3ZIeWwzd3U?oc=5",
+            "source": "24/7 Wall St."
+          }
+        ]
+      },
+      {
+        "symbol": "NFLX",
+        "name": "넷플릭스",
+        "close": 59.94,
+        "change": 0.48,
+        "change_pct": 0.81,
+        "trade_date": "2026-12-09",
+        "url": "https://finance.yahoo.com/quote/NFLX",
+        "news": [
+          {
+            "title": "Ad Growth Plans Could Be A Game Changer For Netflix Stock (NFLX) - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUl9lSENTZ21RTDY4dWNHU0VHcHVJUkFLMTBScTVWbVN1cUYtc2plQUx0ZnRoSi1qemVIX2xaQ1N1aVNneVlXTlAydjZZMXZfRnVvdXktRnF1cmw0US13SjVqLWpfQWpnVC1sY1RWNGY0QkdzUTJ2Uzg2TFVoNXJNMEJZQjlGWDB5RTVsWkZBdTVWRzBZRWFMTGdB?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Could Netflix Stock Lose Half Its Value Again? - Trefis",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdHBCMG1rcEVRaDZCcnhEZkF6UFFsTGQxMkx2b0M2VTBsS0pHaklWNDVvQ3pMX1p6VTkxTU5Ja0VET3ROTjd1ZlFHc1RFbXRCQ0NVOGhLTHlFUGJrYm9KRDBjcXdGdmZ5TjZ1RGNPVmVXUnVuQ3daMkJxYUR0S24wQ01NQXpEMU50NERXdW9ZNEUyNHNkeWYwaF9EMGJtMjViUTRSTWY5U1AtUQ?oc=5",
+            "source": "Trefis"
+          }
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "captured_at": null,
+    "items": []
+  },
+  "kr_stocks": {
+    "regular_captured_at": null,
+    "after_market_captured_at": null,
+    "final_captured_at": null,
+    "strong_pool": [],
+    "top_value_pool": [],
+    "nxt_after_market": []
+  },
+  "news": {
+    "pre_market": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "upkoreanews.kr",
+        "title": "[오늘 증시 전망] 미국 기준금리 4.00~4.25%로 인상…코스피 5,260선, 외국...",
+        "description": "코스피는 5,300선을 내줬고 코스닥도 약세로 마감 했다. 반면 밤사이 미국 뉴욕 증시 는 연준의 금리 인상 발표 직후 하락폭이 확대됐다가 장 후반 낙폭을 회복했다. 나스닥 종합지수와 스탠더드앤드푸어스(S&P)500지수는...",
+        "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101641",
+        "original_url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101641",
+        "published_at": "2026-12-10T08:32:00+09:00",
+        "id": "url:7bea2104ec9140d86786",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 연준의 기준금리 인상(4.00~4.25%) 여파로 코스피가 5,300선을 내어주고 코스닥도 약세를 보였습니다. 반면 뉴욕증시는 금리 발표 직후 급락한 뒤 장 후반 낙폭을 회복했습니다. 나스닥과 S&P500 지수가 회복세를 보이며 국내외 증시 간 온도 차를 나타냈습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "financialpost.co.kr",
+        "title": "[ FOMC ] 긴축이 도움 된다고? 보험업계 수익성 셈법 우울감 증폭",
+        "description": "국내 보험사는 해외채권 투자에 따른 환율 변동 위험을 줄이기 위해 외환스왑과 통화스왑 등 파생상품을 활용하는데 미국과 우리의 금리 차 확대로 비용 발생이 커진다. 달러화 자산의 환헤지 비용과 함께, 파생상품...",
+        "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305976",
+        "original_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305976",
+        "published_at": "2026-12-10T08:32:00+09:00",
+        "id": "url:db7baecfe9c753d70903",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국과 한국의 금리 차이가 확대되면서 국내 보험사들의 수익성 부담이 커지고 있습니다. 해외채권 투자 환율 변동 위험을 막기 위한 외환스왑 및 통화스왑 파생상품 활용 비용이 크게 증가했습니다. 달러화 자산의 환헤지 비용 상승이 보험업계 수익성에 우울한 요소로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[뉴욕환시] 연준 추가 인상 시사에도 워시 '금융 긴축'에 달러 반락",
+        "description": "달러-엔 환율 은 161.117엔으로, 전장 뉴욕장 마감 가격 160.777엔보다 0.340엔(0.21%) 상승했다. 유로-달러 환율 은... 연준은 이날 FOMC 를 통해 도널드 트럼프 미국 대통령의 금리 인하 압박을 일축하고 연방기금 금리 (FFR)...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448870",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448870",
+        "published_at": "2026-12-10T08:32:00+09:00",
+        "id": "url:0b6191680871883cdc38",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연준이 FOMC에서 도널드 트럼프 대통령의 금리 인하 압박을 일축하고 추가 금리 인상을 시사했으나 뉴욕환시에서 달러화는 반락했습니다. 달러-엔 환율은 전장 대비 0.21% 상승한 161.117엔을 기록했습니다. 금융 긴축 기조 지속 속에서도 외환시장의 변동성이 이어지는 모습입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "edaily.co.kr",
+        "title": "“매파적 FOMC도 예상 범위…코스피 중기 회복 추세 유효”",
+        "description": "그러나 미국 증시 는 장 후반 낙폭을 만회하며 혼조세로 마감 했다. 다우존스30산업평균지수는 0.01% 하락했으나 스탠더드앤드푸어스(S&P)500지수와 나스닥 지수는 각각 0.01%, 0.16% 상승했다. 필라델피아 반도체지수는 3.3...",
+        "url": "https://n.news.naver.com/mnews/article/018/0006423167?sid=101",
+        "original_url": "https://www.edaily.co.kr/News/Read?newsId=01977846645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "published_at": "2026-12-10T08:31:00+09:00",
+        "id": "url:55e04c68a252c4e89dd1",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "매파적인 FOMC 결과 발표에도 불구하고 미국 증시가 장 후반 낙폭을 만회하며 혼조세로 마감했습니다. 필라델피아 반도체지수가 3.3% 급등하고 나스닥과 S&P500이 보합권 상승을 기록했습니다. 시장에서는 매파적 FOMC에도 코스피의 중기 회복 추세가 유효할 것으로 진단했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sedaily.com",
+        "title": "美 금리 인상에도 반도체주 강세…삼전·닉스 3~5%대↑[코주부]",
+        "description": "간밤 미국 증시 에서도 반도체주의 강세가 두드러졌다. 다우존스30산업평균지수는 0.01% 내리고 스탠더드앤드푸어스(S&P)500지수와 나스닥 지수는 각각 0.01%, 0.16% 오르는 데 그쳤다. 마이크론은 자사주 매입 기대에...",
+        "url": "https://n.news.naver.com/mnews/article/011/0004691329?sid=101",
+        "original_url": "https://www.sedaily.com/article/20124942?ref=naver",
+        "published_at": "2026-12-10T08:28:00+09:00",
+        "id": "url:fe86a1fb7a5b6accdece",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 금리 인상 악재에도 불구하고 마이크론의 자사주 매입 기대감 등으로 반도체주가 강세를 나타냈습니다. 이에 힘입어 국내 증시에서도 삼성전자와 SK하이닉스가 3~5%대 급등세를 보였습니다. 미 증시는 혼조 마감했으나 반도체 업종이 강력한 상승 동력으로 작용했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wikitree.co.kr",
+        "title": "기준금리 인상에 출렁인 미국증시 …낙폭 만회한 결정적 동력은?",
+        "description": "12월 9일 (현지시간) 미국 뉴욕 증시 는 연방준비제도(Fed·연준)의 기준금리 0.25%포인트 인상 발표 직후... 기술주 중심의 나스닥 종합지수는 37.28포인트(0.16%) 상승한 24063.38을 기록했다. 다우존스30 산업평균지수는...",
+        "url": "https://www.wikitree.co.kr/articles/1181942",
+        "original_url": "https://www.wikitree.co.kr/articles/1181942",
+        "published_at": "2026-12-10T08:28:00+09:00",
+        "id": "url:2f884f5713e652044134",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 연준이 기준금리를 0.25%포인트 인상하자 뉴욕증시가 발표 직후 출렁였으나 이내 낙폭을 만회했습니다. 나스닥 지수는 기술주 중심의 반등에 힘입어 0.16% 오른 24,063.38로 마감했습니다. 매파적 금리 결정에도 불구하고 증시는 꿋꿋한 회복력을 보여주었습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "[어제장 오늘장] '슈퍼 목요일' 개막… 반도체 반등·외국인 귀환할까",
+        "description": "밤사이 뉴욕증시 , 마이크론을 필두로 반도체 종목들이 강세로 마감했습니다. 장마감 뒤에도 엔비디아가 연장된 시한 내에 보고서를 제출했고, 브로드컴도 호실적을 내놨는데요. 금리와 AI , 여기에 수급 변수까지...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000548580?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000351876?division=NAVER",
+        "published_at": "2026-12-10T08:28:00+09:00",
+        "id": "url:6661192b580b3e87257a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시에서 마이크론을 필두로 한 반도체 종목들이 강세를 보이며 상승 마감했습니다. 장 마감 후 엔비디아의 보고서 제출과 브로드컴의 호실적 발표가 잇따르며 AI 반도체 훈풍을 더했습니다. 금리와 수급 변수 속에서 국내 증시의 반도체 반등 및 외국인 귀환 여부가 주목받고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "womaneconomy.co.kr",
+        "title": "[넥스트-샷] 금리 올려도 칩은 못 참아···마이크론 11% 뛰고 브로드컴...",
+        "description": "[편집자주] 9일 뉴욕증시 가 연방준비제도(Fed·연준)의 추가 긴축 신호에 출렁인 뒤 보합권에서 혼조 마감했습니다. S&P500은 금리 결정 이후 장중 1% 넘게 내렸다가 낙폭을 모두 만회했습니다. 반도체 주가 반등한...",
+        "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262157",
+        "original_url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262157",
+        "published_at": "2026-12-10T08:28:00+09:00",
+        "id": "url:8f0b1b680b96b40f9e39",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연준의 추가 긴축 신호에 S&P500 지수가 장중 1% 이상 하락했으나 반도체주 반등에 힘입어 낙폭을 모두 만회했습니다. 마이크론이 11% 폭등하고 브로드컴이 강세를 보이는 등 반도체 칩 관련주가 지수 회복을 주도했습니다. 결과적으로 주요 지수는 혼조세로 장을 마쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "shinailbo.co.kr",
+        "title": "[뉴욕 증시 ] 매파적 FOMC에도 반도체주 반등… 나스닥 0.16%↑",
+        "description": "미국 증시 는 연방준비제도(Fed·연준) 추가 금리 인상 예고에도 공격적인 통화긴축에 대한 우려가... 07에 거래를 종료했고 기술주 중심 나스닥 지수는 37.28p(0.16%) 오른 2만4063.38에 마감 했다. 이날 증시 는...",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093380",
+        "original_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093380",
+        "published_at": "2026-12-10T08:26:00+09:00",
+        "id": "url:9c8bd7ad3989d767cf8f",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연준의 추가 금리 인상 예고와 매파적 FOMC 발표에도 불구하고 반도체주가 반등하며 나스닥 지수가 0.16% 상승 마감했습니다. 공격적 통화긴축 우려로 뉴욕 증시가 출렁였으나 기술주 중심의 저가 매수세가 유입되었습니다. 나스닥은 2만4063.38선에 거래를 마쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newspim.com",
+        "title": "[특징주] 美 반도체 株 랠리에 'S7' 강세…삼전 4%·하이닉스 5%↑",
+        "description": "미국 인공지능( AI ) 반도체 기업인 엔비디아와 브로드컴의 잇따른 호재에 국내 증시 를 주도하는 주요 7개... 간밤 뉴욕증시 에서 필라델피아 반도체 지수가 3.29% 급등한 가운데 미국 주요 반도체 기업들의 잇따른...",
+        "url": "https://www.newspim.com/news/view/20261210000039",
+        "original_url": "https://www.newspim.com/news/view/20261210000039",
+        "published_at": "2026-12-10T08:26:00+09:00",
+        "id": "url:842540d498ef07b913e8",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "엔비디아와 브로드컴의 호실적 이슈로 뉴욕 필라델피아 반도체 지수가 3.29% 급등했습니다. 미 반도체 랠리 호재가 전달되며 국내 주요 7개 반도체 종목이 일체 강세를 보였습니다. 삼성전자가 4%, SK하이닉스가 5% 상승하며 국내 증시 상승을 주도했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "[굿모닝 마켓] 뉴욕증시 , 매파 연준에 출렁…낙폭 만회하며 보합권 마감",
+        "description": "그중에서도 AI 반도체 매출이 크게 늘어나면서 매출 상승세를 견인했습니다. 또 조정 주당순이익도 예상보다 높았습니다. 이외에도 다음 분기 가이던스도 긍정적으로 나올 것으로 전망했꼬, 최대 200억 달러 규모의...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000548578?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000351874?division=NAVER",
+        "published_at": "2026-12-10T08:26:00+09:00",
+        "id": "url:01b6e39c0d24d6e5a2d2",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시가 매파적 연준 발표에 흔들렸으나 AI 반도체 매출 성장과 호실적 발표에 힘입어 낙폭을 만회했습니다. 주요 기업들은 예상치를 웃도는 실적과 긍정적 가이던스, 최대 200억 달러 규모 자사주 매입 계획을 내놓았습니다. 이러한 호재가 증시 하방을 단단히 지지했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "issuenbiz.com",
+        "title": "뉴욕 증시 , 연준 추가 긴축 예고에도 혼조 마감",
+        "description": "/사진=연합뉴스 미국 뉴욕 증시 가 연방준비제도(Fed·연준)의 기준금리 인상과 추가 긴축 예고에도 낙폭을 만회하며 혼조세로 마감 했다. 반도체주 강세가 나스닥 상승을 이끌면서 주요 지수는 장중 하락분을...",
+        "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82493",
+        "original_url": "http://www.issuenbiz.com/news/articleView.html?idxno=82493",
+        "published_at": "2026-12-10T08:22:00+09:00",
+        "id": "url:508570bff486069e5b69",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미 연준의 기준금리 인상 및 추가 긴축 예고 악재에도 뉴욕증시는 장중 하락분을 만회하며 혼조 마감했습니다. 반도체주의 강력한 강세가 나스닥 지수 상승을 주도적으로 견인했습니다. 시장은 금리 인상 악재보다 반도체 업황 모멘텀에 더욱 민감하게 반응했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "livebiz.today",
+        "title": "美 기준 금리 0.25%p 올리고 내년 두 번 이상 추가 인상 시사...韓도 긴축...",
+        "description": "FOMC 참가자들의 개별 금리 전망을 보여주는 점도표를 보면 전망치를 제출한 전체 18명 중 9명이 두 차례의... 내년에도 금리 인상을 이어갈 것으로 예상되는 만큼, 한국은행 역시 환율 등을 고려해 이에 보조를 맞출...",
+        "url": "https://www.livebiz.today/news/articleView.html?idxno=207445",
+        "original_url": "https://www.livebiz.today/news/articleView.html?idxno=207445",
+        "published_at": "2026-12-10T08:20:00+09:00",
+        "id": "url:710727998d62179fa63e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 연준이 기준금리를 0.25%p 인상하고 내년에도 최소 두 차례 추가 인상을 시사했습니다. FOMC 점도표에 따르면 18명 중 9명의 위원이 추가 인상을 전망하며 매파적 기조를 유지했습니다. 한국은행 역시 환율 방어와 한미 금리 차 관리를 위해 연준의 긴축 기조에 보조를 맞출 것으로 예상됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "koreareport.co.kr",
+        "title": "엔비디아 보고서 제출…마이크론 덕 반도체 상승",
+        "description": "미국 증시 에서 금리인상에도 반도체 주가는 반등했다. 다우지수는 3포인트(0.01%) 내린 50,735으로 약보합이고, S&P 500지수는 0.9포인트(0.01%) 오른 7,258에, 나스닥 지수는 37포인트(0.16%) 상승한 24,063에 각각 마감 했다....",
+        "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55739",
+        "original_url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55739",
+        "published_at": "2026-12-10T08:18:00+09:00",
+        "id": "url:46fb7b9f59452cbbd4d7",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미 연준의 금리 인상에도 불구하고 마이크론의 호조와 엔비디아 보고서 제출 이슈로 반도체 주가가 반등했습니다. 뉴욕증시는 다우지수가 50,735(-0.01%)로 약보합을 보인 반면 S&P 500은 7,258(+0.01%), 나스닥은 24,063(+0.16%) 상승하며 혼조세로 마감했습니다. 매파적 연준 분위기 속에서도 반도체 업종의 강세가 증시 하방을 지지했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hansbiz.co.kr",
+        "title": "뉴욕 증시 , 매파 연준에 출렁 보합 마감 ...국제유가, 하락",
+        "description": "연합뉴스 | 서울=한스경제 김지호 기자 | 미국 뉴욕 증시 는 연방준비제도(Fed·연준)의 기준금리 인상과 내년 최소 두차례 추가 긴축 신호 여파로 출렁인 끝에 보합권에서 혼조 마감 했다. 9일(현지시간) 뉴욕 증시 에서...",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892392",
+        "original_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892392",
+        "published_at": "2026-12-10T08:18:00+09:00",
+        "id": "url:ef17c852b6967b9a6966",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕증시는 연준의 기준금리 인상과 내년 최소 두 차례 추가 긴축 신호 영향으로 출렁인 끝에 혼조 보합 마감했습니다. 매파적인 연준 행보가 증시 변동성을 키운 가운데 국제유가는 하락세를 나타냈습니다. 투자자들은 연준의 추가 긴축 신호가 향후 경기와 자산 시장에 미칠 파장에 주목하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "the-biz.co.kr",
+        "title": "美 FOMC 뒤 약달러… 원/달러 환율 , 1320원대 초중반 등락 전망",
+        "description": "이에 미국 국채 금리 는 FOMC 직후 일시적으로 상승했지만 추가 긴축에 따른 경기 둔화 우려와 중장기 기대인플레이션 안정 등을 반영해 다시 하락했다. 한편 서울 외환시장에서 이날 오전 7시50분 기준 원/달러 환율 은...",
+        "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733166",
+        "original_url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733166",
+        "published_at": "2026-12-10T08:18:00+09:00",
+        "id": "url:e062c6c9c1e34f4b52be",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 FOMC 직후 미 국채 금리는 추가 긴축에 따른 경기 둔화 우려와 기대인플레이션 안정 등을 반영하며 약세로 돌아섰습니다. 이에 따라 약달러 흐름이 나타나며 서울 외환시장의 원/달러 환율은 1320원대 초중반에서 등락할 것으로 전망됩니다. 시장은 연준의 매파적 메시지에도 불구하고 장기 금리 안정세와 환율 향방에 집중하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "the-biz.co.kr",
+        "title": "한미 금리 차 다시 1%p… 美 긴축에도 한은 보폭 맞추기 어려운 이유",
+        "description": "미국 연방준비제도(Fed·연준)가 석 달 만에 기준 금리 를 다시 올리고 내년에도 두 차례 추가 인상을... 직전 연준 인상 직전인 지난 9월16일 1368.6원이던 원/달러 환율 (주간 거래 종가)은 이번 FOMC 전날인 9일 1319.9원으로...",
+        "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733165",
+        "original_url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733165",
+        "published_at": "2026-12-10T08:18:00+09:00",
+        "id": "url:4667b205b880f70f49df",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미 연준이 석 달 만에 기준금리를 인상하고 내년 두 차례 추가 인상을 예고하며 한미 금리 차가 다시 1%p로 확대되었습니다. 원/달러 환율은 9월 중순 1368.6원에서 이번 FOMC 전날 1319.9원으로 하락한 상태입니다. 연준의 긴축 기조 지속에도 불구하고 한국은행은 국내 경제 여건상 연준과 무작정 보폭을 맞추기 어려운 부담을 안고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Nasdaq",
+        "title": "Stocks Slip on Unanimous Fed Rate Hike - Nasdaq",
+        "description": "Stocks Slip on Unanimous Fed Rate Hike Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOVM4VzhJLVZXemR3cUZnSHVNVGtEUno3Vk51MzNFek5USS0wakZlRFpXTHpPZ2dDTENocDlRZFZjVkpkNVBqZEZqcllBYi1xY0k3YzR6b2c3dWRWQmxzQVV5Zm55OGpKZi1QcGlDdlQ5Tk5oU2c?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOVM4VzhJLVZXemR3cUZnSHVNVGtEUno3Vk51MzNFek5USS0wakZlRFpXTHpPZ2dDTENocDlRZFZjVkpkNVBqZEZqcllBYi1xY0k3YzR6b2c3dWRWQmxzQVV5Zm55OGpKZi1QcGlDdlQ5Tk5oU2c?oc=5",
+        "published_at": "2026-12-10T08:06:00+09:00",
+        "id": "url:a399d5a2b38598094c8a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 연방준비제도(Fed) 위원들의 만장일치 기준금리 인상 결정 여파로 증시가 하락했습니다. 연준의 단합된 긴축 의지가 확인되면서 투자 심리가 위축되고 주가가 하강 압력을 받았습니다. 시장은 만장일치 금리 인상 이후 연준의 향후 통화정책 행보에 신중하게 접근하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Bloomberg",
+        "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg",
+        "description": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+        "published_at": "2026-12-10T07:33:09+09:00",
+        "id": "url:b31d9e15edbd9fdc8ae0",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미 연준이 기준금리를 인상하는 한편 향후 추가 인상이 이어질 것임을 시사하면서 뉴욕증시가 하락 마감했습니다. 당장의 금리 인상뿐만 아니라 고금리 기조의 장기화 신호가 매도세를 부추겼습니다. 투자자들은 연준의 지속적인 긴축 정책이 향후 글로벌 금융시장에 가져올 여파를 경계하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "CBC뉴스",
+        "title": "[속보] 미국 뉴욕증시 혼조 마감…美 연준 기준금리 인상에도 나스닥 상승, 추가 긴축 변수 - CBC뉴스",
+        "description": "[속보] 미국 뉴욕증시 혼조 마감…美 연준 기준금리 인상에도 나스닥 상승, 추가 긴축 변수 CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yTzRWczNiN1FWLUxvYXoxVnU2QjBlQzVuOUM1c0pmSEdXSDJyTW90RnRZUE54MlczTURsc1BCTDItMTBjOTU4OHFfUzVWem1Qbi1ndERfSmZGMFRGSFRYeTlzN0Y4MkJ0?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yTzRWczNiN1FWLUxvYXoxVnU2QjBlQzVuOUM1c0pmSEdXSDJyTW90RnRZUE54MlczTURsc1BCTDItMTBjOTU4OHFfUzVWem1Qbi1ndERfSmZGMFRGSFRYeTlzN0Y4MkJ0?oc=5",
+        "published_at": "2026-12-10T07:08:00+09:00",
+        "id": "url:e34213ca2c8a37438778",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕증시는 연준의 기준금리 인상 악재 속에서도 나스닥 지수가 상승하며 혼조세로 장을 마감했습니다. 연준의 추가 긴축 가능성이 주요 변수로 대두되었으나 기술주 중심의 매수세가 지수를 끌어올렸습니다. 투자자들은 매파적 연준 기조와 추가 긴축 리스크가 시장에 미칠 영향을 주시하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "증권일보",
+        "title": "뉴욕증시, 연준 금리 인상에 보합권 마감…나스닥 0.16%↑ - 증권일보",
+        "description": "뉴욕증시, 연준 금리 인상에 보합권 마감…나스닥 0.16%↑ 증권일보",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lT3FjaGZWODA3ZlNNaVA2VDJwTFdXNWp3dzhDc0hFY0JxOEs2UXdTZHJkU0ZlMkw2WGx4UU1Pbnprcm4zZy1vR0NBVmVLZThMT3YwVHQ1Sm11ZURMZFp4MQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lT3FjaGZWODA3ZlNNaVA2VDJwTFdXNWp3dzhDc0hFY0JxOEs2UXdTZHJkU0ZlMkw2WGx4UU1Pbnprcm4zZy1vR0NBVmVLZThMT3YwVHQ1Sm11ZURMZFp4MQ?oc=5",
+        "published_at": "2026-12-10T07:00:06+09:00",
+        "id": "url:5f118ba40cebd4d0b771",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시는 연준의 기준금리 인상 조치에도 불구하고 나스닥 지수가 0.16% 상승하며 보합권에서 마감했습니다. 금리 인상에 따른 부담감이 상단을 제한했으나 기술주가 강보합을 기록하며 지수를 받쳤습니다. 시장은 매파적 연준 행보 속에서 종목별 차별화 장세에 주목하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Investor's Business Daily",
+        "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch - Investor's Business Daily",
+        "description": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblQ4MWl5MGpQOHRfLUNSeFR3ODNLZ0hZVnhyeWt0WmxhV0RmYUl3MWdXQnpzREFIVVhxSU9YbFJVY194YzlwR2Zrd2F1b185NC1xWjF3TENXX1d1YmlfcHhvT1RPblNsVEoyQ3NyVDFrd29nYUFvMEhuQ1F5RkktYlUxTmhrWVFDU0xtNm40VzhlOTRwSXFKX3oyMV8xcXJyRUJubXkxSTd2eUtmZHk0OVVmNlJLUXM?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblQ4MWl5MGpQOHRfLUNSeFR3ODNLZ0hZVnhyeWt0WmxhV0RmYUl3MWdXQnpzREFIVVhxSU9YbFJVY194YzlwR2Zrd2F1b185NC1xWjF3TENXX1d1YmlfcHhvT1RPblNsVEoyQ3NyVDFrd29nYUFvMEhuQ1F5RkktYlUxTmhrWVFDU0xtNm40VzhlOTRwSXFKX3oyMV8xcXJyRUJubXkxSTd2eUtmZHk0OVVmNlJLUXM?oc=5",
+        "published_at": "2026-12-10T06:40:00+09:00",
+        "id": "url:a9c1bf043f06df7cd5f7",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 정부의 셧다운 우려가 고조되는 불확실성 속에서도 나스닥 지수는 반등에 성공하며 상승 마감했습니다. 시장 투자자들의 관심은 엔비디아의 10-Q 분기보고서 제출 이슈에 집중되었습니다. 정국 불안과 연준 긴축 리스크 속에서도 핵심 기술주에 대한 관망과 모멘텀 탐색이 이어지고 있습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
+    "regular_close": [],
+    "after_market_diff": [],
+    "final_diff": []
+  },
+  "sources": {
+    "pre_market": [],
+    "regular_close": [],
+    "after_market_diff": [],
+    "final_diff": []
+  }
+}
