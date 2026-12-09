@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T13:07:11+09:00",
-  "count": 45,
+  "updated_at": "2026-12-09T21:30:18+09:00",
+  "count": 46,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -43,6 +43,16 @@
       "description": "시장 전체 FOMC 금리 결정 발표 - 인상 확률 분포 공시",
       "url": "https://www.ant.wiki/schedule/event/schedevt_025a13e0c5680ca6595717ae?d=2026-12-09",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "미국 연준 12월 FOMC 정례회의 결과 발표 및 기준금리 결정",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국 연방준비제도(Fed)가 12월 FOMC 정례회의(8~9일)를 마친 후 기준금리와 연말 통화정책 방향을 발표함.",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448482?sid=105",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-09-9e736d34ca7a"
     },
     {
       "id": "ant-2026-12-09-57b3468321c6",
