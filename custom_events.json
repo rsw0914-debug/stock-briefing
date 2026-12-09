@@ -1,0 +1,12 @@
+{
+  "events": [],
+  "_schema_example": {
+    "id": "custom-20261218-01",
+    "date": "2026-12-18",
+    "title": "직접 추가하는 일정 제목",
+    "category": "수동 일정",
+    "importance": "high",
+    "description": "상세 메모",
+    "url": ""
+  }
+}

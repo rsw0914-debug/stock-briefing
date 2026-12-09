@@ -1,0 +1,114 @@
+name: Daily Stock Briefing
+
+on:
+  schedule:
+    # KST 07:30 (Mon-Fri) -> UTC 22:30 (Sun-Thu)
+    - cron: "30 22 * * 0-4"
+    # KST 16:05 (Mon-Fri) -> UTC 07:05 (Mon-Fri)
+    - cron: "5 7 * * 1-5"
+    # KST 19:30 (Mon-Fri) -> UTC 10:30 (Mon-Fri)
+    - cron: "30 10 * * 1-5"
+    # KST 20:05 (Mon-Fri) -> UTC 11:05 (Mon-Fri)
+    - cron: "5 11 * * 1-5"
+
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "실행 모드 선택"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - pre_market
+          - regular_close
+          - after_market
+          - final_close
+          - all
+      date:
+        description: "대상 날짜 (YYYY-MM-DD, 비워두면 오늘 KST)"
+        required: false
+        default: ""
+        type: string
+      skip_ai:
+        description: "Gemini AI 요약 생략 여부 (폴백 테스트용)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-stock-briefing
+  cancel-in-progress: false
+
+jobs:
+  update-briefing:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+      NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Determine execution mode
+        id: resolve-mode
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ inputs.mode }}"
+          else
+            case "${{ github.event.schedule }}" in
+              "30 22 * * 0-4") MODE="pre_market" ;;
+              "5 7 * * 1-5")   MODE="regular_close" ;;
+              "30 10 * * 1-5") MODE="after_market" ;;
+              "5 11 * * 1-5")  MODE="final_close" ;;
+              *)               MODE="all" ;;
+            esac
+          fi
+          echo "mode=${MODE}" >> "$GITHUB_OUTPUT"
+          echo "Resolved mode: ${MODE}"
+
+      - name: Run briefing pipeline
+        shell: bash
+        run: |
+          ARGS=(--mode "${{ steps.resolve-mode.outputs.mode }}")
+          if [ -n "${{ inputs.date }}" ]; then
+            ARGS+=(--date "${{ inputs.date }}")
+          fi
+          if [ "${{ inputs.skip_ai }}" = "true" ]; then
+            ARGS+=(--skip-ai)
+          fi
+          python scripts/run_pipeline.py "${ARGS[@]}"
+
+      - name: Commit and push updated data
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add docs/data/
+          if git diff --cached --quiet; then
+            echo "No changes in docs/data/ to commit."
+            exit 0
+          fi
+
+          TODAY_KST=$(date +%Y-%m-%d)
+          git commit -m "chore(briefing): update ${TODAY_KST} [${{ steps.resolve-mode.outputs.mode }}]"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

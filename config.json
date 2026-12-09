@@ -1,0 +1,168 @@
+{
+  "retention_days": 0,
+  "timezone": "Asia/Seoul",
+  "tradingview_tickers": [
+    {
+      "proName": "CAPITALCOM:US100",
+      "title": "나스닥100 선물"
+    },
+    {
+      "proName": "CAPITALCOM:US500",
+      "title": "S&P500 선물"
+    },
+    {
+      "proName": "NASDAQ:IXIC",
+      "title": "나스닥 종합"
+    },
+    {
+      "proName": "SP:SPX",
+      "title": "S&P 500"
+    },
+    {
+      "proName": "DJ:DJI",
+      "title": "다우존스"
+    },
+    {
+      "proName": "INDEX:KSIC",
+      "title": "코스피"
+    },
+    {
+      "proName": "KRX:KOSDAQ",
+      "title": "코스닥"
+    },
+    {
+      "proName": "FX_IDC:USDKRW",
+      "title": "원/달러 환율"
+    },
+    {
+      "proName": "TVC:USOIL",
+      "title": "WTI 원유"
+    }
+  ],
+  "snapshot_indices": [
+    {
+      "key": "nasdaq_futures",
+      "name": "나스닥100 선물",
+      "symbol": "NQ=F",
+      "market": "US_FUT",
+      "unit": "pt"
+    },
+    {
+      "key": "sp500_futures",
+      "name": "S&P500 선물",
+      "symbol": "ES=F",
+      "market": "US_FUT",
+      "unit": "pt"
+    },
+    {
+      "key": "nasdaq",
+      "name": "나스닥 종합",
+      "symbol": "^IXIC",
+      "market": "US",
+      "unit": "pt"
+    },
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "market": "US",
+      "unit": "pt"
+    },
+    {
+      "key": "dow",
+      "name": "다우존스",
+      "symbol": "^DJI",
+      "market": "US",
+      "unit": "pt"
+    },
+    {
+      "key": "sox",
+      "name": "필라델피아 반도체",
+      "symbol": "^SOX",
+      "market": "US",
+      "unit": "pt"
+    },
+    {
+      "key": "kospi",
+      "name": "코스피",
+      "symbol": "^KS11",
+      "market": "KR",
+      "unit": "pt"
+    },
+    {
+      "key": "kosdaq",
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "market": "KR",
+      "unit": "pt"
+    },
+    {
+      "key": "usdkrw",
+      "name": "원/달러 환율",
+      "symbol": "KRW=X",
+      "market": "FX",
+      "unit": "원"
+    },
+    {
+      "key": "wti",
+      "name": "WTI 원유",
+      "symbol": "CL=F",
+      "market": "CMDTY",
+      "unit": "$"
+    }
+  ],
+  "us_stocks": {
+    "m8": [
+      { "symbol": "AAPL", "name": "애플" },
+      { "symbol": "MSFT", "name": "마이크로소프트" },
+      { "symbol": "NVDA", "name": "엔비디아" },
+      { "symbol": "AMZN", "name": "아마존" },
+      { "symbol": "GOOGL", "name": "알파벳 A" },
+      { "symbol": "META", "name": "메타" },
+      { "symbol": "TSLA", "name": "테슬라" },
+      { "symbol": "AVGO", "name": "브로드컴" }
+    ],
+    "semiconductors": [
+      { "symbol": "MU", "name": "마이크론" },
+      { "symbol": "TSM", "name": "TSMC" },
+      { "symbol": "AMD", "name": "AMD" },
+      { "symbol": "ASML", "name": "ASML" }
+    ],
+    "watchlist": [
+      { "symbol": "PLTR", "name": "팔란티어" },
+      { "symbol": "NFLX", "name": "넷플릭스" }
+    ]
+  },
+  "kr_filters": {
+    "strong_default_min_change_pct": 10.0,
+    "strong_default_min_trading_value_eok": 1000,
+    "strong_pool_min_change_pct": 5.0,
+    "strong_pool_min_trading_value_eok": 300,
+    "top_value_default_count": 20,
+    "top_value_pool_count": 50,
+    "top_sectors_count": 10,
+    "sector_stocks_limit": 10,
+    "nxt_top_count": 20,
+    "exclude_keywords": [
+      "ETF",
+      "ETN",
+      "스팩",
+      "SPAC",
+      "리츠",
+      "인버스",
+      "레버리지",
+      "선물",
+      "채권",
+      "합성",
+      "액티브"
+    ]
+  },
+  "ai": {
+    "model": "gemini-3.5-flash",
+    "fallback_models": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite"
+    ],
+    "batch_size": 12
+  }
+}

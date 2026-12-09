@@ -1,0 +1,25 @@
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+*.env
+!.env.example
+API_note.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temporary debug outputs
+*.log
+tmp/

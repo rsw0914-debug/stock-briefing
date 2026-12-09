@@ -1,0 +1,66 @@
+{
+  "tradingview_tickers": [
+    {
+      "proName": "CAPITALCOM:US100",
+      "title": "나스닥100 선물"
+    },
+    {
+      "proName": "CAPITALCOM:US500",
+      "title": "S&P500 선물"
+    },
+    {
+      "proName": "NASDAQ:IXIC",
+      "title": "나스닥 종합"
+    },
+    {
+      "proName": "SP:SPX",
+      "title": "S&P 500"
+    },
+    {
+      "proName": "DJ:DJI",
+      "title": "다우존스"
+    },
+    {
+      "proName": "INDEX:KSIC",
+      "title": "코스피"
+    },
+    {
+      "proName": "KRX:KOSDAQ",
+      "title": "코스닥"
+    },
+    {
+      "proName": "FX_IDC:USDKRW",
+      "title": "원/달러 환율"
+    },
+    {
+      "proName": "TVC:USOIL",
+      "title": "WTI 원유"
+    }
+  ],
+  "kr_filters": {
+    "strong_default_min_change_pct": 10.0,
+    "strong_default_min_trading_value_eok": 1000,
+    "strong_pool_min_change_pct": 5.0,
+    "strong_pool_min_trading_value_eok": 300,
+    "top_value_default_count": 20,
+    "top_value_pool_count": 50,
+    "top_sectors_count": 10,
+    "sector_stocks_limit": 10,
+    "nxt_top_count": 20,
+    "exclude_keywords": [
+      "ETF",
+      "ETN",
+      "스팩",
+      "SPAC",
+      "리츠",
+      "인버스",
+      "레버리지",
+      "선물",
+      "채권",
+      "합성",
+      "액티브"
+    ]
+  },
+  "retention_days": 0,
+  "timezone": "Asia/Seoul"
+}

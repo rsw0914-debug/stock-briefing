@@ -1,0 +1,1038 @@
+"""Market data collector for US stocks/indices, KOSPI200 night futures, KR stocks, themes, and NXT."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import sys
+from datetime import datetime, timedelta
+from pathlib import Path
+from typing import Any
+
+import yfinance as yf
+
+# Ensure project root is importable when running `python scripts/collect_market.py`
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from scripts.utils import (
+    DAILY_DIR,
+    DATA_DIR,
+    KST,
+    get_http_session,
+    get_logger,
+    is_excluded_kr_security,
+    load_config,
+    load_env,
+    now_kst,
+    read_json,
+    write_json,
+)
+
+logger = get_logger("collect_market")
+
+VALID_MODES = ("pre_market", "regular_close", "after_market", "final_close", "all")
+STAGES_ORDER = ("pre_market", "regular_close", "after_market", "final_close")
+
+
+def parse_float(value: Any, default: float = 0.0) -> float:
+    """Parse formatted numeric strings like '1,234.56' or '-0.85%' safely."""
+    if value is None:
+        return default
+    if isinstance(value, (int, float)):
+        return float(value)
+    cleaned = str(value).replace(",", "").replace("%", "").strip()
+    if not cleaned or cleaned.upper() in ("N/A", "NAN", "-", "--"):
+        return default
+    try:
+        return float(cleaned)
+    except ValueError:
+        return default
+
+
+def parse_int(value: Any, default: int = 0) -> int:
+    """Parse formatted integer strings safely."""
+    return int(round(parse_float(value, float(default))))
+
+
+def _utc_iso_to_kst_iso(utc_str: str) -> str:
+    """Convert an ISO timestamp string (e.g. '...Z') to KST ISO string."""
+    if not utc_str:
+        return now_kst().isoformat(timespec="seconds")
+    try:
+        normalized = utc_str.replace("Z", "+00:00")
+        dt = datetime.fromisoformat(normalized)
+        if dt.tzinfo is None:
+            return dt.replace(tzinfo=KST).isoformat(timespec="seconds")
+        return dt.astimezone(KST).isoformat(timespec="seconds")
+    except ValueError:
+        return utc_str
+
+
+def fetch_kospi200_night_futures(session) -> dict[str, Any]:
+    """Fetch KOSPI 200 night futures closing/latest snapshot with fallback."""
+    captured_at = now_kst().isoformat(timespec="seconds")
+
+    # 1. Primary: Hangon Next.js RSC payload for KRX night futures (18:00~06:00 KST)
+    try:
+        resp = session.get("https://hangon.co.kr/kospi-night-futures", timeout=12)
+        if resp.status_code == 200:
+            html = resp.text
+            # Match escaped JSON inside Next.js flight script: {\"name\":\"코스피200 야간선물\",...}
+            unescaped = html.replace('\\"', '"')
+            match = re.search(
+                r'\{"name":"코스피200 야간선물","value":"([^"]+)","change":"([^"]+)","changePercent":"([^"]+)"'
+                r'.*?"quoteObservedAt":"([^"]+)","contractName":"([^"]+)"',
+                unescaped,
+            )
+            if match:
+                val = parse_float(match.group(1))
+                chg = parse_float(match.group(2))
+                chg_pct = parse_float(match.group(3))
+                observed_at = _utc_iso_to_kst_iso(match.group(4))
+                contract = match.group(5)
+
+                reg_match = re.search(r"정규장 종가\s*([0-9,]+\.?\d*)", html)
+                regular_close = parse_float(reg_match.group(1)) if reg_match else None
+
+                return {
+                    "name": "코스피200 야간선물",
+                    "contract": contract,
+                    "close": round(val, 2),
+                    "change": round(chg, 2),
+                    "change_pct": round(chg_pct, 2),
+                    "regular_close": round(regular_close, 2) if regular_close else None,
+                    "observed_at": observed_at,
+                    "captured_at": captured_at,
+                    "source": "hangon",
+                    "url": "https://hangon.co.kr/kospi-night-futures",
+                }
+    except Exception as exc:
+        logger.warning("Hangon night futures fetch failed: %s", exc)
+
+    # 2. Fallback: Naver Finance KOSPI200 Futures (day/latest)
+    try:
+        resp = session.get("https://m.stock.naver.com/api/index/FUT/basic", timeout=10)
+        if resp.status_code == 200:
+            data = resp.json()
+            return {
+                "name": "코스피200 선물 (주간/최신 Fallback)",
+                "contract": data.get("month", ""),
+                "close": round(parse_float(data.get("closePrice")), 2),
+                "change": round(parse_float(data.get("compareToPreviousClosePrice")), 2),
+                "change_pct": round(parse_float(data.get("fluctuationsRatio")), 2),
+                "regular_close": None,
+                "observed_at": data.get("localTradedAt", captured_at),
+                "captured_at": captured_at,
+                "source": "naver_fut_fallback",
+                "url": "https://stock.naver.com/domestic/index/FUT",
+            }
+    except Exception as exc:
+        logger.warning("Naver FUT fallback failed: %s", exc)
+
+    return {
+        "name": "코스피200 야간선물",
+        "contract": "",
+        "close": None,
+        "change": None,
+        "change_pct": None,
+        "regular_close": None,
+        "observed_at": captured_at,
+        "captured_at": captured_at,
+        "source": "unavailable",
+        "url": "https://hangon.co.kr/kospi-night-futures",
+    }
+
+
+def _extract_yf_quote(hist_df) -> dict[str, Any] | None:
+    """Extract close, change, change_pct, and trade_date from a 5d OHLCV DataFrame."""
+    if hist_df is None or hist_df.empty:
+        return None
+    clean = hist_df.dropna(subset=["Close"])
+    if clean.empty:
+        return None
+    last_row = clean.iloc[-1]
+    close_val = float(last_row["Close"])
+    if len(clean) >= 2:
+        prev_close = float(clean.iloc[-2]["Close"])
+    else:
+        prev_close = float(last_row["Open"]) if "Open" in clean.columns and last_row["Open"] else close_val
+
+    change = close_val - prev_close
+    change_pct = (change / prev_close * 100.0) if prev_close else 0.0
+    trade_date = clean.index[-1].strftime("%Y-%m-%d")
+    return {
+        "close": round(close_val, 2),
+        "change": round(change, 2),
+        "change_pct": round(change_pct, 2),
+        "trade_date": trade_date,
+    }
+
+
+def fetch_yfinance_quotes(symbols: list[str]) -> dict[str, dict[str, Any]]:
+    """Batch-download 5d daily history for symbols via yfinance with per-symbol fallback."""
+    results: dict[str, dict[str, Any]] = {}
+    unique_symbols = list(dict.fromkeys(s for s in symbols if s))
+    if not unique_symbols:
+        return results
+
+    try:
+        df = yf.download(
+            tickers=unique_symbols,
+            period="5d",
+            interval="1d",
+            group_by="ticker",
+            auto_adjust=False,
+            progress=False,
+            threads=True,
+        )
+        if len(unique_symbols) == 1:
+            sym = unique_symbols[0]
+            q = _extract_yf_quote(df)
+            if q:
+                results[sym] = q
+        else:
+            for sym in unique_symbols:
+                try:
+                    sub = df[sym] if sym in df.columns.get_level_values(0) else None
+                    q = _extract_yf_quote(sub)
+                    if q:
+                        results[sym] = q
+                except Exception:
+                    pass
+    except Exception as exc:
+        logger.warning("yfinance batch download failed: %s", exc)
+
+    # Individual fallback for any missing symbol
+    for sym in unique_symbols:
+        if sym in results:
+            continue
+        try:
+            hist = yf.Ticker(sym).history(period="5d", interval="1d")
+            q = _extract_yf_quote(hist)
+            if q:
+                results[sym] = q
+        except Exception as exc:
+            logger.warning("yfinance fallback failed for %s: %s", sym, exc)
+
+    return results
+
+
+def fetch_naver_kr_indices(session) -> dict[str, dict[str, Any]]:
+    """Fetch KOSPI and KOSDAQ live/closing index values from Naver Stock API."""
+    out: dict[str, dict[str, Any]] = {}
+    for key, code in (("kospi", "KOSPI"), ("kosdaq", "KOSDAQ")):
+        try:
+            resp = session.get(f"https://m.stock.naver.com/api/index/{code}/basic", timeout=8)
+            if resp.status_code != 200:
+                continue
+            d = resp.json()
+            traded_at = d.get("localTradedAt", "")
+            out[key] = {
+                "close": round(parse_float(d.get("closePrice")), 2),
+                "change": round(parse_float(d.get("compareToPreviousClosePrice")), 2),
+                "change_pct": round(parse_float(d.get("fluctuationsRatio")), 2),
+                "trade_date": traded_at[:10] if len(traded_at) >= 10 else "",
+                "market_status": d.get("marketStatus", ""),
+                "local_traded_at": traded_at,
+            }
+        except Exception as exc:
+            logger.warning("Naver index %s fetch failed: %s", code, exc)
+    return out
+
+
+def collect_us_and_indices(
+    config: dict[str, Any],
+    session,
+    include_night_futures: bool = True,
+    existing_indices: dict[str, Any] | None = None,
+) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Collect snapshot indices, optional KOSPI200 night futures, and US stocks."""
+    snap_cfg = config.get("snapshot_indices", [])
+    us_cfg = config.get("us_stocks", {})
+
+    all_symbols: list[str] = [item["symbol"] for item in snap_cfg if item.get("symbol")]
+    for group_key in ("m8", "semiconductors", "watchlist"):
+        for item in us_cfg.get(group_key, []):
+            if item.get("symbol"):
+                all_symbols.append(item["symbol"])
+
+    quotes = fetch_yfinance_quotes(all_symbols)
+    kr_naver = fetch_naver_kr_indices(session)
+
+    snapshots: list[dict[str, Any]] = []
+    for item in snap_cfg:
+        key = item["key"]
+        sym = item["symbol"]
+        q = quotes.get(sym, {})
+        # Prefer Naver for KOSPI/KOSDAQ when fresher or available
+        if key in kr_naver:
+            nq = kr_naver[key]
+            if not q or nq.get("trade_date", "") >= q.get("trade_date", ""):
+                q = nq
+
+        snapshots.append(
+            {
+                "key": key,
+                "name": item["name"],
+                "symbol": sym,
+                "market": item.get("market", ""),
+                "unit": item.get("unit", "pt"),
+                "close": q.get("close"),
+                "change": q.get("change"),
+                "change_pct": q.get("change_pct"),
+                "trade_date": q.get("trade_date", ""),
+            }
+        )
+
+    if include_night_futures:
+        night_fut = fetch_kospi200_night_futures(session)
+    else:
+        night_fut = (existing_indices or {}).get("kospi200_night_futures")
+
+    indices_data = {
+        "kospi200_night_futures": night_fut,
+        "snapshots": snapshots,
+        "updated_at": now_kst().isoformat(timespec="seconds"),
+    }
+
+    us_stocks_data: dict[str, Any] = {
+        "captured_at": now_kst().isoformat(timespec="seconds"),
+        "m8": [],
+        "semiconductors": [],
+        "watchlist": [],
+    }
+    for group_key in ("m8", "semiconductors", "watchlist"):
+        group_items: list[dict[str, Any]] = []
+        for item in us_cfg.get(group_key, []):
+            sym = item["symbol"]
+            q = quotes.get(sym, {})
+            group_items.append(
+                {
+                    "symbol": sym,
+                    "name": item.get("name", sym),
+                    "close": q.get("close"),
+                    "change": q.get("change"),
+                    "change_pct": q.get("change_pct"),
+                    "trade_date": q.get("trade_date", ""),
+                    "url": f"https://finance.yahoo.com/quote/{sym}",
+                    "news": [],
+                }
+            )
+        us_stocks_data[group_key] = group_items
+
+    return indices_data, us_stocks_data
+
+
+def check_kr_market_status(session, target_date: str) -> dict[str, Any]:
+    """Determine whether KRX traded on target_date using Naver KOSPI basic timestamp."""
+    kr_naver = fetch_naver_kr_indices(session)
+    kospi = kr_naver.get("kospi", {})
+    last_date = kospi.get("trade_date", "")
+    market_status = kospi.get("market_status", "")
+    is_open = bool(last_date == target_date)
+    notice = ""
+    if not is_open and last_date:
+        notice = f"{target_date}은(는) 한국 증시 휴장일 또는 장 개시 전입니다 (최근 거래일: {last_date})."
+    elif not is_open:
+        notice = f"{target_date} 한국 증시 거래 여부를 확인할 수 없습니다."
+    return {
+        "kr_open": is_open,
+        "kr_last_trading_date": last_date,
+        "kr_market_status": market_status,
+        "holiday_notice": notice,
+    }
+
+
+def fetch_kr_sectors(session, config: dict[str, Any]) -> dict[str, Any]:
+    """Collect top rising sectors/themes and constituent stock metrics from Naver Pay Securities."""
+    filters = config.get("kr_filters", {})
+    top_count = int(filters.get("top_sectors_count", 10))
+    stocks_limit = int(filters.get("sector_stocks_limit", 12))
+    exclude_keywords = filters.get("exclude_keywords", [])
+
+    captured_at = now_kst().isoformat(timespec="seconds")
+    sectors: list[dict[str, Any]] = []
+
+    try:
+        resp = session.get(
+            "https://m.stock.naver.com/api/stocks/theme",
+            params={"page": 1, "pageSize": max(top_count + 5, 15)},
+            timeout=10,
+        )
+        if resp.status_code != 200:
+            logger.warning("Naver theme list returned status %s", resp.status_code)
+            return {"captured_at": captured_at, "items": []}
+
+        groups = resp.json().get("groups", [])[:top_count]
+        for rank, grp in enumerate(groups, start=1):
+            theme_no = grp.get("no")
+            theme_name = grp.get("name", "")
+            stocks: list[dict[str, Any]] = []
+            try:
+                s_resp = session.get(
+                    f"https://m.stock.naver.com/api/stocks/theme/{theme_no}",
+                    params={"page": 1, "pageSize": max(stocks_limit + 10, 25)},
+                    timeout=10,
+                )
+                if s_resp.status_code == 200:
+                    for raw in s_resp.json().get("stocks", []):
+                        code = str(raw.get("itemCode", "")).strip()
+                        name = str(raw.get("stockName", "")).strip()
+                        end_type = str(raw.get("stockEndType", "")).lower()
+                        if end_type and end_type != "stock":
+                            continue
+                        if is_excluded_kr_security(code, name, exclude_keywords=exclude_keywords):
+                            continue
+
+                        exch_info = raw.get("stockExchangeType") or {}
+                        market = exch_info.get("name") or ("KOSPI" if raw.get("sosok") == "0" else "KOSDAQ")
+                        # In theme/{no}: accumulatedTradingValue is in million KRW (백만원), marketValue is in 100M KRW (억원)
+                        trading_val_eok = round(parse_float(raw.get("accumulatedTradingValue")) / 100.0, 1)
+                        market_cap_eok = round(parse_float(raw.get("marketValue")), 1)
+
+                        stocks.append(
+                            {
+                                "code": code,
+                                "name": name,
+                                "market": market,
+                                "price": parse_int(raw.get("closePrice")),
+                                "change_pct": round(parse_float(raw.get("fluctuationsRatio")), 2),
+                                "trading_value_eok": trading_val_eok,
+                                "market_cap_eok": market_cap_eok,
+                                "url": f"https://stock.naver.com/domestic/stock/{code}/total",
+                            }
+                        )
+                        if len(stocks) >= stocks_limit:
+                            break
+            except Exception as exc:
+                logger.warning("Theme %s (%s) stock fetch failed: %s", theme_no, theme_name, exc)
+
+            sectors.append(
+                {
+                    "rank": rank,
+                    "theme_no": theme_no,
+                    "name": theme_name,
+                    "change_pct": round(parse_float(grp.get("changeRate")), 2),
+                    "total_count": int(grp.get("totalCount") or 0),
+                    "rise_count": int(grp.get("riseCount") or 0),
+                    "fall_count": int(grp.get("fallCount") or 0),
+                    "steady_count": int(grp.get("steadyCount") or 0),
+                    "url": f"https://stock.naver.com/market/stock/kr/theme/{theme_no}",
+                    "ai_summary": "",
+                    "stocks": stocks,
+                }
+            )
+    except Exception as exc:
+        logger.warning("Naver theme collection failed: %s", exc)
+
+    return {"captured_at": captured_at, "items": sectors}
+
+
+def _try_pykrx_regular_stocks(target_date_compact: str, config: dict[str, Any]) -> tuple[list[dict], list[dict]] | None:
+    """Attempt collecting regular market stocks via pykrx when KRX credentials are configured."""
+    if not (os.getenv("KRX_ID") and os.getenv("KRX_PW")):
+        return None
+    try:
+        from pykrx import stock as pykrx_stock
+
+        filters = config.get("kr_filters", {})
+        min_chg = float(filters.get("strong_pool_min_change_pct", 5.0))
+        min_val_eok = float(filters.get("strong_pool_min_trading_value_eok", 300))
+        top_n = int(filters.get("top_value_pool_count", 50))
+        exclude_keywords = filters.get("exclude_keywords", [])
+
+        df_ohlcv = pykrx_stock.get_market_ohlcv(target_date_compact, market="ALL")
+        if df_ohlcv is None or df_ohlcv.empty or "종가" not in df_ohlcv.columns:
+            return None
+
+        df_cap = pykrx_stock.get_market_cap(target_date_compact, market="ALL")
+        etf_set = set(pykrx_stock.get_etf_ticker_list(target_date_compact))
+        etn_set = set(pykrx_stock.get_etn_ticker_list(target_date_compact))
+        excluded_codes = etf_set | etn_set
+
+        records: list[dict[str, Any]] = []
+        for code, row in df_ohlcv.iterrows():
+            name = pykrx_stock.get_market_ticker_name(code)
+            if is_excluded_kr_security(code, name, excluded_codes=excluded_codes, exclude_keywords=exclude_keywords):
+                continue
+            price = int(row.get("종가", 0))
+            chg_pct = round(float(row.get("등락률", 0.0)), 2)
+            val_eok = round(float(row.get("거래대금", 0.0)) / 1e8, 1)
+            vol = int(row.get("거래량", 0))
+            cap_eok = 0.0
+            if df_cap is not None and not df_cap.empty and code in df_cap.index and "시가총액" in df_cap.columns:
+                cap_eok = round(float(df_cap.loc[code, "시가총액"]) / 1e8, 1)
+
+            records.append(
+                {
+                    "code": code,
+                    "name": name,
+                    "market": "KRX",
+                    "price": price,
+                    "change_price": 0,
+                    "change_pct": chg_pct,
+                    "trading_value_eok": val_eok,
+                    "market_cap_eok": cap_eok,
+                    "trading_volume": vol,
+                    "krx_price": price,
+                    "krx_change_pct": chg_pct,
+                    "krx_trading_value_eok": val_eok,
+                    "nxt_price": None,
+                    "nxt_change_pct": None,
+                    "nxt_trading_value_eok": None,
+                    "url": f"https://stock.naver.com/domestic/stock/{code}/total",
+                    "news_headline": "",
+                    "news_url": "",
+                }
+            )
+
+        strong_pool = sorted(
+            [r for r in records if r["change_pct"] >= min_chg and r["trading_value_eok"] >= min_val_eok],
+            key=lambda x: x["change_pct"],
+            reverse=True,
+        )
+        top_value_pool = sorted(records, key=lambda x: x["trading_value_eok"], reverse=True)[:top_n]
+        logger.info("Collected KR stocks via pykrx: strong_pool=%d, top_value=%d", len(strong_pool), len(top_value_pool))
+        return strong_pool, top_value_pool
+    except Exception as exc:
+        logger.warning("pykrx collection failed, falling back to Naver Stock API: %s", exc)
+        return None
+
+
+def _parse_naver_ranking_item(
+    raw: dict[str, Any],
+    exclude_keywords: list[str],
+    use_nxt_final: bool = False,
+) -> dict[str, Any] | None:
+    """Convert a Naver stock ranking item into normalized dict, returning None if excluded."""
+    code = str(raw.get("itemCode", "")).strip()
+    name = str(raw.get("itemName", "")).strip()
+    end_type = str(raw.get("stockEndType", "")).lower()
+    if end_type and end_type != "stock":
+        return None
+    if is_excluded_kr_security(code, name, exclude_keywords=exclude_keywords):
+        return None
+
+    krx = raw.get("krx") or {}
+    nxt = raw.get("nxt")
+
+    krx_price = parse_int(krx.get("currentPrice"))
+    krx_chg_price = parse_int(krx.get("changePrice"))
+    krx_chg_pct = round(parse_float(krx.get("changeRate")), 2)
+    krx_val_eok = round(parse_float(krx.get("tradingValue")) / 1e8, 1)
+    krx_cap_eok = round(parse_float(krx.get("marketCap")) / 1e8, 1)
+    krx_vol = parse_int(krx.get("tradingVolume"))
+
+    nxt_price = parse_int(nxt.get("currentPrice")) if isinstance(nxt, dict) else None
+    nxt_chg_price = parse_int(nxt.get("changePrice")) if isinstance(nxt, dict) else None
+    nxt_chg_pct = round(parse_float(nxt.get("changeRate")), 2) if isinstance(nxt, dict) else None
+    nxt_val_eok = round(parse_float(nxt.get("tradingValue")) / 1e8, 1) if isinstance(nxt, dict) else None
+    nxt_vol = parse_int(nxt.get("tradingVolume")) if isinstance(nxt, dict) else None
+
+    if use_nxt_final and nxt_price is not None and nxt_val_eok is not None and nxt_val_eok > 0:
+        final_price = nxt_price
+        final_chg_price = nxt_chg_price if nxt_chg_price is not None else krx_chg_price
+        final_chg_pct = nxt_chg_pct if nxt_chg_pct is not None else krx_chg_pct
+        final_val_eok = round(krx_val_eok + nxt_val_eok, 1)
+        final_vol = krx_vol + (nxt_vol or 0)
+    else:
+        final_price = krx_price
+        final_chg_price = krx_chg_price
+        final_chg_pct = krx_chg_pct
+        final_val_eok = krx_val_eok
+        final_vol = krx_vol
+
+    return {
+        "code": code,
+        "name": name,
+        "market": raw.get("marketType", "KRX"),
+        "price": final_price,
+        "change_price": final_chg_price,
+        "change_pct": final_chg_pct,
+        "trading_value_eok": final_val_eok,
+        "market_cap_eok": krx_cap_eok,
+        "trading_volume": final_vol,
+        "krx_price": krx_price,
+        "krx_change_pct": krx_chg_pct,
+        "krx_trading_value_eok": krx_val_eok,
+        "nxt_price": nxt_price,
+        "nxt_change_pct": nxt_chg_pct,
+        "nxt_trading_value_eok": nxt_val_eok,
+        "url": f"https://stock.naver.com/domestic/stock/{code}/total",
+        "news_headline": "",
+        "news_url": "",
+    }
+
+
+def fetch_kr_stocks_naver(
+    session,
+    config: dict[str, Any],
+    use_nxt_final: bool = False,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Collect KRX strong_pool and top_value_pool from Naver Stock ranking API."""
+    filters = config.get("kr_filters", {})
+    min_chg = float(filters.get("strong_pool_min_change_pct", 5.0))
+    min_val_eok = float(filters.get("strong_pool_min_trading_value_eok", 300))
+    top_n = int(filters.get("top_value_pool_count", 50))
+    exclude_keywords = filters.get("exclude_keywords", [])
+
+    strong_by_code: dict[str, dict[str, Any]] = {}
+    top_value_pool: list[dict[str, Any]] = []
+
+    # 1. Strong pool via changeRateDescUpAll pagination
+    try:
+        for page_idx in range(10):
+            resp = session.get(
+                "https://stock.naver.com/api/domestic/market/stock/ranking",
+                params={
+                    "exchangeType": "krx",
+                    "index": page_idx,
+                    "size": 100,
+                    "listingType": "changeRateDescUpAll",
+                },
+                timeout=12,
+            )
+            if resp.status_code != 200:
+                logger.warning("Naver ranking (up) page %d returned %s", page_idx, resp.status_code)
+                break
+            payload = resp.json()
+            items = payload.get("items", [])
+            if not items:
+                break
+
+            min_page_krx_chg = 999.0
+            for raw in items:
+                krx_raw_chg = parse_float((raw.get("krx") or {}).get("changeRate"))
+                min_page_krx_chg = min(min_page_krx_chg, krx_raw_chg)
+                parsed = _parse_naver_ranking_item(raw, exclude_keywords, use_nxt_final=use_nxt_final)
+                if not parsed:
+                    continue
+                if parsed["change_pct"] >= min_chg and parsed["trading_value_eok"] >= min_val_eok:
+                    strong_by_code[parsed["code"]] = parsed
+
+            if min_page_krx_chg < min_chg or not payload.get("hasNext"):
+                break
+    except Exception as exc:
+        logger.warning("Naver strong_pool fetch failed: %s", exc)
+
+    # 2. Top trading value pool via tradingValueDesc
+    try:
+        seen_top: set[str] = set()
+        for page_idx in range(3):
+            resp = session.get(
+                "https://stock.naver.com/api/domestic/market/stock/ranking",
+                params={
+                    "exchangeType": "krx",
+                    "index": page_idx,
+                    "size": 100,
+                    "listingType": "tradingValueDesc",
+                },
+                timeout=12,
+            )
+            if resp.status_code != 200:
+                logger.warning("Naver ranking (value) page %d returned %s", page_idx, resp.status_code)
+                break
+            payload = resp.json()
+            items = payload.get("items", [])
+            if not items:
+                break
+
+            for raw in items:
+                parsed = _parse_naver_ranking_item(raw, exclude_keywords, use_nxt_final=use_nxt_final)
+                if not parsed or parsed["code"] in seen_top:
+                    continue
+                seen_top.add(parsed["code"])
+                top_value_pool.append(parsed)
+                # Ensure high-value stocks whose NXT move pushed >= min_chg are also included in strong_pool
+                if use_nxt_final and parsed["change_pct"] >= min_chg and parsed["trading_value_eok"] >= min_val_eok:
+                    strong_by_code[parsed["code"]] = parsed
+                if len(top_value_pool) >= top_n:
+                    break
+
+            if len(top_value_pool) >= top_n or not payload.get("hasNext"):
+                break
+    except Exception as exc:
+        logger.warning("Naver top_value_pool fetch failed: %s", exc)
+
+    # 3. During 20:05 final_close, also scan NXT gainers in case NXT pushed a stock >= min_chg
+    if use_nxt_final:
+        try:
+            resp = session.get(
+                "https://stock.naver.com/api/domestic/market/stock/ranking",
+                params={
+                    "exchangeType": "nxt",
+                    "index": 0,
+                    "size": 100,
+                    "listingType": "changeRateDescUpAll",
+                },
+                timeout=12,
+            )
+            if resp.status_code == 200:
+                for raw in resp.json().get("items", []):
+                    parsed = _parse_naver_ranking_item(raw, exclude_keywords, use_nxt_final=True)
+                    if not parsed:
+                        continue
+                    if parsed["change_pct"] >= min_chg and parsed["trading_value_eok"] >= min_val_eok:
+                        strong_by_code[parsed["code"]] = parsed
+        except Exception as exc:
+            logger.warning("Naver NXT final_close strong_pool supplement failed: %s", exc)
+
+    strong_pool = sorted(strong_by_code.values(), key=lambda x: x["change_pct"], reverse=True)
+    if use_nxt_final:
+        top_value_pool = sorted(top_value_pool, key=lambda x: x["trading_value_eok"], reverse=True)[:top_n]
+    else:
+        top_value_pool = top_value_pool[:top_n]
+
+    return strong_pool, top_value_pool
+
+
+def fetch_nxt_after_market(session, config: dict[str, Any]) -> list[dict[str, Any]]:
+    """Collect NXT after-market top rising stocks snapshot."""
+    filters = config.get("kr_filters", {})
+    nxt_top_count = int(filters.get("nxt_top_count", 20))
+    exclude_keywords = filters.get("exclude_keywords", [])
+
+    nxt_stocks: list[dict[str, Any]] = []
+    try:
+        resp = session.get(
+            "https://stock.naver.com/api/domestic/market/stock/ranking",
+            params={
+                "exchangeType": "nxt",
+                "index": 0,
+                "size": max(nxt_top_count * 2, 50),
+                "listingType": "changeRateDescUpAll",
+            },
+            timeout=12,
+        )
+        if resp.status_code != 200:
+            logger.warning("Naver NXT ranking returned status %s", resp.status_code)
+            return []
+
+        for raw in resp.json().get("items", []):
+            code = str(raw.get("itemCode", "")).strip()
+            name = str(raw.get("itemName", "")).strip()
+            end_type = str(raw.get("stockEndType", "")).lower()
+            if end_type and end_type != "stock":
+                continue
+            if is_excluded_kr_security(code, name, exclude_keywords=exclude_keywords):
+                continue
+
+            nxt = raw.get("nxt") or {}
+            krx = raw.get("krx") or {}
+            if not nxt:
+                continue
+
+            nxt_chg_pct = round(parse_float(nxt.get("changeRate")), 2)
+            if nxt_chg_pct <= 0:
+                continue
+
+            nxt_stocks.append(
+                {
+                    "code": code,
+                    "name": name,
+                    "market": raw.get("marketType", "KRX"),
+                    "nxt_price": parse_int(nxt.get("currentPrice")),
+                    "nxt_change_price": parse_int(nxt.get("changePrice")),
+                    "nxt_change_pct": nxt_chg_pct,
+                    "nxt_trading_value_eok": round(parse_float(nxt.get("tradingValue")) / 1e8, 1),
+                    "nxt_trading_volume": parse_int(nxt.get("tradingVolume")),
+                    "krx_price": parse_int(krx.get("currentPrice")),
+                    "krx_change_pct": round(parse_float(krx.get("changeRate")), 2),
+                    "market_cap_eok": round(parse_float(nxt.get("marketCap") or krx.get("marketCap")) / 1e8, 1),
+                    "url": f"https://stock.naver.com/domestic/stock/{code}/total",
+                    "news_headline": "",
+                    "news_url": "",
+                }
+            )
+            if len(nxt_stocks) >= nxt_top_count:
+                break
+    except Exception as exc:
+        logger.warning("NXT after-market fetch failed: %s", exc)
+
+    return nxt_stocks
+
+
+def _preserve_stock_annotations(
+    new_list: list[dict[str, Any]],
+    old_list: list[dict[str, Any]],
+    key_field: str = "code",
+) -> list[dict[str, Any]]:
+    """Keep previously attached news_headline/news_url or AI summaries when refreshing stock numbers."""
+    old_map = {item.get(key_field): item for item in old_list if item.get(key_field)}
+    for item in new_list:
+        prev = old_map.get(item.get(key_field))
+        if not prev:
+            continue
+        if not item.get("news_headline") and prev.get("news_headline"):
+            item["news_headline"] = prev["news_headline"]
+        if not item.get("news_url") and prev.get("news_url"):
+            item["news_url"] = prev["news_url"]
+        if not item.get("news") and prev.get("news"):
+            item["news"] = prev["news"]
+    return new_list
+
+
+def _preserve_sector_summaries(
+    new_sectors: list[dict[str, Any]],
+    old_sectors: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Preserve previously generated AI summaries on matching themes."""
+    old_map = {item.get("theme_no"): item.get("ai_summary", "") for item in old_sectors if item.get("theme_no")}
+    for sec in new_sectors:
+        tno = sec.get("theme_no")
+        if not sec.get("ai_summary") and old_map.get(tno):
+            sec["ai_summary"] = old_map[tno]
+    return new_sectors
+
+
+def prune_old_daily_files(daily_dir: Path, retention_days: int) -> int:
+    """Remove daily JSON files older than retention_days when retention_days > 0."""
+    if retention_days <= 0 or not daily_dir.exists():
+        return 0
+    cutoff = (now_kst() - timedelta(days=retention_days)).strftime("%Y-%m-%d")
+    removed = 0
+    for path in daily_dir.glob("*.json"):
+        stem = path.stem
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", stem) and stem < cutoff:
+            try:
+                path.unlink()
+                removed += 1
+            except OSError as exc:
+                logger.warning("Failed to delete expired file %s: %s", path, exc)
+    return removed
+
+
+def rebuild_data_index(daily_dir: Path, index_path: Path, config: dict[str, Any] | None = None) -> None:
+    """Generate docs/data/index.json and docs/data/ui_config.json for static web loading."""
+    dates: list[dict[str, Any]] = []
+    if daily_dir.exists():
+        for path in sorted(daily_dir.glob("*.json"), reverse=True):
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", path.stem):
+                continue
+            payload = read_json(path, default={}) or {}
+            stages = payload.get("stages", {})
+            completed = [k for k in STAGES_ORDER if stages.get(k, {}).get("completed")]
+            dates.append(
+                {
+                    "date": path.stem,
+                    "updated_at": payload.get("updated_at", ""),
+                    "completed_stages": completed,
+                    "kr_open": payload.get("market_status", {}).get("kr_open", True),
+                }
+            )
+    write_json(
+        index_path,
+        {
+            "updated_at": now_kst().isoformat(timespec="seconds"),
+            "latest_date": dates[0]["date"] if dates else None,
+            "dates": dates,
+        },
+    )
+    cfg = config if config is not None else load_config()
+    write_json(
+        index_path.parent / "ui_config.json",
+        {
+            "tradingview_tickers": cfg.get("tradingview_tickers", []),
+            "kr_filters": cfg.get("kr_filters", {}),
+            "retention_days": cfg.get("retention_days", 0),
+            "timezone": cfg.get("timezone", "Asia/Seoul"),
+        },
+    )
+
+
+def default_daily_skeleton(target_date: str) -> dict[str, Any]:
+    """Create an empty daily JSON structure."""
+    return {
+        "date": target_date,
+        "updated_at": now_kst().isoformat(timespec="seconds"),
+        "stages": {
+            stage: {"completed": False, "updated_at": None}
+            for stage in STAGES_ORDER
+        },
+        "market_status": {
+            "kr_open": True,
+            "kr_last_trading_date": target_date,
+            "holiday_notice": "",
+        },
+        "indices": {
+            "kospi200_night_futures": None,
+            "snapshots": [],
+            "updated_at": None,
+        },
+        "us_stocks": {
+            "captured_at": None,
+            "m8": [],
+            "semiconductors": [],
+            "watchlist": [],
+        },
+        "sectors": {
+            "captured_at": None,
+            "items": [],
+        },
+        "kr_stocks": {
+            "regular_captured_at": None,
+            "after_market_captured_at": None,
+            "final_captured_at": None,
+            "strong_pool": [],
+            "top_value_pool": [],
+            "nxt_after_market": [],
+        },
+        "news": {
+            "pre_market": [],
+            "regular_close": [],
+            "after_market_diff": [],
+            "final_diff": [],
+        },
+        "sources": {
+            "pre_market": [],
+            "regular_close": [],
+            "after_market_diff": [],
+            "final_diff": [],
+        },
+    }
+
+
+def collect_market(
+    mode: str = "all",
+    target_date: str | None = None,
+    force_kr: bool = False,
+) -> dict[str, Any]:
+    """Run market data collection for the given mode and update docs/data/daily/YYYY-MM-DD.json."""
+    if mode not in VALID_MODES:
+        raise ValueError(f"Unsupported mode '{mode}'. Choose one of {VALID_MODES}.")
+
+    load_env()
+    config = load_config()
+    session = get_http_session()
+
+    date_str = target_date or now_kst().strftime("%Y-%m-%d")
+    daily_path = DAILY_DIR / f"{date_str}.json"
+    daily = read_json(daily_path) or default_daily_skeleton(date_str)
+    timestamp = now_kst().isoformat(timespec="seconds")
+
+    # Determine whether KRX is trading today (relevant for KR regular/NXT modes)
+    market_status = check_kr_market_status(session, date_str)
+    if force_kr:
+        market_status["kr_open"] = True
+        market_status["holiday_notice"] = ""
+    daily["market_status"] = market_status
+
+    # 1. US Stocks & Global Indices (all modes refresh indices; pre_market & all refresh night futures)
+    include_night_fut = mode in ("pre_market", "all") or not (daily.get("indices", {}).get("kospi200_night_futures"))
+    indices_data, us_stocks_data = collect_us_and_indices(
+        config=config,
+        session=session,
+        include_night_futures=include_night_fut,
+        existing_indices=daily.get("indices"),
+    )
+    daily["indices"] = indices_data
+
+    # Update US stocks on pre_market / all, or if empty
+    if mode in ("pre_market", "all") or not daily.get("us_stocks", {}).get("m8"):
+        old_us = daily.get("us_stocks", {})
+        for grp in ("m8", "semiconductors", "watchlist"):
+            us_stocks_data[grp] = _preserve_stock_annotations(
+                us_stocks_data[grp], old_us.get(grp, []), key_field="symbol"
+            )
+        daily["us_stocks"] = us_stocks_data
+
+    # 2. KR Regular Market Sectors & Featured Stocks
+    if mode in ("regular_close", "final_close", "all"):
+        if market_status["kr_open"]:
+            use_nxt_final = mode == "final_close"
+            # Sectors
+            sectors_data = fetch_kr_sectors(session, config)
+            old_sector_items = daily.get("sectors", {}).get("items", [])
+            sectors_data["items"] = _preserve_sector_summaries(sectors_data["items"], old_sector_items)
+            if sectors_data["items"] or not old_sector_items:
+                daily["sectors"] = sectors_data
+
+            # Regular / Final Featured Stocks (pykrx if configured with KRX login, else Naver API)
+            compact_date = date_str.replace("-", "")
+            pykrx_res = None if use_nxt_final else _try_pykrx_regular_stocks(compact_date, config)
+            if pykrx_res is not None:
+                strong_pool, top_value_pool = pykrx_res
+            else:
+                strong_pool, top_value_pool = fetch_kr_stocks_naver(session, config, use_nxt_final=use_nxt_final)
+
+            old_kr = daily.get("kr_stocks", {})
+            strong_pool = _preserve_stock_annotations(strong_pool, old_kr.get("strong_pool", []))
+            top_value_pool = _preserve_stock_annotations(top_value_pool, old_kr.get("top_value_pool", []))
+
+            daily["kr_stocks"]["strong_pool"] = strong_pool
+            daily["kr_stocks"]["top_value_pool"] = top_value_pool
+            if use_nxt_final:
+                daily["kr_stocks"]["final_captured_at"] = timestamp
+            else:
+                daily["kr_stocks"]["regular_captured_at"] = timestamp
+        else:
+            logger.info("KR market closed on %s: %s", date_str, market_status["holiday_notice"])
+
+    # 3. NXT After-Market Featured Stocks
+    if mode in ("after_market", "final_close", "all"):
+        if market_status["kr_open"]:
+            nxt_stocks = fetch_nxt_after_market(session, config)
+            old_nxt = daily.get("kr_stocks", {}).get("nxt_after_market", [])
+            nxt_stocks = _preserve_stock_annotations(nxt_stocks, old_nxt)
+            if nxt_stocks or not old_nxt:
+                daily["kr_stocks"]["nxt_after_market"] = nxt_stocks
+                daily["kr_stocks"]["after_market_captured_at"] = timestamp
+        else:
+            logger.info("NXT skipped on non-trading day %s", date_str)
+
+    # Mark stage status
+    if mode == "all":
+        for st in STAGES_ORDER:
+            daily["stages"][st] = {"completed": True, "updated_at": timestamp}
+    else:
+        daily["stages"][mode] = {"completed": True, "updated_at": timestamp}
+
+    daily["updated_at"] = timestamp
+    write_json(daily_path, daily)
+
+    retention_days = int(config.get("retention_days", 0) or 0)
+    removed = prune_old_daily_files(DAILY_DIR, retention_days)
+    if removed:
+        logger.info("Pruned %d daily JSON files older than %d days", removed, retention_days)
+
+    rebuild_data_index(DAILY_DIR, DATA_DIR / "index.json", config=config)
+    logger.info(
+        "Saved %s (mode=%s | strong=%d | top_val=%d | sectors=%d | nxt=%d)",
+        daily_path.relative_to(PROJECT_ROOT),
+        mode,
+        len(daily["kr_stocks"]["strong_pool"]),
+        len(daily["kr_stocks"]["top_value_pool"]),
+        len(daily["sectors"]["items"]),
+        len(daily["kr_stocks"]["nxt_after_market"]),
+    )
+    return daily
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Collect US & KR stock market snapshot data.")
+    parser.add_argument(
+        "--mode",
+        choices=VALID_MODES,
+        default="all",
+        help="Collection mode (default: all)",
+    )
+    parser.add_argument(
+        "--date",
+        default=None,
+        help="Target KST date YYYY-MM-DD (default: today KST)",
+    )
+    parser.add_argument(
+        "--force-kr",
+        action="store_true",
+        help="Force KR market collection even if market status indicates closed/holiday",
+    )
+    args = parser.parse_args()
+    collect_market(mode=args.mode, target_date=args.date, force_kr=args.force_kr)
+
+
+if __name__ == "__main__":
+    main()
