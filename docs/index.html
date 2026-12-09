@@ -83,16 +83,16 @@
       <!-- Real-Time TradingView Section -->
       <div id="realtime-section" class="realtime-section">
         <div class="realtime-head">
-          <div class="status-pill live">
-            <span class="status-dot live" aria-hidden="true"></span>
-            <span>실시간 지수</span>
+          <div class="status-pill live" id="realtime-status-pill">
+            <span class="status-dot live" id="realtime-status-dot" aria-hidden="true"></span>
+            <span id="realtime-status-text">실시간 지수</span>
           </div>
           <button type="button" class="btn-link-muted hidden" id="btn-toggle-realtime" aria-expanded="false">
             실시간 지수 펼치기 ▾
           </button>
         </div>
         <div class="tv-wrap" id="tv-wrap">
-          <div id="tv-ticker-container"></div>
+          <div id="tv-ticker-container" class="tv-rows-stack"></div>
         </div>
       </div>
 
@@ -239,6 +239,7 @@
         <section class="surface sources-col" id="sources-col">
           <div class="section-header">
             <h2 class="section-title">구독 소스 요약</h2>
+            <button type="button" class="btn-outline btn-sm" id="btn-manage-sources">구독 목록 · 관리</button>
           </div>
           <div class="pill-group mb-14" id="source-kind-filters">
             <button type="button" class="pill active" data-source-kind="all">전체</button>
@@ -372,7 +373,7 @@
       <div class="modal-body">
         <p class="modal-note">
           매매일지는 브라우저 <code>localStorage</code>에 즉시 저장됩니다.
-          GitHub Personal Access Token(<code>gist</code> 권한)과 Gist ID를 입력하면 기기 간 자동 동기화됩니다.
+          GitHub Personal Access Token(매매일지 동기화: <code>gist</code>, 구독 소스 GitHub 직접 반영: <code>repo</code> 권한)과 Gist ID를 입력하면 자동 연동됩니다.
         </p>
 
         <div class="form-group">
@@ -394,6 +395,72 @@
           <button type="button" class="btn-ghost text-danger" id="btn-clear-sync-cfg">토큰 초기화</button>
         </div>
         <p class="sync-feedback" id="modal-sync-feedback"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subscription Source Detail Modal -->
+  <div id="source-detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="source-detail-title">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header detail-modal-header">
+        <div class="detail-header-meta" id="source-detail-meta"></div>
+        <div class="detail-header-actions">
+          <a id="source-detail-ext-link" class="btn-outline btn-sm" href="#" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+          <button type="button" class="icon-only-btn" id="btn-close-source-detail" aria-label="상세 창 닫기">✕</button>
+        </div>
+      </div>
+      <div class="modal-body detail-modal-body">
+        <h2 id="source-detail-title" class="detail-title"></h2>
+        <div id="source-detail-submeta" class="detail-submeta"></div>
+        <div id="source-detail-content" class="detail-markdown"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subscription Sources List & Management Modal -->
+  <div id="sources-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sources-modal-title">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <h2 id="sources-modal-title">구독 소스 목록 · 관리</h2>
+        <button type="button" class="icon-only-btn" id="btn-close-sources-modal" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-note">
+          현재 등록된 유튜브·네이버 블로그·공개 텔레그램 구독 채널 목록입니다. 추가·삭제 후 GitHub PAT(<code>repo</code> 권한)로 바로 커밋하거나, JSON을 복사해 저장소 <code>sources.json</code>에 반영할 수 있습니다.
+        </p>
+
+        <form id="add-source-form" class="source-add-form">
+          <div class="source-add-grid">
+            <div class="form-group mb-0">
+              <label for="new-source-kind">플랫폼</label>
+              <select id="new-source-kind" class="select-input">
+                <option value="youtube">유튜브</option>
+                <option value="naver_blog">네이버 블로그</option>
+                <option value="telegram_public">공개 텔레그램</option>
+              </select>
+            </div>
+            <div class="form-group mb-0">
+              <label for="new-source-name">채널 / 블로그명</label>
+              <input type="text" id="new-source-name" class="text-input" placeholder="예: 삼프로TV" required />
+            </div>
+            <div class="form-group mb-0">
+              <label for="new-source-id">채널 ID / URL</label>
+              <input type="text" id="new-source-id" class="text-input" placeholder="UC... 또는 https://..." required />
+            </div>
+            <div class="source-add-submit">
+              <button type="submit" class="btn-primary btn-sm">추가</button>
+            </div>
+          </div>
+        </form>
+
+        <div id="sources-manager-list" class="sources-manager-list"></div>
+
+        <div class="modal-actions sources-modal-actions">
+          <button type="button" class="btn-primary" id="btn-commit-sources-github">GitHub에 바로 반영</button>
+          <button type="button" class="btn-outline" id="btn-copy-sources-json">JSON 복사</button>
+          <a class="btn-outline" id="link-edit-sources-github" href="https://github.com/rsw0914-debug/stock-briefing/edit/main/sources.json" target="_blank" rel="noopener noreferrer">GitHub에서 직접 편집 ↗</a>
+        </div>
+        <p class="sync-feedback" id="sources-modal-feedback"></p>
       </div>
     </div>
   </div>

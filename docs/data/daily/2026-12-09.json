@@ -458,7 +458,7 @@
         "fall_count": 2,
         "steady_count": 0,
         "url": "https://stock.naver.com/market/stock/kr/theme/497",
-        "ai_summary": "한국전자인증의 22%대 급등과 이월드 등 주요 종목의 상승에 힘입어 토스 테마가 강세를 보였습니다.",
+        "ai_summary": "한국전자인증과 이월드 등 주요 소속 종목들의 강세에 힘입어 토스 테마가 오름세를 나타냈습니다.",
         "stocks": [
           {
             "code": "041460",
@@ -520,6 +520,14 @@
             "market_cap_eok": 10251.0,
             "url": "https://stock.naver.com/domestic/stock/003530/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "내년 주도주 물었더니 10명 중 8명 '또도체'…삼전은 몰표, 원전·로봇은...",
+            "url": "https://www.etoday.co.kr/news/view/2654796",
+            "published_at": "2026-12-01T06:02:00+09:00",
+            "source": "etoday.co.kr"
+          }
         ]
       },
       {
@@ -532,7 +540,7 @@
         "fall_count": 4,
         "steady_count": 0,
         "url": "https://stock.naver.com/market/stock/kr/theme/63",
-        "ai_summary": "깨끗한나라가 24% 넘게 급등하며 제지 섹터 전반의 상승세를 이끌었습니다.",
+        "ai_summary": "저출산 정책 모멘텀과 매수세 유입으로 깨끗한나라가 상한가를 기록하며 제지 섹터 상승을 견인했습니다.",
         "stocks": [
           {
             "code": "004540",
@@ -634,6 +642,26 @@
             "market_cap_eok": 339.0,
             "url": "https://stock.naver.com/domestic/stock/002870/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "깨끗한나라 1,717원 상한가, 거래량 653만주 넘어",
+            "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244219",
+            "published_at": "2026-12-09T16:02:00+09:00",
+            "source": "job-post.co.kr"
+          },
+          {
+            "title": "정책 모멘텀에 매수세 번지나… 깨끗한나라 ·핑크퐁 등 저출산 관련주 '...",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512585",
+            "published_at": "2026-12-09T15:32:00+09:00",
+            "source": "pinpointnews.co.kr"
+          },
+          {
+            "title": "깨끗한 나라 주가, 급등세... 무슨 회사길래?",
+            "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198310",
+            "published_at": "2026-12-09T09:42:00+09:00",
+            "source": "ggilbo.com"
+          }
         ]
       },
       {
@@ -646,7 +674,7 @@
         "fall_count": 2,
         "steady_count": 0,
         "url": "https://stock.naver.com/market/stock/kr/theme/452",
-        "ai_summary": "삼성전자의 미국 공조업체 인수 소식에 케이엔솔이 20% 이상 급등하며 테마 상승을 이끌었습니다.",
+        "ai_summary": "독감 및 코로나19 확산 우려와 삼성전자의 미 공조업체 인수 소식에 케이엔솔 등이 급등했습니다.",
         "stocks": [
           {
             "code": "053080",
@@ -718,6 +746,26 @@
             "market_cap_eok": 1078.0,
             "url": "https://stock.naver.com/domestic/stock/109610/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "독감· 코로나19 확산 우려에 케이엔솔 ·오텍 강세…음압병실 관련주 기...",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512375",
+            "published_at": "2026-12-09T09:06:00+09:00",
+            "source": "pinpointnews.co.kr"
+          },
+          {
+            "title": "[특징주] 케이엔솔 , 삼성전자 美 공조업체 인수 소식에 22%대 급등",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=305983",
+            "published_at": "2026-12-09T09:36:00+09:00",
+            "source": "widedaily.com"
+          },
+          {
+            "title": "백신 넘어 항암 파이프라인으로 향하는 mRNA…한미약품·아이진 눈길",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512425",
+            "published_at": "2026-12-09T10:12:00+09:00",
+            "source": "pinpointnews.co.kr"
+          }
         ]
       },
       {
@@ -730,7 +778,7 @@
         "fall_count": 1,
         "steady_count": 0,
         "url": "https://stock.naver.com/market/stock/kr/theme/159",
-        "ai_summary": "CES를 앞두고 피지컬 AI 및 세액공제 기대감이 작용하며 현대모비스가 10%대 강세를 보여 상승을 견인했습니다.",
+        "ai_summary": "현대모비스가 피지컬 AI 기대감 및 EU 정책 추진 호재로 급등하며 자동차 대표주 강세를 끌었습니다.",
         "stocks": [
           {
             "code": "012330",
@@ -802,6 +850,26 @@
             "market_cap_eok": 383386.0,
             "url": "https://stock.naver.com/domestic/stock/000270/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "[특징주] 현대모비스 , CES 2027 피지컬 AI·EU '유럽산' 인정 추진에 10%대...",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=306045",
+            "published_at": "2026-12-09T13:20:00+09:00",
+            "source": "widedaily.com"
+          },
+          {
+            "title": "반도체에 눌린 코스피… 현대 차그룹주로 번진 매수세 [종목 NOW]",
+            "url": "https://n.news.naver.com/mnews/article/014/0005616433?sid=101",
+            "published_at": "2026-12-09T09:58:00+09:00",
+            "source": "fnnews.com"
+          },
+          {
+            "title": "코스피, 외국인·기관 쌍끌이 매수에 3%대 급등...6거래일 연속 상승해 ...",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510912",
+            "published_at": "2026-12-03T16:08:00+09:00",
+            "source": "pinpointnews.co.kr"
+          }
         ]
       },
       {
@@ -814,7 +882,7 @@
         "fall_count": 19,
         "steady_count": 1,
         "url": "https://stock.naver.com/market/stock/kr/theme/505",
-        "ai_summary": "이랜시스와 에이엘로봇 등 주도주의 강력한 수급 유입과 급등세에 힘입어 로봇 섹터가 상승했습니다.",
+        "ai_summary": "삼성 휴머노이드 공급망 기대감과 테마 순환매 유입에 이랜시스, 에이엘로봇 등이 크게 올랐습니다.",
         "stocks": [
           {
             "code": "264850",
@@ -916,6 +984,26 @@
             "market_cap_eok": 8107.0,
             "url": "https://stock.naver.com/domestic/stock/466100/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "실적 차별화 속 로봇 관련주 순환매…에이엘 로봇 · 이랜시스 상승 탄력 ...",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512417",
+            "published_at": "2026-12-09T10:06:00+09:00",
+            "source": "pinpointnews.co.kr"
+          },
+          {
+            "title": "[ 특징주 ] 외국인 'HMM· 이랜시스 ', 기관 '팬오션·에스투더블유' 러브콜",
+            "url": "https://www.newstnt.com/news/articleView.html?idxno=733196",
+            "published_at": "2026-12-09T12:00:00+09:00",
+            "source": "newstnt.com"
+          },
+          {
+            "title": "[ 특징주 ] KH바텍, 로봇 테마 강세·삼성 휴머노이드 공급망 기대 속 정밀...",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=306050",
+            "published_at": "2026-12-09T13:28:00+09:00",
+            "source": "widedaily.com"
+          }
         ]
       },
       {
@@ -928,7 +1016,7 @@
         "fall_count": 15,
         "steady_count": 1,
         "url": "https://stock.naver.com/market/stock/kr/theme/587",
-        "ai_summary": "이랜시스의 삼성 휴머노이드 공급망 접촉 소식과 급등에 힘입어 피지컬 AI 관련주가 강세를 보였습니다.",
+        "ai_summary": "삼성 휴머노이드 공급망 접촉 소식에 이랜시스가 급등하고 현대모비스 등이 동반 상승세를 보였습니다.",
         "stocks": [
           {
             "code": "264850",
@@ -1030,6 +1118,26 @@
             "market_cap_eok": 2637.0,
             "url": "https://stock.naver.com/domestic/stock/0035S0/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "[ 특징주 ] 외국인 'HMM· 이랜시스 ', 기관 '팬오션·에스투더블유' 러브콜",
+            "url": "https://www.newstnt.com/news/articleView.html?idxno=733196",
+            "published_at": "2026-12-09T12:00:00+09:00",
+            "source": "newstnt.com"
+          },
+          {
+            "title": "[특징주] 이랜시스 , 삼성 휴머노이드 공급망 접촉 소식에 26%대 급등",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=306002",
+            "published_at": "2026-12-09T10:54:00+09:00",
+            "source": "widedaily.com"
+          },
+          {
+            "title": "[오늘의 특징주 ] 현대약품 상한가…국내 첫 임신중지약 허가에 급등",
+            "url": "https://www.ppss.kr/news/articleView.html?idxno=325747",
+            "published_at": "2026-12-09T17:21:00+09:00",
+            "source": "ppss.kr"
+          }
         ]
       },
       {
@@ -1042,7 +1150,7 @@
         "fall_count": 5,
         "steady_count": 1,
         "url": "https://stock.naver.com/market/stock/kr/theme/59",
-        "ai_summary": "매드업과 와이즈버즈 등 주요 광고주의 강한 상승세에 힘입어 상승했습니다.",
+        "ai_summary": "메타의 올해 AI 광고 대행사로 매드업이 선정되었다는 소식에 매드업을 중심으로 강세를 보였습니다.",
         "stocks": [
           {
             "code": "0039P0",
@@ -1144,6 +1252,26 @@
             "market_cap_eok": 511.0,
             "url": "https://stock.naver.com/domestic/stock/291230/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "메타, AI 광고 혁신 우수 대행사 선정…올해의 에이전시는 ' 매드업 '",
+            "url": "https://n.news.naver.com/mnews/article/030/0003495139?sid=101",
+            "published_at": "2026-12-09T17:26:00+09:00",
+            "source": "etnews.com"
+          },
+          {
+            "title": "메타, 올해의 광고 대행사에 매드업 선정",
+            "url": "https://n.news.naver.com/mnews/article/018/0006422802?sid=105",
+            "published_at": "2026-12-09T14:57:00+09:00",
+            "source": "edaily.co.kr"
+          },
+          {
+            "title": "매드업 주가, 급등세... 이유는?",
+            "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198303",
+            "published_at": "2026-12-09T09:28:00+09:00",
+            "source": "ggilbo.com"
+          }
         ]
       },
       {
@@ -1156,7 +1284,7 @@
         "fall_count": 6,
         "steady_count": 0,
         "url": "https://stock.naver.com/market/stock/kr/theme/560",
-        "ai_summary": "삼성전자의 미국 냉각·공조 기업 인수 소식에 케이엔솔과 워트 등이 급등하며 강세를 나타냈습니다.",
+        "ai_summary": "삼성전자의 미국 공조업체 인수 소식에 케이엔솔, 워트 등 냉각·공조 관련주로 매수세가 유입됐습니다.",
         "stocks": [
           {
             "code": "053080",
@@ -1258,6 +1386,26 @@
             "market_cap_eok": 2628.0,
             "url": "https://stock.naver.com/domestic/stock/036200/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "[특징주] 케이엔솔 , 삼성전자 美 공조업체 인수 소식에 22%대 급등",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=305983",
+            "published_at": "2026-12-09T09:36:00+09:00",
+            "source": "widedaily.com"
+          },
+          {
+            "title": "삼성전자, 美 모덱서스 인수에 냉각 ·공조株 강세…삼성공조 '上'",
+            "url": "https://n.news.naver.com/mnews/article/003/0014371697?sid=101",
+            "published_at": "2026-12-09T09:48:00+09:00",
+            "source": "newsis.com"
+          },
+          {
+            "title": "[ 특징주 ] 워트 , 냉각·공조주 매수세 유입에 급등...반도체 환경제어 시...",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=305987",
+            "published_at": "2026-12-09T09:42:00+09:00",
+            "source": "widedaily.com"
+          }
         ]
       },
       {
@@ -1270,7 +1418,7 @@
         "fall_count": 6,
         "steady_count": 0,
         "url": "https://stock.naver.com/market/stock/kr/theme/139",
-        "ai_summary": "저출산 정책 모멘텀에 매수세가 유입되며 깨끗한나라 등을 중심으로 상승했습니다.",
+        "ai_summary": "저출산 정책 모멘텀 속에 기저귀·물티슈 사업을 영위하는 깨끗한나라가 상한가를 기록하며 상승했습니다.",
         "stocks": [
           {
             "code": "004540",
@@ -1372,6 +1520,20 @@
             "market_cap_eok": 617.0,
             "url": "https://stock.naver.com/domestic/stock/068290/total"
           }
+        ],
+        "related_news": [
+          {
+            "title": "정책 모멘텀에 매수세 번지나… 깨끗한나라 ·핑크퐁 등 저 출산 관련주 '...",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512585",
+            "published_at": "2026-12-09T15:32:00+09:00",
+            "source": "pinpointnews.co.kr"
+          },
+          {
+            "title": "[특징주] 깨끗한나라 , 출산장려 테마 동반 상승에 급등…기저귀·물티슈...",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=304893",
+            "published_at": "2026-11-26T14:52:00+09:00",
+            "source": "widedaily.com"
+          }
         ]
       },
       {
@@ -1384,7 +1546,7 @@
         "fall_count": 6,
         "steady_count": 0,
         "url": "https://stock.naver.com/market/stock/kr/theme/289",
-        "ai_summary": "삼성전자의 AI 안경 출시 기대감에 버넥트와 나무가 등 관련 종목들이 강세를 나타냈습니다.",
+        "ai_summary": "스마트글래스 상용화 및 삼성전자 AI 안경 출시 기대감에 나무가를 비롯한 AR 관련주가 강세를 띠었습니다.",
         "stocks": [
           {
             "code": "190510",
@@ -1485,6 +1647,26 @@
             "trading_value_eok": 0.0,
             "market_cap_eok": 194.0,
             "url": "https://stock.naver.com/domestic/stock/290520/total"
+          }
+        ],
+        "related_news": [
+          {
+            "title": "스마트글래스·AR 상용화 기대감에 나무가 선두…동운아나텍·이랜텍까...",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508364",
+            "published_at": "2026-11-26T13:22:00+09:00",
+            "source": "pinpointnews.co.kr"
+          },
+          {
+            "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 앞두고 XR주 강세에 상한...",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=306001",
+            "published_at": "2026-12-09T10:50:00+09:00",
+            "source": "widedaily.com"
+          },
+          {
+            "title": "[특징주] 에스넷, 보안·네트워크 통합 매수세 유입에 급등...AI 데이터센...",
+            "url": "https://www.widedaily.com/news/articleView.html?idxno=305754",
+            "published_at": "2026-12-07T10:34:00+09:00",
+            "source": "widedaily.com"
           }
         ]
       }
@@ -3937,74 +4119,15 @@
         "url": "https://www.youtube.com/watch?v=kZ-1lnRapoU",
         "published_at": "2026-12-09T12:00:00+09:00",
         "id": "yt:kZ-1lnRapoU",
-        "stage": "pre_market",
-        "stage_badge": "장전",
-        "ai_summary": "보안 및 양자 기술 관련주가 주도 테마로 부상하며 강한 변동성을 보이고 있다. 팔로알토 등 미국 보안주의 차익실현 여파로 장초반 국내 관련 종목들이 약세를 보였으나, 강한 V자 반등을 기록하며 전고점을 돌파했다. 급등주 패턴의 첫 번째 눌림목 구간이 단기 매수 기회로 활용되고 있다는 분석이다.",
-        "summary_mode": "gemini_batch"
-      },
-      {
-        "kind": "youtube",
-        "channel_type": "youtube",
-        "source": "주덕의 실전투자",
-        "title": "역대급 관망세, 수급이 가는 곳은 정해져있다｜오늘의시황",
-        "description": "✅ 주덕의 시황/트레이딩/차트분석 오피셜 공식텔레 : https://t.me/joodeok 매일 시황을 올릴 수 없는 상황에서 이곳에서 시황을 공유하도록 하겠습니다. 그 외에도 다양한 코멘트, 중요 뉴스, 트레이딩 관련 콘텐츠 공유 중입니다. ✅ 네이버에 '주덕아카데미' 검색 월 꾸준한 수익을 위한 종목선정, 일정, 차트분석이 궁금하다면? https://naver.me/Fd7ybSqT ✅ 타임라인 00:00 많은 악재에도 반등 성공, 저점 잡았나? 00:20 악재에도 안 빠지면 단기 바닥? 00:30 미장 급락에도 야간선물 -1%, 갭하락 딛고 플러스 01:09 9·10일 빅 이벤트 앞둔 관망 심리 01:21 쏟아진 악재① 엔비디아 보고서 제출 연기 02:09 쏟아진 악재② 블룸버그, AI 설비투자 40% ",
-        "transcript_used": true,
-        "url": "https://www.youtube.com/watch?v=xbD2tVn4lbM",
-        "published_at": "2026-12-08T18:40:03+09:00",
-        "id": "yt:xbD2tVn4lbM",
-        "stage": "pre_market",
-        "stage_badge": "장전",
-        "ai_summary": "엔비디아 보고서 제출 연기 우려와 마이클론 목표가 하향 등 악재에도 불구하고 국내 증시가 단기 바닥을 확인하며 반등을 시도했다. 다만 9일과 10일 예정된 주요 이벤트를 앞두고 투자자들의 관망 심리도 팽배한 상태다. 악재를 소화하는 과정에서 확인된 시장의 하방 지지력이 향후 수급 방향을 결정할 전망이다.",
-        "summary_mode": "gemini_batch"
-      },
-      {
-        "kind": "youtube",
-        "channel_type": "youtube",
-        "source": "주덕의 실전투자",
-        "title": "[🔴LIVE] 12/8 (화) 쏟아지는 악재에도 강한 반등, 강력한 테마 장세 ㄷㄷ 돈은 어디로 몰리나",
-        "description": "",
-        "transcript_used": false,
-        "url": "https://www.youtube.com/watch?v=aaNQxYhiycw",
-        "published_at": "2026-12-08T16:56:10+09:00",
-        "id": "yt:aaNQxYhiycw",
-        "stage": "pre_market",
-        "stage_badge": "장전",
-        "ai_summary": "12월 8일 증시는 쏟아지는 악재에도 불구하고 강한 반등세를 보이며 강력한 테마 장세를 연출하고 있습니다. 시장 자금이 어느 분야로 쏠리고 있는지 주도 테마 및 종목의 자금 흐름을 면밀히 점검할 필요가 있습니다. 변동성이 높은 환경 속에서 실전 투자를 위한 선제적 대응 전략 수립이 요구됩니다.",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "급등주 눌림목 구간에서 V자 반등을 노리는 트레이딩 기법과 주의사항을 다룬 영상입니다. 미 증시 하락에 따른 국내 프리장 급락을 기회로 활용한 삼성SDS 등 보안·양자 테마 매매 사례를 공유합니다.",
+        "overview_summary": "급등주 눌림목 구간에서 V자 반등을 노리는 트레이딩 기법과 주의사항을 다룬 영상입니다. 미 증시 하락에 따른 국내 프리장 급락을 기회로 활용한 삼성SDS 등 보안·양자 테마 매매 사례를 공유합니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 급등주 상승 이후 첫 번째 투매 및 눌림목 구간에서 발생하는 V자 반등 트레이딩 기법 설명\n- 차트 분석 시 단순 자리뿐만 아니라 시간, 거래량, 횟수 카운팅 등 디테일한 요소의 중요성 강조\n- 원칙 없는 무분별한 매매와 물타기의 위험성 경고\n\n### 언급 종목 · 섹터\n- 보안·양자 섹터: 삼성SDS, 엑스게이트, 아이씨티케이, 한국정보인증, 코위버, 우리넷, 케이씨에스, 지니언스, 아톤, 에스피소프트, 안랩 등 (주도 테마로 지속적인 순환매 및 눌림 발생)\n- 미국 보안주: 팔로알토, 크라우드스트라이크 (전일 미 증시 차익실현 하락)\n\n### 주요 근거 · 수치\n- 엑스게이트 오전에 -14% ~ -15% 급락 후 5일선 근처 V자 반등 발생\n- 기관의 꾸준한 매수 추세가 있는 종목은 프리장 하락 후 본장에서 반등할 확률이 높음\n\n### 결론 및 대응 전략\n- 모든 눌림에서 무조건 매수하는 것이 아니라, 첫 번째 맥점과 횟수 카운팅 등 검증된 타점에서만 기계적으로 대응할 것\n- 매매할 종목이 없다고 기웃거리거나 원칙을 어기면 최근의 수익을 한 번에 잃을 수 있으므로 나만의 스트라이크 존에서만 매매할 것",
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [
-      {
-        "kind": "youtube",
-        "channel_type": "youtube",
-        "source": "주덕의 실전투자",
-        "title": "이걸 모르면 반드시 망합니다..취중주식썰｜트레이딩 잘하는 방법｜보컬 김형준 1부",
-        "description": "커튼콜 여섯 번째 이야기입니다! 이번 게스트는 1세대 레전드 트레이더 보컬(김형준) 님입니다. 실전투자대회를 휩쓴 트레이더가 깡통을 딛고 20년 넘게 이 바닥에서 살아남은 매매 원칙과 리스크 관리 이야기를 담았습니다. 『실전투자의 비밀』, 『실전투자 절대지식』 저자이기도 한 보컬 님의 이야기, 끝까지 함께해 주세요! 앞으로도 새로운 게스트들과 함께할 예정이니 재생목록 참고해주세요! 커튼콜 팟캐스트 신청 문의 : joodeok1134@naver.com ✅ 주덕의 시황/트레이딩/차트분석 오피셜 공식텔레 : https://t.me/joodeok 매일 시황을 올릴 수 없는 상황에서 이곳에서 시황을 공유하도록 하겠습니다. 그 외에도 다양한 코멘트, 중요 뉴스, 트레이딩 관련 콘텐츠 공유 중입니다. ✅ 촬영, 비즈니스",
-        "transcript_used": true,
-        "url": "https://www.youtube.com/watch?v=w4uf5VNrECg",
-        "published_at": "2026-12-08T13:30:13+09:00",
-        "id": "yt:w4uf5VNrECg",
-        "stage": "regular_close",
-        "stage_badge": "본장",
-        "ai_summary": "1세대 전설적 트레이더 김형준(보컬)이 출연하여 최근 상승장에서 발생하는 포모(FOMO) 심리와 뇌동매매의 위험성을 경고했다. 변동성이 확대된 시장에서 기준 없는 추격 매수나 종가 베팅 엇박자는 큰 손실로 이어질 수 있으므로 주체적인 트레이딩 원칙 유지가 필수적임을 강조했다.",
-        "summary_mode": "gemini_batch"
-      },
-      {
-        "kind": "youtube",
-        "channel_type": "youtube",
-        "source": "주덕의 실전투자",
-        "title": "이러다 다 뚫린다. 모든 자산 무방비｜이번주 핵심 일정｜오늘의시황",
-        "description": "✅ 타임라인 00:00 미장 하락에도 출발은 나쁘지 않았는데.. 00:31 외국인 매도에 또 롤러코스터 00:56 오픈AI 매출 하회, 엔비디아 보고서 연기 여파 01:44 빅 이벤트 앞둔 관망세, 삼전닉스 거래량 급감 02:07 그 돈들은 다 어디로? 보안·양자로 우르르 02:40 두 달 만에 몇 배.. 보안주 상한가 행진 03:12 보안이 가장 큰 이슈로 떠오르는 상황, 모든 것이 뚫린다 04:28 일론 머스크 한마디에 비트코인 투매 06:08 주식은 괜찮을까? LG엔솔 생산 중단 06:42 만약 반도체가 뚫린다면.. 08:04 NSA \"AI 암호 해독 연구 멈춰라\" 08:39 우리만 멈추면? 중국은 안 멈춘다 09:29 보안주에는 호재일까 10:59 AI 최대 수혜국은 중국과 북한? 12:00 양자·보",
-        "transcript_used": true,
-        "url": "https://www.youtube.com/watch?v=EHM9BubL180",
-        "published_at": "2026-12-07T19:05:21+09:00",
-        "id": "yt:EHM9BubL180",
-        "stage": "regular_close",
-        "stage_badge": "본장",
-        "ai_summary": "엔비디아 이슈와 FOMC, 선물옵션 동시 만기일을 앞두고 반도체 대형주 거래량이 줄어들며 국내 증시에 관망세가 짙어졌다. 주도주 부재 속에서 매수세는 해킹 및 양자 보안 관련주로 급격히 쏠렸으며, 지니언스·한국정보인증·삼성SDS 등이 강한 테마 형성세를 보였다.",
-        "summary_mode": "gemini_batch"
-      }
-    ],
+    "regular_close": [],
     "after_market_diff": [
       {
         "kind": "youtube",
@@ -4012,13 +4135,15 @@
         "source": "주덕의 실전투자",
         "title": "소액으로도 큰 수익난 타점, 테마 순환매 쉽게 이해하기｜차트스터디",
         "description": "대장주가 투자경고를 받으면, 돈은 같은 테마 어디로 옮겨 갈까요? 양자 보안 대장주가 경고 예고에 걸린 날, 명운 PD가 어떤 후발주를 종가에 잡았는지 차트와 함께 짚어 봤어요. 시총 작은 종목일수록 비중을 가볍게 가져가는 이유, 수익이 나도 손실이 나도 다음 매매에 끌고 가지 않는 법까지 같이 이야기 나눴습니다! ✅ 월 꾸준한 수익을 위한 종목선정, 일정, 차트분석이 궁금하다면? 네이버에 '주덕아카데미' 검색 https://contents.premium.naver.com/joodeok/jduniverse ✅ 주덕의 시황/트레이딩/차트분석 오피셜 공식텔레 : https://t.me/joodeok 매일 시황을 올릴 수 없는 상황에서 이곳에서 시황을 공유하도록 하겠습니다. 그 외에도 다양한 코멘트, 중요 뉴스,",
-        "transcript_used": false,
+        "transcript_used": true,
         "url": "https://www.youtube.com/watch?v=J421yA_aeVs",
         "published_at": "2026-12-09T18:00:33+09:00",
         "id": "yt:J421yA_aeVs",
-        "stage": "after_market",
-        "stage_badge": "장후 신규",
-        "ai_summary": "양자 보안 및 로봇 등 테마 순환매 장세에서는 2연속 상한가를 기록한 대장주의 투자경고 지정 시 후발주로 자금이 이동하는 키맞추기 현상이 발생한다. 시가총액 800억 원 수준의 소형 후발주는 거래량 감소 구간에서 종가 매수로 가볍게 접근한 뒤 변동성 완화장치(VI) 발동 시 분할 매도로 수익을 실현하는 전략이 제시된다. 수익이나 손실에 흔들리지 않도록 사전 시나리오에 기반한 비중 조절과 철저한 리스크 관리가 필요하다.",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "최근 강세를 보이는 양자 보안 및 로봇 테마에서 대장주의 경고 예고 등 변동성을 활용한 후발주자 순환매 매매 전략을 다룬 영상입니다. 철저한 사전 시나리오 준비와 차트 분석을 통한 단기 트레이딩 관점을 공유합니다.",
+        "overview_summary": "최근 강세를 보이는 양자 보안 및 로봇 테마에서 대장주의 경고 예고 등 변동성을 활용한 후발주자 순환매 매매 전략을 다룬 영상입니다. 철저한 사전 시나리오 준비와 차트 분석을 통한 단기 트레이딩 관점을 공유합니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 강한 주도 테마(양자 보안, 로봇 등) 내에서 대장주의 경고 예고 및 변동성을 활용한 후발주자 순환매 및 키맞추기 트레이딩 전략 소개\n- 직장인도 활용하기 좋은 사전 시나리오 기반 매매와 차트 공부의 중요성 강조\n- 수익 이후 자만하거나 무분별한 매매로 수익을 반납하지 않는 멘탈 관리의 필요성\n\n### 언급 종목 · 섹터\n- 보안·양자 섹터: 한국전자인증, 한국정보인증(정보인증), 엑스게이트 등 (후발주자 순환매 및 단타 매매 진행)\n- 로봇 섹터: 에이엘로봇, 빅웨이브로보틱스 등 (고점 돌파 슈팅 흐름 관찰)\n- 반도체 섹터: SK하이닉스\n\n### 주요 근거 · 수치\n- 한국전자인증 시가총액 약 800억 원 대 소형주 특성 활용\n- 당일 상승 시 VI 발동 및 24% 가량의 단기 수익률 기록\n- 투자금 대비 적정한 포지션(예: 2천만 원)으로 월급 이상의 단기 수익 창출\n\n### 결론 및 대응 전략\n- 테마 순환매 장세에서는 철저히 준비된 시나리오와 타점에 의해서만 기계적으로 매매할 것\n- 계좌의 수익·손실 여부가 다음 매매 심리에 영향을 주지 않도록 포커페이스와 원칙을 유지할 것",
         "summary_mode": "gemini_batch"
       }
     ],

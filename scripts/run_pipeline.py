@@ -116,7 +116,7 @@ def run_pipeline(
     daily = collect_market(mode=mode, target_date=date_str, force_kr=force_kr, data_dir=target_data_dir)
 
     # 2. News & Subscription Sources Diff collection + Stock news linking
-    diff = collect_news_and_sources(mode=mode, daily_data=daily, seen_path=seen_path)
+    diff = collect_news_and_sources(mode=mode, daily_data=daily, seen_path=seen_path, target_date=date_str)
     new_news = diff.get("news", [])
     new_sources = diff.get("sources", [])
     sector_hints = diff.get("sector_news_hints", {})

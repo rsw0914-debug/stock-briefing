@@ -287,11 +287,40 @@ def resolve_youtube_channel_id(session, entry: dict[str, Any]) -> str:
 
 
 def _extract_youtube_transcript(video_id: str) -> str:
-    """Fetch transcript text with youtube-transcript-api, returning '' on failure."""
+    """Fetch transcript text preferring Korean manual -> Korean auto -> English -> translated."""
     try:
         ytt = YouTubeTranscriptApi()
-        transcript = ytt.fetch(video_id, languages=["ko", "en"])
-        parts = [getattr(seg, "text", "").strip() for seg in transcript]
+        chosen = None
+        try:
+            tlist = list(ytt.list(video_id))
+            priority = [
+                (("ko", "ko-kr"), False),
+                (("ko", "ko-kr"), True),
+                (("en", "en-us", "en-gb"), False),
+                (("en", "en-us", "en-gb"), True),
+            ]
+            for codes, is_gen in priority:
+                for tr in tlist:
+                    if str(getattr(tr, "language_code", "")).lower() in codes and bool(getattr(tr, "is_generated", False)) == is_gen:
+                        chosen = tr
+                        break
+                if chosen is not None:
+                    break
+            if chosen is None and tlist:
+                for tr in tlist:
+                    if getattr(tr, "is_translatable", False):
+                        try:
+                            chosen = tr.translate("ko")
+                            break
+                        except Exception:
+                            pass
+                if chosen is None:
+                    chosen = tlist[0]
+        except Exception:
+            chosen = None
+
+        segments = chosen.fetch() if chosen is not None else ytt.fetch(video_id, languages=["ko", "en"])
+        parts = [getattr(seg, "text", "").strip() for seg in segments]
         joined = " ".join(p for p in parts if p)
         return re.sub(r"\s+", " ", joined).strip()
     except Exception as exc:
@@ -304,12 +333,15 @@ def fetch_youtube_sources(
     session,
     sources_cfg: dict[str, Any],
     cutoff_dt: datetime,
+    target_date: str | None = None,
     seen_dict: dict[str, Any] | None = None,
-    max_per_channel: int = 3,
+    max_per_channel: int = 5,
 ) -> list[dict[str, Any]]:
-    """Fetch new YouTube videos from configured channels with transcript + metadata fallback."""
+    """Fetch YouTube videos uploaded strictly on target_date (KST) with transcript extraction."""
     items: list[dict[str, Any]] = []
     seen = seen_dict or {}
+    expected_date = target_date or now_kst().strftime("%Y-%m-%d")
+
     for ch in sources_cfg.get("youtube", []):
         if not ch.get("enabled", True):
             continue
@@ -329,7 +361,11 @@ def fetch_youtube_sources(
             count = 0
             for entry in feed.entries:
                 pub_dt = parse_pub_datetime(getattr(entry, "published", ""))
-                if pub_dt and pub_dt < cutoff_dt:
+                if not pub_dt:
+                    continue
+                if pub_dt.astimezone(KST).strftime("%Y-%m-%d") != expected_date:
+                    continue
+                if pub_dt < cutoff_dt:
                     continue
                 vid = getattr(entry, "yt_videoid", "")
                 title = strip_html(getattr(entry, "title", ""))
@@ -351,10 +387,10 @@ def fetch_youtube_sources(
                         "source": ch_name,
                         "title": title,
                         "description": desc[:400],
-                        "raw_text": raw_text[:4000],
+                        "raw_text": raw_text[:12000],
                         "transcript_used": bool(transcript),
                         "url": link,
-                        "published_at": pub_dt.isoformat(timespec="seconds") if pub_dt else "",
+                        "published_at": pub_dt.astimezone(KST).isoformat(timespec="seconds"),
                         "_pub_dt": pub_dt,
                         "_dedup_id": dedup_id,
                     }
@@ -446,7 +482,7 @@ def fetch_naver_blog_sources(
                         "source": name,
                         "title": title,
                         "description": (body or rss_desc)[:350],
-                        "raw_text": raw_text[:4000],
+                        "raw_text": raw_text[:12000],
                         "url": link,
                         "published_at": pub_dt.isoformat(timespec="seconds") if pub_dt else "",
                         "_pub_dt": pub_dt,
@@ -519,7 +555,7 @@ def fetch_telegram_sources(
                         "source": name,
                         "title": title,
                         "description": text[:350],
-                        "raw_text": text[:3500],
+                        "raw_text": text[:12000],
                         "url": post_url,
                         "published_at": pub_dt.isoformat(timespec="seconds") if pub_dt else "",
                         "_pub_dt": pub_dt,
@@ -613,31 +649,131 @@ def _filter_and_dedup_items(
     return kept, new_keys
 
 
+BOILERPLATE_NEWS_RE = re.compile(
+    r"^\[(?:표|코스피|코스닥|장중시황|오전시황|오후시황|마감시황|시황)\]|"
+    r"(?:코스피\s*\d[\d,.]*\s*마감|코스닥\s*\d[\d,.]*\s*마감|외국인\s*순매수\s*상위)",
+    re.IGNORECASE,
+)
+
+
+def fetch_sector_related_news(
+    session,
+    sectors: list[dict[str, Any]],
+    max_per_sector: int = 3,
+) -> dict[str, list[str]]:
+    """Fetch 2-3 catalyst news articles per strong sector using NAVER API HUB (sim + date)."""
+    sector_hints: dict[str, list[str]] = {}
+    if not sectors:
+        return sector_hints
+
+    now_dt = now_kst()
+    max_age_cutoff = now_dt - timedelta(days=14)
+
+    for sec in sectors:
+        sname = str(sec.get("name", "")).strip()
+        if not sname:
+            continue
+        if sec.get("related_news") and len(sec["related_news"]) >= 2:
+            sector_hints[sname] = [n.get("title", "") for n in sec["related_news"][:3] if n.get("title")]
+            continue
+
+        clean_sname = re.sub(r"\([^)]*\)", "", sname).strip()
+        # Pick top 2 rising constituent stocks inside the sector
+        sorted_stocks = sorted(
+            sec.get("stocks", []),
+            key=lambda x: float(x.get("change_pct") or 0.0),
+            reverse=True,
+        )
+        top_names = [s.get("name", "").strip() for s in sorted_stocks[:2] if s.get("name")]
+
+        queries: list[tuple[str, str]] = []
+        if clean_sname and top_names:
+            queries.append((f"{clean_sname} {top_names[0]}", "sim"))
+        if len(top_names) >= 2:
+            queries.append((f"{top_names[0]} {top_names[1]} 특징주", "date"))
+        elif top_names:
+            queries.append((f"{top_names[0]} 급등 이유", "date"))
+        if clean_sname:
+            queries.append((f"{clean_sname} 관련주 테마", "date"))
+
+        candidates: list[dict[str, Any]] = []
+        for q, sort_mode in queries:
+            candidates.extend(fetch_naver_hub_news(session, q, display=6, sort=sort_mode))
+
+        seen_fp: set[str] = set()
+        seen_urls: set[str] = set()
+        scored: list[tuple[float, dict[str, Any]]] = []
+
+        for art in candidates:
+            title = art.get("title", "").strip()
+            url = art.get("url", "").strip()
+            c_url = canonicalize_url(url)
+            fp = normalize_title_fingerprint(title)
+            if not title or not url or c_url in seen_urls or (fp and fp in seen_fp):
+                continue
+            pub_dt = art.get("_pub_dt")
+            if pub_dt and pub_dt < max_age_cutoff:
+                continue
+
+            seen_urls.add(c_url)
+            if fp:
+                seen_fp.add(fp)
+
+            score = 0.0
+            full_txt = f"{title} {art.get('description', '')}"
+            if clean_sname and clean_sname in title:
+                score += 4.0
+            elif clean_sname and clean_sname in full_txt:
+                score += 2.0
+            for idx_s, tname in enumerate(top_names):
+                if tname in title:
+                    score += 4.0 - idx_s
+                elif tname in full_txt:
+                    score += 1.5
+            if any(k in title for k in ("강세", "급등", "상승", "수혜", "특징주", "인수", "수주", "계약", "출시", "개화")):
+                score += 1.5
+            if BOILERPLATE_NEWS_RE.search(title):
+                score -= 5.0
+            if pub_dt:
+                days_old = max(0.0, (now_dt - pub_dt).total_seconds() / 86400.0)
+                score -= min(days_old * 0.25, 2.5)
+
+            scored.append((score, art))
+
+        scored.sort(key=lambda pair: pair[0], reverse=True)
+        picked: list[dict[str, Any]] = []
+        for score, art in scored:
+            if score < -1.0 and picked:
+                continue
+            picked.append(
+                {
+                    "title": art["title"],
+                    "url": art["url"],
+                    "published_at": art.get("published_at", ""),
+                    "source": art.get("source", ""),
+                }
+            )
+            if len(picked) >= max_per_sector:
+                break
+
+        sec["related_news"] = picked
+        sector_hints[sname] = [p["title"] for p in picked]
+
+    return sector_hints
+
+
 def match_stock_news(
     session,
     daily_data: dict[str, Any],
     collected_news: list[dict[str, Any]],
     mode: str,
 ) -> dict[str, list[str]]:
-    """Attach relevant 1-line news links to US stocks, KR featured stocks, and collect sector hints."""
-    sector_hints: dict[str, list[str]] = {}
+    """Attach relevant 1-line news links to KR featured stocks and fetch sector related_news."""
     all_news_pool = list(collected_news)
 
-    # 1. Sector hints from already collected news + targeted queries
+    # 1. Sector catalyst news (2-3 articles per sector saved as related_news)
     sectors = daily_data.get("sectors", {}).get("items", [])
-    for sec in sectors:
-        sname = sec.get("name", "")
-        clean_sname = re.sub(r"\([^)]*\)", "", sname).strip()
-        stock_names = [s.get("name", "") for s in sec.get("stocks", [])[:4] if s.get("name")]
-        hints: list[str] = []
-        for art in all_news_pool:
-            text = f"{art.get('title', '')} {art.get('description', '')}"
-            if (clean_sname and clean_sname in text) or any(sn in text for sn in stock_names):
-                hints.append(art["title"])
-        if not hints and clean_sname:
-            fetched = fetch_naver_hub_news(session, f"{clean_sname} 관련주", display=3)
-            hints = [f["title"] for f in fetched]
-        sector_hints[sname] = hints[:3]
+    sector_hints = fetch_sector_related_news(session, sectors, max_per_sector=3)
 
     # 2. Match KR featured stocks (strong_pool, top_value_pool, nxt_after_market)
     kr_stocks = daily_data.get("kr_stocks", {})
@@ -714,6 +850,7 @@ def collect_news_and_sources(
     daily_data: dict[str, Any] | None = None,
     seen_path: Path | None = None,
     sources_path: Path | None = None,
+    target_date: str | None = None,
 ) -> dict[str, Any]:
     """Collect Diff-filtered news and subscription sources for the specified pipeline mode."""
     load_env()
@@ -723,6 +860,8 @@ def collect_news_and_sources(
     seen_dict = seen_data.get("items", {})
 
     now_dt = now_kst()
+    date_str = target_date or (daily_data or {}).get("date") or now_dt.strftime("%Y-%m-%d")
+
     if mode in ("after_market", "final_close"):
         news_cutoff = now_dt - timedelta(hours=12)
         src_cutoff = now_dt - timedelta(hours=24)
@@ -746,7 +885,15 @@ def collect_news_and_sources(
     )
 
     raw_sources: list[dict[str, Any]] = []
-    raw_sources.extend(fetch_youtube_sources(session, sources_cfg, cutoff_dt=src_cutoff, seen_dict=seen_dict))
+    raw_sources.extend(
+        fetch_youtube_sources(
+            session,
+            sources_cfg,
+            cutoff_dt=src_cutoff,
+            target_date=date_str,
+            seen_dict=seen_dict,
+        )
+    )
     raw_sources.extend(fetch_naver_blog_sources(session, sources_cfg, cutoff_dt=src_cutoff, seen_dict=seen_dict))
     raw_sources.extend(fetch_telegram_sources(session, sources_cfg, cutoff_dt=src_cutoff, seen_dict=seen_dict))
 

@@ -9,6 +9,9 @@
   const JOURNAL_KEY = "stock_briefing_journal_v1";
   const SYNC_CFG_KEY = "stock_briefing_sync_cfg_v1";
   const GIST_FILENAME = "stock-briefing-journal.json";
+  const GITHUB_OWNER = "rsw0914-debug";
+  const GITHUB_REPO = "stock-briefing";
+  const GITHUB_BRANCH = "main";
 
   const STAGE_RULES = {
     pre_market: { label: "장전 브리핑(07:30)", short: "장전", cutoff: "07:25", sched: "07:30" },
@@ -19,15 +22,15 @@
 
   const DEFAULT_UI_CONFIG = {
     tradingview_tickers: [
-      { proName: "CAPITALCOM:US100", title: "나스닥100 선물" },
-      { proName: "CAPITALCOM:US500", title: "S&P500 선물" },
-      { proName: "NASDAQ:IXIC", title: "나스닥 종합" },
-      { proName: "SP:SPX", title: "S&P 500" },
-      { proName: "DJ:DJI", title: "다우존스" },
-      { proName: "INDEX:KSIC", title: "코스피" },
-      { proName: "KRX:KOSDAQ", title: "코스닥" },
-      { proName: "FX_IDC:USDKRW", title: "원/달러 환율" },
-      { proName: "TVC:USOIL", title: "WTI 원유" },
+      { proName: "CAPITALCOM:US100", title: "나스닥100 선물", group: "us" },
+      { proName: "CAPITALCOM:US500", title: "S&P500 선물", group: "us" },
+      { proName: "FOREXCOM:NSXUSD", title: "나스닥100", group: "us" },
+      { proName: "FOREXCOM:SPXUSD", title: "S&P 500", group: "us" },
+      { proName: "FOREXCOM:DJI", title: "다우존스", group: "us" },
+      { proName: "INDEX:KSIC", title: "코스피", group: "kr_global" },
+      { proName: "AMEX:EWY", title: "한국 MSCI ETF", group: "kr_global" },
+      { proName: "FX_IDC:USDKRW", title: "원/달러 환율", group: "kr_global" },
+      { proName: "TVC:USOIL", title: "WTI 원유", group: "kr_global" },
     ],
     kr_filters: {
       strong_default_min_change_pct: 10,
@@ -41,9 +44,12 @@
     indexData: { latest_date: null, dates: [] },
     dailyData: null,
     eventsData: { events: [] },
+    sourcesData: { youtube: [], naver_blog: [], telegram_public: [] },
+    sourcesDraft: null,
+    renderedSourceMap: {},
     currentDate: "",
     realtimeExpanded: true,
-    lastTvMode: "",
+    lastTvTheme: "",
 
     // Tab 1 controls
     usGroup: "all",
@@ -161,6 +167,41 @@
     return String(isoStr).slice(0, 16);
   }
 
+  function formatShortNewsTime(isoStr) {
+    if (!isoStr) return "";
+    const s = String(isoStr).trim();
+    const m = s.match(/^\d{4}-(\d{2}-\d{2})[T ](\d{2}:\d{2})/);
+    if (m) return `${m[1]} ${m[2]}`;
+    const dOnly = s.match(/^\d{4}-(\d{2}-\d{2})/);
+    return dOnly ? dOnly[1] : s.slice(0, 11);
+  }
+
+  function getKstGlobalMarketStatus() {
+    try {
+      const parts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Asia/Seoul",
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).formatToParts(new Date());
+      const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
+      const wk = map.weekday || "Mon";
+      const hhmm = `${map.hour || "09"}:${map.minute || "00"}`;
+      const isGlobalLive =
+        (wk === "Mon" && hhmm >= "07:00") ||
+        wk === "Tue" ||
+        wk === "Wed" ||
+        wk === "Thu" ||
+        wk === "Fri" ||
+        (wk === "Sat" && hhmm < "06:30");
+      const isKrLive = ["Mon", "Tue", "Wed", "Thu", "Fri"].includes(wk) && hhmm >= "09:00" && hhmm <= "15:35";
+      return { isGlobalLive, isKrLive };
+    } catch (e) {
+      return { isGlobalLive: true, isKrLive: false };
+    }
+  }
+
   function categoryCssKey(cat) {
     if (cat === "거시지표") return "macro";
     if (cat === "실적발표") return "earnings";
@@ -197,41 +238,131 @@
     renderTradingViewTicker(true);
   }
 
+  function buildTradingViewRow(label, symbols, trackWidth, theme) {
+    const shell = document.createElement("div");
+    shell.className = "tv-row-shell";
+
+    const tag = document.createElement("span");
+    tag.className = "tv-row-tag";
+    tag.textContent = label;
+    shell.appendChild(tag);
+
+    const prevBtn = document.createElement("button");
+    prevBtn.type = "button";
+    prevBtn.className = "tv-arrow-btn";
+    prevBtn.setAttribute("aria-label", `${label} 왼쪽 스크롤`);
+    prevBtn.innerHTML = "&lsaquo;";
+    shell.appendChild(prevBtn);
+
+    const viewport = document.createElement("div");
+    viewport.className = "tv-scroll-viewport";
+
+    const payload = {
+      symbols: symbols.map((s) => ({ proName: s.proName, title: s.title })),
+      showSymbolLogo: false,
+      isTransparent: true,
+      colorTheme: theme,
+      width: "100%",
+      height: 72,
+      locale: "kr",
+    };
+
+    const iframe = document.createElement("iframe");
+    iframe.className = "tv-iframe";
+    iframe.title = `실시간 ${label} 시세`;
+    iframe.scrolling = "no";
+    iframe.loading = "eager";
+    iframe.style.width = `${trackWidth}px`;
+    iframe.style.height = "72px";
+    iframe.src = `https://www.tradingview-widget.com/embed-widget/tickers/?locale=kr#${encodeURIComponent(
+      JSON.stringify(payload)
+    )}`;
+
+    viewport.appendChild(iframe);
+    shell.appendChild(viewport);
+
+    const nextBtn = document.createElement("button");
+    nextBtn.type = "button";
+    nextBtn.className = "tv-arrow-btn";
+    nextBtn.setAttribute("aria-label", `${label} 오른쪽 스크롤`);
+    nextBtn.innerHTML = "&rsaquo;";
+    shell.appendChild(nextBtn);
+
+    const syncArrowVisibility = () => {
+      const canScroll = viewport.scrollWidth > viewport.clientWidth + 4;
+      prevBtn.classList.toggle("is-edge-hidden", !canScroll);
+      nextBtn.classList.toggle("is-edge-hidden", !canScroll);
+    };
+    requestAnimationFrame(syncArrowVisibility);
+    if (typeof ResizeObserver !== "undefined") {
+      new ResizeObserver(syncArrowVisibility).observe(viewport);
+    }
+
+    prevBtn.addEventListener("click", () => {
+      viewport.scrollBy({ left: -240, behavior: "smooth" });
+    });
+    nextBtn.addEventListener("click", () => {
+      viewport.scrollBy({ left: 240, behavior: "smooth" });
+    });
+
+    viewport.addEventListener(
+      "wheel",
+      (e) => {
+        if (viewport.scrollWidth > viewport.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+          e.preventDefault();
+          viewport.scrollLeft += e.deltaY;
+        }
+      },
+      { passive: false }
+    );
+
+    let dragActive = false;
+    let startX = 0;
+    let startLeft = 0;
+    viewport.addEventListener("pointerdown", (e) => {
+      dragActive = true;
+      startX = e.clientX;
+      startLeft = viewport.scrollLeft;
+    });
+    viewport.addEventListener("pointermove", (e) => {
+      if (!dragActive) return;
+      viewport.scrollLeft = startLeft - (e.clientX - startX);
+    });
+    const endDrag = () => {
+      dragActive = false;
+    };
+    viewport.addEventListener("pointerup", endDrag);
+    viewport.addEventListener("pointercancel", endDrag);
+    viewport.addEventListener("pointerleave", endDrag);
+
+    return shell;
+  }
+
   function renderTradingViewTicker(force = false) {
     const container = $("tv-ticker-container");
     if (!container) return;
 
-    const tvMode = window.innerWidth <= 900 ? "regular" : "adaptive";
-    if (!force && state.lastTvMode === tvMode && container.childElementCount > 0) return;
-    state.lastTvMode = tvMode;
+    const theme = getCurrentTheme();
+    if (!force && state.lastTvTheme === theme && container.childElementCount > 0) return;
+    state.lastTvTheme = theme;
 
     container.innerHTML = "";
-    const widgetWrap = document.createElement("div");
-    widgetWrap.className = "tradingview-widget-container";
-    widgetWrap.style.width = "100%";
-    widgetWrap.style.height = "52px";
-    const inner = document.createElement("div");
-    inner.className = "tradingview-widget-container__widget";
-    widgetWrap.appendChild(inner);
-
     const tickers = state.uiConfig.tradingview_tickers || DEFAULT_UI_CONFIG.tradingview_tickers;
-    const script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src = "https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js";
-    script.async = true;
-    script.textContent = JSON.stringify({
-      symbols: tickers,
-      showSymbolLogo: false,
-      isTransparent: true,
-      displayMode: tvMode,
-      colorTheme: getCurrentTheme(),
-      width: "100%",
-      height: 52,
-      locale: "kr",
-    });
+    const usTickers = tickers.filter((t) => t.group === "us");
+    const krGlobalTickers = tickers.filter((t) => t.group === "kr_global");
 
-    widgetWrap.appendChild(script);
-    container.appendChild(widgetWrap);
+    const calcWidth = (arr) => Math.max(720, arr.length * 176);
+
+    if (usTickers.length && krGlobalTickers.length) {
+      container.appendChild(buildTradingViewRow("미국·선물", usTickers, calcWidth(usTickers), theme));
+      container.appendChild(buildTradingViewRow("국내·환율·유가", krGlobalTickers, calcWidth(krGlobalTickers), theme));
+    } else {
+      const half = Math.ceil(tickers.length / 2);
+      const row1 = tickers.slice(0, half);
+      const row2 = tickers.slice(half);
+      if (row1.length) container.appendChild(buildTradingViewRow("주요 지수 1", row1, calcWidth(row1), theme));
+      if (row2.length) container.appendChild(buildTradingViewRow("주요 지수 2", row2, calcWidth(row2), theme));
+    }
   }
 
   // ---------- Initialization & Data Loading ----------
@@ -240,10 +371,11 @@
     bindEvents();
     applyTheme(getCurrentTheme());
 
-    const [uiCfg, idxData, evData] = await Promise.all([
+    const [uiCfg, idxData, evData, srcData] = await Promise.all([
       fetchJsonSafe("./data/ui_config.json"),
       fetchJsonSafe("./data/index.json"),
       fetchJsonSafe("./data/events.json"),
+      fetchJsonSafe("./data/sources.json"),
     ]);
 
     if (uiCfg && typeof uiCfg === "object") {
@@ -256,6 +388,14 @@
       $("filter-min-val").value = state.minVal;
       $("filter-top-n").value = state.topN;
       updateTopNPills();
+    }
+
+    if (srcData && typeof srcData === "object") {
+      state.sourcesData = {
+        youtube: Array.isArray(srcData.youtube) ? srcData.youtube : [],
+        naver_blog: Array.isArray(srcData.naver_blog) ? srcData.naver_blog : [],
+        telegram_public: Array.isArray(srcData.telegram_public) ? srcData.telegram_public : [],
+      };
     }
 
     renderTradingViewTicker(true);
@@ -290,8 +430,11 @@
     $("date-picker").value = dateStr;
     updateDateNavButtons();
 
-    // Default real-time ticker expansion: open on Today, collapsed on Past Dates
-    state.realtimeExpanded = dateStr === todayKstStr();
+    // Default real-time ticker expansion: open on Today or Latest Briefing (including post-midnight hours)
+    const isLatestView =
+      dateStr === todayKstStr() ||
+      (Boolean(state.indexData.latest_date) && dateStr === state.indexData.latest_date);
+    state.realtimeExpanded = isLatestView;
 
     const daily = await fetchJsonSafe(`./data/daily/${dateStr}.json`);
     state.dailyData = daily;
@@ -394,15 +537,33 @@
   // ---------- Indices Bar (Deduplicated + Live Green / Closed Gray Dots) ----------
   function renderMarketBar() {
     const daily = state.dailyData;
-    const isTodayView = state.currentDate === todayKstStr();
+    const isLatestView =
+      state.currentDate === todayKstStr() ||
+      (Boolean(state.indexData.latest_date) && state.currentDate === state.indexData.latest_date);
     const toggleBtn = $("btn-toggle-realtime");
     const tvWrap = $("tv-wrap");
     const nightBar = $("night-futures-bar");
     const strip = $("snapshot-strip");
     const banner = $("holiday-banner");
 
+    // 0. Reflect real KST opening hours on Live Green / Closed Gray status pill
+    const mktStatus = getKstGlobalMarketStatus();
+    const rtPill = $("realtime-status-pill");
+    const rtDot = $("realtime-status-dot");
+    const rtText = $("realtime-status-text");
+    if (rtPill && rtDot && rtText) {
+      rtPill.classList.toggle("live", mktStatus.isGlobalLive);
+      rtDot.classList.toggle("live", mktStatus.isGlobalLive);
+      rtDot.classList.toggle("closed", !mktStatus.isGlobalLive);
+      rtText.textContent = mktStatus.isGlobalLive
+        ? mktStatus.krLive
+          ? "실시간"
+          : "실시간 (글로벌 선물·환율)"
+        : "마감 (주말 휴장)";
+    }
+
     // 1. Real-time TradingView area
-    if (isTodayView) {
+    if (isLatestView) {
       toggleBtn.classList.add("hidden");
       tvWrap.classList.remove("hidden");
     } else {
@@ -433,8 +594,8 @@
 
     const night = (daily.indices || {}).kospi200_night_futures;
 
-    // 3. Today View: NO duplicate snapshot cards; show ONLY single compact KOSPI200 Night Futures card
-    if (isTodayView) {
+    // 3. Today / Latest Briefing View: NO duplicate snapshot cards; show ONLY single compact KOSPI200 Night Futures card
+    if (isLatestView) {
       strip.classList.add("hidden");
       strip.innerHTML = "";
 
@@ -509,11 +670,21 @@
     strip.innerHTML = cards.join("");
   }
 
+  function isSourceAllowedForDate(item, dailyDate) {
+    if (!item) return false;
+    if (item.kind === "youtube" && dailyDate && item.published_at) {
+      return String(item.published_at).slice(0, 10) === dailyDate;
+    }
+    return true;
+  }
+
   function updateTabCounts() {
     const daily = state.dailyData;
     if (daily) {
       const nBuckets = Object.values(daily.news || {}).flat();
-      const sBuckets = Object.values(daily.sources || {}).flat();
+      const sBuckets = Object.values(daily.sources || {})
+        .flat()
+        .filter((it) => isSourceAllowedForDate(it, daily.date));
       $("tab-count-news").textContent = String(nBuckets.length + sBuckets.length);
     } else {
       $("tab-count-news").textContent = "0";
@@ -634,6 +805,32 @@
           .join("");
 
         const secUrl = safeUrl(sec.url);
+        const relatedNewsHtml =
+          Array.isArray(sec.related_news) && sec.related_news.length
+            ? `
+              <div class="sector-news-list">
+                ${sec.related_news
+                  .slice(0, 3)
+                  .map((n) => {
+                    const nHref = safeUrl(n.url);
+                    const nDate = formatShortNewsTime(n.published_at);
+                    return nHref
+                      ? `<a class="sector-news-item" href="${escapeHtml(
+                          nHref
+                        )}" target="_blank" rel="noopener noreferrer">
+                          <span class="sector-news-title">${escapeHtml(n.title || "")}</span>
+                          <span class="sector-news-date num">${escapeHtml(nDate)}</span>
+                        </a>`
+                      : `<div class="sector-news-item">
+                          <span class="sector-news-title">${escapeHtml(n.title || "")}</span>
+                          <span class="sector-news-date num">${escapeHtml(nDate)}</span>
+                        </div>`;
+                  })
+                  .join("")}
+              </div>
+            `
+            : "";
+
         return `
           <article class="sector-item">
             <div class="sector-head">
@@ -653,6 +850,7 @@
               <div class="sector-pct num ${cls}">${formatSigned(sec.change_pct, 2, "%")}</div>
             </div>
             ${sec.ai_summary ? `<div class="sector-ai-bg">${escapeHtml(sec.ai_summary)}</div>` : ""}
+            ${relatedNewsHtml}
             <table class="sector-stocks-table">
               <thead>
                 <tr>
@@ -820,20 +1018,92 @@
     }
   }
 
-  function renderFeedRow(item, isSource = false) {
+  function formatInlineMarkdown(text) {
+    return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  }
+
+  function renderSafeMarkdown(rawText) {
+    const lines = String(rawText ?? "").replace(/\r\n/g, "\n").split("\n");
+    const html = [];
+    let inList = false;
+
+    const closeList = () => {
+      if (inList) {
+        html.push("</ul>");
+        inList = false;
+      }
+    };
+
+    for (const rawLine of lines) {
+      const line = rawLine.trim();
+      if (!line) {
+        closeList();
+        continue;
+      }
+      if (/^#{1,4}\s+/.test(line)) {
+        closeList();
+        html.push(`<h3>${formatInlineMarkdown(line.replace(/^#{1,4}\s+/, ""))}</h3>`);
+      } else if (/^[-*•]\s+/.test(line)) {
+        if (!inList) {
+          html.push("<ul>");
+          inList = true;
+        }
+        html.push(`<li>${formatInlineMarkdown(line.replace(/^[-*•]\s+/, ""))}</li>`);
+      } else {
+        closeList();
+        html.push(`<p>${formatInlineMarkdown(line)}</p>`);
+      }
+    }
+    closeList();
+    return html.join("");
+  }
+
+  function sourceKindMeta(kind) {
+    if (kind === "youtube") return { label: "유튜브", css: "youtube" };
+    if (kind === "naver_blog") return { label: "네이버 블로그", css: "naver_blog" };
+    if (kind === "telegram" || kind === "telegram_public") return { label: "텔레그램", css: "telegram" };
+    return { label: "구독 소스", css: "telegram" };
+  }
+
+  function renderFeedRow(item, isSource = false, sourceKey = "") {
     const href = safeUrl(item.url);
     const stageBadge = item.stage_badge || "당일";
     const isAfter = stageBadge.includes("장후") || item.stage === "after_market" || item.stage === "final_close";
-    const kindLabel =
-      item.kind === "youtube"
-        ? "유튜브"
-        : item.kind === "naver_blog"
-        ? "네이버 블로그"
-        : item.kind === "telegram"
-        ? "텔레그램"
-        : "";
-    const transcriptHint =
-      item.kind === "youtube" ? (item.transcript_used ? "자막 요약" : "설명글 요약") : "";
+    const timeStr = formatIsoTime(item.published_at);
+
+    if (isSource) {
+      const { label: kindLabel, css: kindCss } = sourceKindMeta(item.kind);
+      const transcriptHint =
+        item.kind === "youtube" ? (item.transcript_used ? "자막 기반" : "설명글 기반") : "";
+      const overviewText = item.overview_summary || item.ai_summary || item.description || "";
+      const sid = sourceKey || item.id || "";
+
+      return `
+        <article class="feed-row">
+          <div class="feed-meta">
+            <span class="platform-badge platform-${escapeHtml(kindCss)}">${escapeHtml(kindLabel)}</span>
+            ${item.source ? `<strong class="source-channel-name">${escapeHtml(item.source)}</strong>` : ""}
+            ${timeStr ? `<span class="source-datetime num">${escapeHtml(timeStr)}</span>` : ""}
+            <span class="${isAfter ? "meta-after" : ""}">${escapeHtml(stageBadge)}</span>
+            ${transcriptHint ? `<span>· ${escapeHtml(transcriptHint)}</span>` : ""}
+          </div>
+          <h3 class="feed-title">
+            <button type="button" class="feed-title-btn" data-open-source-id="${escapeHtml(sid)}">
+              ${escapeHtml(item.title)}
+            </button>
+          </h3>
+          <p class="feed-summary">${escapeHtml(overviewText)}</p>
+          <div class="feed-actions">
+            <button type="button" class="feed-detail-link" data-open-source-id="${escapeHtml(sid)}">심층 정리 보기</button>
+            ${
+              href
+                ? `<a class="ext-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>`
+                : ""
+            }
+          </div>
+        </article>
+      `;
+    }
 
     const metaParts = [];
     metaParts.push(
@@ -841,10 +1111,7 @@
         ? `<span class="meta-after">${escapeHtml(stageBadge)}</span>`
         : `<span>${escapeHtml(stageBadge)}</span>`
     );
-    if (isSource && kindLabel) metaParts.push(`<span>${escapeHtml(kindLabel)}</span>`);
     if (item.source) metaParts.push(`<span>${escapeHtml(item.source)}</span>`);
-    if (transcriptHint) metaParts.push(`<span>${escapeHtml(transcriptHint)}</span>`);
-    const timeStr = formatIsoTime(item.published_at);
     if (timeStr) metaParts.push(`<span class="num">${escapeHtml(timeStr)}</span>`);
 
     return `
@@ -860,7 +1127,7 @@
         <p class="feed-summary">${escapeHtml(item.ai_summary || item.description || "")}</p>
         ${
           href
-            ? `<div class="feed-actions"><a class="ext-link" href="${escapeHtml(
+            ? `<div class="feed-actions" style="justify-content:flex-end"><a class="ext-link" href="${escapeHtml(
                 href
               )}" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div>`
             : ""
@@ -931,6 +1198,7 @@
   function renderSourcesColumn() {
     const daily = state.dailyData;
     const container = $("sources-list-container");
+    state.renderedSourceMap = {};
     if (!daily || !daily.sources) {
       container.innerHTML = `<div class="empty-state">구독 소스 데이터가 없습니다.</div>`;
       return;
@@ -941,7 +1209,7 @@
       ...(daily.sources.after_market_diff || []),
       ...(daily.sources.regular_close || []),
       ...(daily.sources.pre_market || []),
-    ];
+    ].filter((it) => isSourceAllowedForDate(it, daily.date));
 
     const filtered = allSources.filter((it) => {
       if (state.sourceKindFilter === "all") return true;
@@ -949,11 +1217,245 @@
     });
 
     if (!filtered.length) {
-      container.innerHTML = `<div class="empty-state">표시할 구독 소스 게시물이 없습니다.</div>`;
+      container.innerHTML = `<div class="empty-state">당일 조건에 해당하는 구독 소스 게시물이 없습니다.</div>`;
       return;
     }
 
-    container.innerHTML = filtered.map((it) => renderFeedRow(it, true)).join("");
+    container.innerHTML = filtered
+      .map((it, idx) => {
+        const key = String(it.id || `src_${idx}`);
+        state.renderedSourceMap[key] = it;
+        return renderFeedRow(it, true, key);
+      })
+      .join("");
+  }
+
+  function openSourceDetailModal(sourceId) {
+    const item = state.renderedSourceMap[sourceId];
+    if (!item) return;
+
+    const { label: kindLabel, css: kindCss } = sourceKindMeta(item.kind);
+    const timeStr = formatIsoTime(item.published_at);
+    const href = safeUrl(item.url);
+
+    $("source-detail-meta").innerHTML = `
+      <span class="platform-badge platform-${escapeHtml(kindCss)}">${escapeHtml(kindLabel)}</span>
+      ${item.source ? `<strong class="source-channel-name">${escapeHtml(item.source)}</strong>` : ""}
+      ${timeStr ? `<span class="source-datetime num">${escapeHtml(timeStr)}</span>` : ""}
+    `;
+    $("source-detail-title").textContent = item.title || "";
+    const subParts = [];
+    if (item.stage_badge) subParts.push(item.stage_badge);
+    if (item.kind === "youtube") {
+      subParts.push(item.transcript_used ? "유튜브 자막 기반 심층 요약" : "영상 설명글 기반 요약");
+    }
+    $("source-detail-submeta").textContent = subParts.join(" · ");
+
+    const extBtn = $("source-detail-ext-link");
+    if (href) {
+      extBtn.href = href;
+      extBtn.classList.remove("hidden");
+    } else {
+      extBtn.classList.add("hidden");
+    }
+
+    const richBody = item.detailed_summary || item.overview_summary || item.ai_summary || item.description || "";
+    $("source-detail-content").innerHTML = richBody
+      ? renderSafeMarkdown(richBody)
+      : `<p>상세 요약 내용이 없습니다.</p>`;
+
+    $("source-detail-modal").classList.remove("hidden");
+    syncBodyModalClass();
+  }
+
+  function closeSourceDetailModal() {
+    $("source-detail-modal").classList.add("hidden");
+    syncBodyModalClass();
+  }
+
+  function syncBodyModalClass() {
+    const anyOpen = ["settings-modal", "source-detail-modal", "sources-modal"].some((id) => {
+      const el = $(id);
+      return el && !el.classList.contains("hidden");
+    });
+    document.body.classList.toggle("has-modal", anyOpen);
+  }
+
+  // ---------- Subscription Sources Manager Modal ----------
+  function cloneSources(src) {
+    const data = src && typeof src === "object" ? src : {};
+    return {
+      youtube: Array.isArray(data.youtube) ? data.youtube.map((x) => ({ ...x })) : [],
+      naver_blog: Array.isArray(data.naver_blog) ? data.naver_blog.map((x) => ({ ...x })) : [],
+      telegram_public: Array.isArray(data.telegram_public) ? data.telegram_public.map((x) => ({ ...x })) : [],
+    };
+  }
+
+  async function openSourcesModal() {
+    if (!state.sourcesData || (!state.sourcesData.youtube.length && !state.sourcesData.naver_blog.length && !state.sourcesData.telegram_public.length)) {
+      const fresh = await fetchJsonSafe("./data/sources.json");
+      if (fresh) state.sourcesData = cloneSources(fresh);
+    }
+    state.sourcesDraft = cloneSources(state.sourcesData);
+    $("sources-modal-feedback").textContent = "";
+    renderSourcesManagerList();
+    $("sources-modal").classList.remove("hidden");
+    syncBodyModalClass();
+  }
+
+  function closeSourcesModal() {
+    $("sources-modal").classList.add("hidden");
+    syncBodyModalClass();
+  }
+
+  function parseSourceEntry(kind, name, rawIdOrUrl) {
+    const cleanName = name.trim();
+    const raw = rawIdOrUrl.trim();
+    if (!cleanName || !raw) return { error: "채널명과 ID/URL을 모두 입력해 주세요." };
+
+    if (kind === "youtube") {
+      const ucMatch = raw.match(/(UC[A-Za-z0-9_-]{10,})/);
+      if (!ucMatch) {
+        return { error: "유튜브 RSS 수집을 위해 UC... 형식의 채널 ID 또는 /channel/UC... URL을 입력해 주세요." };
+      }
+      return {
+        entry: { name: cleanName, channel_id: ucMatch[1], enabled: true },
+      };
+    }
+
+    if (kind === "naver_blog") {
+      const blogMatch = raw.match(/blog\.naver\.com\/([A-Za-z0-9_.-]+)/i);
+      const blogId = blogMatch ? blogMatch[1] : raw.replace(/^@/, "").split(/[/?#]/)[0];
+      if (!blogId) return { error: "올바른 네이버 블로그 ID 또는 URL을 입력해 주세요." };
+      return {
+        entry: { name: cleanName, blog_id: blogId, enabled: true },
+      };
+    }
+
+    const tgMatch = raw.match(/t\.me\/(?:s\/)?([A-Za-z0-9_]+)/i);
+    const channel = tgMatch ? tgMatch[1] : raw.replace(/^@/, "").split(/[/?#]/)[0];
+    if (!channel) return { error: "올바른 공개 텔레그램 채널명을 입력해 주세요." };
+    return {
+      entry: { name: cleanName, channel, enabled: true },
+    };
+  }
+
+  function formatSourceUrl(kind, entry) {
+    if (kind === "youtube") return `https://www.youtube.com/channel/${entry.channel_id || ""}`;
+    if (kind === "naver_blog") return `https://blog.naver.com/${entry.blog_id || ""}`;
+    return `https://t.me/s/${entry.channel || ""}`;
+  }
+
+  function renderSourcesManagerList() {
+    const draft = state.sourcesDraft || cloneSources(state.sourcesData);
+    const categories = [
+      { key: "youtube", label: "유튜브 채널" },
+      { key: "naver_blog", label: "네이버 블로그" },
+      { key: "telegram_public", label: "공개 텔레그램" },
+    ];
+
+    $("sources-manager-list").innerHTML = categories
+      .map(({ key, label }) => {
+        const list = draft[key] || [];
+        const rowsHtml = list.length
+          ? list
+              .map((entry, idx) => {
+                const url = formatSourceUrl(key, entry);
+                const enabled = entry.enabled !== false;
+                return `
+                  <div class="source-mgr-row">
+                    <div class="source-mgr-info">
+                      <div class="source-mgr-name">${escapeHtml(entry.name || "(이름 없음)")}</div>
+                      <div class="source-mgr-url num">
+                        <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(url)} ↗</a>
+                      </div>
+                    </div>
+                    <div class="source-mgr-actions">
+                      <button type="button" class="pill ${enabled ? "active" : ""}" data-src-toggle="${escapeHtml(key)}:${idx}">
+                        ${enabled ? "활성" : "비활성"}
+                      </button>
+                      <button type="button" class="btn-danger-ghost" data-src-del="${escapeHtml(key)}:${idx}">삭제</button>
+                    </div>
+                  </div>
+                `;
+              })
+              .join("")
+          : `<div class="source-mgr-row"><span class="stk-meta">등록된 구독 소스가 없습니다.</span></div>`;
+
+        return `
+          <div class="source-cat-group">
+            <div class="source-cat-title">
+              <span>${escapeHtml(label)}</span>
+              <span class="num">${list.length}개</span>
+            </div>
+            ${rowsHtml}
+          </div>
+        `;
+      })
+      .join("");
+  }
+
+  function toUtf8Base64(str) {
+    const bytes = new TextEncoder().encode(str);
+    let binary = "";
+    for (let i = 0; i < bytes.length; i++) {
+      binary += String.fromCharCode(bytes[i]);
+    }
+    return btoa(binary);
+  }
+
+  async function upsertGitHubRepoFile(path, contentStr, message, pat) {
+    const baseUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`;
+    const headers = {
+      Accept: "application/vnd.github+json",
+      Authorization: `Bearer ${pat}`,
+      "Content-Type": "application/json",
+    };
+
+    let sha = "";
+    const getRes = await fetch(`${baseUrl}?ref=${GITHUB_BRANCH}`, { headers });
+    if (getRes.ok) {
+      const getData = await getRes.json();
+      sha = getData.sha || "";
+    }
+
+    const body = {
+      message,
+      content: toUtf8Base64(contentStr),
+      branch: GITHUB_BRANCH,
+    };
+    if (sha) body.sha = sha;
+
+    const putRes = await fetch(baseUrl, {
+      method: "PUT",
+      headers,
+      body: JSON.stringify(body),
+    });
+    if (!putRes.ok) {
+      const errData = await putRes.json().catch(() => ({}));
+      throw new Error(errData.message || `HTTP ${putRes.status}`);
+    }
+    return putRes.json();
+  }
+
+  async function commitSourcesToGitHub() {
+    const fb = $("sources-modal-feedback");
+    const pat = (state.syncCfg.pat || "").trim();
+    if (!pat) {
+      fb.textContent = "설정(우측 상단 ⚙)에 GitHub PAT(repo 권한)가 없어 바로 반영할 수 없습니다. 'JSON 복사' 후 GitHub에서 직접 편집해 주세요.";
+      return;
+    }
+
+    const payloadText = `${JSON.stringify(state.sourcesDraft || state.sourcesData, null, 2)}\n`;
+    fb.textContent = "GitHub 저장소에 sources.json 반영 중...";
+    try {
+      await upsertGitHubRepoFile("sources.json", payloadText, "chore: update sources.json from dashboard", pat);
+      await upsertGitHubRepoFile("docs/data/sources.json", payloadText, "chore: sync docs/data/sources.json from dashboard", pat);
+      state.sourcesData = cloneSources(state.sourcesDraft);
+      fb.textContent = "GitHub 저장소(sources.json & docs/data/sources.json)에 반영했습니다. 다음 파이프라인 실행부터 적용됩니다.";
+    } catch (err) {
+      fb.textContent = `GitHub 반영 실패(${err.message}). PAT에 repo 권한이 있는지 확인하거나 'JSON 복사'를 이용해 주세요.`;
+    }
   }
 
   // ---------- TAB 3: Calendar & Permanent Trading Journal ----------
@@ -1672,6 +2174,76 @@
     $("settings-modal").addEventListener("click", (e) => {
       if (e.target === $("settings-modal")) closeSettingsModal();
     });
+
+    $("sources-list-container").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-open-source-id]");
+      if (btn) openSourceDetailModal(btn.getAttribute("data-open-source-id"));
+    });
+    $("btn-close-source-detail").addEventListener("click", closeSourceDetailModal);
+    $("source-detail-modal").addEventListener("click", (e) => {
+      if (e.target === $("source-detail-modal")) closeSourceDetailModal();
+    });
+
+    $("btn-manage-sources").addEventListener("click", openSourcesModal);
+    $("btn-close-sources-modal").addEventListener("click", closeSourcesModal);
+    $("sources-modal").addEventListener("click", (e) => {
+      if (e.target === $("sources-modal")) closeSourcesModal();
+    });
+    $("add-source-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const kind = $("new-source-kind").value;
+      const name = $("new-source-name").value;
+      const rawId = $("new-source-id").value;
+      const parsed = parseSourceEntry(kind, name, rawId);
+      const fb = $("sources-modal-feedback");
+      if (parsed.error) {
+        fb.textContent = parsed.error;
+        return;
+      }
+      state.sourcesDraft[kind].push(parsed.entry);
+      $("new-source-name").value = "";
+      $("new-source-id").value = "";
+      fb.textContent = "목록에 추가했습니다. 'GitHub에 바로 반영' 또는 'JSON 복사'로 저장하세요.";
+      renderSourcesManagerList();
+    });
+    $("sources-manager-list").addEventListener("click", (e) => {
+      const toggleBtn = e.target.closest("[data-src-toggle]");
+      if (toggleBtn) {
+        const [kind, idxStr] = toggleBtn.getAttribute("data-src-toggle").split(":");
+        const entry = (state.sourcesDraft[kind] || [])[Number(idxStr)];
+        if (entry) {
+          entry.enabled = entry.enabled === false;
+          renderSourcesManagerList();
+        }
+        return;
+      }
+      const delBtn = e.target.closest("[data-src-del]");
+      if (delBtn) {
+        const [kind, idxStr] = delBtn.getAttribute("data-src-del").split(":");
+        const arr = state.sourcesDraft[kind] || [];
+        arr.splice(Number(idxStr), 1);
+        renderSourcesManagerList();
+      }
+    });
+    $("btn-commit-sources-github").addEventListener("click", commitSourcesToGitHub);
+    $("btn-copy-sources-json").addEventListener("click", async () => {
+      const text = `${JSON.stringify(state.sourcesDraft || state.sourcesData, null, 2)}\n`;
+      const fb = $("sources-modal-feedback");
+      try {
+        await navigator.clipboard.writeText(text);
+        fb.textContent = "sources.json 내용을 클립보드에 복사했습니다.";
+      } catch (err) {
+        fb.textContent = "클립보드 복사에 실패했습니다. 브라우저 권한을 확인해 주세요.";
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeSourceDetailModal();
+        closeSourcesModal();
+        closeSettingsModal();
+      }
+    });
     $("btn-create-gist").addEventListener("click", createPrivateGist);
     $("btn-save-sync-cfg").addEventListener("click", () => {
       state.syncCfg.pat = $("cfg-github-pat").value.trim();
@@ -1693,10 +2265,12 @@
     $("cfg-gist-id").value = state.syncCfg.gistId || "";
     $("modal-sync-feedback").textContent = "";
     $("settings-modal").classList.remove("hidden");
+    syncBodyModalClass();
   }
 
   function closeSettingsModal() {
     $("settings-modal").classList.add("hidden");
+    syncBodyModalClass();
   }
 
   document.addEventListener("DOMContentLoaded", init);

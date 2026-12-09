@@ -1,0 +1,29 @@
+{
+  "youtube": [
+    {
+      "name": "주덕의 실전투자",
+      "channel_id": "UChZFFQS6ThJ_VmuE-Yzao8Q",
+      "url": "https://www.youtube.com/@주덕의실전투자",
+      "enabled": true,
+      "note": "channel_id(UC...)를 직접 입력하거나 유튜브 채널 URL/핸들(@...)을 입력하면 자동 조회합니다."
+    }
+  ],
+  "naver_blog": [
+    {
+      "name": "샘플 네이버 블로그",
+      "blog_id": "",
+      "url": "",
+      "enabled": false,
+      "note": "https://blog.naver.com/{blog_id} 의 blog_id를 입력하고 enabled를 true로 설정하세요."
+    }
+  ],
+  "telegram_public": [
+    {
+      "name": "샘플 공개 텔레그램",
+      "channel": "",
+      "url": "",
+      "enabled": false,
+      "note": "https://t.me/s/{channel} 의 공개 채널 username을 입력하고 enabled를 true로 설정하세요."
+    }
+  ]
+}

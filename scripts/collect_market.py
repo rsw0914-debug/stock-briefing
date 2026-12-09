@@ -22,6 +22,7 @@ from scripts.utils import (
     DAILY_DIR,
     DATA_DIR,
     KST,
+    SOURCES_PATH,
     get_http_session,
     get_logger,
     is_excluded_kr_security,
@@ -780,12 +781,21 @@ def _preserve_sector_summaries(
     new_sectors: list[dict[str, Any]],
     old_sectors: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
-    """Preserve previously generated AI summaries on matching themes."""
-    old_map = {item.get("theme_no"): item.get("ai_summary", "") for item in old_sectors if item.get("theme_no")}
+    """Preserve previously generated AI summaries and related_news on matching themes."""
+    old_map = {
+        item.get("theme_no"): item
+        for item in old_sectors
+        if item.get("theme_no")
+    }
     for sec in new_sectors:
         tno = sec.get("theme_no")
-        if not sec.get("ai_summary") and old_map.get(tno):
-            sec["ai_summary"] = old_map[tno]
+        old_item = old_map.get(tno)
+        if not old_item:
+            continue
+        if not sec.get("ai_summary") and old_item.get("ai_summary"):
+            sec["ai_summary"] = old_item["ai_summary"]
+        if not sec.get("related_news") and old_item.get("related_news"):
+            sec["related_news"] = old_item["related_news"]
     return new_sectors
 
 
@@ -842,6 +852,10 @@ def rebuild_data_index(daily_dir: Path, index_path: Path, config: dict[str, Any]
             "timezone": cfg.get("timezone", "Asia/Seoul"),
         },
     )
+    if SOURCES_PATH.exists():
+        sources_payload = read_json(SOURCES_PATH, default={})
+        if sources_payload is not None:
+            write_json(index_path.parent / "sources.json", sources_payload)
 
 
 def default_daily_skeleton(target_date: str) -> dict[str, Any]:

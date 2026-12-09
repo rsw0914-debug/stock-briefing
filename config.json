@@ -4,39 +4,48 @@
   "tradingview_tickers": [
     {
       "proName": "CAPITALCOM:US100",
-      "title": "나스닥100 선물"
+      "title": "나스닥100 선물",
+      "group": "us"
     },
     {
       "proName": "CAPITALCOM:US500",
-      "title": "S&P500 선물"
+      "title": "S&P500 선물",
+      "group": "us"
     },
     {
-      "proName": "NASDAQ:IXIC",
-      "title": "나스닥 종합"
+      "proName": "FOREXCOM:NSXUSD",
+      "title": "나스닥100",
+      "group": "us"
     },
     {
-      "proName": "SP:SPX",
-      "title": "S&P 500"
+      "proName": "FOREXCOM:SPXUSD",
+      "title": "S&P 500",
+      "group": "us"
     },
     {
-      "proName": "DJ:DJI",
-      "title": "다우존스"
+      "proName": "FOREXCOM:DJI",
+      "title": "다우존스",
+      "group": "us"
     },
     {
       "proName": "INDEX:KSIC",
-      "title": "코스피"
+      "title": "코스피",
+      "group": "kr_global"
     },
     {
-      "proName": "KRX:KOSDAQ",
-      "title": "코스닥"
+      "proName": "AMEX:EWY",
+      "title": "한국ETF(EWY)",
+      "group": "kr_global"
     },
     {
       "proName": "FX_IDC:USDKRW",
-      "title": "원/달러 환율"
+      "title": "원/달러 환율",
+      "group": "kr_global"
     },
     {
       "proName": "TVC:USOIL",
-      "title": "WTI 원유"
+      "title": "WTI 원유",
+      "group": "kr_global"
     }
   ],
   "snapshot_indices": [

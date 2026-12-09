@@ -87,6 +87,9 @@ def call_gemini_json(
     return None
 
 
+SUBSCRIPTION_KINDS = {"youtube", "naver_blog", "telegram"}
+
+
 def _fallback_summary(item: dict[str, Any]) -> str:
     """Generate a clean extractive fallback when AI summary is unavailable."""
     raw = (item.get("raw_text") or item.get("description") or item.get("title") or "").strip()
@@ -98,37 +101,43 @@ def _fallback_summary(item: dict[str, Any]) -> str:
     return raw
 
 
-def summarize_items_batch(
+def _fallback_source_summaries(item: dict[str, Any]) -> tuple[str, str]:
+    """Generate clean overview and detailed Markdown fallbacks for subscription sources."""
+    overview = _fallback_summary(item)
+    raw = (item.get("raw_text") or item.get("description") or item.get("title") or "").strip()
+    raw_clean = re.sub(r"\s+", " ", raw)
+    excerpt = (raw_clean[:700].rstrip() + "...") if len(raw_clean) > 700 else raw_clean
+    detailed = (
+        "### 핵심 주제별 정리\n"
+        f"- {overview}\n\n"
+        "### 원문 본문 발췌\n"
+        f"- {excerpt or item.get('title', '')}"
+    )
+    return overview, detailed
+
+
+def _apply_item_fallback(item: dict[str, Any], reason: str) -> None:
+    """Populate fallback summary fields according to whether item is news or subscription source."""
+    if item.get("kind") in SUBSCRIPTION_KINDS:
+        overview, detailed = _fallback_source_summaries(item)
+        item["overview_summary"] = overview
+        item["detailed_summary"] = detailed
+        item["ai_summary"] = overview
+    else:
+        item["ai_summary"] = _fallback_summary(item)
+    item["summary_mode"] = reason
+
+
+def _summarize_news_chunks(
+    client: genai.Client,
     items: list[dict[str, Any]],
-    config: dict[str, Any] | None = None,
-    skip_ai: bool = False,
-) -> list[dict[str, Any]]:
-    """Batch-summarize news articles and subscription source posts that lack ai_summary."""
-    if not items:
-        return items
-
-    cfg = config or load_config()
-    batch_size = max(1, int(cfg.get("ai", {}).get("batch_size", 12)))
-
-    pending_indices = [idx for idx, item in enumerate(items) if not item.get("ai_summary")]
-    if not pending_indices:
-        return items
-
-    if skip_ai:
-        for idx in pending_indices:
-            items[idx]["ai_summary"] = _fallback_summary(items[idx])
-            items[idx]["summary_mode"] = "fallback_skipped"
-        return items
-
-    client = get_gemini_client()
-    if client is None:
-        for idx in pending_indices:
-            items[idx]["ai_summary"] = _fallback_summary(items[idx])
-            items[idx]["summary_mode"] = "fallback_no_key"
-        return items
-
-    for start in range(0, len(pending_indices), batch_size):
-        chunk_indices = pending_indices[start : start + batch_size]
+    indices: list[int],
+    batch_size: int,
+    cfg: dict[str, Any],
+) -> None:
+    """Batch-summarize market/stock news articles into concise 2-4 line ai_summary."""
+    for start in range(0, len(indices), batch_size):
+        chunk_indices = indices[start : start + batch_size]
         payload_items = []
         for idx in chunk_indices:
             it = items[idx]
@@ -146,9 +155,9 @@ def summarize_items_batch(
             )
 
         prompt = (
-            "너는 주식·거시경제 전문 애널리스트다. 아래 입력 배열의 각 뉴스/구독 콘텐츠를 읽고 "
+            "너는 주식·거시경제 전문 애널리스트다. 아래 입력 배열의 각 뉴스 기사를 읽고 "
             "투자자 관점에서 핵심 수치·종목·이슈·배경이 드러나도록 2~4문장(약 120~240자)의 간결한 한국어 요약을 작성하라.\n"
-            "- '이 기사는/영상은 ~에 대해 다룹니다' 같은 불필요한 서두를 금지한다.\n"
+            "- '이 기사는 ~에 대해 다룹니다' 같은 불필요한 서두를 금지한다.\n"
             "- 원문에 없는 수치나 사실을 지어내지 말라.\n"
             "- 반드시 아래 JSON 형식으로만 응답하라:\n"
             '{"summaries": [{"id": "인덱스문자열", "summary": "2~4줄 핵심 요약"}]}\n\n'
@@ -170,10 +179,127 @@ def summarize_items_batch(
                 items[idx]["ai_summary"] = summary_map[sid]
                 items[idx]["summary_mode"] = "gemini_batch"
             else:
-                items[idx]["ai_summary"] = _fallback_summary(items[idx])
-                items[idx]["summary_mode"] = "fallback_partial"
+                _apply_item_fallback(items[idx], "fallback_partial")
 
-    logger.info("Batch summarized %d items (batch_size=%d)", len(pending_indices), batch_size)
+
+def _summarize_source_chunks(
+    client: genai.Client,
+    items: list[dict[str, Any]],
+    indices: list[int],
+    batch_size: int,
+    cfg: dict[str, Any],
+) -> None:
+    """Batch-summarize subscription sources into 2-stage overview_summary and detailed_summary."""
+    source_batch_size = min(batch_size, 4)
+    for start in range(0, len(indices), source_batch_size):
+        chunk_indices = indices[start : start + source_batch_size]
+        payload_items = []
+        for idx in chunk_indices:
+            it = items[idx]
+            content = (it.get("raw_text") or it.get("description") or "").strip()
+            if len(content) > 7500:
+                content = content[:7500] + "..."
+            payload_items.append(
+                {
+                    "id": str(idx),
+                    "kind": it.get("kind", "youtube"),
+                    "source": it.get("source", ""),
+                    "title": it.get("title", ""),
+                    "content": content,
+                }
+            )
+
+        prompt = (
+            "너는 주식·거시경제 전문 시황 애널리스트다. 아래 구독 소스(유튜브·네이버 블로그·텔레그램)의 제목과 원문/자막을 읽고 "
+            "목록 카드용 개요(overview_summary)와 상세 보기 모달용 심층 정리(detailed_summary)를 각각 작성하라.\n"
+            "- 원문에 없는 수치·종목·사실을 절대 지어내지 말라.\n"
+            "- 반드시 아래 JSON 형식으로만 응답하라:\n"
+            '{"summaries": [{"id": "인덱스문자열", "overview_summary": "목록용 2~3줄 개요", "detailed_summary": "상세 모달용 구조화 마크다운"}]}\n\n'
+            "[작성 지침]\n"
+            "1. overview_summary: 세부 수치를 억지로 압축해 넣기보다 '이 영상/글이 전체적으로 어떤 주제와 흐름을 다루는지' 직관적으로 파악되는 2~3문장(약 100~180자).\n"
+            "2. detailed_summary: 시황 정리 및 투자 아이디어가 누락되지 않도록 마크다운 소제목(`###`)과 불릿(`-`)을 사용해 아래 항목으로 체계적으로 정리하라(원문에 해당 내용이 전혀 없으면 해당 섹션은 간략히 생략):\n"
+            "### 핵심 주제별 정리\n- 다뤄진 주요 시장 흐름과 논점\n"
+            "### 언급 종목 · 섹터\n- 언급된 종목명, 업종/섹터, 수급 또는 주가 반응\n"
+            "### 주요 근거 · 수치\n- 거시지표, 실적, 금리, 환율, 목표가 등 핵심 숫자\n"
+            "### 결론 및 대응 전략\n- 핵심 결론 및 향후 체크포인트\n\n"
+            f"입력 데이터:\n{json.dumps(payload_items, ensure_ascii=False)}"
+        )
+
+        result = call_gemini_json(client, prompt, config=cfg)
+        summary_map: dict[str, tuple[str, str]] = {}
+        if isinstance(result, dict):
+            for entry in result.get("summaries", []):
+                eid = str(entry.get("id", "")).strip()
+                if not eid.isdigit():
+                    continue
+                idx_num = int(eid)
+                if not (0 <= idx_num < len(items)):
+                    continue
+                ov = str(entry.get("overview_summary") or entry.get("summary") or "").strip()
+                dt = str(entry.get("detailed_summary") or "").strip()
+                if ov or dt:
+                    summary_map[eid] = (ov or _fallback_summary(items[idx_num]), dt or ov)
+
+        for idx in chunk_indices:
+            sid = str(idx)
+            if sid in summary_map:
+                ov, dt = summary_map[sid]
+                items[idx]["overview_summary"] = ov
+                items[idx]["detailed_summary"] = dt
+                items[idx]["ai_summary"] = ov
+                items[idx]["summary_mode"] = "gemini_batch"
+            else:
+                _apply_item_fallback(items[idx], "fallback_partial")
+
+
+def summarize_items_batch(
+    items: list[dict[str, Any]],
+    config: dict[str, Any] | None = None,
+    skip_ai: bool = False,
+) -> list[dict[str, Any]]:
+    """Batch-summarize news articles and subscription source posts (with 2-stage source summaries)."""
+    if not items:
+        return items
+
+    cfg = config or load_config()
+    batch_size = max(1, int(cfg.get("ai", {}).get("batch_size", 12)))
+
+    news_pending = [
+        idx
+        for idx, item in enumerate(items)
+        if item.get("kind") not in SUBSCRIPTION_KINDS and not item.get("ai_summary")
+    ]
+    source_pending = [
+        idx
+        for idx, item in enumerate(items)
+        if item.get("kind") in SUBSCRIPTION_KINDS
+        and (not item.get("overview_summary") or not item.get("detailed_summary"))
+    ]
+    total_pending = len(news_pending) + len(source_pending)
+    if not total_pending:
+        return items
+
+    if skip_ai:
+        for idx in news_pending + source_pending:
+            _apply_item_fallback(items[idx], "fallback_skipped")
+        return items
+
+    client = get_gemini_client()
+    if client is None:
+        for idx in news_pending + source_pending:
+            _apply_item_fallback(items[idx], "fallback_no_key")
+        return items
+
+    if news_pending:
+        _summarize_news_chunks(client, items, news_pending, batch_size, cfg)
+    if source_pending:
+        _summarize_source_chunks(client, items, source_pending, batch_size, cfg)
+
+    logger.info(
+        "Batch summarized %d news + %d sources",
+        len(news_pending),
+        len(source_pending),
+    )
     return items
 
 
@@ -221,20 +347,26 @@ def summarize_sectors_batch(
             f"{s['name']}({s['change_pct']:+.2f}%, {s.get('trading_value_eok', 0)}억)"
             for s in sec.get("stocks", [])[:5]
         ]
+        related_titles = [
+            n.get("title", "").strip()
+            for n in sec.get("related_news", [])
+            if n.get("title")
+        ]
+        combined_headlines = list(dict.fromkeys([*related_titles, *hints.get(name, [])]))[:5]
         payload.append(
             {
                 "id": str(idx),
                 "sector": name,
                 "change_pct": sec.get("change_pct"),
                 "top_stocks": top_stocks,
-                "news_headlines": hints.get(name, [])[:3],
+                "news_headlines": combined_headlines,
             }
         )
 
     prompt = (
-        "너는 한국 증시 시황 애널리스트다. 아래 당일 강세 섹터/테마 목록과 소속 강세주·뉴스 헤드라인을 참고해 "
-        "각 섹터의 당일 상승 배경을 1문장(50자 내외) 한국어로 요약하라.\n"
-        "- 뉴스 헤드라인 근거가 명확하면 모멘텀 요인을 짚고, 없으면 강세 주도주 흐름 위주로 간결히 작성하라.\n"
+        "너는 한국 증시 시황 애널리스트다. 아래 당일 강세 섹터/테마 목록과 소속 강세주·근거 뉴스 헤드라인을 참고해 "
+        "각 섹터의 당일 상승 배경과 핵심 재료를 1문장(50~65자 내외) 한국어로 요약하라.\n"
+        "- news_headlines에 실제 뉴스 재료(수주·실적·정책·신제품·테마 모멘텀 등)가 드러나면 이를 우선 반영하고, 없으면 주도주 흐름 위주로 간결히 작성하라.\n"
         "- 없는 사실을 추측·과장하지 말라.\n"
         '- 반드시 JSON 형식 {"summaries": [{"id": "0", "summary": "1줄 요약"}]} 으로 응답하라.\n\n'
         f"입력:\n{json.dumps(payload, ensure_ascii=False)}"
