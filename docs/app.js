@@ -10,6 +10,13 @@
   const SYNC_CFG_KEY = "stock_briefing_sync_cfg_v1";
   const GIST_FILENAME = "stock-briefing-journal.json";
 
+  const STAGE_RULES = {
+    pre_market: { label: "장전 브리핑(07:30)", short: "장전", cutoff: "07:25", sched: "07:30" },
+    regular_close: { label: "본장 브리핑(16:05)", short: "본장", cutoff: "16:00", sched: "16:05" },
+    after_market: { label: "장후 브리핑(19:30)", short: "장후", cutoff: "19:25", sched: "19:30" },
+    final_close: { label: "장 마감 브리핑(20:05)", short: "마감", cutoff: "20:00", sched: "20:05" },
+  };
+
   const DEFAULT_UI_CONFIG = {
     tradingview_tickers: [
       { proName: "CAPITALCOM:US100", title: "나스닥100 선물" },
@@ -35,6 +42,8 @@
     dailyData: null,
     eventsData: { events: [] },
     currentDate: "",
+    realtimeExpanded: true,
+    lastTvMode: "",
 
     // Tab 1 controls
     usGroup: "all",
@@ -51,7 +60,7 @@
 
     // Tab 3 controls
     calSubtab: "calendar",
-    calView: "month", // month | week
+    calView: "month",
     calCursorDate: "",
     selectedCalDate: "",
     activeCategories: new Set(["거시지표", "실적발표", "주요 이벤트", "수동 일정"]),
@@ -65,7 +74,6 @@
     gistPushTimer: null,
   };
 
-  // ---------- Helpers ----------
   function $(id) {
     return document.getElementById(id);
   }
@@ -91,6 +99,24 @@
     } catch (e) {
       return new Date().toISOString().slice(0, 10);
     }
+  }
+
+  function nowKstHHMM() {
+    try {
+      return new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Asia/Seoul",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).format(new Date());
+    } catch (e) {
+      return "23:59";
+    }
+  }
+
+  function extractHHMM(isoStr) {
+    const m = String(isoStr ?? "").match(/T(\d{2}:\d{2})/);
+    return m ? m[1] : "";
   }
 
   function formatNumber(val, decimals = 0) {
@@ -162,18 +188,28 @@
     try {
       localStorage.setItem(THEME_KEY, theme);
     } catch (e) {}
-    const iconEl = $("theme-icon");
-    if (iconEl) iconEl.textContent = theme === "dark" ? "☀️" : "🌙";
-    renderTradingViewTicker();
+    const sun = $("theme-icon-sun");
+    const moon = $("theme-icon-moon");
+    if (sun && moon) {
+      sun.classList.toggle("hidden", theme !== "dark");
+      moon.classList.toggle("hidden", theme === "dark");
+    }
+    renderTradingViewTicker(true);
   }
 
-  function renderTradingViewTicker() {
+  function renderTradingViewTicker(force = false) {
     const container = $("tv-ticker-container");
     if (!container) return;
-    container.innerHTML = "";
 
+    const tvMode = window.innerWidth <= 900 ? "regular" : "adaptive";
+    if (!force && state.lastTvMode === tvMode && container.childElementCount > 0) return;
+    state.lastTvMode = tvMode;
+
+    container.innerHTML = "";
     const widgetWrap = document.createElement("div");
     widgetWrap.className = "tradingview-widget-container";
+    widgetWrap.style.width = "100%";
+    widgetWrap.style.height = "52px";
     const inner = document.createElement("div");
     inner.className = "tradingview-widget-container__widget";
     widgetWrap.appendChild(inner);
@@ -186,9 +222,11 @@
     script.textContent = JSON.stringify({
       symbols: tickers,
       showSymbolLogo: false,
-      isTransparent: false,
-      displayMode: "adaptive",
+      isTransparent: true,
+      displayMode: tvMode,
       colorTheme: getCurrentTheme(),
+      width: "100%",
+      height: 52,
       locale: "kr",
     });
 
@@ -220,7 +258,7 @@
       updateTopNPills();
     }
 
-    renderTradingViewTicker();
+    renderTradingViewTicker(true);
 
     if (idxData && Array.isArray(idxData.dates)) {
       state.indexData = idxData;
@@ -242,7 +280,6 @@
     await loadDateData(initialDate);
     renderCalendarAndJournal();
 
-    // If Gist sync is configured, pull remote updates cleanly in background
     if (state.syncCfg.pat && state.syncCfg.gistId) {
       syncJournalWithGist({ silent: true });
     }
@@ -253,11 +290,14 @@
     $("date-picker").value = dateStr;
     updateDateNavButtons();
 
+    // Default real-time ticker expansion: open on Today, collapsed on Past Dates
+    state.realtimeExpanded = dateStr === todayKstStr();
+
     const daily = await fetchJsonSafe(`./data/daily/${dateStr}.json`);
     state.dailyData = daily;
 
     renderHeaderStatus();
-    renderSnapshotBar();
+    renderMarketBar();
     renderTab1();
     renderTab2();
     updateTabCounts();
@@ -266,7 +306,6 @@
   function updateDateNavButtons() {
     const dates = (state.indexData.dates || []).map((d) => d.date);
     const idx = dates.indexOf(state.currentDate);
-    // dates are sorted descending (newest at 0)
     $("btn-prev-date").disabled = dates.length === 0 || (idx !== -1 && idx >= dates.length - 1);
     $("btn-next-date").disabled = dates.length === 0 || idx <= 0;
   }
@@ -279,97 +318,189 @@
       loadDateData(dates[0]);
       return;
     }
-    // delta -1 => older (idx + 1), delta +1 => newer (idx - 1)
     const nextIdx = delta < 0 ? idx + 1 : idx - 1;
     if (nextIdx >= 0 && nextIdx < dates.length) {
       loadDateData(dates[nextIdx]);
     }
   }
 
-  // ---------- Header & Market Snapshot Bar ----------
+  // ---------- Header Stage Status (with Safeguard & Time Subtext) ----------
+  function evaluateStageState(daily, stageKey, info) {
+    const rule = STAGE_RULES[stageKey];
+    if (!info || !info.completed) {
+      return { isDone: false, timeText: "", tooltip: `${rule.label} · 대기 중` };
+    }
+
+    const updatedAt = info.updated_at || "";
+    const updatedDate = updatedAt.slice(0, 10);
+    const updatedHHMM = extractHHMM(updatedAt);
+    const isToday = daily.date === todayKstStr();
+
+    if (isToday) {
+      if (nowKstHHMM() < rule.cutoff) {
+        return {
+          isDone: false,
+          timeText: "",
+          tooltip: `${rule.label} · 예정 시각(${rule.sched}) 전으로 완료 제외`,
+        };
+      }
+      if (updatedDate === daily.date && updatedHHMM && updatedHHMM < rule.cutoff) {
+        return {
+          isDone: false,
+          timeText: "",
+          tooltip: `${rule.label} · 예정 시각 전 테스트 기록(${updatedHHMM}) 제외`,
+        };
+      }
+    }
+
+    return {
+      isDone: true,
+      timeText: updatedHHMM,
+      tooltip: `${rule.label} 완료 · 갱신 ${formatIsoTime(updatedAt)}`,
+    };
+  }
+
   function renderHeaderStatus() {
     const daily = state.dailyData;
     const updatedEl = $("last-updated-text");
-    const badges = document.querySelectorAll("#stage-badges .stage-badge");
+    const items = document.querySelectorAll("#stage-badges .stage-item");
 
     if (!daily) {
-      updatedEl.textContent = `${state.currentDate} 데이터 없음`;
-      badges.forEach((b) => {
-        b.classList.remove("done");
-        b.removeAttribute("title");
+      updatedEl.textContent = `${state.currentDate} 없음`;
+      items.forEach((el) => {
+        el.classList.remove("done");
+        const tEl = el.querySelector(".stage-time");
+        if (tEl) tEl.textContent = "";
+        const key = el.getAttribute("data-stage");
+        el.title = `${STAGE_RULES[key]?.label || ""} · 데이터 없음`;
       });
       return;
     }
 
-    updatedEl.textContent = `기준일 ${daily.date} · 갱신 ${formatIsoTime(daily.updated_at)}`;
+    const timePart = extractHHMM(daily.updated_at);
+    updatedEl.textContent = timePart ? `${daily.date.slice(5)} ${timePart} 갱신` : daily.date;
+
     const stages = daily.stages || {};
-    badges.forEach((b) => {
-      const key = b.getAttribute("data-stage");
-      const info = stages[key];
-      if (info && info.completed) {
-        b.classList.add("done");
-        b.title = `완료: ${formatIsoTime(info.updated_at)}`;
-      } else {
-        b.classList.remove("done");
-        b.title = "대기 중";
-      }
+    items.forEach((el) => {
+      const key = el.getAttribute("data-stage");
+      const evaluated = evaluateStageState(daily, key, stages[key]);
+      el.classList.toggle("done", evaluated.isDone);
+      el.title = evaluated.tooltip;
+      const tEl = el.querySelector(".stage-time");
+      if (tEl) tEl.textContent = evaluated.isDone && evaluated.timeText ? evaluated.timeText : "";
     });
   }
 
-  function renderSnapshotBar() {
+  // ---------- Indices Bar (Deduplicated + Live Green / Closed Gray Dots) ----------
+  function renderMarketBar() {
+    const daily = state.dailyData;
+    const isTodayView = state.currentDate === todayKstStr();
+    const toggleBtn = $("btn-toggle-realtime");
+    const tvWrap = $("tv-wrap");
+    const nightBar = $("night-futures-bar");
     const strip = $("snapshot-strip");
     const banner = $("holiday-banner");
-    const daily = state.dailyData;
+
+    // 1. Real-time TradingView area
+    if (isTodayView) {
+      toggleBtn.classList.add("hidden");
+      tvWrap.classList.remove("hidden");
+    } else {
+      toggleBtn.classList.remove("hidden");
+      toggleBtn.textContent = state.realtimeExpanded ? "실시간 지수 접기 ▴" : "실시간 지수 펼치기 ▾";
+      toggleBtn.setAttribute("aria-expanded", String(state.realtimeExpanded));
+      tvWrap.classList.toggle("hidden", !state.realtimeExpanded);
+    }
 
     if (!daily) {
       banner.classList.add("hidden");
-      strip.innerHTML = `<div class="empty-state" style="width:100%">선택된 날짜(${escapeHtml(
+      nightBar.classList.add("hidden");
+      strip.classList.remove("hidden");
+      strip.innerHTML = `<div class="empty-state" style="grid-column:1/-1">선택된 날짜(${escapeHtml(
         state.currentDate
-      )})의 브리핑 JSON이 아직 없습니다.</div>`;
+      )})의 브리핑 데이터가 없습니다.</div>`;
       return;
     }
 
+    // 2. Holiday Notice
     const ms = daily.market_status || {};
     if (ms.kr_open === false && ms.holiday_notice) {
-      banner.textContent = `📌 ${ms.holiday_notice}`;
+      banner.textContent = ms.holiday_notice;
       banner.classList.remove("hidden");
     } else {
       banner.classList.add("hidden");
     }
 
-    const cards = [];
     const night = (daily.indices || {}).kospi200_night_futures;
+
+    // 3. Today View: NO duplicate snapshot cards; show ONLY single compact KOSPI200 Night Futures card
+    if (isTodayView) {
+      strip.classList.add("hidden");
+      strip.innerHTML = "";
+
+      if (night && night.close !== null && night.close !== undefined) {
+        const cls = trendClass(night.change_pct);
+        const regText = night.regular_close ? `정규 ${formatNumber(night.regular_close, 2)}` : "";
+        const obsTime = extractHHMM(night.observed_at) || "06:00";
+        nightBar.innerHTML = `
+          <div class="nf-left">
+            <span class="status-pill"><span class="status-dot closed" aria-hidden="true"></span>마감</span>
+            <span class="nf-name">코스피200 야간선물</span>
+            <span class="nf-meta num">${escapeHtml(night.contract || "")} · ${escapeHtml(obsTime)} 종가${
+          regText ? ` · ${escapeHtml(regText)}` : ""
+        }</span>
+          </div>
+          <div class="nf-right">
+            <span class="nf-val num">${formatNumber(night.close, 2)}</span>
+            <span class="nf-chg num ${cls}">${formatSigned(night.change, 2)} (${formatSigned(
+          night.change_pct,
+          2,
+          "%"
+        )})</span>
+          </div>
+        `;
+        nightBar.classList.remove("hidden");
+      } else {
+        nightBar.classList.add("hidden");
+      }
+      return;
+    }
+
+    // 4. Past Date View: hide compact bar, show full historical closing snapshot cards with Closed Gray Dots
+    nightBar.classList.add("hidden");
+    nightBar.innerHTML = "";
+    strip.classList.remove("hidden");
+
+    const cards = [];
     if (night && night.close !== null && night.close !== undefined) {
       const cls = trendClass(night.change_pct);
       const regText = night.regular_close ? `정규 ${formatNumber(night.regular_close, 2)}` : "";
       cards.push(`
-        <div class="snap-card night-fut">
+        <div class="snap-card">
           <div class="snap-label">
             <span>코스피200 야간선물</span>
-            <span class="snap-sub">${escapeHtml(night.contract || "07:30 스냅샷")}</span>
+            <span class="snap-state"><span class="status-dot closed" aria-hidden="true"></span>마감</span>
           </div>
           <div class="snap-value num">${formatNumber(night.close, 2)}</div>
           <div class="snap-change num ${cls}">
             ${formatSigned(night.change, 2)} (${formatSigned(night.change_pct, 2, "%")})
-            ${regText ? `<span class="snap-sub"> · ${escapeHtml(regText)}</span>` : ""}
+            ${regText ? `<span class="nf-meta"> · ${escapeHtml(regText)}</span>` : ""}
           </div>
         </div>
       `);
     }
 
-    const snaps = (daily.indices || {}).snapshots || [];
-    for (const s of snaps) {
+    for (const s of (daily.indices || {}).snapshots || []) {
       const cls = trendClass(s.change_pct);
-      const dec = s.key === "usdkrw" || s.key === "wti" ? 2 : 2;
       cards.push(`
         <div class="snap-card">
           <div class="snap-label">
             <span>${escapeHtml(s.name)}</span>
-            <span class="snap-sub">${escapeHtml((s.trade_date || "").slice(5))}</span>
+            <span class="snap-state"><span class="status-dot closed" aria-hidden="true"></span>마감</span>
           </div>
-          <div class="snap-value num">${formatNumber(s.close, dec)}</div>
+          <div class="snap-value num">${formatNumber(s.close, 2)}</div>
           <div class="snap-change num ${cls}">
-            ${formatSigned(s.change, dec)} (${formatSigned(s.change_pct, 2, "%")})
+            ${formatSigned(s.change, 2)} (${formatSigned(s.change_pct, 2, "%")})
           </div>
         </div>
       `);
@@ -403,7 +534,7 @@
     const container = $("us-stocks-container");
     const daily = state.dailyData;
     if (!daily || !daily.us_stocks) {
-      container.innerHTML = `<div class="empty-state">미국 종목 데이터가 없습니다.</div>`;
+      container.innerHTML = `<div class="empty-state" style="grid-column:1/-1">미국 종목 데이터가 없습니다.</div>`;
       return;
     }
 
@@ -422,55 +553,35 @@
     }
 
     if (!list.length) {
-      container.innerHTML = `<div class="empty-state">표시할 미국 종목이 없습니다.</div>`;
+      container.innerHTML = `<div class="empty-state" style="grid-column:1/-1">표시할 미국 종목이 없습니다.</div>`;
       return;
     }
 
+    // Strictly Name, Ticker, Close, Change & Change % ONLY (NO news links!)
     container.innerHTML = list
       .map((s) => {
         const cls = trendClass(s.change_pct);
         const quoteHref = safeUrl(s.url);
-        const newsHtml = (s.news || [])
-          .slice(0, 2)
-          .map((n) => {
-            const href = safeUrl(n.url);
-            if (!href) return "";
-            return `<a class="us-news-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(
-              n.title
-            )}">📰 ${escapeHtml(n.title)}</a>`;
-          })
-          .join("");
+        const titleEl = quoteHref
+          ? `<a class="us-row-name" href="${escapeHtml(quoteHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
+              s.name
+            )}</a>`
+          : `<span class="us-row-name">${escapeHtml(s.name)}</span>`;
 
         return `
-          <div class="us-card">
-            <div class="us-card-top">
-              <div>
-                <div>
-                  ${
-                    quoteHref
-                      ? `<a class="us-symbol" href="${escapeHtml(quoteHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
-                          s.symbol
-                        )}</a>`
-                      : `<span class="us-symbol">${escapeHtml(s.symbol)}</span>`
-                  }
-                  <span class="us-name">${escapeHtml(s.name)}</span>
-                </div>
-                <span class="us-group-tag">${escapeHtml(s.groupLabel)}</span>
-              </div>
-              <div class="us-price-box">
-                <div class="us-price num">$${formatNumber(s.close, 2)}</div>
-                <div class="us-chg num ${cls}">${formatSigned(s.change, 2)} (${formatSigned(
+          <div class="us-row">
+            <div class="us-row-left">
+              ${titleEl}
+              <span class="us-row-sub num">${escapeHtml(s.symbol)} · ${escapeHtml(s.groupLabel)}</span>
+            </div>
+            <div class="us-row-right">
+              <div class="us-row-price num">$${formatNumber(s.close, 2)}</div>
+              <div class="us-row-chg num ${cls}">${formatSigned(s.change, 2)} (${formatSigned(
           s.change_pct,
           2,
           "%"
         )})</div>
-              </div>
             </div>
-            ${
-              newsHtml
-                ? `<div class="us-news-list">${newsHtml}</div>`
-                : `<div class="us-news-list"><span class="us-news-link">관련 최신 뉴스 없음</span></div>`
-            }
           </div>
         `;
       })
@@ -524,11 +635,11 @@
 
         const secUrl = safeUrl(sec.url);
         return `
-          <article class="sector-card">
+          <article class="sector-item">
             <div class="sector-head">
               <div>
                 <div class="sector-name">
-                  <span class="sector-rank">${escapeHtml(sec.rank)}</span>
+                  <span class="sector-rank num">${escapeHtml(sec.rank)}</span>
                   ${
                     secUrl
                       ? `<a href="${escapeHtml(secUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
@@ -537,15 +648,11 @@
                       : escapeHtml(sec.name)
                   }
                 </div>
-                <div class="sector-counts">상승 ${sec.rise_count} · 보합 ${sec.steady_count} · 하락 ${sec.fall_count}</div>
+                <div class="sector-counts num">상승 ${sec.rise_count} · 보합 ${sec.steady_count} · 하락 ${sec.fall_count}</div>
               </div>
               <div class="sector-pct num ${cls}">${formatSigned(sec.change_pct, 2, "%")}</div>
             </div>
-            ${
-              sec.ai_summary
-                ? `<div class="sector-ai-bg">${escapeHtml(sec.ai_summary)}</div>`
-                : ""
-            }
+            ${sec.ai_summary ? `<div class="sector-ai-bg">${escapeHtml(sec.ai_summary)}</div>` : ""}
             <table class="sector-stocks-table">
               <thead>
                 <tr>
@@ -579,15 +686,15 @@
 
         const nxtSub =
           !isNxt && stk.nxt_change_pct !== null && stk.nxt_change_pct !== undefined
-            ? `<div class="stk-meta">NXT ${formatSigned(stk.nxt_change_pct, 2, "%")}</div>`
+            ? `<div class="stk-meta num" style="margin-left:0">NXT ${formatSigned(stk.nxt_change_pct, 2, "%")}</div>`
             : isNxt && stk.krx_change_pct !== null && stk.krx_change_pct !== undefined
-            ? `<div class="stk-meta">정규 ${formatSigned(stk.krx_change_pct, 2, "%")}</div>`
+            ? `<div class="stk-meta num" style="margin-left:0">정규 ${formatSigned(stk.krx_change_pct, 2, "%")}</div>`
             : "";
 
         return `
           <tr>
             <td>
-              <span class="stk-meta">${idx + 1}.</span>
+              <span class="stk-meta num" style="margin-left:0;margin-right:4px;">${idx + 1}.</span>
               ${
                 stkUrl
                   ? `<a class="stk-name" href="${escapeHtml(stkUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
@@ -595,11 +702,11 @@
                     )}</a>`
                   : `<span class="stk-name">${escapeHtml(stk.name)}</span>`
               }
-              <span class="stk-meta">${escapeHtml(stk.code)} · ${escapeHtml(stk.market)}</span>
+              <span class="stk-meta num">${escapeHtml(stk.code)} · ${escapeHtml(stk.market)}</span>
             </td>
-            <td class="num">${formatNumber(price)}원</td>
+            <td class="num" style="font-weight:600;">${formatNumber(price)}원</td>
             <td class="num">
-              <span class="pct-pill ${cls}">${formatSigned(chg, 2, "%")}</span>
+              <span class="pct-text ${cls}">${formatSigned(chg, 2, "%")}</span>
               ${nxtSub}
             </td>
             <td class="num">${formatEok(val)}</td>
@@ -622,12 +729,12 @@
       <table class="data-table">
         <thead>
           <tr>
-            <th>종목 (코드)</th>
+            <th>종목</th>
             <th>${isNxt ? "NXT 현재가" : "현재가"}</th>
             <th>등락률</th>
             <th>거래대금</th>
             <th>시가총액</th>
-            <th class="col-reason">핵심 상승 사유 · 관련 뉴스</th>
+            <th class="col-reason">관련 뉴스</th>
           </tr>
         </thead>
         <tbody>${bodyHtml}</tbody>
@@ -641,14 +748,14 @@
     const filtered = pool.filter(
       (s) => Number(s.change_pct ?? 0) >= state.minChg && Number(s.trading_value_eok ?? 0) >= state.minVal
     );
-    $("strong-pool-meta").textContent = `예비 풀(5%↑ · 300억↑) ${pool.length}종목 중 조건 일치 ${filtered.length}종목 표시`;
+    $("strong-pool-meta").textContent = `ETF·ETN·스팩 제외 · 풀 ${pool.length}종목 중 ${filtered.length}종목`;
 
     const msg =
       daily && daily.market_status && daily.market_status.kr_open === false
         ? "한국 증시 휴장일입니다."
         : pool.length === 0
         ? "본장 브리핑(16:05) 이후 강세 특징주가 표시됩니다."
-        : `상승률 ${state.minChg}% 이상 & 거래대금 ${state.minVal}억 이상 조건에 해당하는 종목이 없습니다. 기준을 낮춰 보세요.`;
+        : `상승률 ${state.minChg}% 이상 & 거래대금 ${state.minVal}억 이상 종목이 없습니다.`;
 
     $("kr-strong-container").innerHTML = renderKrStockTable(filtered, msg, false);
   }
@@ -658,7 +765,7 @@
     const pool = (daily && daily.kr_stocks && daily.kr_stocks.top_value_pool) || [];
     const count = Math.min(Math.max(1, state.topN), 50);
     const sliced = pool.slice(0, count);
-    $("top-value-meta").textContent = `상위 ${pool.length}종목 풀 중 상위 ${sliced.length}종목 표시`;
+    $("top-value-meta").textContent = `상위 ${sliced.length}종목`;
 
     const msg =
       daily && daily.market_status && daily.market_status.kr_open === false
@@ -673,8 +780,8 @@
     const nxtList = (daily && daily.kr_stocks && daily.kr_stocks.nxt_after_market) || [];
     const capturedAt = daily && daily.kr_stocks && daily.kr_stocks.after_market_captured_at;
     $("nxt-meta").textContent = capturedAt
-      ? `NXT 애프터마켓 스냅샷 (${formatIsoTime(capturedAt)}) · 상위 ${nxtList.length}종목`
-      : "19:30 장후 브리핑 이후 활성화 · 당시 상승률 스냅샷";
+      ? `스냅샷 ${formatIsoTime(capturedAt)} · 상위 ${nxtList.length}종목`
+      : "19:30 이후 활성화";
 
     const msg =
       daily && daily.market_status && daily.market_status.kr_open === false
@@ -713,7 +820,7 @@
     }
   }
 
-  function renderArticleCard(item, isSource = false) {
+  function renderFeedRow(item, isSource = false) {
     const href = safeUrl(item.url);
     const stageBadge = item.stage_badge || "당일";
     const isAfter = stageBadge.includes("장후") || item.stage === "after_market" || item.stage === "final_close";
@@ -726,38 +833,38 @@
         ? "텔레그램"
         : "";
     const transcriptHint =
-      item.kind === "youtube"
-        ? item.transcript_used
-          ? " · 자막 요약"
-          : " · 설명글 요약"
-        : "";
+      item.kind === "youtube" ? (item.transcript_used ? "자막 요약" : "설명글 요약") : "";
+
+    const metaParts = [];
+    metaParts.push(
+      isAfter
+        ? `<span class="meta-after">${escapeHtml(stageBadge)}</span>`
+        : `<span>${escapeHtml(stageBadge)}</span>`
+    );
+    if (isSource && kindLabel) metaParts.push(`<span>${escapeHtml(kindLabel)}</span>`);
+    if (item.source) metaParts.push(`<span>${escapeHtml(item.source)}</span>`);
+    if (transcriptHint) metaParts.push(`<span>${escapeHtml(transcriptHint)}</span>`);
+    const timeStr = formatIsoTime(item.published_at);
+    if (timeStr) metaParts.push(`<span class="num">${escapeHtml(timeStr)}</span>`);
 
     return `
-      <article class="article-card">
-        <div class="article-meta">
-          <div class="article-badges">
-            <span class="stage-tag ${isAfter ? "after" : ""}">[${escapeHtml(stageBadge)}]</span>
-            ${isSource && kindLabel ? `<span class="kind-tag">${escapeHtml(kindLabel)}${transcriptHint}</span>` : ""}
-            <span class="article-source">${escapeHtml(item.source || "")}</span>
-          </div>
-          <span class="article-source num">${escapeHtml(formatIsoTime(item.published_at))}</span>
-        </div>
-        <h3 class="article-title">
+      <article class="feed-row">
+        <div class="feed-meta">${metaParts.join(" · ")}</div>
+        <h3 class="feed-title">
           ${
             href
               ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`
               : escapeHtml(item.title)
           }
         </h3>
-        <p class="article-summary">${escapeHtml(item.ai_summary || item.description || "")}</p>
-        <div class="article-footer">
-          <span></span>
-          ${
-            href
-              ? `<a class="ext-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>`
-              : ""
-          }
-        </div>
+        <p class="feed-summary">${escapeHtml(item.ai_summary || item.description || "")}</p>
+        ${
+          href
+            ? `<div class="feed-actions"><a class="ext-link" href="${escapeHtml(
+                href
+              )}" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a></div>`
+            : ""
+        }
       </article>
     `;
   }
@@ -784,13 +891,12 @@
     const reg = (daily.news.regular_close || []).filter(matchesQuery);
     const afterDiff = [...(daily.news.after_market_diff || []), ...(daily.news.final_diff || [])].filter(matchesQuery);
 
-    // Separate highlight box for post-16:05 Diff news
     if (afterDiff.length && (state.newsStageFilter === "all" || state.newsStageFilter === "after_diff")) {
       diffBox.innerHTML = `
         <div class="after-diff-panel">
-          <h3 class="after-diff-title">🔥 장후 신규 뉴스 (16:05 이후 Diff · ${afterDiff.length}건)</h3>
-          <div class="article-list">
-            ${afterDiff.map((it) => renderArticleCard(it, false)).join("")}
+          <h3 class="after-diff-title">장후 신규 뉴스 (16:05 이후 · ${afterDiff.length}건)</h3>
+          <div class="feed-list">
+            ${afterDiff.map((it) => renderFeedRow(it, false)).join("")}
           </div>
         </div>
       `;
@@ -805,14 +911,12 @@
       mainItems = pre;
     } else if (state.newsStageFilter === "regular_close") {
       mainItems = reg;
-    } else if (state.newsStageFilter === "after_diff") {
-      mainItems = []; // Already rendered prominently in diffBox
     }
 
     if (state.newsStageFilter === "after_diff") {
       listBox.innerHTML = afterDiff.length
         ? ""
-        : `<div class="empty-state">16:05 이후 추가된 장후 신규 뉴스가 아직 없습니다.</div>`;
+        : `<div class="empty-state">16:05 이후 추가된 장후 신규 뉴스가 없습니다.</div>`;
       return;
     }
 
@@ -821,7 +925,7 @@
       return;
     }
 
-    listBox.innerHTML = mainItems.map((it) => renderArticleCard(it, false)).join("");
+    listBox.innerHTML = mainItems.map((it) => renderFeedRow(it, false)).join("");
   }
 
   function renderSourcesColumn() {
@@ -845,11 +949,11 @@
     });
 
     if (!filtered.length) {
-      container.innerHTML = `<div class="empty-state">표시할 구독 소스 게시물이 없습니다. <code>sources.json</code>에서 채널을 추가할 수 있습니다.</div>`;
+      container.innerHTML = `<div class="empty-state">표시할 구독 소스 게시물이 없습니다.</div>`;
       return;
     }
 
-    container.innerHTML = filtered.map((it) => renderArticleCard(it, true)).join("");
+    container.innerHTML = filtered.map((it) => renderFeedRow(it, true)).join("");
   }
 
   // ---------- TAB 3: Calendar & Permanent Trading Journal ----------
@@ -895,10 +999,10 @@
     const eventsByDate = getFilteredEventsByDate();
     const journalEntries = state.journalStore.entries || {};
 
-    let cells = [];
+    const cells = [];
     if (state.calView === "week") {
       const curDt = new Date(Date.UTC(y, m - 1, d));
-      const dow = curDt.getUTCDay(); // 0=Sun
+      const dow = curDt.getUTCDay();
       const startDt = new Date(Date.UTC(y, m - 1, d - dow));
       const endDt = new Date(Date.UTC(y, m - 1, d + (6 - dow)));
       $("cal-period-title").textContent = `${startDt.toISOString().slice(5, 10)} ~ ${endDt
@@ -951,7 +1055,7 @@
           )
           .join("");
         const moreHtml =
-          dayEvents.length > maxChips ? `<div class="cal-more">+${dayEvents.length - maxChips} 더보기</div>` : "";
+          dayEvents.length > maxChips ? `<div class="cal-more">+${dayEvents.length - maxChips}</div>` : "";
 
         return `
           <button type="button" class="${classes.join(" ")}" data-cal-date="${cell.dateStr}">
@@ -971,7 +1075,7 @@
 
   function renderSelectedDayPanel() {
     const ds = state.selectedCalDate || todayKstStr();
-    $("selected-day-events-title").textContent = `${ds} 주요 일정`;
+    $("selected-day-events-title").textContent = `${ds} 일정`;
     $("selected-day-journal-title").textContent = `${ds} 매매일지`;
 
     const evs = (state.eventsData.events || []).filter(
@@ -979,30 +1083,32 @@
     );
     const evList = $("selected-day-events-list");
     if (!evs.length) {
-      evList.innerHTML = `<div class="empty-state">선택된 날짜에 등록된 일정이 없습니다.</div>`;
+      evList.innerHTML = `<div class="empty-state">등록된 일정이 없습니다.</div>`;
     } else {
       evList.innerHTML = evs
         .map((ev) => {
           const href = safeUrl(ev.url);
           const cKey = categoryCssKey(ev.category);
           return `
-            <div class="event-detail-item">
-              <div class="event-detail-top">
+            <div class="feed-row" style="padding:14px 4px;">
+              <div class="feed-meta">
                 <span class="cat-pill ${cKey}">${escapeHtml(ev.category)}</span>
-                ${ev.time ? `<span class="badge-muted num">${escapeHtml(ev.time)}</span>` : ""}
-                ${ev.importance === "high" ? `<span class="badge-muted up">중요</span>` : ""}
+                ${ev.time ? `<span class="num">${escapeHtml(ev.time)}</span>` : ""}
+                ${ev.importance === "high" ? `<span class="up" style="font-weight:700;">중요</span>` : ""}
               </div>
-              <div style="font-weight:700;font-size:13.5px;margin-bottom:3px;">${escapeHtml(ev.title)}</div>
+              <div style="font-weight:700;font-size:14.5px;">${escapeHtml(ev.title)}</div>
               ${
                 ev.description
-                  ? `<div style="font-size:12px;color:var(--text-secondary);margin-bottom:4px;">${escapeHtml(
+                  ? `<div style="font-size:13px;color:var(--text-secondary);line-height:1.55;">${escapeHtml(
                       ev.description
                     )}</div>`
                   : ""
               }
               ${
                 href
-                  ? `<a class="ext-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">상세 보기 ↗</a>`
+                  ? `<div class="feed-actions"><a class="ext-link" href="${escapeHtml(
+                      href
+                    )}" target="_blank" rel="noopener noreferrer">상세 보기 ↗</a></div>`
                   : ""
               }
             </div>
@@ -1016,8 +1122,8 @@
     $("journal-mood-select").value = entry.mood || "복기";
     $("journal-content-input").value = entry.content || "";
     $("journal-save-indicator").textContent = entry.updatedAt
-      ? `마지막 저장: ${formatIsoTime(entry.updatedAt)}`
-      : "입력 시 즉시 자동 저장됩니다";
+      ? `저장 ${formatIsoTime(entry.updatedAt)}`
+      : "입력 시 즉시 자동 저장";
   }
 
   // ---------- Journal Persistence & GitHub Gist Sync ----------
@@ -1148,33 +1254,32 @@
       );
     });
 
-    countEl.textContent = `저장된 매매일지 ${entries.length}건${
-      filtered.length !== entries.length ? ` (검색 결과 ${filtered.length}건)` : ""
-    }`;
+    countEl.textContent =
+      filtered.length !== entries.length ? `${entries.length}건 중 ${filtered.length}건` : `${entries.length}건`;
 
     if (!filtered.length) {
-      listEl.innerHTML = `<div class="empty-state">표시할 매매일지가 없습니다. 일정 캘린더에서 날짜를 클릭해 메모를 작성해 보세요.</div>`;
+      listEl.innerHTML = `<div class="empty-state">저장된 매매일지가 없습니다. 일정 캘린더에서 날짜를 클릭해 작성해 보세요.</div>`;
       return;
     }
 
     listEl.innerHTML = filtered
       .map(
         (e) => `
-      <article class="journal-archive-card">
-        <div class="journal-archive-head">
+      <article class="feed-row">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <strong class="num">${escapeHtml(e.date)}</strong>
+            <strong class="num" style="font-size:14px;">${escapeHtml(e.date)}</strong>
             <span class="mood-pill ${escapeHtml(e.mood || "복기")}">${escapeHtml(e.mood || "복기")}</span>
-            <span style="font-weight:700;">${escapeHtml(e.title || "(제목 없음)")}</span>
+            <span style="font-weight:700;font-size:15px;">${escapeHtml(e.title || "(제목 없음)")}</span>
           </div>
           <div style="display:flex;gap:6px;">
-            <button type="button" class="btn-ghost btn-sm" data-jump-cal="${escapeHtml(e.date)}">캘린더 수정</button>
+            <button type="button" class="btn-ghost btn-sm" data-jump-cal="${escapeHtml(e.date)}">수정</button>
             <button type="button" class="btn-ghost btn-sm" data-jump-briefing="${escapeHtml(
               e.date
             )}">해당일 브리핑</button>
           </div>
         </div>
-        <div style="white-space:pre-wrap;font-size:13px;color:var(--text-secondary);">${escapeHtml(
+        <div style="white-space:pre-wrap;font-size:13.5px;color:var(--text-secondary);line-height:1.65;">${escapeHtml(
           e.content || ""
         )}</div>
       </article>
@@ -1238,7 +1343,6 @@
       state.journalStore = merged;
       saveJournalStoreLocal();
 
-      // Push merged back to Gist
       await pushJournalToGist({ silent: true });
       state.syncCfg.lastSyncAt = new Date().toISOString();
       saveSyncCfgLocal();
@@ -1360,12 +1464,18 @@
   }
 
   function bindEvents() {
-    // Theme toggle
     $("btn-theme-toggle").addEventListener("click", () => {
       applyTheme(getCurrentTheme() === "dark" ? "light" : "dark");
     });
 
-    // Date navigation
+    $("btn-toggle-realtime").addEventListener("click", () => {
+      state.realtimeExpanded = !state.realtimeExpanded;
+      renderMarketBar();
+      if (state.realtimeExpanded) {
+        renderTradingViewTicker(true);
+      }
+    });
+
     $("btn-prev-date").addEventListener("click", () => stepArchivedDate(-1));
     $("btn-next-date").addEventListener("click", () => stepArchivedDate(1));
     $("btn-latest-date").addEventListener("click", () => {
@@ -1375,12 +1485,10 @@
       if (e.target.value) loadDateData(e.target.value);
     });
 
-    // Main 3 Tabs
     document.querySelectorAll(".tab-btn").forEach((btn) => {
       btn.addEventListener("click", () => switchMainTab(btn.getAttribute("data-tab")));
     });
 
-    // US Stocks filter
     document.querySelectorAll("#us-group-filters .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.usGroup = btn.getAttribute("data-us-group");
@@ -1389,7 +1497,6 @@
       });
     });
 
-    // Sector sort buttons
     document.querySelectorAll("#sector-sort-controls .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.sectorSort = btn.getAttribute("data-sector-sort");
@@ -1398,7 +1505,6 @@
       });
     });
 
-    // KR Strong real-time threshold filters
     $("filter-min-chg").addEventListener("input", (e) => {
       state.minChg = Number(e.target.value || 0);
       renderKrStrongStocks();
@@ -1416,7 +1522,6 @@
       renderKrStrongStocks();
     });
 
-    // KR Top N trading value filters
     document.querySelectorAll("#top-n-presets .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.topN = Number(btn.getAttribute("data-top-n"));
@@ -1432,7 +1537,6 @@
       renderKrTopValueStocks();
     });
 
-    // Tab 2: News & Sources filters
     document.querySelectorAll("#mobile-news-switch .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.mobileNewsView = btn.getAttribute("data-news-view");
@@ -1440,7 +1544,11 @@
         applyMobileNewsSwitch();
       });
     });
-    window.addEventListener("resize", applyMobileNewsSwitch);
+
+    window.addEventListener("resize", () => {
+      applyMobileNewsSwitch();
+      renderTradingViewTicker(false);
+    });
 
     document.querySelectorAll("#news-stage-filters .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1461,7 +1569,6 @@
       });
     });
 
-    // Tab 3: Sub-tabs, Calendar, Journal
     document.querySelectorAll("#calendar-subtabs .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.calSubtab = btn.getAttribute("data-cal-subtab");
@@ -1546,7 +1653,6 @@
       }
     });
 
-    // Backup & Sync Controls
     $("btn-export-journal").addEventListener("click", exportJournalJson);
     $("btn-modal-export").addEventListener("click", exportJournalJson);
     $("input-import-journal").addEventListener("change", (e) => {
@@ -1561,7 +1667,6 @@
       }
     });
 
-    // Settings Modal
     $("btn-settings").addEventListener("click", openSettingsModal);
     $("btn-close-settings").addEventListener("click", closeSettingsModal);
     $("settings-modal").addEventListener("click", (e) => {

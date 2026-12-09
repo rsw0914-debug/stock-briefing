@@ -900,8 +900,9 @@ def collect_market(
     mode: str = "all",
     target_date: str | None = None,
     force_kr: bool = False,
+    data_dir: Path | None = None,
 ) -> dict[str, Any]:
-    """Run market data collection for the given mode and update docs/data/daily/YYYY-MM-DD.json."""
+    """Run market data collection for the given mode and update daily JSON."""
     if mode not in VALID_MODES:
         raise ValueError(f"Unsupported mode '{mode}'. Choose one of {VALID_MODES}.")
 
@@ -909,8 +910,11 @@ def collect_market(
     config = load_config()
     session = get_http_session()
 
+    target_data_dir = data_dir or DATA_DIR
+    target_daily_dir = target_data_dir / "daily"
+
     date_str = target_date or now_kst().strftime("%Y-%m-%d")
-    daily_path = DAILY_DIR / f"{date_str}.json"
+    daily_path = target_daily_dir / f"{date_str}.json"
     daily = read_json(daily_path) or default_daily_skeleton(date_str)
     timestamp = now_kst().isoformat(timespec="seconds")
 
@@ -995,14 +999,14 @@ def collect_market(
     write_json(daily_path, daily)
 
     retention_days = int(config.get("retention_days", 0) or 0)
-    removed = prune_old_daily_files(DAILY_DIR, retention_days)
+    removed = prune_old_daily_files(target_daily_dir, retention_days)
     if removed:
         logger.info("Pruned %d daily JSON files older than %d days", removed, retention_days)
 
-    rebuild_data_index(DAILY_DIR, DATA_DIR / "index.json", config=config)
+    rebuild_data_index(target_daily_dir, target_data_dir / "index.json", config=config)
     logger.info(
         "Saved %s (mode=%s | strong=%d | top_val=%d | sectors=%d | nxt=%d)",
-        daily_path.relative_to(PROJECT_ROOT),
+        daily_path,
         mode,
         len(daily["kr_stocks"]["strong_pool"]),
         len(daily["kr_stocks"]["top_value_pool"]),
@@ -1030,8 +1034,14 @@ def main() -> None:
         action="store_true",
         help="Force KR market collection even if market status indicates closed/holiday",
     )
+    parser.add_argument(
+        "--output-dir",
+        default=None,
+        help="Custom output data directory instead of docs/data",
+    )
     args = parser.parse_args()
-    collect_market(mode=args.mode, target_date=args.date, force_kr=args.force_kr)
+    out_dir = Path(args.output_dir).resolve() if args.output_dir else None
+    collect_market(mode=args.mode, target_date=args.date, force_kr=args.force_kr, data_dir=out_dir)
 
 
 if __name__ == "__main__":

@@ -19,60 +19,93 @@
   </script>
 </head>
 <body>
-  <!-- Sticky Top Navigation & Controls -->
+  <!-- Ultra-Slim Sticky 2-Row Top Header -->
   <header class="top-header">
-    <div class="container header-inner">
-      <div class="header-left">
+    <div class="container header-stack">
+      <!-- Row 1: Brand Title + Icon-only Controls -->
+      <div class="header-row-1">
         <div class="brand">
-          <span class="brand-logo" aria-hidden="true">SB</span>
-          <div>
-            <h1 class="brand-title">일일 주식 브리핑</h1>
-            <p class="brand-sub" id="last-updated-text">데이터 불러오는 중...</p>
-          </div>
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <h1 class="brand-title">일일 주식 브리핑</h1>
+          <span class="brand-meta num" id="last-updated-text">불러오는 중</span>
         </div>
-        <div class="date-nav" aria-label="날짜 선택">
-          <button type="button" class="icon-btn" id="btn-prev-date" title="이전 기록일" aria-label="이전 날짜">&lt;</button>
-          <input type="date" id="date-picker" class="date-input" aria-label="조회 날짜" />
-          <button type="button" class="icon-btn" id="btn-next-date" title="다음 기록일" aria-label="다음 날짜">&gt;</button>
-          <button type="button" class="btn-ghost btn-sm" id="btn-latest-date" title="최신 브리핑으로 이동">최신</button>
+
+        <div class="header-icons">
+          <button type="button" class="icon-only-btn" id="btn-theme-toggle" title="라이트/다크 모드 전환" aria-label="테마 전환">
+            <svg id="theme-icon-sun" class="svg-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <svg id="theme-icon-moon" class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+            </svg>
+          </button>
+          <button type="button" class="icon-only-btn" id="btn-settings" title="매매일지 동기화 및 백업 설정" aria-label="설정 및 백업">
+            <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.74 0-1.25.4-1.51 1z"></path>
+            </svg>
+            <span class="sync-dot" id="sync-status-dot" aria-hidden="true"></span>
+          </button>
         </div>
       </div>
 
-      <div class="header-right">
-        <div class="stage-badges" id="stage-badges" aria-label="일일 업데이트 상태">
-          <span class="stage-badge" data-stage="pre_market">장전 브리핑(07:30)</span>
-          <span class="stage-badge" data-stage="regular_close">본장 브리핑(16:05)</span>
-          <span class="stage-badge" data-stage="after_market">장후 브리핑(19:30)</span>
-          <span class="stage-badge" data-stage="final_close">장 마감 브리핑(20:05)</span>
+      <!-- Row 2: Slim Date Picker + 1-Line 4-Stage Status Bar -->
+      <div class="header-row-2">
+        <div class="date-nav" aria-label="날짜 선택">
+          <button type="button" class="nav-arrow-btn" id="btn-prev-date" title="이전 기록일" aria-label="이전 날짜">&lsaquo;</button>
+          <input type="date" id="date-picker" class="date-input" aria-label="조회 날짜" />
+          <button type="button" class="nav-arrow-btn" id="btn-next-date" title="다음 기록일" aria-label="다음 날짜">&rsaquo;</button>
+          <button type="button" class="btn-latest" id="btn-latest-date" title="최신 브리핑으로 이동">최신</button>
         </div>
 
-        <div class="header-actions">
-          <button type="button" class="icon-btn" id="btn-theme-toggle" title="다크/라이트 테마 전환" aria-label="테마 전환">
-            <span id="theme-icon">☀️</span>
-          </button>
-          <button type="button" class="btn-outline btn-sm" id="btn-settings" title="매매일지 동기화 및 백업 설정">
-            <span class="sync-dot" id="sync-status-dot" aria-hidden="true"></span>
-            <span>설정 · 백업</span>
-          </button>
+        <div class="stage-bar" id="stage-badges" aria-label="일일 브리핑 진행 상태">
+          <span class="stage-item" data-stage="pre_market" title="장전 브리핑(07:30)">
+            <span class="stage-dot"></span><span class="stage-label">장전</span><span class="stage-time num"></span>
+          </span>
+          <span class="stage-item" data-stage="regular_close" title="본장 브리핑(16:05)">
+            <span class="stage-dot"></span><span class="stage-label">본장</span><span class="stage-time num"></span>
+          </span>
+          <span class="stage-item" data-stage="after_market" title="장후 브리핑(19:30)">
+            <span class="stage-dot"></span><span class="stage-label">장후</span><span class="stage-time num"></span>
+          </span>
+          <span class="stage-item" data-stage="final_close" title="장 마감 브리핑(20:05)">
+            <span class="stage-dot"></span><span class="stage-label">마감</span><span class="stage-time num"></span>
+          </span>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- Real-time TradingView Ticker + Daily Index Snapshot Bar -->
-  <section class="market-bar" aria-label="주요 지수 실시간 및 종가 스냅샷">
-    <div class="tv-wrap">
-      <div id="tv-ticker-container"></div>
-    </div>
+  <!-- Indices Strip (Deduplicated: Live TV Bar on Today vs Closed Snapshots on Past Dates) -->
+  <section class="market-bar" aria-label="주요 지수">
     <div class="container">
-      <div id="holiday-banner" class="holiday-banner hidden" role="status"></div>
-      <div class="snapshot-strip" id="snapshot-strip">
-        <!-- Populated dynamically -->
+      <!-- Real-Time TradingView Section -->
+      <div id="realtime-section" class="realtime-section">
+        <div class="realtime-head">
+          <div class="status-pill live">
+            <span class="status-dot live" aria-hidden="true"></span>
+            <span>실시간 지수</span>
+          </div>
+          <button type="button" class="btn-link-muted hidden" id="btn-toggle-realtime" aria-expanded="false">
+            실시간 지수 펼치기 ▾
+          </button>
+        </div>
+        <div class="tv-wrap" id="tv-wrap">
+          <div id="tv-ticker-container"></div>
+        </div>
       </div>
+
+      <!-- Holiday Notice -->
+      <div id="holiday-banner" class="holiday-banner hidden" role="status"></div>
+
+      <!-- Compact KOSPI200 Night Futures Badge (Shown on Today View) + Closing Snapshot Strip (Past Dates) -->
+      <div id="night-futures-bar" class="night-futures-bar hidden"></div>
+      <div id="snapshot-strip" class="snapshot-strip hidden"></div>
     </div>
   </section>
 
-  <!-- Main 3-Tab Switcher -->
+  <!-- Main 3-Tab Bar -->
   <nav class="main-tabs-bar" aria-label="주요 섹션 탭">
     <div class="container main-tabs">
       <button type="button" class="tab-btn active" data-tab="market">
@@ -89,17 +122,14 @@
     </div>
   </nav>
 
-  <!-- Main Workspace -->
+  <!-- Main Content -->
   <main class="container main-content">
     <!-- TAB 1: Market / Sectors / Featured Stocks -->
     <section id="tab-market" class="tab-panel active">
-      <!-- 1. US Core & Watchlist -->
-      <section class="card section-block">
+      <!-- 1. US Core & Watchlist (Clean Rows, No News Links) -->
+      <section class="surface section-block">
         <div class="section-header">
-          <div>
-            <h2 class="section-title">미국 핵심주 &amp; 관심종목</h2>
-            <p class="section-desc">M8 · 반도체 주요주 · 사용자 관심종목 마감 등락률 및 관련 뉴스</p>
-          </div>
+          <h2 class="section-title">미국 핵심주 &amp; 관심종목</h2>
           <div class="pill-group" id="us-group-filters">
             <button type="button" class="pill active" data-us-group="all">전체</button>
             <button type="button" class="pill" data-us-group="m8">M8</button>
@@ -107,16 +137,13 @@
             <button type="button" class="pill" data-us-group="watchlist">관심종목</button>
           </div>
         </div>
-        <div id="us-stocks-container" class="us-grid"></div>
+        <div id="us-stocks-container" class="us-list"></div>
       </section>
 
-      <!-- 2. Strong Sectors / Themes (Separate from Featured Stocks) -->
-      <section class="card section-block">
+      <!-- 2. Strong Sectors / Themes -->
+      <section class="surface section-block">
         <div class="section-header">
-          <div>
-            <h2 class="section-title">강세 섹터 / 테마 (상위 8~10개)</h2>
-            <p class="section-desc">네이버페이 증권 테마 시세 기준 강세 순위 · 소속 종목 정렬 전환 및 AI 1줄 상승 배경</p>
-          </div>
+          <h2 class="section-title">강세 섹터 / 테마</h2>
           <div class="pill-group" id="sector-sort-controls" aria-label="섹터 내 종목 정렬">
             <button type="button" class="pill active" data-sector-sort="change_pct">상승률순</button>
             <button type="button" class="pill" data-sector-sort="trading_value_eok">거래대금순</button>
@@ -127,113 +154,99 @@
       </section>
 
       <!-- 3. KR Featured Stocks (3 Areas, ETF/ETN/SPAC Excluded) -->
-      <section class="section-block kr-featured-stack">
-        <!-- Area 1: Strong Movers -->
-        <section class="card">
-          <div class="section-header">
-            <div>
-              <h2 class="section-title">국내 강세 특징주 <span class="badge-muted">ETF·ETN·스팩 제외</span></h2>
-              <p class="section-desc" id="strong-pool-meta">예비 풀(5%↑ · 300억↑) 기반 실시간 필터</p>
-            </div>
-            <div class="filter-bar">
-              <label class="inline-field">
-                <span>상승률 ≥</span>
-                <input type="number" id="filter-min-chg" step="0.5" min="0" value="10" />
-                <span>%</span>
-              </label>
-              <label class="inline-field">
-                <span>거래대금 ≥</span>
-                <input type="number" id="filter-min-val" step="100" min="0" value="1000" />
-                <span>억</span>
-              </label>
-              <button type="button" class="btn-ghost btn-sm" id="btn-reset-strong-filter">기본값</button>
-            </div>
+      <section class="surface section-block">
+        <div class="section-header">
+          <div class="title-with-meta">
+            <h2 class="section-title">국내 강세 특징주</h2>
+            <span class="meta-inline" id="strong-pool-meta"></span>
           </div>
-          <div class="table-wrap" id="kr-strong-container"></div>
-        </section>
+          <div class="filter-bar">
+            <label class="inline-field">
+              <span>상승률 ≥</span>
+              <input type="number" id="filter-min-chg" step="0.5" min="0" value="10" />
+              <span>%</span>
+            </label>
+            <label class="inline-field">
+              <span>거래대금 ≥</span>
+              <input type="number" id="filter-min-val" step="100" min="0" value="1000" />
+              <span>억</span>
+            </label>
+            <button type="button" class="btn-ghost btn-sm" id="btn-reset-strong-filter">기본값</button>
+          </div>
+        </div>
+        <div class="table-wrap" id="kr-strong-container"></div>
+      </section>
 
-        <!-- Area 2: Top Trading Value -->
-        <section class="card">
-          <div class="section-header">
-            <div>
-              <h2 class="section-title">거래대금 상위 종목 <span class="badge-muted">ETF·ETN·스팩 제외</span></h2>
-              <p class="section-desc" id="top-value-meta">상위 50종목 풀에서 표시 개수 조절</p>
-            </div>
-            <div class="filter-bar">
-              <div class="pill-group" id="top-n-presets">
-                <button type="button" class="pill" data-top-n="10">10개</button>
-                <button type="button" class="pill active" data-top-n="20">20개</button>
-                <button type="button" class="pill" data-top-n="30">30개</button>
-                <button type="button" class="pill" data-top-n="50">50개</button>
-              </div>
-              <label class="inline-field">
-                <span>직접</span>
-                <input type="number" id="filter-top-n" min="1" max="50" value="20" />
-                <span>개</span>
-              </label>
-            </div>
+      <section class="surface section-block">
+        <div class="section-header">
+          <div class="title-with-meta">
+            <h2 class="section-title">거래대금 상위 종목</h2>
+            <span class="meta-inline" id="top-value-meta"></span>
           </div>
-          <div class="table-wrap" id="kr-topval-container"></div>
-        </section>
+          <div class="filter-bar">
+            <div class="pill-group" id="top-n-presets">
+              <button type="button" class="pill" data-top-n="10">10</button>
+              <button type="button" class="pill active" data-top-n="20">20</button>
+              <button type="button" class="pill" data-top-n="30">30</button>
+              <button type="button" class="pill" data-top-n="50">50</button>
+            </div>
+            <label class="inline-field">
+              <input type="number" id="filter-top-n" min="1" max="50" value="20" />
+              <span>개</span>
+            </label>
+          </div>
+        </div>
+        <div class="table-wrap" id="kr-topval-container"></div>
+      </section>
 
-        <!-- Area 3: NXT After-Market Featured Stocks -->
-        <section class="card card-nxt">
-          <div class="section-header">
-            <div>
-              <h2 class="section-title">
-                <span class="nxt-pill">NXT 애프터마켓</span> 특징주
-              </h2>
-              <p class="section-desc" id="nxt-meta">19:30 이후 활성화 · 당시 상승률 스냅샷 및 정규장 비교</p>
-            </div>
+      <section class="surface section-block">
+        <div class="section-header">
+          <div class="title-with-meta">
+            <h2 class="section-title">NXT 애프터마켓 특징주</h2>
+            <span class="meta-inline" id="nxt-meta"></span>
           </div>
-          <div class="table-wrap" id="kr-nxt-container"></div>
-        </section>
+        </div>
+        <div class="table-wrap" id="kr-nxt-container"></div>
       </section>
     </section>
 
     <!-- TAB 2: News & Subscription Sources -->
     <section id="tab-news" class="tab-panel">
       <div class="mobile-news-switch" id="mobile-news-switch">
-        <button type="button" class="pill active" data-news-view="both">전체 보기</button>
+        <button type="button" class="pill active" data-news-view="both">전체</button>
         <button type="button" class="pill" data-news-view="news">시장·종목 뉴스</button>
-        <button type="button" class="pill" data-news-view="sources">구독 소스 요약</button>
+        <button type="button" class="pill" data-news-view="sources">구독 소스</button>
       </div>
 
       <div class="news-sources-grid" id="news-sources-grid">
         <!-- Area A: Market & Stock News -->
-        <section class="card news-col" id="news-col">
+        <section class="surface news-col" id="news-col">
           <div class="section-header">
-            <div>
-              <h2 class="section-title">시장 · 종목 뉴스</h2>
-              <p class="section-desc">AI 2~4줄 핵심 요약 &amp; 원문 링크</p>
-            </div>
-            <input type="search" id="news-search-input" class="search-input" placeholder="뉴스 제목·키워드 검색..." aria-label="뉴스 검색" />
+            <h2 class="section-title">시장 · 종목 뉴스</h2>
+            <input type="search" id="news-search-input" class="search-input" placeholder="키워드 검색..." aria-label="뉴스 검색" />
           </div>
-          <div class="pill-group mb-12" id="news-stage-filters">
+          <div class="pill-group mb-14" id="news-stage-filters">
             <button type="button" class="pill active" data-stage-filter="all">전체</button>
             <button type="button" class="pill" data-stage-filter="pre_market">장전</button>
             <button type="button" class="pill" data-stage-filter="regular_close">본장</button>
             <button type="button" class="pill" data-stage-filter="after_diff">장후 신규</button>
           </div>
           <div id="news-after-diff-box"></div>
-          <div id="news-list-container" class="article-list"></div>
+          <div id="news-list-container" class="feed-list"></div>
         </section>
 
         <!-- Area B: Subscription Sources -->
-        <section class="card sources-col" id="sources-col">
+        <section class="surface sources-col" id="sources-col">
           <div class="section-header">
-            <div>
-              <h2 class="section-title">구독 소스 요약</h2>
-              <p class="section-desc">유튜브 · 네이버 블로그 · 공개 텔레그램</p>
-            </div>
+            <h2 class="section-title">구독 소스 요약</h2>
           </div>
-          <div class="pill-group mb-12" id="source-kind-filters">
+          <div class="pill-group mb-14" id="source-kind-filters">
             <button type="button" class="pill active" data-source-kind="all">전체</button>
             <button type="button" class="pill" data-source-kind="youtube">유튜브</button>
             <button type="button" class="pill" data-source-kind="naver_blog">네이버 블로그</button>
             <button type="button" class="pill" data-source-kind="telegram">텔레그램</button>
           </div>
-          <div id="sources-list-container" class="article-list"></div>
+          <div id="sources-list-container" class="feed-list"></div>
         </section>
       </div>
     </section>
@@ -250,19 +263,17 @@
 
       <!-- Sub-tab 1: Calendar + Day Journal Editor -->
       <div id="cal-subview-calendar">
-        <section class="card section-block">
+        <section class="surface section-block">
           <div class="cal-toolbar">
             <div class="cal-nav">
-              <button type="button" class="icon-btn" id="btn-cal-prev" aria-label="이전 기간">&lt;</button>
+              <button type="button" class="nav-arrow-btn" id="btn-cal-prev" aria-label="이전 기간">&lsaquo;</button>
               <h2 class="cal-title" id="cal-period-title">2026년 12월</h2>
-              <button type="button" class="icon-btn" id="btn-cal-next" aria-label="다음 기간">&gt;</button>
+              <button type="button" class="nav-arrow-btn" id="btn-cal-next" aria-label="다음 기간">&rsaquo;</button>
               <button type="button" class="btn-ghost btn-sm" id="btn-cal-today">오늘</button>
             </div>
-            <div class="cal-controls-right">
-              <div class="pill-group" id="cal-view-mode">
-                <button type="button" class="pill active" data-cal-view="month">월간 보기</button>
-                <button type="button" class="pill" data-cal-view="week">주간 보기</button>
-              </div>
+            <div class="pill-group" id="cal-view-mode">
+              <button type="button" class="pill active" data-cal-view="month">월간 보기</button>
+              <button type="button" class="pill" data-cal-view="week">주간 보기</button>
             </div>
           </div>
 
@@ -283,27 +294,24 @@
 
         <!-- Selected Day Details & Trading Journal Notepad -->
         <section class="day-detail-grid">
-          <div class="card">
+          <div class="surface">
             <div class="section-header">
-              <div>
-                <h3 class="section-title" id="selected-day-events-title">2026-12-09 일정</h3>
-                <p class="section-desc">거시지표 · 실적발표 · 주요 이벤트 · 수동 일정</p>
-              </div>
+              <h3 class="section-title" id="selected-day-events-title">2026-12-09 일정</h3>
             </div>
-            <div id="selected-day-events-list" class="events-detail-list"></div>
+            <div id="selected-day-events-list" class="feed-list"></div>
           </div>
 
-          <div class="card">
+          <div class="surface">
             <div class="section-header">
-              <div>
+              <div class="title-with-meta">
                 <h3 class="section-title" id="selected-day-journal-title">2026-12-09 매매일지</h3>
-                <p class="section-desc" id="journal-save-indicator">입력 시 즉시 자동 저장됩니다</p>
+                <span class="meta-inline" id="journal-save-indicator">입력 시 즉시 자동 저장</span>
               </div>
-              <button type="button" class="btn-ghost btn-sm text-danger" id="btn-delete-journal">메모 삭제</button>
+              <button type="button" class="btn-ghost btn-sm text-danger" id="btn-delete-journal">삭제</button>
             </div>
             <div class="journal-form">
               <div class="journal-form-row">
-                <input type="text" id="journal-title-input" class="text-input" placeholder="오늘의 매매 한줄 요약 (예: 반도체 눌림목 분할 매수)" />
+                <input type="text" id="journal-title-input" class="text-input" placeholder="매매 한줄 요약 (예: 반도체 눌림목 분할 매수)" />
                 <select id="journal-mood-select" class="select-input" aria-label="매매 결과 태그">
                   <option value="복기">복기</option>
                   <option value="수익">수익</option>
@@ -312,7 +320,7 @@
                   <option value="관망">관망</option>
                 </select>
               </div>
-              <textarea id="journal-content-input" class="textarea-input" rows="7" placeholder="진입/청산 근거, 시장 분위기, 잘한 점과 개선할 점을 기록하세요..."></textarea>
+              <textarea id="journal-content-input" class="textarea-input" rows="7" placeholder="진입/청산 근거, 시장 분위기, 복기 내용을 기록하세요..."></textarea>
             </div>
           </div>
         </section>
@@ -320,11 +328,11 @@
 
       <!-- Sub-tab 2: All Trading Journal Archive -->
       <div id="cal-subview-journal" class="hidden">
-        <section class="card">
+        <section class="surface">
           <div class="section-header">
-            <div>
+            <div class="title-with-meta">
               <h2 class="section-title">매매일지 모아보기</h2>
-              <p class="section-desc" id="journal-archive-count">저장된 매매일지 0건</p>
+              <span class="meta-inline" id="journal-archive-count">0건</span>
             </div>
             <div class="filter-bar">
               <input type="search" id="journal-search-input" class="search-input" placeholder="날짜·제목·내용 검색..." aria-label="매매일지 검색" />
@@ -348,7 +356,7 @@
             <button type="button" class="btn-outline btn-sm" id="btn-sync-now-inline">Gist 지금 동기화</button>
           </div>
 
-          <div id="journal-archive-list" class="journal-archive-list"></div>
+          <div id="journal-archive-list" class="feed-list"></div>
         </section>
       </div>
     </section>
@@ -358,14 +366,13 @@
   <div id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
     <div class="modal-card">
       <div class="modal-header">
-        <h2 id="settings-modal-title">매매일지 클라우드 동기화 및 백업</h2>
-        <button type="button" class="icon-btn" id="btn-close-settings" aria-label="닫기">✕</button>
+        <h2 id="settings-modal-title">매매일지 동기화 및 백업</h2>
+        <button type="button" class="icon-only-btn" id="btn-close-settings" aria-label="닫기">✕</button>
       </div>
       <div class="modal-body">
         <p class="modal-note">
-          매매일지는 브라우저 <code>localStorage</code>에 즉시 자동 저장됩니다.
-          GitHub Personal Access Token(<code>gist</code> 권한)과 Gist ID를 입력하면 PC와 모바일 간 자동 동기화됩니다.
-          입력 정보는 현재 기기 브라우저에만 저장됩니다.
+          매매일지는 브라우저 <code>localStorage</code>에 즉시 저장됩니다.
+          GitHub Personal Access Token(<code>gist</code> 권한)과 Gist ID를 입력하면 기기 간 자동 동기화됩니다.
         </p>
 
         <div class="form-group">
@@ -382,7 +389,7 @@
         </div>
 
         <div class="modal-actions">
-          <button type="button" class="btn-primary" id="btn-save-sync-cfg">설정 저장 &amp; 동기화</button>
+          <button type="button" class="btn-primary" id="btn-save-sync-cfg">저장 &amp; 동기화</button>
           <button type="button" class="btn-outline" id="btn-modal-export">JSON 내보내기</button>
           <button type="button" class="btn-ghost text-danger" id="btn-clear-sync-cfg">토큰 초기화</button>
         </div>
@@ -392,7 +399,7 @@
   </div>
 
   <footer class="site-footer container">
-    <p>Personal Stock Briefing &amp; Trading Journal · Static Dashboard powered by GitHub Pages</p>
+    <p>Personal Stock Briefing &amp; Trading Journal</p>
   </footer>
 
   <script src="./app.js"></script>
