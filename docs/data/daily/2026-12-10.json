@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T21:01:31+09:00",
+  "updated_at": "2026-12-10T21:08:00+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -5062,7 +5062,25 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": [],
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "[생방송] 소비자물가지수(CPI), 30년물 국채 경매｜ 젠슨 황 CEO, 비공개 청문회 ｜엔스케일, 자금난에 데이터센터 건설 일시 중단｜ - 오선의 미국 증시 라이브",
+        "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=v4ECl_IQESE",
+        "published_at": "2026-12-10T20:58:23+09:00",
+        "id": "yt:v4ECl_IQESE",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "본 방송은 미국 소비자물가지수(CPI) 발표와 30년물 국채 경매, 엔비디아 젠슨 황 CEO의 비공개 청문회 소식 등을 다룹니다. 아울러 자금난으로 인한 엔스케일의 데이터센터 건설 일시 중단 등 주요 미 증시 이슈와 거시경제 흐름을 점검합니다.",
+        "overview_summary": "본 방송은 미국 소비자물가지수(CPI) 발표와 30년물 국채 경매, 엔비디아 젠슨 황 CEO의 비공개 청문회 소식 등을 다룹니다. 아울러 자금난으로 인한 엔스케일의 데이터센터 건설 일시 중단 등 주요 미 증시 이슈와 거시경제 흐름을 점검합니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 미국 소비자물가지수(CPI) 발표 및 30년물 국채 경매 관련 시장 동향 점검\n- 젠슨 황 CEO의 비공개 청문회 참석 관련 소식 분석\n- 자금난으로 인한 엔스케일의 데이터센터 건설 일시 중단 이슈\n\n### 언급 종목 · 섹터\n- 엔비디아(젠슨 황 CEO): 비공개 청문회 일정 언급\n- 엔스케일: 자금난으로 데이터센터 건설 일시 중단\n- 반도체, 데이터센터 섹터 및 미 국채 시장\n\n### 주요 근거 · 수치\n- 소비자물가지수(CPI) 및 30년물 국채 경매 (원문 내 세부 수치는 미기재)\n\n### 결론 및 대응 전략\n- 거시 경제지표(CPI, 국채 경매) 발표 결과와 데이터센터·반도체 주요 기업들의 개별 이슈 추이 관망 필요",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "midday": [
       {
         "kind": "youtube",
@@ -5100,7 +5118,7 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-10T19:03:56+09:00",
+  "news_synced_at": "2026-12-10T21:08:00+09:00",
   "key_news": [
     {
       "headline": "코스피, 미 반도체 훈풍에 5350선 회복 마감",
