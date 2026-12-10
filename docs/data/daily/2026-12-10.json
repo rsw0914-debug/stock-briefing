@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T14:44:11+09:00",
+  "updated_at": "2026-12-10T16:53:57+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3831,7 +3831,68 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "after_market_diff": [],
+    "after_market_diff": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ekn.kr",
+        "title": "[ 특징주 ] 삼전·닉스 장 초반 3%대 강세…美 반도체주 강세 마감",
+        "description": "45%(6300원) 오른 18만8700원에 거래 되고 있다. 같은 시간 SK하이닉스는 3.82% 오른 127만6000원에 거래 되고... 뉴욕증시에서는 마이크론이 자사주 매입 기대감에 11.11% 급등 했다. 이날 마이크론은 미국 반도체지원법(CHIPS...",
+        "url": "https://www.ekn.kr/web/view.php?key=20261210029521299",
+        "original_url": "https://www.ekn.kr/web/view.php?key=20261210029521299",
+        "published_at": "2026-12-10T09:32:00+09:00",
+        "id": "url:75f58d25850f9aefbb25",
+        "stage": "after_market",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국 증시에서 마이크론이 자사주 매입 기대감과 반도체지원법 이슈 등으로 11.11% 급등하며 뉴욕 반도체주가 강세 마감했다. 이에 힘입어 국내 증시에서도 장 초반 삼성전자와 SK하이닉스가 3%대 강세를 나타냈다. 미 반도체 호조가 국내 대장주의 주가 상승을 견인하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yna.co.kr",
+        "title": "[ 특징주 ] 美반도체주 강세에 삼전 장초반 5%·하닉 6% 급등",
+        "description": "삼성전자와 SK하이닉스가 10일 장 초반 각각 5%와 6%대 급등 중이다. 이날 유가증권시장에서 삼성전자는... 엔비디아는 분기보고서 제출 소식이 전해진 뒤 시간외 거래 에서도 2%대의 상승률을 보이고 잇다. 한지영...",
+        "url": "https://n.news.naver.com/mnews/article/001/0016490466?sid=101",
+        "original_url": "https://www.yna.co.kr/view/AKR20261210049900008?input=1195m",
+        "published_at": "2026-12-10T09:18:00+09:00",
+        "id": "url:cce24a09e23bb94acbf3",
+        "stage": "after_market",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국 반도체주 강세와 엔비디아의 시간외 2%대 상승 호재에 힘입어 국내 반도체 대장주가 급등세를 보였다. 장 초반 삼성전자는 5%대, SK하이닉스는 6%대 폭등하며 시장 상승을 이끌었다. 글로벌 AI 및 반도체 업황 개선 기대감이 투자심리를 자극했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mediapen.com",
+        "title": "[美증시 특징주 ] 브로드컴 폭발적 AI칩 매출 '어닝서프'... 시간외 급등",
+        "description": "(자료사진, 로이터=연합뉴스) 인공지능(AI) 반도체업체인 브로드컴이 시장예상을 뛰어넘은 실적을 내놓으면서 시간외 거래 에서 급등 했다. 브로드컴은 9일(현지 시간 ) 나스닥시장 정규장에서 1.39% 오른데 이어...",
+        "url": "https://www.mediapen.com/news/view/1143684",
+        "original_url": "https://www.mediapen.com/news/view/1143684",
+        "published_at": "2026-12-10T07:06:00+09:00",
+        "id": "url:84fe0ed7681382cbf7b1",
+        "stage": "after_market",
+        "stage_badge": "장후 신규",
+        "ai_summary": "AI 반도체업체 브로드컴이 시장 예상을 크게 상회하는 폭발적인 AI 칩 매출 실적을 발표했다. 어닝서프라이즈를 기록한 브로드컴은 정규장에서 1.39% 상승 마감한 데 이어 시간외 거래에서 급등했다. AI 반도체 수요 호조가 가시적인 실적 성장으로 확인된 결과다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "미디어펜",
+        "title": "[美증시 특징주] 브로드컴 폭발적 AI칩 매출 '어닝서프'...시간외 급등 - 미디어펜",
+        "description": "[美증시 특징주] 브로드컴 폭발적 AI칩 매출 '어닝서프'...시간외 급등 미디어펜",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xQVh0TE53c3VvN2RJTzVhNUtIY1Fkazg4TWlvbGpOSHAzSGdfeTJ6LU05NmhOUDJBQXhmQ3FTWHNhWUtGTlZmLVd3M3EwbTBIVjJxLdIBWEFVX3lxTE5TdjB1bmZ0M0JOYnh2eGo3ZXEyWnR3SjV3Q2ZId0F3eWhqZk44TG81Zzd5ZHdSdGdfZXlBbERKMm5nLTcyRkxLaVdFSi1UWUxJV0JmaHBjMFE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xQVh0TE53c3VvN2RJTzVhNUtIY1Fkazg4TWlvbGpOSHAzSGdfeTJ6LU05NmhOUDJBQXhmQ3FTWHNhWUtGTlZmLVd3M3EwbTBIVjJxLdIBWEFVX3lxTE5TdjB1bmZ0M0JOYnh2eGo3ZXEyWnR3SjV3Q2ZId0F3eWhqZk44TG81Zzd5ZHdSdGdfZXlBbERKMm5nLTcyRkxLaVdFSi1UWUxJV0JmaHBjMFE?oc=5",
+        "published_at": "2026-12-10T07:05:22+09:00",
+        "id": "url:502be7441021c845023b",
+        "stage": "after_market",
+        "stage_badge": "장후 신규",
+        "ai_summary": "AI 반도체 기업 브로드컴이 시장 예상을 뛰어넘는 AI 칩 매출로 어닝서프라이즈를 달성했다. 실적 발표 직후 브로드컴 주가는 시간외 거래에서 급등세를 나타냈다. AI 반도체 부문의 강력한 매출 성장이 기업 실적을 이끌며 주가에 호재로 작용했다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "final_diff": [],
     "midday": [
       {
@@ -4208,11 +4269,11 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-10T14:44:11+09:00",
+  "news_synced_at": "2026-12-10T16:53:57+09:00",
   "key_news": [
     {
-      "headline": "미국 반도체주 훈풍에 코스피 5,400선 탈환",
-      "summary": "미국 연준의 기준금리 인상 단행에도 불구하고 마이크론과 엔비디아 등 뉴욕증시 반도체주가 급등하며 국내 증시에 훈풍을 불어넣었다. 코스피는 외국인과 기관의 동반 매수세에 힘입어 3%대 급등세를 기록하며 5,400선을 회복했다.",
+      "headline": "미 반도체 훈풍과 금리 인상 불확실성 해소에 코스피 5400선 탈환",
+      "summary": "미국 연준의 금리 인상 발표 이후 매파적 불확실성이 해소되고 필라델피아반도체지수 등 미 반도체주가 급등하면서 코스피가 3%대 오름세를 기록하며 5400선을 회복했습니다. 외국인과 기관의 순매수가 유입되며 지수 상승을 견인했으나 선물옵션 동시만기일과 CPI 경계감으로 장중 일부 변동성이 나타났습니다.",
       "impact_tag": "반도체",
       "source_title": "[장중 시황 ] 코스피 , 반도체株 강세에 1%대 상승세…외국인·기관 쌍끌이",
       "url": "https://www.ajunews.com/view/20261210112117669",
@@ -4221,8 +4282,18 @@
       "session": "본장"
     },
     {
-      "headline": "대기업 로봇 공급망 기대감 속 관련주 급등",
-      "summary": "북미 휴머노이드 향 액추에이터 초도 양산 수주와 자동화 설비 투자 호재가 맞물리며 로봇 부품 및 AI 관련 테마가 강세를 보였다. 에스비비테크와 삼현 등이 역대 최고가를 기록하며 시장의 매수세를 집중시켰다.",
+      "headline": "마이크론 호재 및 뉴욕 반도체 강세에 삼성전자·SK하이닉스 급등",
+      "summary": "미국 증시에서 마이크론의 자사주 매입 기대감과 반도체지원법 이슈 등으로 반도체주가 폭등 마감한 영향으로 국내 증시에서도 삼성전자와 SK하이닉스가 장 초반 3~6%대 급등세를 보였습니다. 글로벌 AI 및 반도체 업황 개선 기대감이 국내 대장주의 주가 상승을 강하게 뒷받침했습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "[ 특징주 ] 美반도체주 강세에 삼전 장초반 5%·하닉 6% 급등",
+      "url": "https://n.news.naver.com/mnews/article/001/0016490466?sid=101",
+      "press": "yna.co.kr",
+      "published_at": "2026-12-10T09:18:00+09:00",
+      "session": "장후"
+    },
+    {
+      "headline": "대기업 로봇 공급망 진입 기대감과 피지컬 AI 테마에 매수세 집중",
+      "summary": "북미 휴머노이드 향 액추에이터 초도 양산 수주와 자동화 설비 투자 부각에 힘입어 삼현, 에스비비테크, 한라캐스트 등 주요 로봇 및 부품주들이 역대 최고가를 경신하며 강세를 보였습니다. 크라우드웍스의 피지컬 AI 데이터 사업 부각과 맞물려 로봇 및 AI 테마 전반으로 매수세가 확산되었습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 에스비비테크, CES 2027 휴머노이드 기대감·로봇주 강세에 장...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306096",
@@ -4231,9 +4302,9 @@
       "session": "장중"
     },
     {
-      "headline": "연준 0.25%p 금리 인상 불구 뉴욕증시 반등",
-      "summary": "미 연준이 기준금리를 4.00~4.25%로 0.25%p 인상하고 매파적 기조를 시사했으나 뉴욕증시는 장 후반 낙폭을 만회했다. 기술주 중심의 저가 매수세가 유입되면서 나스닥과 S&P500이 회복세를 보이며 글로벌 증시 충격을 제한했다.",
-      "impact_tag": "미국증시",
+      "headline": "연준 기준금리 0.25%p 인상 단행… 뉴욕증시는 장 후반 낙폭 만회",
+      "summary": "미 연준이 기준금리를 4.00~4.25%로 0.25%p 인상하면서 발표 직후 뉴욕증시가 일시적으로 출렁였으나 기술주 중심의 반등으로 나스닥과 S&P500이 낙폭을 만회하며 혼조 마감했습니다. 매파적 금리 결정에도 불구하고 증시의 회복력이 확인되었으나 국내 채권 및 보험업계 등은 환헤지 비용 증가 부담을 겪고 있습니다.",
+      "impact_tag": "거시경제",
       "source_title": "[오늘 증시 전망] 미국 기준금리 4.00~4.25%로 인상…코스피 5,260선, 외국...",
       "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101641",
       "press": "upkoreanews.kr",
@@ -4241,23 +4312,13 @@
       "session": "장전"
     },
     {
-      "headline": "전자결제 및 보안 테마 전반에 매수세 유입",
-      "summary": "국내 기업의 해킹 사고 발생과 기업 네트워크 투자 확대 기대감에 힘입어 보안 및 전자결제 관련주가 동반 강세를 나타냈다. 한국정보통신과 NHN KCP 등 주요 결제 테마 종목들이 두 자릿수 상승률을 기록했다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 전자결제 관련주 전반적 강세…한국정보통신 17%↑ NHN KCP 9%↑",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635111",
-      "press": "cbci.co.kr",
-      "published_at": "2026-12-10T11:34:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "선물·옵션 동시 만기일 수급 변동성 확대",
-      "summary": "코스피가 3%대 급등 출발 이후 외국인의 순매도 전환과 선물·옵션 동시 만기에 따른 차익거래로 상승 폭이 일부 축소됐다. CPI 발표를 앞둔 경계감과 함께 수급 주체의 변화가 당일 증시의 주요 변동성 요인으로 작용했다.",
-      "impact_tag": "수급",
-      "source_title": "코스피, 3%대 상승 출발 후 상승폭 축소…외인 '팔자' 전환",
-      "url": "https://n.news.naver.com/mnews/article/018/0006423386?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-10T13:36:00+09:00",
+      "headline": "한국정보통신 등 전자결제 및 디지털 자산·보안 관련주 동반 강세",
+      "summary": "한국정보통신이 이틀 연속 급등세를 기록하는 등 전자결제 테마 전반에 매수세가 몰렸고, 금 기반 디지털 자산 기대감과 결제 보안 시장의 성장성이 부각되었습니다. 생성형 AI 확산에 따른 보안 수요와 맞물려 관련 종목들이 지수 변동성 속에서도 차별화된 강세를 나타냈습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] 한국정보통신, 전자결제 테마 1위 속 이틀째 강세...장중 18%대...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306086",
+      "press": "widedaily.com",
+      "published_at": "2026-12-10T11:18:00+09:00",
       "session": "장중"
     }
   ]
