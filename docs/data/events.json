@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T21:30:26+09:00",
-  "count": 51,
+  "updated_at": "2026-12-11T08:45:50+09:00",
+  "count": 53,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -323,7 +323,7 @@
       "title": "마이크론(MU) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: MU · EPS 컨센서스: $38.26 · 매출 컨센서스: $61.92B",
+      "description": "티커: MU · EPS 컨센서스: $38.28 · 매출 컨센서스: $61.94B",
       "url": "https://finance.yahoo.com/quote/MU",
       "origin": "yfinance_earnings"
     },
@@ -416,13 +416,35 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-31-cd8a63a9f5c3",
+      "date": "2026-12-31",
+      "time": "",
+      "title": "국내 증시 연말 휴장",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "시장 전체 출처 : 한국거래소 휴장일 코스피·코스닥 정규장이 열리지 않습니다. 2026년 폐장일(마지막 거래일)은 12월 30일(수)입니다. 2027년 개장일(첫 거래일)은 1월 4일(월)입니다.",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2026-12-31?d=2026-12-31",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-31-757464baa0fc",
+      "date": "2026-12-31",
+      "time": "",
+      "title": "브랜드501(닥터멜락신) 인수 거래종결 예정",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "시장 전체 출처 : 매일경제",
+      "url": "https://www.ant.wiki/schedule/event/user_d354b602cb485c66a4aba1d3894bdcfc?d=2026-12-31",
+      "origin": "antwiki"
+    },
+    {
       "id": "earnings-2027-01-14-8f8ab0008b97",
       "date": "2027-01-14",
       "time": "미국 현지 기준",
       "title": "TSMC(TSM) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSM · EPS 컨센서스: $5.16 · 매출 컨센서스: $1707.80B",
+      "description": "티커: TSM · EPS 컨센서스: $5.16 · 매출 컨센서스: $1710.37B",
       "url": "https://finance.yahoo.com/quote/TSM",
       "origin": "yfinance_earnings"
     },
