@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T13:27:28+09:00",
+  "updated_at": "2026-12-10T14:44:11+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -4073,6 +4073,96 @@
         "stage_badge": "장중",
         "ai_summary": "삼현이 휴머노이드 및 로봇 구동 부품 수혜 기대감에 장중 13% 이상 급등했다. 피지컬 AI와 로봇 테마가 평균 3.34% 상승해 전체 테마 중 등락률 4위를 기록하는 등 관련 섹터로의 지속적인 매수세 유입이 확인된다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "g-enews.com",
+        "title": "외국계 IB '눈높이' 낮아지는데… 국내 증권사도 내년 전망 손볼까",
+        "description": "JP모건은 AI 산업의 성장세가 2028년까지 이어질 수 있다는 기존 전망은 유지하면서도, 올해 국내 증시 의... 하반기 증시 급락으로 밸류에이션 부담이 낮아진 데다 외국인 수급 이 회복되면 반도체 대형주를 중심으로...",
+        "url": "https://www.g-enews.com/view.php?ud=202612101432527091153ddfb15a_1",
+        "original_url": "https://www.g-enews.com/view.php?ud=202612101432527091153ddfb15a_1",
+        "published_at": "2026-12-10T14:38:00+09:00",
+        "id": "url:28cedbe5a79f02316d10",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "JP모건 등 외국계 IB의 눈높이 조정 속에서도 AI 산업 성장세는 2028년까지 유지될 것으로 전망된다. 하반기 증시 급락으로 밸류에이션 부담이 완화된 상황에서, 향후 외국인 수급이 회복세를 보일 경우 반도체 대형주를 중심으로 한 반등 모멘텀이 강화될 기대감이 존재한다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ytn.co.kr",
+        "title": "코스피, 장 내내 강세...코스닥, 다시 상승 전환",
+        "description": "코스피 수급 을 보면 기관 이 매수 우위를 보이고 있고, 개인과 외국인 이 순매도하고 있습니다. 앞서 오늘 새벽 미국 연준은 기준금리 0.25%p 인상을 단행했고, 미국 증시 는 3대 주가지수가 보합권에서 마감했습니다. 다만...",
+        "url": "https://n.news.naver.com/mnews/article/052/0002444933?sid=101",
+        "original_url": "https://www.ytn.co.kr/_ln/0102_202612101432095982",
+        "published_at": "2026-12-10T14:32:00+09:00",
+        "id": "url:21e6e1312cd8e0ef9c9d",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미 연준의 기준금리 0.25%p 인상 단행과 미 3대 지수의 보합 마감 속에서 국내 증시는 강세를 보였다. 코스피 시장에서는 개인과 외국인의 순매도에도 불구하고 기관의 매수 우위가 지수를 견인했으며, 코스닥 지수 역시 상승 전환에 성공했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "edaily.co.kr",
+        "title": "코스피, 3%대 상승 출발 후 상승폭 축소…외인 '팔자' 전환",
+        "description": "이날 국내 선물·옵션 동시 만기에 따른 수급 변동성과 미국의 11월 소비자물가지수(CPI) 발표를 앞둔 경계감은 증시 변동성을 키울 요인으로 꼽힌다. 같은 시각 코스닥 지수는 전 거래일 대비 11.71포인트...",
+        "url": "https://n.news.naver.com/mnews/article/018/0006423386?sid=101",
+        "original_url": "https://www.edaily.co.kr/News/Read?newsId=02965126645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "published_at": "2026-12-10T13:36:00+09:00",
+        "id": "url:b7aec4f424f61e52f312",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 3%대 상승 출발했으나 외국인의 순매도 전환으로 상승폭을 축소했다. 선물·옵션 동시 만기에 따른 수급 변동성과 미국의 11월 소비자물가지수(CPI) 발표를 앞둔 경계감이 증시 변동성을 확대시키는 주요 요인으로 작용하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 해성에어로보틱스, 고정밀 사이클로이드 감속기 기술력 부각되...",
+        "description": "91%)가 상한가 에 도달했고, 북미 휴머노이드 고객사향 액추에이터 초도 양산 물량 수주 및 시제품 출하 소식을 담은 증권가 호평이 나온 삼현(24.85%)이 급등 했으며, 이러한 주도주 강세 흐름 속에 해성에어로보틱스도...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306099",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306099",
+        "published_at": "2026-12-10T13:30:00+09:00",
+        "id": "url:28d0df5cc99639786021",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "로봇 주도주 강세 속에 해성에어로보틱스가 고정밀 사이클로이드 감속기 기술력으로 시장의 주목을 받았다. 북미 휴머노이드 향 액추에이터 초도 양산 수주 및 시제품 출하 호재로 삼현이 24.85% 급등하는 등 관련 모멘텀이 섹터 전반으로 확산되는 흐름이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 액트로, 자율주행·휴머노이드 자동화 설비 투자 부각되며 매...",
+        "description": "91%)가 상한가 에 도달했고, 북미 휴머노이드 고객사향 액추에이터 초도 양산 물량 수주 및 이달 시제품 첫 출하 소식을 담은 증권가 호평이 나온 삼현(24.85%)이 급등 하는 등 주도주 강세 흐름 속에 액트로도 함께...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306098",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306098",
+        "published_at": "2026-12-10T13:28:00+09:00",
+        "id": "url:6793675035cbcded0be6",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "액트로가 자율주행 및 휴머노이드 자동화 설비 투자 부각에 힘입어 매수세를 모으고 있다. 북미 고객사향 액추에이터 초도 물량 수주 및 첫 출하 소식으로 24.85% 급등한 삼현 등 로봇 주도주의 강세 흐름에 동반 상승하는 모습이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 에스비비테크, CES 2027 휴머노이드 기대감·로봇주 강세에 장...",
+        "description": "부각되며 상한가 로 직행했다. 삼현은 북미 휴머노이드 고객사향 액추에이터 초도 양산 물량 수주와 이달 양산 시제품 첫 출하 소식을 담은 증권가 호평 속에 장중 역대 최고가를 경신하며 24%대 급등 했고, 이러한...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306096",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306096",
+        "published_at": "2026-12-10T13:26:00+09:00",
+        "id": "url:6c64baa876cc8ed19e2a",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "에스비비테크가 CES 휴머노이드 기대감과 로봇주 전반의 강세에 힘입어 상한가로 직행했다. 북미 고객사향 액추에이터 초도 양산 수주 및 시제품 첫 출하 호재로 역대 최고가를 경신하며 24%대 급등한 삼현 등 관련 테마 호조가 강력한 상승 동력으로 작용했다.",
+        "summary_mode": "gemini_batch"
       }
     ]
   },
@@ -4118,57 +4208,57 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-10T13:27:28+09:00",
+  "news_synced_at": "2026-12-10T14:44:11+09:00",
   "key_news": [
     {
-      "headline": "美 연준 금리 인상에도 반도체주 랠리에 뉴욕증시 낙폭 만회",
-      "summary": "미 연준이 기준금리를 0.25%p 인상하며 매파적 기조를 보였으나, 마이크론과 엔비디아 등 AI 반도체 종목의 강력한 실적 모멘텀에 힘입어 뉴욕증시가 하락분을 만회했습니다. 필라델피아 반도체지수가 3.29% 급등하면서 기술주 중심의 투심이 회복세를 끌어올렸습니다.",
+      "headline": "미국 반도체주 훈풍에 코스피 5,400선 탈환",
+      "summary": "미국 연준의 기준금리 인상 단행에도 불구하고 마이크론과 엔비디아 등 뉴욕증시 반도체주가 급등하며 국내 증시에 훈풍을 불어넣었다. 코스피는 외국인과 기관의 동반 매수세에 힘입어 3%대 급등세를 기록하며 5,400선을 회복했다.",
+      "impact_tag": "반도체",
+      "source_title": "[장중 시황 ] 코스피 , 반도체株 강세에 1%대 상승세…외국인·기관 쌍끌이",
+      "url": "https://www.ajunews.com/view/20261210112117669",
+      "press": "ajunews.com",
+      "published_at": "2026-12-10T11:24:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "대기업 로봇 공급망 기대감 속 관련주 급등",
+      "summary": "북미 휴머노이드 향 액추에이터 초도 양산 수주와 자동화 설비 투자 호재가 맞물리며 로봇 부품 및 AI 관련 테마가 강세를 보였다. 에스비비테크와 삼현 등이 역대 최고가를 기록하며 시장의 매수세를 집중시켰다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 에스비비테크, CES 2027 휴머노이드 기대감·로봇주 강세에 장...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306096",
+      "press": "widedaily.com",
+      "published_at": "2026-12-10T13:26:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "연준 0.25%p 금리 인상 불구 뉴욕증시 반등",
+      "summary": "미 연준이 기준금리를 4.00~4.25%로 0.25%p 인상하고 매파적 기조를 시사했으나 뉴욕증시는 장 후반 낙폭을 만회했다. 기술주 중심의 저가 매수세가 유입되면서 나스닥과 S&P500이 회복세를 보이며 글로벌 증시 충격을 제한했다.",
       "impact_tag": "미국증시",
-      "source_title": "[굿모닝 마켓] 뉴욕증시 , 매파 연준에 출렁…낙폭 만회하며 보합권 마감",
-      "url": "https://n.news.naver.com/mnews/article/374/0000548578?sid=101",
-      "press": "biz.sbs.co.kr",
-      "published_at": "2026-12-10T08:26:00+09:00",
+      "source_title": "[오늘 증시 전망] 미국 기준금리 4.00~4.25%로 인상…코스피 5,260선, 외국...",
+      "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101641",
+      "press": "upkoreanews.kr",
+      "published_at": "2026-12-10T08:32:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "코스피, 반도체 훈풍에 급등 출발 후 외국인 매도 전환에 상승폭 축소",
-      "summary": "미국 반도체주 반등에 힘입어 코스피가 장 초반 3% 급등하며 5,400선을 돌파했으나, 외국인이 순매도로 돌아서며 5,370선으로 오름폭을 축소했습니다. 선물·옵션 동시만기일과 미국 소비자물가지수(CPI) 발표를 앞두고 증시 내 수급 변동성이 확대되는 모습입니다.",
-      "impact_tag": "반도체",
-      "source_title": "코스피, 3% 급등 출발 후 상승폭 축소… 외국인 매도 전환에 5370선",
-      "url": "https://www.etoday.co.kr/news/view/2659343",
-      "press": "etoday.co.kr",
-      "published_at": "2026-12-10T13:10:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "피지컬 AI·휴머노이드 로봇 테마 강세… 공급망 진입 기대감 고조",
-      "summary": "대기업의 로봇 공급망 진입 기대감과 크라우드웍스의 피지컬 AI 데이터랩 사업 모멘텀이 부각되며 로봇 관련주 전반에 강력한 매수세가 유입되었습니다. 이에 따라 삼현, 한라캐스트, 한국피아이엠 등 주요 로봇 부품 및 AI 종목들이 장중 급등세를 나타냈습니다.",
+      "headline": "전자결제 및 보안 테마 전반에 매수세 유입",
+      "summary": "국내 기업의 해킹 사고 발생과 기업 네트워크 투자 확대 기대감에 힘입어 보안 및 전자결제 관련주가 동반 강세를 나타냈다. 한국정보통신과 NHN KCP 등 주요 결제 테마 종목들이 두 자릿수 상승률을 기록했다.",
       "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 크라우드웍스, 피지컬 AI 데이터랩 사업 부각되며 매수세 유입...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306070",
-      "press": "widedaily.com",
-      "published_at": "2026-12-10T10:40:00+09:00",
+      "source_title": "[ 특징주 ] 전자결제 관련주 전반적 강세…한국정보통신 17%↑ NHN KCP 9%↑",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635111",
+      "press": "cbci.co.kr",
+      "published_at": "2026-12-10T11:34:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "한국정보통신 등 전자결제 테마, 보안 시장 기대감에 이틀째 급등",
-      "summary": "기업 네트워크 투자 및 결제 보안 시장 성장에 대한 기대감이 반영되며 전자결제 테마 전반에 매수세가 집중되었습니다. 한국정보통신이 장중 18%대 급등하며 이틀 연속 강세를 이어갔고 NHN KCP 등 관련 주요 종목들도 동반 상승했습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 한국정보통신, 전자결제 테마 1위 속 이틀째 강세...장중 18%대...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306086",
-      "press": "widedaily.com",
-      "published_at": "2026-12-10T11:18:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "국내 증시 수급의 새로운 큰손 ‘기타법인’… 지수 버팀목 부상",
-      "summary": "기존 개인, 외국인, 기관 중심의 증시 수급 구조에서 기타법인의 매수세가 지수 방향성을 가르는 주요 변수로 부각되고 있습니다. 기타법인의 수급 영향력이 확대됨에 따라 이들의 매매 동향이 향후 증시의 핵심 하방 지지선 역할을 할지 주목받고 있습니다.",
+      "headline": "선물·옵션 동시 만기일 수급 변동성 확대",
+      "summary": "코스피가 3%대 급등 출발 이후 외국인의 순매도 전환과 선물·옵션 동시 만기에 따른 차익거래로 상승 폭이 일부 축소됐다. CPI 발표를 앞둔 경계감과 함께 수급 주체의 변화가 당일 증시의 주요 변동성 요인으로 작용했다.",
       "impact_tag": "수급",
-      "source_title": "코스피 수급 의 새로운 큰손 ‘기타법인’…내년도 버팀목 될까",
-      "url": "https://www.news2day.co.kr/article/20261209500331",
-      "press": "news2day.co.kr",
-      "published_at": "2026-12-10T12:02:00+09:00",
-      "session": "본장"
+      "source_title": "코스피, 3%대 상승 출발 후 상승폭 축소…외인 '팔자' 전환",
+      "url": "https://n.news.naver.com/mnews/article/018/0006423386?sid=101",
+      "press": "edaily.co.kr",
+      "published_at": "2026-12-10T13:36:00+09:00",
+      "session": "장중"
     }
   ]
 }
