@@ -260,28 +260,60 @@ def fetch_google_news_rss(
 
 
 def resolve_youtube_channel_id(session, entry: dict[str, Any]) -> str:
-    """Resolve YouTube channel_id (UC...) from entry config or channel URL/handle."""
-    cid = str(entry.get("channel_id", "")).strip()
-    if cid.startswith("UC"):
-        return cid
+    """Resolve YouTube channel_id (UC...) from entry config, URL, or @handle."""
+    candidates = [
+        str(entry.get("channel_id", "")).strip(),
+        str(entry.get("url", "")).strip(),
+        str(entry.get("channel_url", "")).strip(),
+        str(entry.get("handle", "")).strip(),
+    ]
+    for raw in candidates:
+        m_uc = re.search(r"(UC[a-zA-Z0-9_-]{15,})", raw)
+        if m_uc:
+            return m_uc.group(1)
 
-    url = str(entry.get("url", "")).strip()
-    if not url:
+    target = ""
+    for raw in (entry.get("url"), entry.get("channel_url"), entry.get("handle"), entry.get("channel_id")):
+        val = str(raw or "").strip()
+        if not val:
+            continue
+        if val.startswith("http://") or val.startswith("https://"):
+            target = val
+            break
+        if val.startswith("@"):
+            target = f"https://www.youtube.com/{val}"
+            break
+        if "/" not in val:
+            target = f"https://www.youtube.com/@{val}"
+            break
+
+    if not target:
         return ""
-    m_direct = re.search(r"/channel/(UC[a-zA-Z0-9_-]+)", url)
-    if m_direct:
-        return m_direct.group(1)
 
     try:
-        resp = session.get(url, timeout=10)
+        headers = {
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+            ),
+            "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8",
+            "Cookie": "CONSENT=YES+cb.20210328-17-p0.en+FX+999",
+        }
+        resp = session.get(target, headers=headers, timeout=12)
         if resp.status_code == 200:
-            m = re.search(r'"channelId":"(UC[a-zA-Z0-9_-]+)"', resp.text) or re.search(
-                r'"externalId":"(UC[a-zA-Z0-9_-]+)"', resp.text
+            patterns = (
+                r'<link[^>]+rel="canonical"[^>]+href="https://www\.youtube\.com/channel/(UC[a-zA-Z0-9_-]{15,})"',
+                r'<meta[^>]+itemprop="(?:channelId|identifier)"[^>]+content="(UC[a-zA-Z0-9_-]{15,})"',
+                r'"externalId"\s*:\s*"(UC[a-zA-Z0-9_-]{15,})"',
+                r'"channelId"\s*:\s*"(UC[a-zA-Z0-9_-]{15,})"',
+                r'"browseId"\s*:\s*"(UC[a-zA-Z0-9_-]{15,})"',
             )
-            if m:
-                return m.group(1)
+            for pat in patterns:
+                m = re.search(pat, resp.text)
+                if m:
+                    return m.group(1)
     except Exception as exc:
-        logger.warning("Failed to resolve YouTube channel ID for %s: %s", url, exc)
+        logger.warning("Failed to resolve YouTube channel ID for %s: %s", target, exc)
 
     return ""
 
@@ -593,6 +625,63 @@ def _build_news_queries(mode: str, daily_data: dict[str, Any] | None) -> tuple[l
     return list(dict.fromkeys(kr_queries)), list(dict.fromkeys(en_queries))
 
 
+def infer_stage_for_kst(hhmm: str | None = None) -> str:
+    """Map current KST HH:MM to the active briefing bucket stage for news_sync."""
+    t = hhmm or now_kst().strftime("%H:%M")
+    if t < "09:00":
+        return "pre_market"
+    if t < "16:05":
+        return "regular_close"
+    if t < "19:30":
+        return "after_market"
+    return "final_close"
+
+
+def refresh_pending_youtube_sources(
+    daily_data: dict[str, Any],
+    target_date: str,
+) -> list[tuple[str, int, dict[str, Any]]]:
+    """Recheck same-day YouTube posts that lacked transcripts and prepare upgrades when available."""
+    upgrades: list[tuple[str, int, dict[str, Any]]] = []
+    sources_map = daily_data.get("sources", {})
+    for bucket in ("pre_market", "regular_close", "after_market_diff", "final_diff"):
+        items = sources_map.get(bucket, [])
+        if not isinstance(items, list):
+            continue
+        for idx, item in enumerate(items):
+            if item.get("kind") != "youtube" or item.get("transcript_used"):
+                continue
+            pub_at = str(item.get("published_at", ""))
+            if target_date and pub_at and not pub_at.startswith(target_date):
+                continue
+
+            vid = ""
+            raw_id = str(item.get("id", ""))
+            if raw_id.startswith("yt:"):
+                vid = raw_id[3:]
+            if not vid:
+                m_vid = re.search(r"[?&]v=([A-Za-z0-9_-]{6,})", str(item.get("url", "")))
+                if m_vid:
+                    vid = m_vid.group(1)
+            if not vid:
+                continue
+
+            transcript = _extract_youtube_transcript(vid)
+            if not transcript or len(transcript) < 80:
+                continue
+
+            refreshed = dict(item)
+            refreshed["transcript_used"] = True
+            refreshed["raw_text"] = transcript[:12000]
+            refreshed["overview_summary"] = ""
+            refreshed["detailed_summary"] = ""
+            refreshed["ai_summary"] = ""
+            upgrades.append((bucket, idx, refreshed))
+            logger.info("YouTube late transcript now available for %s (%s)", vid, bucket)
+
+    return upgrades
+
+
 def _filter_and_dedup_items(
     raw_items: list[dict[str, Any]],
     seen_dict: dict[str, Any],
@@ -619,12 +708,14 @@ def _filter_and_dedup_items(
         if pub_dt and pub_dt < cutoff_dt:
             continue
 
+        url_val = raw.get("url", "")
+        canon = canonicalize_url(url_val)
         dedup_key = make_dedup_key(
-            url=raw.get("url", ""),
+            url=url_val,
             title=raw.get("title", ""),
             explicit_id=raw.get("_dedup_id", ""),
         )
-        if dedup_key in seen_dict or dedup_key in seen_batch_keys:
+        if dedup_key in seen_dict or dedup_key in seen_batch_keys or (canon and canon in seen_dict):
             continue
 
         fp = normalize_title_fingerprint(raw.get("title", ""))
@@ -851,25 +942,30 @@ def collect_news_and_sources(
     seen_path: Path | None = None,
     sources_path: Path | None = None,
     target_date: str | None = None,
+    extra_seen_keys: set[str] | None = None,
 ) -> dict[str, Any]:
     """Collect Diff-filtered news and subscription sources for the specified pipeline mode."""
     load_env()
     session = get_http_session()
     sources_cfg = read_json(sources_path or SOURCES_PATH, default={}) or {}
     seen_data = load_seen_news(seen_path)
-    seen_dict = seen_data.get("items", {})
+    seen_dict: dict[str, Any] = dict(seen_data.get("items", {}))
+    for k in extra_seen_keys or ():
+        if k:
+            seen_dict.setdefault(k, True)
 
     now_dt = now_kst()
     date_str = target_date or (daily_data or {}).get("date") or now_dt.strftime("%Y-%m-%d")
+    effective_stage = infer_stage_for_kst(now_dt.strftime("%H:%M")) if mode == "news_sync" else mode
 
-    if mode in ("after_market", "final_close"):
+    if effective_stage in ("after_market", "final_close"):
         news_cutoff = now_dt - timedelta(hours=12)
         src_cutoff = now_dt - timedelta(hours=24)
     else:
         news_cutoff = now_dt - timedelta(hours=26)
         src_cutoff = now_dt - timedelta(hours=48)
 
-    kr_queries, en_queries = _build_news_queries(mode, daily_data)
+    kr_queries, en_queries = _build_news_queries(effective_stage, daily_data)
 
     raw_news: list[dict[str, Any]] = []
     for q in kr_queries:
@@ -879,9 +975,9 @@ def collect_news_and_sources(
     for q in en_queries:
         raw_news.extend(fetch_google_news_rss(session, q, lang="en", limit=5))
 
-    max_news = 12 if mode in ("after_market", "final_close") else 22
+    max_news = 12 if effective_stage in ("after_market", "final_close") else 22
     filtered_news, news_keys = _filter_and_dedup_items(
-        raw_news, seen_dict=seen_dict, cutoff_dt=news_cutoff, stage=mode, max_items=max_news
+        raw_news, seen_dict=seen_dict, cutoff_dt=news_cutoff, stage=effective_stage, max_items=max_news
     )
 
     raw_sources: list[dict[str, Any]] = []
@@ -898,20 +994,22 @@ def collect_news_and_sources(
     raw_sources.extend(fetch_telegram_sources(session, sources_cfg, cutoff_dt=src_cutoff, seen_dict=seen_dict))
 
     filtered_sources, src_keys = _filter_and_dedup_items(
-        raw_sources, seen_dict=seen_dict, cutoff_dt=src_cutoff, stage=mode, max_items=20
+        raw_sources, seen_dict=seen_dict, cutoff_dt=src_cutoff, stage=effective_stage, max_items=20
     )
 
     sector_hints: dict[str, list[str]] = {}
-    if daily_data is not None:
+    if daily_data is not None and mode != "news_sync":
         sector_hints = match_stock_news(session, daily_data, filtered_news, mode=mode)
 
     logger.info(
-        "Collected Diff items (mode=%s): news=%d, sources=%d",
+        "Collected Diff items (mode=%s, stage=%s): news=%d, sources=%d",
         mode,
+        effective_stage,
         len(filtered_news),
         len(filtered_sources),
     )
     return {
+        "effective_stage": effective_stage,
         "news": filtered_news,
         "sources": filtered_sources,
         "sector_news_hints": sector_hints,

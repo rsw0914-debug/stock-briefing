@@ -31,11 +31,6 @@
       "group": "kr_global"
     },
     {
-      "proName": "AMEX:EWY",
-      "title": "한국ETF(EWY)",
-      "group": "kr_global"
-    },
-    {
       "proName": "FX_IDC:USDKRW",
       "title": "원/달러 환율",
       "group": "kr_global"
@@ -44,6 +39,92 @@
       "proName": "TVC:USOIL",
       "title": "WTI 원유",
       "group": "kr_global"
+    }
+  ],
+  "snapshot_indices": [
+    {
+      "key": "nasdaq_futures",
+      "name": "나스닥100 선물",
+      "symbol": "NQ=F",
+      "market": "US_FUT",
+      "unit": "pt"
+    },
+    {
+      "key": "sp500_futures",
+      "name": "S&P500 선물",
+      "symbol": "ES=F",
+      "market": "US_FUT",
+      "unit": "pt"
+    },
+    {
+      "key": "nasdaq",
+      "name": "나스닥 종합",
+      "symbol": "^IXIC",
+      "market": "US",
+      "unit": "pt"
+    },
+    {
+      "key": "sp500",
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "market": "US",
+      "unit": "pt"
+    },
+    {
+      "key": "dow",
+      "name": "다우존스",
+      "symbol": "^DJI",
+      "market": "US",
+      "unit": "pt"
+    },
+    {
+      "key": "sox",
+      "name": "필라델피아 반도체",
+      "symbol": "^SOX",
+      "market": "US",
+      "unit": "pt"
+    },
+    {
+      "key": "kospi",
+      "name": "코스피",
+      "symbol": "^KS11",
+      "market": "KR",
+      "unit": "pt"
+    },
+    {
+      "key": "kosdaq",
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "market": "KR",
+      "unit": "pt"
+    },
+    {
+      "key": "usdkrw",
+      "name": "원/달러 환율",
+      "symbol": "KRW=X",
+      "market": "FX",
+      "unit": "원"
+    },
+    {
+      "key": "dxy",
+      "name": "달러인덱스",
+      "symbol": "DX-Y.NYB",
+      "market": "FX",
+      "unit": "pt"
+    },
+    {
+      "key": "wti",
+      "name": "WTI 원유",
+      "symbol": "CL=F",
+      "market": "CMDTY",
+      "unit": "$"
+    },
+    {
+      "key": "gold",
+      "name": "국제 금",
+      "symbol": "GC=F",
+      "market": "CMDTY",
+      "unit": "$"
     }
   ],
   "kr_filters": {

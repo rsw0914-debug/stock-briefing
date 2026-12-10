@@ -77,31 +77,24 @@
     </div>
   </header>
 
-  <!-- Indices Strip (Deduplicated: Live TV Bar on Today vs Closed Snapshots on Past Dates) -->
+  <!-- Indices Cards Grid (3 Groups: US / KR / Global) + Live Green / Closed Gray Status -->
   <section class="market-bar" aria-label="주요 지수">
     <div class="container">
-      <!-- Real-Time TradingView Section -->
-      <div id="realtime-section" class="realtime-section">
+      <div id="holiday-banner" class="holiday-banner hidden" role="status"></div>
+      <div id="indices-groups-container" class="indices-groups-stack"></div>
+
+      <!-- Optional Fallback TradingView Toggle (only revealed if direct CORS live quotes are blocked) -->
+      <div id="realtime-fallback-box" class="realtime-fallback-box hidden">
         <div class="realtime-head">
-          <div class="status-pill live" id="realtime-status-pill">
-            <span class="status-dot live" id="realtime-status-dot" aria-hidden="true"></span>
-            <span id="realtime-status-text">실시간 지수</span>
-          </div>
-          <button type="button" class="btn-link-muted hidden" id="btn-toggle-realtime" aria-expanded="false">
-            실시간 지수 펼치기 ▾
+          <span class="nf-meta">실시간 시세 직접 연동이 제한되어 보조 시세 바를 사용할 수 있습니다.</span>
+          <button type="button" class="btn-link-muted" id="btn-toggle-realtime" aria-expanded="false">
+            실시간 시세 펼치기 ▾
           </button>
         </div>
-        <div class="tv-wrap" id="tv-wrap">
+        <div class="tv-wrap hidden" id="tv-wrap">
           <div id="tv-ticker-container" class="tv-rows-stack"></div>
         </div>
       </div>
-
-      <!-- Holiday Notice -->
-      <div id="holiday-banner" class="holiday-banner hidden" role="status"></div>
-
-      <!-- Compact KOSPI200 Night Futures Badge (Shown on Today View) + Closing Snapshot Strip (Past Dates) -->
-      <div id="night-futures-bar" class="night-futures-bar hidden"></div>
-      <div id="snapshot-strip" class="snapshot-strip hidden"></div>
     </div>
   </section>
 
@@ -238,7 +231,10 @@
         <!-- Area B: Subscription Sources -->
         <section class="surface sources-col" id="sources-col">
           <div class="section-header">
-            <h2 class="section-title">구독 소스 요약</h2>
+            <div class="title-with-meta">
+              <h2 class="section-title">구독 소스 요약</h2>
+              <span class="meta-inline num" id="news-sync-time-meta"></span>
+            </div>
             <button type="button" class="btn-outline btn-sm" id="btn-manage-sources">구독 목록 · 관리</button>
           </div>
           <div class="pill-group mb-14" id="source-kind-filters">
@@ -444,13 +440,14 @@
               <input type="text" id="new-source-name" class="text-input" placeholder="예: 삼프로TV" required />
             </div>
             <div class="form-group mb-0">
-              <label for="new-source-id">채널 ID / URL</label>
-              <input type="text" id="new-source-id" class="text-input" placeholder="UC... 또는 https://..." required />
+              <label for="new-source-id">채널 ID / 핸들 / URL</label>
+              <input type="text" id="new-source-id" class="text-input" placeholder="UC..., @핸들 또는 https://..." required />
             </div>
             <div class="source-add-submit">
               <button type="submit" class="btn-primary btn-sm">추가</button>
             </div>
           </div>
+          <div id="source-add-error" class="form-inline-error hidden" role="alert"></div>
         </form>
 
         <div id="sources-manager-list" class="sources-manager-list"></div>

@@ -20,6 +20,48 @@
     final_close: { label: "장 마감 브리핑(20:05)", short: "마감", cutoff: "20:00", sched: "20:05" },
   };
 
+  const INDEX_GROUPS = [
+    {
+      id: "us",
+      label: "미국 (지수 · 선물)",
+      gridClass: "snap-grid-us",
+      items: [
+        { key: "nasdaq_futures", name: "나스닥100 선물", cnbc: "@ND.1", kind: "us_fut", decimals: 2 },
+        { key: "sp500_futures", name: "S&P500 선물", cnbc: "@SP.1", kind: "us_fut", decimals: 2 },
+        { key: "nasdaq", name: "나스닥 종합", cnbc: ".IXIC", kind: "us_cash", decimals: 2 },
+        { key: "sp500", name: "S&P 500", cnbc: ".SPX", kind: "us_cash", decimals: 2 },
+        { key: "dow", name: "다우존스", cnbc: ".DJI", kind: "us_cash", decimals: 2 },
+        { key: "sox", name: "필라델피아 반도체", cnbc: ".SOX", kind: "us_cash", decimals: 2 },
+      ],
+    },
+    {
+      id: "kr",
+      label: "국내",
+      gridClass: "snap-grid-kr",
+      items: [
+        { key: "kospi", name: "코스피", cnbc: ".KS11", kind: "kr_cash", decimals: 2 },
+        { key: "kosdaq", name: "코스닥", cnbc: ".KQ11", kind: "kr_cash", decimals: 2 },
+        { key: "night_futures", name: "코스피200 야간선물", cnbc: null, kind: "night_fut", decimals: 2 },
+      ],
+    },
+    {
+      id: "global",
+      label: "그 외 (환율 · 원자재)",
+      gridClass: "snap-grid-global",
+      items: [
+        { key: "usdkrw", name: "원/달러 환율", cnbc: "KRW=", kind: "global_fut", decimals: 2 },
+        { key: "dxy", name: "달러인덱스", cnbc: ".DXY", kind: "global_fut", decimals: 2 },
+        { key: "wti", name: "WTI 원유", cnbc: "@CL.1", kind: "global_fut", decimals: 2 },
+        { key: "gold", name: "국제 금", cnbc: "@GC.1", kind: "global_fut", decimals: 2 },
+      ],
+    },
+  ];
+
+  const CNBC_QUOTE_URL =
+    "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol" +
+    "?symbols=.IXIC|.SPX|.DJI|.SOX|.KS11|.KQ11|KRW=|.DXY|@ND.1|@SP.1|@CL.1|@GC.1" +
+    "&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json";
+
   const DEFAULT_UI_CONFIG = {
     tradingview_tickers: [
       { proName: "CAPITALCOM:US100", title: "나스닥100 선물", group: "us" },
@@ -28,7 +70,6 @@
       { proName: "FOREXCOM:SPXUSD", title: "S&P 500", group: "us" },
       { proName: "FOREXCOM:DJI", title: "다우존스", group: "us" },
       { proName: "INDEX:KSIC", title: "코스피", group: "kr_global" },
-      { proName: "AMEX:EWY", title: "한국 MSCI ETF", group: "kr_global" },
       { proName: "FX_IDC:USDKRW", title: "원/달러 환율", group: "kr_global" },
       { proName: "TVC:USOIL", title: "WTI 원유", group: "kr_global" },
     ],
@@ -48,8 +89,11 @@
     sourcesDraft: null,
     renderedSourceMap: {},
     currentDate: "",
-    realtimeExpanded: true,
+    realtimeExpanded: false,
     lastTvTheme: "",
+    liveQuotes: {},
+    liveQuoteStatus: "idle",
+    livePollTimer: null,
 
     // Tab 1 controls
     usGroup: "all",
@@ -176,30 +220,123 @@
     return dOnly ? dOnly[1] : s.slice(0, 11);
   }
 
-  function getKstGlobalMarketStatus() {
+  function getMarketOpenByKind(daily) {
+    const todayKst = todayKstStr();
+    const isLiveView =
+      state.currentDate === todayKst ||
+      (Boolean(state.indexData.latest_date) && state.currentDate === state.indexData.latest_date);
+
+    if (!isLiveView) {
+      return { isLiveView: false, kr_cash: false, us_fut: false, us_cash: false, global_fut: false, night_fut: false };
+    }
+
     try {
-      const parts = new Intl.DateTimeFormat("en-US", {
+      const kstParts = new Intl.DateTimeFormat("en-US", {
         timeZone: "Asia/Seoul",
         weekday: "short",
         hour: "2-digit",
         minute: "2-digit",
         hour12: false,
       }).formatToParts(new Date());
-      const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
-      const wk = map.weekday || "Mon";
-      const hhmm = `${map.hour || "09"}:${map.minute || "00"}`;
-      const isGlobalLive =
-        (wk === "Mon" && hhmm >= "07:00") ||
-        wk === "Tue" ||
-        wk === "Wed" ||
-        wk === "Thu" ||
-        wk === "Fri" ||
-        (wk === "Sat" && hhmm < "06:30");
-      const isKrLive = ["Mon", "Tue", "Wed", "Thu", "Fri"].includes(wk) && hhmm >= "09:00" && hhmm <= "15:35";
-      return { isGlobalLive, isKrLive };
+      const kMap = Object.fromEntries(kstParts.map((p) => [p.type, p.value]));
+      const kWk = kMap.weekday || "Mon";
+      const kHHMM = `${kMap.hour === "24" ? "00" : kMap.hour || "09"}:${kMap.minute || "00"}`;
+
+      const nyParts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/New_York",
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).formatToParts(new Date());
+      const nMap = Object.fromEntries(nyParts.map((p) => [p.type, p.value]));
+      const nWk = nMap.weekday || "Mon";
+      const nHHMM = `${nMap.hour === "24" ? "00" : nMap.hour || "09"}:${nMap.minute || "00"}`;
+
+      const krHolidayClosed = daily && daily.date === todayKst && daily.market_status && daily.market_status.kr_open === false;
+      const kr_cash =
+        !krHolidayClosed &&
+        ["Mon", "Tue", "Wed", "Thu", "Fri"].includes(kWk) &&
+        kHHMM >= "09:00" &&
+        kHHMM <= "15:30";
+
+      const global_fut =
+        (kWk === "Mon" && kHHMM >= "08:00") ||
+        ["Tue", "Wed", "Thu", "Fri"].includes(kWk) ||
+        (kWk === "Sat" && kHHMM < "07:00");
+
+      const us_cash =
+        ["Mon", "Tue", "Wed", "Thu", "Fri"].includes(nWk) &&
+        nHHMM >= "09:30" &&
+        nHHMM <= "16:00";
+
+      return { isLiveView: true, kr_cash, us_fut: global_fut, us_cash, global_fut, night_fut: false };
     } catch (e) {
-      return { isGlobalLive: true, isKrLive: false };
+      return { isLiveView: true, kr_cash: false, us_fut: false, us_cash: false, global_fut: false, night_fut: false };
     }
+  }
+
+  function parseNumericQuote(val) {
+    if (val === null || val === undefined) return null;
+    const raw = String(val).trim();
+    if (/^unch(?:anged)?$/i.test(raw)) return 0;
+    const cleaned = raw.replace(/[,%+\s]/g, "");
+    if (!cleaned || cleaned === "-") return null;
+    const num = Number(cleaned);
+    return Number.isFinite(num) ? num : null;
+  }
+
+  async function fetchLiveQuotes() {
+    const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const timer = controller ? setTimeout(() => controller.abort(), 6500) : null;
+    try {
+      const res = await fetch(CNBC_QUOTE_URL, {
+        cache: "no-store",
+        signal: controller ? controller.signal : undefined,
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = await res.json();
+      const list = (((json || {}).FormattedQuoteResult || {}).FormattedQuote || []);
+      const parsedMap = {};
+      let validCount = 0;
+      for (const q of list) {
+        const sym = q && q.symbol;
+        const last = parseNumericQuote(q && q.last);
+        if (!sym || last === null || String(q.code) === "1") continue;
+        parsedMap[sym] = {
+          close: last,
+          change: parseNumericQuote(q.change),
+          change_pct: parseNumericQuote(q.change_pct),
+          last_timedate: q.last_timedate || "",
+        };
+        validCount += 1;
+      }
+      if (validCount === 0) throw new Error("Empty quote response");
+      state.liveQuotes = parsedMap;
+      state.liveQuoteStatus = "ok";
+    } catch (e) {
+      state.liveQuoteStatus = "error";
+    } finally {
+      if (timer) clearTimeout(timer);
+      renderMarketBar();
+    }
+  }
+
+  function ensureLiveQuotePolling() {
+    if (state.livePollTimer) {
+      clearInterval(state.livePollTimer);
+      state.livePollTimer = null;
+    }
+    const openMap = getMarketOpenByKind(state.dailyData);
+    if (!openMap.isLiveView) return;
+    fetchLiveQuotes();
+    state.livePollTimer = setInterval(() => {
+      if (document.visibilityState === "hidden") return;
+      const curOpen = getMarketOpenByKind(state.dailyData);
+      if (curOpen.kr_cash || curOpen.us_fut || curOpen.us_cash || curOpen.global_fut) {
+        fetchLiveQuotes();
+      }
+    }, 45000);
   }
 
   function categoryCssKey(cat) {
@@ -235,7 +372,9 @@
       sun.classList.toggle("hidden", theme !== "dark");
       moon.classList.toggle("hidden", theme === "dark");
     }
-    renderTradingViewTicker(true);
+    if (state.realtimeExpanded) {
+      renderTradingViewTicker(true);
+    }
   }
 
   function buildTradingViewRow(label, symbols, trackWidth, theme) {
@@ -340,7 +479,7 @@
 
   function renderTradingViewTicker(force = false) {
     const container = $("tv-ticker-container");
-    if (!container) return;
+    if (!container || !state.realtimeExpanded) return;
 
     const theme = getCurrentTheme();
     if (!force && state.lastTvTheme === theme && container.childElementCount > 0) return;
@@ -398,7 +537,7 @@
       };
     }
 
-    renderTradingViewTicker(true);
+    if (state.realtimeExpanded) renderTradingViewTicker(true);
 
     if (idxData && Array.isArray(idxData.dates)) {
       state.indexData = idxData;
@@ -430,17 +569,14 @@
     $("date-picker").value = dateStr;
     updateDateNavButtons();
 
-    // Default real-time ticker expansion: open on Today or Latest Briefing (including post-midnight hours)
-    const isLatestView =
-      dateStr === todayKstStr() ||
-      (Boolean(state.indexData.latest_date) && dateStr === state.indexData.latest_date);
-    state.realtimeExpanded = isLatestView;
+    state.realtimeExpanded = false;
 
     const daily = await fetchJsonSafe(`./data/daily/${dateStr}.json`);
     state.dailyData = daily;
 
     renderHeaderStatus();
     renderMarketBar();
+    ensureLiveQuotePolling();
     renderTab1();
     renderTab2();
     updateTabCounts();
@@ -534,140 +670,135 @@
     });
   }
 
-  // ---------- Indices Bar (Deduplicated + Live Green / Closed Gray Dots) ----------
+  // ---------- Indices Bar (3 Groups: US / KR / Global Cards + Live Green / Closed Gray Dots) ----------
+  function renderIndexCard(itemDef, snapMap, night, openMap) {
+    let closeVal = null;
+    let chgVal = null;
+    let pctVal = null;
+    let isLive = false;
+    let subMetaHtml = "";
+
+    if (itemDef.key === "night_futures") {
+      if (night && night.close !== null && night.close !== undefined) {
+        closeVal = night.close;
+        chgVal = night.change;
+        pctVal = night.change_pct;
+        if (night.regular_close) {
+          subMetaHtml = `<div class="snap-sub num">정규 ${formatNumber(night.regular_close, 2)}</div>`;
+        }
+      }
+    } else {
+      const snap = snapMap[itemDef.key];
+      const liveQ = itemDef.cnbc ? state.liveQuotes[itemDef.cnbc] : null;
+      const canUseLive = Boolean(openMap.isLiveView && openMap[itemDef.kind] && liveQ && liveQ.close !== null);
+      if (canUseLive) {
+        closeVal = liveQ.close;
+        chgVal = liveQ.change;
+        pctVal = liveQ.change_pct;
+        isLive = true;
+      } else if (snap) {
+        closeVal = snap.close;
+        chgVal = snap.change;
+        pctVal = snap.change_pct;
+      }
+    }
+
+    const hasVal = closeVal !== null && closeVal !== undefined && !Number.isNaN(Number(closeVal));
+    const cls = hasVal ? trendClass(pctVal) : "flat";
+    const stateHtml = isLive
+      ? `<span class="snap-state live"><span class="status-dot live" aria-hidden="true"></span>실시간</span>`
+      : `<span class="snap-state"><span class="status-dot closed" aria-hidden="true"></span>마감</span>`;
+
+    const chgHtml = hasVal
+      ? `${formatSigned(chgVal, itemDef.decimals)} (${formatSigned(pctVal, 2, "%")})${subMetaHtml}`
+      : `<span class="snap-sub">데이터 대기 중</span>`;
+
+    return `
+      <div class="snap-card">
+        <div class="snap-label">
+          <span class="snap-name">${escapeHtml(itemDef.name)}</span>
+          ${stateHtml}
+        </div>
+        <div class="snap-value num">${hasVal ? formatNumber(closeVal, itemDef.decimals) : "-"}</div>
+        <div class="snap-change num ${cls}">${chgHtml}</div>
+      </div>
+    `;
+  }
+
   function renderMarketBar() {
     const daily = state.dailyData;
-    const isLatestView =
-      state.currentDate === todayKstStr() ||
-      (Boolean(state.indexData.latest_date) && state.currentDate === state.indexData.latest_date);
-    const toggleBtn = $("btn-toggle-realtime");
-    const tvWrap = $("tv-wrap");
-    const nightBar = $("night-futures-bar");
-    const strip = $("snapshot-strip");
     const banner = $("holiday-banner");
+    const groupsContainer = $("indices-groups-container");
+    const fallbackBox = $("realtime-fallback-box");
+    const tvWrap = $("tv-wrap");
+    const toggleBtn = $("btn-toggle-realtime");
 
-    // 0. Reflect real KST opening hours on Live Green / Closed Gray status pill
-    const mktStatus = getKstGlobalMarketStatus();
-    const rtPill = $("realtime-status-pill");
-    const rtDot = $("realtime-status-dot");
-    const rtText = $("realtime-status-text");
-    if (rtPill && rtDot && rtText) {
-      rtPill.classList.toggle("live", mktStatus.isGlobalLive);
-      rtDot.classList.toggle("live", mktStatus.isGlobalLive);
-      rtDot.classList.toggle("closed", !mktStatus.isGlobalLive);
-      rtText.textContent = mktStatus.isGlobalLive
-        ? mktStatus.krLive
-          ? "실시간"
-          : "실시간 (글로벌 선물·환율)"
-        : "마감 (주말 휴장)";
-    }
-
-    // 1. Real-time TradingView area
-    if (isLatestView) {
-      toggleBtn.classList.add("hidden");
-      tvWrap.classList.remove("hidden");
-    } else {
-      toggleBtn.classList.remove("hidden");
-      toggleBtn.textContent = state.realtimeExpanded ? "실시간 지수 접기 ▴" : "실시간 지수 펼치기 ▾";
-      toggleBtn.setAttribute("aria-expanded", String(state.realtimeExpanded));
-      tvWrap.classList.toggle("hidden", !state.realtimeExpanded);
-    }
+    if (!groupsContainer) return;
 
     if (!daily) {
-      banner.classList.add("hidden");
-      nightBar.classList.add("hidden");
-      strip.classList.remove("hidden");
-      strip.innerHTML = `<div class="empty-state" style="grid-column:1/-1">선택된 날짜(${escapeHtml(
+      if (banner) banner.classList.add("hidden");
+      if (fallbackBox) fallbackBox.classList.add("hidden");
+      groupsContainer.innerHTML = `<div class="empty-state">선택된 날짜(${escapeHtml(
         state.currentDate
       )})의 브리핑 데이터가 없습니다.</div>`;
       return;
     }
 
-    // 2. Holiday Notice
+    // 1. Holiday Notice
     const ms = daily.market_status || {};
-    if (ms.kr_open === false && ms.holiday_notice) {
-      banner.textContent = ms.holiday_notice;
-      banner.classList.remove("hidden");
-    } else {
-      banner.classList.add("hidden");
+    if (banner) {
+      if (ms.kr_open === false && ms.holiday_notice) {
+        banner.textContent = ms.holiday_notice;
+        banner.classList.remove("hidden");
+      } else {
+        banner.classList.add("hidden");
+      }
     }
 
+    // 2. Build Lookup Maps & Open Status
+    const openMap = getMarketOpenByKind(daily);
+    const snapMap = {};
+    for (const s of (daily.indices || {}).snapshots || []) {
+      if (s && s.key) snapMap[s.key] = s;
+    }
     const night = (daily.indices || {}).kospi200_night_futures;
 
-    // 3. Today / Latest Briefing View: NO duplicate snapshot cards; show ONLY single compact KOSPI200 Night Futures card
-    if (isLatestView) {
-      strip.classList.add("hidden");
-      strip.innerHTML = "";
+    const usGroup = INDEX_GROUPS[0];
+    const krGroup = INDEX_GROUPS[1];
+    const globalGroup = INDEX_GROUPS[2];
 
-      if (night && night.close !== null && night.close !== undefined) {
-        const cls = trendClass(night.change_pct);
-        const regText = night.regular_close ? `정규 ${formatNumber(night.regular_close, 2)}` : "";
-        const obsTime = extractHHMM(night.observed_at) || "06:00";
-        nightBar.innerHTML = `
-          <div class="nf-left">
-            <span class="status-pill"><span class="status-dot closed" aria-hidden="true"></span>마감</span>
-            <span class="nf-name">코스피200 야간선물</span>
-            <span class="nf-meta num">${escapeHtml(night.contract || "")} · ${escapeHtml(obsTime)} 종가${
-          regText ? ` · ${escapeHtml(regText)}` : ""
-        }</span>
-          </div>
-          <div class="nf-right">
-            <span class="nf-val num">${formatNumber(night.close, 2)}</span>
-            <span class="nf-chg num ${cls}">${formatSigned(night.change, 2)} (${formatSigned(
-          night.change_pct,
-          2,
-          "%"
-        )})</span>
-          </div>
-        `;
-        nightBar.classList.remove("hidden");
+    const renderGroupBlock = (grp) => `
+      <div class="index-group-block">
+        <div class="index-group-head">
+          <span class="index-group-title">${escapeHtml(grp.label)}</span>
+        </div>
+        <div class="snap-grid ${escapeHtml(grp.gridClass)}">
+          ${grp.items.map((itemDef) => renderIndexCard(itemDef, snapMap, night, openMap)).join("")}
+        </div>
+      </div>
+    `;
+
+    groupsContainer.innerHTML = `
+      ${renderGroupBlock(usGroup)}
+      <div class="indices-secondary-row">
+        ${renderGroupBlock(krGroup)}
+        ${renderGroupBlock(globalGroup)}
+      </div>
+    `;
+
+    // 3. Auxiliary Fallback TradingView Toggle ONLY if live CORS quote fetch failed while markets are open
+    const anyMarketOpen = openMap.isLiveView && (openMap.kr_cash || openMap.us_fut || openMap.us_cash || openMap.global_fut);
+    if (fallbackBox && tvWrap && toggleBtn) {
+      if (anyMarketOpen && state.liveQuoteStatus === "error") {
+        fallbackBox.classList.remove("hidden");
+        toggleBtn.textContent = state.realtimeExpanded ? "실시간 시세 접기 ▴" : "실시간 시세 펼치기 ▾";
+        toggleBtn.setAttribute("aria-expanded", String(state.realtimeExpanded));
+        tvWrap.classList.toggle("hidden", !state.realtimeExpanded);
       } else {
-        nightBar.classList.add("hidden");
+        fallbackBox.classList.add("hidden");
+        tvWrap.classList.add("hidden");
       }
-      return;
     }
-
-    // 4. Past Date View: hide compact bar, show full historical closing snapshot cards with Closed Gray Dots
-    nightBar.classList.add("hidden");
-    nightBar.innerHTML = "";
-    strip.classList.remove("hidden");
-
-    const cards = [];
-    if (night && night.close !== null && night.close !== undefined) {
-      const cls = trendClass(night.change_pct);
-      const regText = night.regular_close ? `정규 ${formatNumber(night.regular_close, 2)}` : "";
-      cards.push(`
-        <div class="snap-card">
-          <div class="snap-label">
-            <span>코스피200 야간선물</span>
-            <span class="snap-state"><span class="status-dot closed" aria-hidden="true"></span>마감</span>
-          </div>
-          <div class="snap-value num">${formatNumber(night.close, 2)}</div>
-          <div class="snap-change num ${cls}">
-            ${formatSigned(night.change, 2)} (${formatSigned(night.change_pct, 2, "%")})
-            ${regText ? `<span class="nf-meta"> · ${escapeHtml(regText)}</span>` : ""}
-          </div>
-        </div>
-      `);
-    }
-
-    for (const s of (daily.indices || {}).snapshots || []) {
-      const cls = trendClass(s.change_pct);
-      cards.push(`
-        <div class="snap-card">
-          <div class="snap-label">
-            <span>${escapeHtml(s.name)}</span>
-            <span class="snap-state"><span class="status-dot closed" aria-hidden="true"></span>마감</span>
-          </div>
-          <div class="snap-value num">${formatNumber(s.close, 2)}</div>
-          <div class="snap-change num ${cls}">
-            ${formatSigned(s.change, 2)} (${formatSigned(s.change_pct, 2, "%")})
-          </div>
-        </div>
-      `);
-    }
-
-    strip.innerHTML = cards.join("");
   }
 
   function isSourceAllowedForDate(item, dailyDate) {
@@ -1198,6 +1329,11 @@
   function renderSourcesColumn() {
     const daily = state.dailyData;
     const container = $("sources-list-container");
+    const syncMetaEl = $("news-sync-time-meta");
+    if (syncMetaEl) {
+      const syncTs = daily && (daily.news_synced_at || daily.updated_at);
+      syncMetaEl.textContent = syncTs ? `동기화 ${formatShortNewsTime(syncTs)}` : "";
+    }
     state.renderedSourceMap = {};
     if (!daily || !daily.sources) {
       container.innerHTML = `<div class="empty-state">구독 소스 데이터가 없습니다.</div>`;
@@ -1291,12 +1427,25 @@
     };
   }
 
+  function setSourceAddError(msg) {
+    const errEl = $("source-add-error");
+    if (!errEl) return;
+    if (msg) {
+      errEl.textContent = msg;
+      errEl.classList.remove("hidden");
+    } else {
+      errEl.textContent = "";
+      errEl.classList.add("hidden");
+    }
+  }
+
   async function openSourcesModal() {
     if (!state.sourcesData || (!state.sourcesData.youtube.length && !state.sourcesData.naver_blog.length && !state.sourcesData.telegram_public.length)) {
       const fresh = await fetchJsonSafe("./data/sources.json");
       if (fresh) state.sourcesData = cloneSources(fresh);
     }
     state.sourcesDraft = cloneSources(state.sourcesData);
+    setSourceAddError("");
     $("sources-modal-feedback").textContent = "";
     renderSourcesManagerList();
     $("sources-modal").classList.remove("hidden");
@@ -1311,22 +1460,57 @@
   function parseSourceEntry(kind, name, rawIdOrUrl) {
     const cleanName = name.trim();
     const raw = rawIdOrUrl.trim();
-    if (!cleanName || !raw) return { error: "채널명과 ID/URL을 모두 입력해 주세요." };
+    if (!cleanName || !raw) return { error: "채널명과 ID / 핸들 / URL을 모두 입력해 주세요." };
 
     if (kind === "youtube") {
-      const ucMatch = raw.match(/(UC[A-Za-z0-9_-]{10,})/);
-      if (!ucMatch) {
-        return { error: "유튜브 RSS 수집을 위해 UC... 형식의 채널 ID 또는 /channel/UC... URL을 입력해 주세요." };
+      const ucMatch = raw.match(/(UC[A-Za-z0-9_-]{15,})/);
+      if (ucMatch) {
+        return {
+          entry: { name: cleanName, channel_id: ucMatch[1], enabled: true },
+        };
+      }
+      const handleUrlMatch = raw.match(/youtube\.com\/(@[^/?#\s]+)/i);
+      if (handleUrlMatch) {
+        const handle = decodeURIComponent(handleUrlMatch[1]);
+        return {
+          entry: {
+            name: cleanName,
+            handle,
+            url: `https://www.youtube.com/${handle}`,
+            enabled: true,
+          },
+        };
+      }
+      if (/^@[^\s/?#]{2,}$/.test(raw)) {
+        return {
+          entry: {
+            name: cleanName,
+            handle: raw,
+            url: `https://www.youtube.com/${raw}`,
+            enabled: true,
+          },
+        };
+      }
+      if (/^https?:\/\/(?:www\.|m\.)?youtube\.com\/(?:c|user)\/[^/?#\s]+/i.test(raw)) {
+        return {
+          entry: {
+            name: cleanName,
+            url: raw.split(/[?#]/)[0],
+            enabled: true,
+          },
+        };
       }
       return {
-        entry: { name: cleanName, channel_id: ucMatch[1], enabled: true },
+        error: "유튜브 채널 ID(UC...), @핸들(예: @futuresnow), 또는 https://www.youtube.com/@... URL을 입력해 주세요.",
       };
     }
 
     if (kind === "naver_blog") {
       const blogMatch = raw.match(/blog\.naver\.com\/([A-Za-z0-9_.-]+)/i);
       const blogId = blogMatch ? blogMatch[1] : raw.replace(/^@/, "").split(/[/?#]/)[0];
-      if (!blogId) return { error: "올바른 네이버 블로그 ID 또는 URL을 입력해 주세요." };
+      if (!blogId || /^https?:/i.test(blogId)) {
+        return { error: "올바른 네이버 블로그 ID 또는 https://blog.naver.com/... URL을 입력해 주세요." };
+      }
       return {
         entry: { name: cleanName, blog_id: blogId, enabled: true },
       };
@@ -1334,14 +1518,23 @@
 
     const tgMatch = raw.match(/t\.me\/(?:s\/)?([A-Za-z0-9_]+)/i);
     const channel = tgMatch ? tgMatch[1] : raw.replace(/^@/, "").split(/[/?#]/)[0];
-    if (!channel) return { error: "올바른 공개 텔레그램 채널명을 입력해 주세요." };
+    if (!channel || /^https?:/i.test(channel)) {
+      return { error: "올바른 공개 텔레그램 채널명 또는 https://t.me/s/... URL을 입력해 주세요." };
+    }
     return {
       entry: { name: cleanName, channel, enabled: true },
     };
   }
 
   function formatSourceUrl(kind, entry) {
-    if (kind === "youtube") return `https://www.youtube.com/channel/${entry.channel_id || ""}`;
+    if (kind === "youtube") {
+      if (entry.channel_id && String(entry.channel_id).startsWith("UC")) {
+        return `https://www.youtube.com/channel/${entry.channel_id}`;
+      }
+      if (entry.url) return entry.url;
+      if (entry.handle) return `https://www.youtube.com/${entry.handle}`;
+      return `https://www.youtube.com/${entry.channel_id || ""}`;
+    }
     if (kind === "naver_blog") return `https://blog.naver.com/${entry.blog_id || ""}`;
     return `https://t.me/s/${entry.channel || ""}`;
   }
@@ -2189,6 +2382,19 @@
     $("sources-modal").addEventListener("click", (e) => {
       if (e.target === $("sources-modal")) closeSourcesModal();
     });
+    $("new-source-kind").addEventListener("change", () => {
+      setSourceAddError("");
+      const kind = $("new-source-kind").value;
+      $("new-source-id").placeholder =
+        kind === "youtube"
+          ? "UC..., @핸들 또는 https://www.youtube.com/@..."
+          : kind === "naver_blog"
+          ? "블로그 ID 또는 https://blog.naver.com/..."
+          : "채널명 또는 https://t.me/s/...";
+    });
+    $("new-source-name").addEventListener("input", () => setSourceAddError(""));
+    $("new-source-id").addEventListener("input", () => setSourceAddError(""));
+
     $("add-source-form").addEventListener("submit", (e) => {
       e.preventDefault();
       const kind = $("new-source-kind").value;
@@ -2197,9 +2403,10 @@
       const parsed = parseSourceEntry(kind, name, rawId);
       const fb = $("sources-modal-feedback");
       if (parsed.error) {
-        fb.textContent = parsed.error;
+        setSourceAddError(parsed.error);
         return;
       }
+      setSourceAddError("");
       state.sourcesDraft[kind].push(parsed.entry);
       $("new-source-name").value = "";
       $("new-source-id").value = "";

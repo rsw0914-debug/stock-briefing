@@ -1,0 +1,84 @@
+name: Incremental News & Sources Sync
+
+on:
+  schedule:
+    # KST 07:00 ~ 23:30 every 30 minutes -> UTC 22:00-23:30 & 00:00-14:30
+    - cron: "0,30 0-14,22-23 * * *"
+
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "대상 날짜 (YYYY-MM-DD, 비워두면 오늘 KST)"
+        required: false
+        default: ""
+        type: string
+      skip_ai:
+        description: "Gemini AI 요약 생략 여부 (폴백 테스트용)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-stock-briefing
+  cancel-in-progress: false
+
+jobs:
+  sync-news-sources:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+      NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run lightweight incremental news & sources sync
+        shell: bash
+        run: |
+          ARGS=(--mode news_sync)
+          if [ -n "${{ inputs.date }}" ]; then
+            ARGS+=(--date "${{ inputs.date }}")
+          fi
+          if [ "${{ inputs.skip_ai }}" = "true" ]; then
+            ARGS+=(--skip-ai)
+          fi
+          python scripts/run_pipeline.py "${ARGS[@]}"
+
+      - name: Commit and push updated data when changed
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -z "$(git status --porcelain docs/data/)" ]; then
+            echo "No changes in docs/data/ after news_sync. Skipping commit and push."
+            exit 0
+          fi
+
+          git add docs/data/
+          if git diff --cached --quiet; then
+            echo "Staged diff is empty. Skipping commit and push."
+            exit 0
+          fi
+
+          NOW_KST=$(date +"%Y-%m-%d %H:%M")
+          git commit -m "chore(news-sync): update ${NOW_KST}"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

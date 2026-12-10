@@ -33,11 +33,6 @@
       "group": "kr_global"
     },
     {
-      "proName": "AMEX:EWY",
-      "title": "한국ETF(EWY)",
-      "group": "kr_global"
-    },
-    {
       "proName": "FX_IDC:USDKRW",
       "title": "원/달러 환율",
       "group": "kr_global"
@@ -113,9 +108,23 @@
       "unit": "원"
     },
     {
+      "key": "dxy",
+      "name": "달러인덱스",
+      "symbol": "DX-Y.NYB",
+      "market": "FX",
+      "unit": "pt"
+    },
+    {
       "key": "wti",
       "name": "WTI 원유",
       "symbol": "CL=F",
+      "market": "CMDTY",
+      "unit": "$"
+    },
+    {
+      "key": "gold",
+      "name": "국제 금",
+      "symbol": "GC=F",
       "market": "CMDTY",
       "unit": "$"
     }

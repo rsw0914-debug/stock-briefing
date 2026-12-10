@@ -847,6 +847,7 @@ def rebuild_data_index(daily_dir: Path, index_path: Path, config: dict[str, Any]
         index_path.parent / "ui_config.json",
         {
             "tradingview_tickers": cfg.get("tradingview_tickers", []),
+            "snapshot_indices": cfg.get("snapshot_indices", []),
             "kr_filters": cfg.get("kr_filters", {}),
             "retention_days": cfg.get("retention_days", 0),
             "timezone": cfg.get("timezone", "Asia/Seoul"),

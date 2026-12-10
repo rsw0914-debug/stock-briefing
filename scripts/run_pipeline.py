@@ -12,8 +12,14 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.collect_events import collect_and_merge_events
-from scripts.collect_market import VALID_MODES, collect_market, rebuild_data_index
-from scripts.collect_news_sources import collect_news_and_sources, mark_keys_seen
+from scripts.collect_market import VALID_MODES, default_daily_skeleton, collect_market, rebuild_data_index
+from scripts.collect_news_sources import (
+    canonicalize_url,
+    collect_news_and_sources,
+    make_dedup_key,
+    mark_keys_seen,
+    refresh_pending_youtube_sources,
+)
 from scripts.summarize_ai import summarize_items_batch, summarize_sectors_batch
 from scripts.utils import (
     DATA_DIR,
@@ -26,6 +32,8 @@ from scripts.utils import (
 )
 
 logger = get_logger("run_pipeline")
+
+PIPELINE_MODES = (*VALID_MODES, "news_sync")
 
 BUCKET_FOR_MODE = {
     "pre_market": "pre_market",
@@ -77,6 +85,105 @@ def _seed_test_dir(target_data_dir: Path, date_str: str) -> None:
             write_json(dst_daily, data)
 
 
+def _collect_daily_existing_keys(daily: dict[str, Any]) -> set[str]:
+    """Collect existing item IDs and canonical URLs stored in daily JSON to enforce strict incremental diffing."""
+    keys: set[str] = set()
+    for section in ("news", "sources"):
+        bucket_map = daily.get(section, {})
+        if not isinstance(bucket_map, dict):
+            continue
+        for items in bucket_map.values():
+            if not isinstance(items, list):
+                continue
+            for it in items:
+                if not isinstance(it, dict):
+                    continue
+                if it.get("id"):
+                    keys.add(str(it["id"]))
+                url_val = str(it.get("url") or "").strip()
+                if url_val:
+                    keys.add(canonicalize_url(url_val))
+                    keys.add(make_dedup_key(url=url_val, title=str(it.get("title") or "")))
+    return keys
+
+
+def _run_news_sync(
+    date_str: str,
+    config: dict[str, Any],
+    daily_path: Path,
+    seen_path: Path,
+    target_daily_dir: Path,
+    target_data_dir: Path,
+    skip_ai: bool,
+) -> dict[str, Any]:
+    """Lightweight incremental update for news & subscription sources (no market data or stage overwrite)."""
+    daily = read_json(daily_path) or default_daily_skeleton(date_str)
+    existing_keys = _collect_daily_existing_keys(daily)
+
+    diff = collect_news_and_sources(
+        mode="news_sync",
+        daily_data=daily,
+        seen_path=seen_path,
+        target_date=date_str,
+        extra_seen_keys=existing_keys,
+    )
+    new_news = diff.get("news", [])
+    new_sources = diff.get("sources", [])
+    seen_keys = diff.get("seen_keys", [])
+    effective_stage = diff.get("effective_stage", "regular_close")
+
+    upgrades = refresh_pending_youtube_sources(daily, target_date=date_str)
+
+    if not new_news and not new_sources and not upgrades:
+        logger.info("=== Finished news_sync (no-op): 0 new items, 0 transcript upgrades; no files modified. ===")
+        return daily
+
+    upgrade_items = [u[2] for u in upgrades]
+    combined = new_news + new_sources + upgrade_items
+    summarize_items_batch(combined, config=config, skip_ai=skip_ai)
+    cleaned = _strip_heavy_fields(combined)
+
+    n_cnt = len(new_news)
+    s_cnt = len(new_sources)
+    clean_news = cleaned[:n_cnt]
+    clean_sources = cleaned[n_cnt : n_cnt + s_cnt]
+    clean_upgrades = cleaned[n_cnt + s_cnt :]
+
+    daily.setdefault("news", {})
+    daily.setdefault("sources", {})
+    for b in ("pre_market", "regular_close", "after_market_diff", "final_diff"):
+        daily["news"].setdefault(b, [])
+        daily["sources"].setdefault(b, [])
+
+    bucket = BUCKET_FOR_MODE.get(effective_stage, "regular_close")
+    if clean_news:
+        daily["news"][bucket] = _append_unique_by_id(daily["news"][bucket], clean_news)
+    if clean_sources:
+        daily["sources"][bucket] = _append_unique_by_id(daily["sources"][bucket], clean_sources)
+
+    for (u_bucket, u_idx, _), clean_up in zip(upgrades, clean_upgrades):
+        if 0 <= u_idx < len(daily["sources"].get(u_bucket, [])):
+            daily["sources"][u_bucket][u_idx] = clean_up
+
+    ts = now_kst().isoformat(timespec="seconds")
+    daily["news_synced_at"] = ts
+    daily["updated_at"] = ts
+
+    write_json(daily_path, daily)
+    rebuild_data_index(target_daily_dir, target_data_dir / "index.json", config=config)
+    if seen_keys:
+        mark_keys_seen(seen_keys, stage="news_sync", path=seen_path)
+
+    logger.info(
+        "=== Finished news_sync: bucket=%s | added_news=%d | added_sources=%d | transcript_upgrades=%d ===",
+        bucket,
+        len(clean_news),
+        len(clean_sources),
+        len(clean_upgrades),
+    )
+    return daily
+
+
 def run_pipeline(
     mode: str = "all",
     target_date: str | None = None,
@@ -86,8 +193,8 @@ def run_pipeline(
     output_dir: Path | None = None,
 ) -> dict[str, Any]:
     """Execute market collection, diff news/sources, batch AI summarization, and event sync."""
-    if mode not in VALID_MODES:
-        raise ValueError(f"Invalid mode '{mode}'. Must be one of {VALID_MODES}.")
+    if mode not in PIPELINE_MODES:
+        raise ValueError(f"Invalid mode '{mode}'. Must be one of {PIPELINE_MODES}.")
 
     load_env()
     config = load_config()
@@ -111,6 +218,17 @@ def run_pipeline(
         skip_ai,
         dry_run,
     )
+
+    if mode == "news_sync":
+        return _run_news_sync(
+            date_str=date_str,
+            config=config,
+            daily_path=daily_path,
+            seen_path=seen_path,
+            target_daily_dir=target_daily_dir,
+            target_data_dir=target_data_dir,
+            skip_ai=skip_ai,
+        )
 
     # 1. Market data collection (updates prices, indices, sectors, KR pools, NXT)
     daily = collect_market(mode=mode, target_date=date_str, force_kr=force_kr, data_dir=target_data_dir)
@@ -176,7 +294,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Run the stock-briefing daily update pipeline.")
     parser.add_argument(
         "--mode",
-        choices=VALID_MODES,
+        choices=PIPELINE_MODES,
         default="all",
         help="Execution stage mode (default: all)",
     )
