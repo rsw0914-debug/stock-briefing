@@ -6,6 +6,12 @@
       "url": "https://www.youtube.com/@주덕의실전투자",
       "enabled": true,
       "note": "channel_id(UC...)를 직접 입력하거나 유튜브 채널 URL/핸들(@...)을 입력하면 자동 조회합니다."
+    },
+    {
+      "name": "오선의 미국 증시",
+      "channel_id": "UC_JJ_NhRqPKcIOi5Ko3W_3w",
+      "url": "https://www.youtube.com/@futuresnow",
+      "enabled": true
     }
   ],
   "naver_blog": [
