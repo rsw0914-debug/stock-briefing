@@ -15,6 +15,7 @@
 
   const STAGE_RULES = {
     pre_market: { label: "장전 브리핑(07:30)", short: "장전", cutoff: "07:25", sched: "07:30" },
+    midday: { label: "장중 브리핑(12:00)", short: "장중", cutoff: "11:55", sched: "12:00" },
     regular_close: { label: "본장 브리핑(16:05)", short: "본장", cutoff: "16:00", sched: "16:05" },
     after_market: { label: "장후 브리핑(19:30)", short: "장후", cutoff: "19:25", sched: "19:30" },
     final_close: { label: "장 마감 브리핑(20:05)", short: "마감", cutoff: "20:00", sched: "20:05" },
@@ -106,6 +107,7 @@
     mobileNewsView: "both",
     newsStageFilter: "all",
     newsQuery: "",
+    newsFeedExpanded: false,
     sourceKindFilter: "all",
 
     // Tab 3 controls
@@ -570,6 +572,7 @@
     updateDateNavButtons();
 
     state.realtimeExpanded = false;
+    state.newsFeedExpanded = false;
 
     const daily = await fetchJsonSafe(`./data/daily/${dateStr}.json`);
     state.dailyData = daily;
@@ -1267,14 +1270,77 @@
     `;
   }
 
+  function renderKeyNewsSection(daily) {
+    const box = $("key-news-section");
+    if (!box) return;
+    const keyItems = (daily && Array.isArray(daily.key_news) ? daily.key_news : []).slice(0, 5);
+    if (!keyItems.length) {
+      box.classList.add("hidden");
+      box.innerHTML = "";
+      return;
+    }
+
+    const cardsHtml = keyItems
+      .map((item, idx) => {
+        const href = safeUrl(item.url);
+        const timeStr = formatIsoTime(item.published_at);
+        const srcMeta = [item.press, item.source_title].filter(Boolean).join(" · ");
+        return `
+          <article class="key-news-card">
+            <div class="key-news-meta">
+              <div class="key-news-badges">
+                <span class="key-news-rank num">${idx + 1}</span>
+                ${item.impact_tag ? `<span class="impact-tag">${escapeHtml(item.impact_tag)}</span>` : ""}
+                ${item.session ? `<span class="key-news-session">${escapeHtml(item.session)}</span>` : ""}
+              </div>
+              ${timeStr ? `<span class="key-news-time num">${escapeHtml(timeStr)}</span>` : ""}
+            </div>
+            <h3 class="key-news-headline">
+              ${
+                href
+                  ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.headline)}</a>`
+                  : escapeHtml(item.headline)
+              }
+            </h3>
+            <p class="key-news-summary">${escapeHtml(item.summary || "")}</p>
+            <div class="key-news-footer">
+              <span class="key-news-source" title="${escapeHtml(srcMeta)}">${escapeHtml(srcMeta)}</span>
+              ${
+                href
+                  ? `<a class="ext-link" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>`
+                  : ""
+              }
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    box.innerHTML = `
+      <div class="key-news-header">
+        <h3 class="key-news-title">오늘의 핵심 뉴스 TOP ${keyItems.length}</h3>
+        <span class="key-news-sub">AI 중복 통합 · 핵심 선별</span>
+      </div>
+      <div class="key-news-list">${cardsHtml}</div>
+    `;
+    box.classList.remove("hidden");
+  }
+
   function renderNewsColumn() {
     const daily = state.dailyData;
     const diffBox = $("news-after-diff-box");
     const listBox = $("news-list-container");
+    const moreWrap = $("news-more-wrap");
+
+    renderKeyNewsSection(daily);
 
     if (!daily || !daily.news) {
       diffBox.innerHTML = "";
       listBox.innerHTML = `<div class="empty-state">수집된 뉴스가 없습니다.</div>`;
+      if (moreWrap) {
+        moreWrap.classList.add("hidden");
+        moreWrap.innerHTML = "";
+      }
       return;
     }
 
@@ -1286,44 +1352,60 @@
       (it.source || "").toLowerCase().includes(q);
 
     const pre = (daily.news.pre_market || []).filter(matchesQuery);
+    const midday = (daily.news.midday || []).filter(matchesQuery);
     const reg = (daily.news.regular_close || []).filter(matchesQuery);
     const afterDiff = [...(daily.news.after_market_diff || []), ...(daily.news.final_diff || [])].filter(matchesQuery);
 
-    if (afterDiff.length && (state.newsStageFilter === "all" || state.newsStageFilter === "after_diff")) {
-      diffBox.innerHTML = `
-        <div class="after-diff-panel">
-          <h3 class="after-diff-title">장후 신규 뉴스 (16:05 이후 · ${afterDiff.length}건)</h3>
-          <div class="feed-list">
-            ${afterDiff.map((it) => renderFeedRow(it, false)).join("")}
-          </div>
-        </div>
-      `;
-    } else {
-      diffBox.innerHTML = "";
-    }
+    diffBox.innerHTML = "";
 
-    let mainItems = [];
+    let items = [];
     if (state.newsStageFilter === "all") {
-      mainItems = [...reg, ...pre];
+      items = [...afterDiff, ...reg, ...midday, ...pre];
     } else if (state.newsStageFilter === "pre_market") {
-      mainItems = pre;
+      items = pre;
+    } else if (state.newsStageFilter === "midday") {
+      items = midday;
     } else if (state.newsStageFilter === "regular_close") {
-      mainItems = reg;
+      items = reg;
+    } else if (state.newsStageFilter === "after_diff") {
+      items = afterDiff;
     }
 
-    if (state.newsStageFilter === "after_diff") {
-      listBox.innerHTML = afterDiff.length
-        ? ""
-        : `<div class="empty-state">16:05 이후 추가된 장후 신규 뉴스가 없습니다.</div>`;
-      return;
+    const dedupMap = new Map();
+    for (const it of items) {
+      const k = it.id || it.url || it.title;
+      if (k && !dedupMap.has(k)) dedupMap.set(k, it);
     }
+    const orderedItems = [...dedupMap.values()].sort((a, b) =>
+      String(b.published_at || "").localeCompare(String(a.published_at || ""))
+    );
 
-    if (!mainItems.length && !afterDiff.length) {
+    if (!orderedItems.length) {
       listBox.innerHTML = `<div class="empty-state">조건에 해당하는 뉴스 기사가 없습니다.</div>`;
+      if (moreWrap) {
+        moreWrap.classList.add("hidden");
+        moreWrap.innerHTML = "";
+      }
       return;
     }
 
-    listBox.innerHTML = mainItems.map((it) => renderFeedRow(it, false)).join("");
+    const DEFAULT_LIMIT = 10;
+    const totalCount = orderedItems.length;
+    const visibleItems = state.newsFeedExpanded ? orderedItems : orderedItems.slice(0, DEFAULT_LIMIT);
+    listBox.innerHTML = visibleItems.map((it) => renderFeedRow(it, false)).join("");
+
+    if (moreWrap) {
+      if (totalCount > DEFAULT_LIMIT) {
+        const remain = totalCount - DEFAULT_LIMIT;
+        moreWrap.innerHTML = state.newsFeedExpanded
+          ? `<button type="button" class="btn-outline btn-more-feed" id="btn-toggle-news-more">접기 (10개만 보기)</button>`
+          : `<button type="button" class="btn-outline btn-more-feed" id="btn-toggle-news-more">더보기 (+${remain}건)</button>`;
+        moreWrap.classList.remove("hidden");
+      } else {
+        moreWrap.classList.add("hidden");
+        moreWrap.innerHTML = "";
+      }
+    }
   }
 
   function renderSourcesColumn() {
@@ -1344,6 +1426,7 @@
       ...(daily.sources.final_diff || []),
       ...(daily.sources.after_market_diff || []),
       ...(daily.sources.regular_close || []),
+      ...(daily.sources.midday || []),
       ...(daily.sources.pre_market || []),
     ].filter((it) => isSourceAllowedForDate(it, daily.date));
 
@@ -2248,14 +2331,25 @@
     document.querySelectorAll("#news-stage-filters .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.newsStageFilter = btn.getAttribute("data-stage-filter");
+        state.newsFeedExpanded = false;
         document.querySelectorAll("#news-stage-filters .pill").forEach((b) => b.classList.toggle("active", b === btn));
         renderNewsColumn();
       });
     });
     $("news-search-input").addEventListener("input", (e) => {
       state.newsQuery = e.target.value;
+      state.newsFeedExpanded = false;
       renderNewsColumn();
     });
+    const newsMoreWrap = $("news-more-wrap");
+    if (newsMoreWrap) {
+      newsMoreWrap.addEventListener("click", (e) => {
+        const btn = e.target.closest("#btn-toggle-news-more");
+        if (!btn) return;
+        state.newsFeedExpanded = !state.newsFeedExpanded;
+        renderNewsColumn();
+      });
+    }
     document.querySelectorAll("#source-kind-filters .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.sourceKindFilter = btn.getAttribute("data-source-kind");

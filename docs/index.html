@@ -63,6 +63,9 @@
           <span class="stage-item" data-stage="pre_market" title="장전 브리핑(07:30)">
             <span class="stage-dot"></span><span class="stage-label">장전</span><span class="stage-time num"></span>
           </span>
+          <span class="stage-item" data-stage="midday" title="장중 브리핑(12:00)">
+            <span class="stage-dot"></span><span class="stage-label">장중</span><span class="stage-time num"></span>
+          </span>
           <span class="stage-item" data-stage="regular_close" title="본장 브리핑(16:05)">
             <span class="stage-dot"></span><span class="stage-label">본장</span><span class="stage-time num"></span>
           </span>
@@ -218,14 +221,17 @@
             <h2 class="section-title">시장 · 종목 뉴스</h2>
             <input type="search" id="news-search-input" class="search-input" placeholder="키워드 검색..." aria-label="뉴스 검색" />
           </div>
+          <div id="key-news-section" class="key-news-section hidden"></div>
           <div class="pill-group mb-14" id="news-stage-filters">
             <button type="button" class="pill active" data-stage-filter="all">전체</button>
             <button type="button" class="pill" data-stage-filter="pre_market">장전</button>
+            <button type="button" class="pill" data-stage-filter="midday">장중</button>
             <button type="button" class="pill" data-stage-filter="regular_close">본장</button>
             <button type="button" class="pill" data-stage-filter="after_diff">장후 신규</button>
           </div>
           <div id="news-after-diff-box"></div>
           <div id="news-list-container" class="feed-list"></div>
+          <div id="news-more-wrap" class="feed-more-wrap hidden"></div>
         </section>
 
         <!-- Area B: Subscription Sources -->

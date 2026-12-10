@@ -4,6 +4,8 @@ on:
   schedule:
     # KST 07:30 (Mon-Fri) -> UTC 22:30 (Sun-Thu)
     - cron: "30 22 * * 0-4"
+    # KST 12:00 (Mon-Fri) -> UTC 03:00 (Mon-Fri)
+    - cron: "0 3 * * 1-5"
     # KST 16:05 (Mon-Fri) -> UTC 07:05 (Mon-Fri)
     - cron: "5 7 * * 1-5"
     # KST 19:30 (Mon-Fri) -> UTC 10:30 (Mon-Fri)
@@ -20,6 +22,7 @@ on:
         type: choice
         options:
           - pre_market
+          - midday
           - regular_close
           - after_market
           - final_close
@@ -75,6 +78,7 @@ jobs:
           else
             case "${{ github.event.schedule }}" in
               "30 22 * * 0-4") MODE="pre_market" ;;
+              "0 3 * * 1-5")   MODE="midday" ;;
               "5 7 * * 1-5")   MODE="regular_close" ;;
               "30 10 * * 1-5") MODE="after_market" ;;
               "5 11 * * 1-5")  MODE="final_close" ;;

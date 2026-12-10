@@ -20,7 +20,7 @@ from scripts.collect_news_sources import (
     mark_keys_seen,
     refresh_pending_youtube_sources,
 )
-from scripts.summarize_ai import summarize_items_batch, summarize_sectors_batch
+from scripts.summarize_ai import curate_key_news, summarize_items_batch, summarize_sectors_batch
 from scripts.utils import (
     DATA_DIR,
     get_logger,
@@ -35,13 +35,42 @@ logger = get_logger("run_pipeline")
 
 PIPELINE_MODES = (*VALID_MODES, "news_sync")
 
+ALL_NEWS_BUCKETS = ("final_diff", "after_market_diff", "regular_close", "midday", "pre_market")
+
 BUCKET_FOR_MODE = {
     "pre_market": "pre_market",
+    "midday": "midday",
     "regular_close": "regular_close",
     "after_market": "after_market_diff",
     "final_close": "final_diff",
     "all": "regular_close",
 }
+
+
+def _flatten_daily_news(daily: dict[str, Any]) -> list[dict[str, Any]]:
+    """Collect all news items across all stage buckets of a day."""
+    news_map = daily.get("news", {})
+    if not isinstance(news_map, dict):
+        return []
+    combined: list[dict[str, Any]] = []
+    for bucket in ALL_NEWS_BUCKETS:
+        items = news_map.get(bucket, [])
+        if isinstance(items, list):
+            combined.extend(it for it in items if isinstance(it, dict))
+    return combined
+
+
+def _ensure_all_buckets(daily: dict[str, Any]) -> None:
+    """Ensure news, sources, stages, and key_news containers exist safely on daily JSON."""
+    daily.setdefault("stages", {})
+    for st in ("pre_market", "midday", "regular_close", "after_market", "final_close"):
+        daily["stages"].setdefault(st, {"completed": False, "updated_at": None})
+    daily.setdefault("key_news", [])
+    daily.setdefault("news", {})
+    daily.setdefault("sources", {})
+    for b in ("pre_market", "midday", "regular_close", "after_market_diff", "final_diff"):
+        daily["news"].setdefault(b, [])
+        daily["sources"].setdefault(b, [])
 
 
 def _strip_heavy_fields(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -149,11 +178,7 @@ def _run_news_sync(
     clean_sources = cleaned[n_cnt : n_cnt + s_cnt]
     clean_upgrades = cleaned[n_cnt + s_cnt :]
 
-    daily.setdefault("news", {})
-    daily.setdefault("sources", {})
-    for b in ("pre_market", "regular_close", "after_market_diff", "final_diff"):
-        daily["news"].setdefault(b, [])
-        daily["sources"].setdefault(b, [])
+    _ensure_all_buckets(daily)
 
     bucket = BUCKET_FOR_MODE.get(effective_stage, "regular_close")
     if clean_news:
@@ -164,6 +189,16 @@ def _run_news_sync(
     for (u_bucket, u_idx, _), clean_up in zip(upgrades, clean_upgrades):
         if 0 <= u_idx < len(daily["sources"].get(u_bucket, [])):
             daily["sources"][u_bucket][u_idx] = clean_up
+
+    if clean_news or not daily.get("key_news"):
+        all_day_news = _flatten_daily_news(daily)
+        if all_day_news:
+            daily["key_news"] = curate_key_news(
+                all_day_news,
+                sectors=daily.get("sectors", {}).get("items", []),
+                config=config,
+                skip_ai=skip_ai,
+            )
 
     ts = now_kst().isoformat(timespec="seconds")
     daily["news_synced_at"] = ts
@@ -251,7 +286,7 @@ def run_pipeline(
     else:
         logger.info("No new news/source items for mode=%s; skipping item AI calls.", mode)
 
-    if mode in ("regular_close", "final_close", "all") and daily.get("sectors", {}).get("items"):
+    if mode in ("midday", "regular_close", "final_close", "all") and daily.get("sectors", {}).get("items"):
         daily["sectors"]["items"] = summarize_sectors_batch(
             daily["sectors"]["items"],
             sector_news_hints=sector_hints,
@@ -260,15 +295,20 @@ def run_pipeline(
         )
 
     # 4. Merge into daily JSON buckets (preserving earlier stage buckets)
+    _ensure_all_buckets(daily)
     bucket = BUCKET_FOR_MODE[mode]
-    daily.setdefault("news", {})
-    daily.setdefault("sources", {})
-    for b in ("pre_market", "regular_close", "after_market_diff", "final_diff"):
-        daily["news"].setdefault(b, [])
-        daily["sources"].setdefault(b, [])
-
     daily["news"][bucket] = _append_unique_by_id(daily["news"][bucket], new_news)
     daily["sources"][bucket] = _append_unique_by_id(daily["sources"][bucket], new_sources)
+
+    all_day_news = _flatten_daily_news(daily)
+    if all_day_news:
+        daily["key_news"] = curate_key_news(
+            all_day_news,
+            sectors=daily.get("sectors", {}).get("items", []),
+            config=config,
+            skip_ai=skip_ai,
+        )
+
     daily["updated_at"] = now_kst().isoformat(timespec="seconds")
 
     write_json(daily_path, daily)

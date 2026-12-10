@@ -35,8 +35,8 @@ from scripts.utils import (
 
 logger = get_logger("collect_market")
 
-VALID_MODES = ("pre_market", "regular_close", "after_market", "final_close", "all")
-STAGES_ORDER = ("pre_market", "regular_close", "after_market", "final_close")
+VALID_MODES = ("pre_market", "midday", "regular_close", "after_market", "final_close", "all")
+STAGES_ORDER = ("pre_market", "midday", "regular_close", "after_market", "final_close")
 
 
 def parse_float(value: Any, default: float = 0.0) -> float:
@@ -889,6 +889,7 @@ def default_daily_skeleton(target_date: str) -> dict[str, Any]:
             "items": [],
         },
         "kr_stocks": {
+            "midday_captured_at": None,
             "regular_captured_at": None,
             "after_market_captured_at": None,
             "final_captured_at": None,
@@ -896,14 +897,17 @@ def default_daily_skeleton(target_date: str) -> dict[str, Any]:
             "top_value_pool": [],
             "nxt_after_market": [],
         },
+        "key_news": [],
         "news": {
             "pre_market": [],
+            "midday": [],
             "regular_close": [],
             "after_market_diff": [],
             "final_diff": [],
         },
         "sources": {
             "pre_market": [],
+            "midday": [],
             "regular_close": [],
             "after_market_diff": [],
             "final_diff": [],
@@ -959,8 +963,13 @@ def collect_market(
             )
         daily["us_stocks"] = us_stocks_data
 
-    # 2. KR Regular Market Sectors & Featured Stocks
-    if mode in ("regular_close", "final_close", "all"):
+    # Ensure 5-stage skeleton keys exist even when loading older daily JSON files
+    daily.setdefault("stages", {})
+    for st in STAGES_ORDER:
+        daily["stages"].setdefault(st, {"completed": False, "updated_at": None})
+
+    # 2. KR Regular / Midday Market Sectors & Featured Stocks
+    if mode in ("midday", "regular_close", "final_close", "all"):
         if market_status["kr_open"]:
             use_nxt_final = mode == "final_close"
             # Sectors
@@ -970,9 +979,9 @@ def collect_market(
             if sectors_data["items"] or not old_sector_items:
                 daily["sectors"] = sectors_data
 
-            # Regular / Final Featured Stocks (pykrx if configured with KRX login, else Naver API)
+            # Midday / Regular / Final Featured Stocks (pykrx only post-close; Naver live intraday for midday)
             compact_date = date_str.replace("-", "")
-            pykrx_res = None if use_nxt_final else _try_pykrx_regular_stocks(compact_date, config)
+            pykrx_res = None if (use_nxt_final or mode == "midday") else _try_pykrx_regular_stocks(compact_date, config)
             if pykrx_res is not None:
                 strong_pool, top_value_pool = pykrx_res
             else:
@@ -984,7 +993,9 @@ def collect_market(
 
             daily["kr_stocks"]["strong_pool"] = strong_pool
             daily["kr_stocks"]["top_value_pool"] = top_value_pool
-            if use_nxt_final:
+            if mode == "midday":
+                daily["kr_stocks"]["midday_captured_at"] = timestamp
+            elif use_nxt_final:
                 daily["kr_stocks"]["final_captured_at"] = timestamp
             else:
                 daily["kr_stocks"]["regular_captured_at"] = timestamp

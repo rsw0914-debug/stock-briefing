@@ -474,3 +474,172 @@ def extract_events_from_articles(
 
     logger.info("AI extracted %d upcoming events from %d schedule articles", len(extracted), len(trimmed))
     return extracted
+
+
+def _normalize_session_label(item: dict[str, Any]) -> str:
+    """Normalize news session badge into one of 장전/장중/본장/장후."""
+    stage = str(item.get("stage") or "").strip()
+    badge = str(item.get("stage_badge") or "").strip()
+    if stage == "pre_market" or "장전" in badge:
+        return "장전"
+    if stage == "midday" or "장중" in badge:
+        return "장중"
+    if stage in ("after_market", "final_close") or "장후" in badge or "마감" in badge:
+        return "장후"
+    return "본장"
+
+
+def _fallback_key_news(candidates: list[dict[str, Any]], max_items: int = 5) -> list[dict[str, Any]]:
+    """Deterministic fallback selecting distinct top articles when AI curation is skipped or fails."""
+    picks: list[dict[str, Any]] = []
+    seen_fp: set[str] = set()
+    for art in candidates:
+        title = str(art.get("title") or "").strip()
+        if not title:
+            continue
+        fp = re.sub(r"[^0-9a-zA-Z가-힣]", "", title).lower()[:24]
+        if fp and fp in seen_fp:
+            continue
+        if fp:
+            seen_fp.add(fp)
+        picks.append(
+            {
+                "headline": title,
+                "summary": str(art.get("ai_summary") or art.get("description") or title).strip(),
+                "impact_tag": "시장주요",
+                "source_title": title,
+                "url": str(art.get("url") or "").strip(),
+                "press": str(art.get("source") or "").strip(),
+                "published_at": str(art.get("published_at") or "").strip(),
+                "session": _normalize_session_label(art),
+            }
+        )
+        if len(picks) >= max_items:
+            break
+    return picks
+
+
+def curate_key_news(
+    all_news: list[dict[str, Any]],
+    sectors: list[dict[str, Any]] | None = None,
+    config: dict[str, Any] | None = None,
+    skip_ai: bool = False,
+    max_items: int = 5,
+) -> list[dict[str, Any]]:
+    """Deduplicate overlapping reports and select up to 5 highest-impact day issues in 1 Gemini call."""
+    if not all_news:
+        return []
+
+    sorted_news = sorted(
+        all_news,
+        key=lambda x: str(x.get("published_at") or ""),
+        reverse=True,
+    )
+    candidates: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    for art in sorted_news:
+        url = str(art.get("url") or "").strip()
+        title = str(art.get("title") or "").strip()
+        if not title:
+            continue
+        if url and url in seen_urls:
+            continue
+        if url:
+            seen_urls.add(url)
+        candidates.append(art)
+        if len(candidates) >= 45:
+            break
+
+    if not candidates:
+        return []
+    if skip_ai:
+        return _fallback_key_news(candidates, max_items=max_items)
+
+    client = get_gemini_client()
+    if client is None:
+        return _fallback_key_news(candidates, max_items=max_items)
+
+    cfg = config or load_config()
+    candidates_payload = [
+        {
+            "id": str(idx),
+            "session": _normalize_session_label(art),
+            "press": str(art.get("source") or "").strip(),
+            "published_at": str(art.get("published_at") or "").strip(),
+            "title": str(art.get("title") or "").strip(),
+            "summary": str(art.get("ai_summary") or art.get("description") or "")[:240],
+        }
+        for idx, art in enumerate(candidates)
+    ]
+    sector_ctx = [
+        {
+            "name": sec.get("name", ""),
+            "change_pct": sec.get("change_pct"),
+            "ai_summary": sec.get("ai_summary", ""),
+        }
+        for sec in (sectors or [])[:6]
+    ]
+
+    prompt = (
+        "너는 한국·미국 증시 수석 에디터다. 아래 당일 시장·종목 뉴스 목록(장전/장중/본장/장후 포함)과 강세 섹터 참고 정보를 읽고, "
+        "같은 이슈를 다룬 중복 보도를 하나로 통합한 뒤 당일 지수·강세 섹터·거시경제에 가장 파급력이 큰 핵심 이슈 최대 5건만 선정하라.\n"
+        "- 동일 사건·지표·종목 급등에 대한 여러 언론사의 기사는 대표 기사 1건(rep_id)으로 묶고, 서로 다른 독립 이슈로 최대 5건을 구성하라.\n"
+        "- 원문에 없는 수치나 사실을 지어내지 말라.\n"
+        "- 반드시 아래 JSON 형식으로만 응답하라:\n"
+        '{"key_news": [{"rep_id": "대표기사id문자열", "headline": "핵심 이슈 제목(38자 내외)", '
+        '"summary": "시장·섹터·지수 영향 중심 2~3문장(110~190자) 핵심 정리", '
+        '"impact_tag": "거시경제|반도체|강세섹터|미국증시|수급|정책|특징주|원자재"}]}\n\n'
+        f"강세 섹터 참고:\n{json.dumps(sector_ctx, ensure_ascii=False)}\n\n"
+        f"당일 뉴스 목록:\n{json.dumps(candidates_payload, ensure_ascii=False)}"
+    )
+
+    result = call_gemini_json(client, prompt, config=cfg)
+    if not isinstance(result, dict):
+        return _fallback_key_news(candidates, max_items=max_items)
+
+    curated: list[dict[str, Any]] = []
+    used_rep_ids: set[int] = set()
+    used_urls: set[str] = set()
+    for entry in result.get("key_news", []):
+        rep_str = str(entry.get("rep_id", "")).strip()
+        if not rep_str.isdigit():
+            continue
+        rep_idx = int(rep_str)
+        if not (0 <= rep_idx < len(candidates)) or rep_idx in used_rep_ids:
+            continue
+
+        rep_art = candidates[rep_idx]
+        rep_url = str(rep_art.get("url") or "").strip()
+        if rep_url and rep_url in used_urls:
+            continue
+
+        used_rep_ids.add(rep_idx)
+        if rep_url:
+            used_urls.add(rep_url)
+
+        headline = str(entry.get("headline") or "").strip() or str(rep_art.get("title") or "").strip()
+        summary = str(entry.get("summary") or "").strip() or str(
+            rep_art.get("ai_summary") or rep_art.get("description") or ""
+        ).strip()
+        impact_tag = str(entry.get("impact_tag") or "시장주요").strip()[:12]
+
+        curated.append(
+            {
+                "headline": headline,
+                "summary": summary,
+                "impact_tag": impact_tag or "시장주요",
+                "source_title": str(rep_art.get("title") or "").strip(),
+                "url": rep_url,
+                "press": str(rep_art.get("source") or "").strip(),
+                "published_at": str(rep_art.get("published_at") or "").strip(),
+                "session": _normalize_session_label(rep_art),
+            }
+        )
+        if len(curated) >= max_items:
+            break
+
+    if not curated:
+        return _fallback_key_news(candidates, max_items=max_items)
+
+    logger.info("AI curated %d top key_news from %d day articles", len(curated), len(candidates))
+    return curated

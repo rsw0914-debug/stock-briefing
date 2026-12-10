@@ -41,6 +41,7 @@ SEEN_NEWS_PATH = DATA_DIR / "seen_news.json"
 
 STAGE_BADGE_MAP = {
     "pre_market": "장전",
+    "midday": "장중",
     "regular_close": "본장",
     "after_market": "장후 신규",
     "final_close": "장후 신규",
@@ -386,6 +387,13 @@ def fetch_youtube_sources(
         rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
         try:
             resp = session.get(rss_url, timeout=10)
+            if resp.status_code == 404 and (ch.get("url") or ch.get("channel_url") or ch.get("handle")):
+                fallback_entry = {k: v for k, v in ch.items() if k != "channel_id"}
+                resolved_cid = resolve_youtube_channel_id(session, fallback_entry)
+                if resolved_cid and resolved_cid != cid:
+                    logger.info("Re-resolved YouTube channel ID for %s: %s -> %s", ch_name, cid, resolved_cid)
+                    cid = resolved_cid
+                    resp = session.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", timeout=10)
             if resp.status_code != 200:
                 logger.warning("YouTube RSS returned %s for %s", resp.status_code, ch_name)
                 continue
@@ -611,6 +619,14 @@ def _build_news_queries(mode: str, daily_data: dict[str, Any] | None) -> tuple[l
     if mode in ("pre_market", "all"):
         kr_queries.extend(["미국 증시 마감 나스닥", "반도체 AI 뉴욕증시", "코스피 장전 개장 전망", "FOMC 금리 환율"])
         en_queries.extend(["US stock market Nasdaq S&P 500 close", "Nvidia semiconductor AI stocks"])
+    if mode == "midday":
+        kr_queries.extend(["코스피 코스닥 오전장 시황", "장중 특징주 급등 상한가", "국내 증시 외국인 기관 수급"])
+        sectors = (daily_data or {}).get("sectors", {}).get("items", [])
+        for sec in sectors[:4]:
+            sec_name = re.sub(r"\([^)]*\)", "", sec.get("name", "")).strip()
+            if sec_name:
+                kr_queries.append(f"{sec_name} 관련주 특징주")
+        en_queries.extend(["US stock futures Nasdaq premarket"])
     if mode in ("regular_close", "all"):
         kr_queries.extend(["코스피 코스닥 마감 시황", "오늘 특징주 상한가 급등", "국내 증시 외국인 기관 수급"])
         sectors = (daily_data or {}).get("sectors", {}).get("items", [])
@@ -630,7 +646,9 @@ def infer_stage_for_kst(hhmm: str | None = None) -> str:
     t = hhmm or now_kst().strftime("%H:%M")
     if t < "09:00":
         return "pre_market"
-    if t < "16:05":
+    if t < "15:30":
+        return "midday"
+    if t < "16:30":
         return "regular_close"
     if t < "19:30":
         return "after_market"
@@ -644,7 +662,7 @@ def refresh_pending_youtube_sources(
     """Recheck same-day YouTube posts that lacked transcripts and prepare upgrades when available."""
     upgrades: list[tuple[str, int, dict[str, Any]]] = []
     sources_map = daily_data.get("sources", {})
-    for bucket in ("pre_market", "regular_close", "after_market_diff", "final_diff"):
+    for bucket in ("pre_market", "midday", "regular_close", "after_market_diff", "final_diff"):
         items = sources_map.get(bucket, [])
         if not isinstance(items, list):
             continue
@@ -869,7 +887,7 @@ def match_stock_news(
     # 2. Match KR featured stocks (strong_pool, top_value_pool, nxt_after_market)
     kr_stocks = daily_data.get("kr_stocks", {})
     target_lists: list[list[dict[str, Any]]] = []
-    if mode in ("regular_close", "final_close", "all"):
+    if mode in ("midday", "regular_close", "final_close", "all"):
         target_lists.extend([kr_stocks.get("strong_pool", [])[:25], kr_stocks.get("top_value_pool", [])[:25]])
     if mode in ("after_market", "final_close", "all"):
         target_lists.append(kr_stocks.get("nxt_after_market", [])[:20])
