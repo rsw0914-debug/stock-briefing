@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T08:35:35+09:00",
-  "count": 49,
+  "updated_at": "2026-12-10T21:30:26+09:00",
+  "count": 51,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -75,6 +75,16 @@
       "description": "시장 전체 출처 : INSIGHTVALUELEE 미 노동통계국이 12월 10일 11월 소비자물가지수를 발표할 예정이다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_b82a1009d20b933bdf0bba50?d=2026-12-10",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "미국 12월 FOMC 결과 발표 및 시장 소화",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국 연방준비제도(Fed)의 12월 FOMC 정례회의 결과 발표 및 기준금리 결정 소화",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283448",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-10-9b2e2eaf86b4"
     },
     {
       "id": "macro-2026-12-10-1b038a68704e",
@@ -535,6 +545,17 @@
       "importance": "high",
       "description": "티커: NVDA · EPS 컨센서스: $2.87 · 매출 컨센서스: $130.27B",
       "url": "https://finance.yahoo.com/quote/NVDA",
+      "origin": "yfinance_earnings"
+    },
+    {
+      "id": "earnings-2027-03-04-747f9d109f7e",
+      "date": "2027-03-04",
+      "time": "미국 현지 기준",
+      "title": "브로드컴(AVGO) 실적발표",
+      "category": "실적발표",
+      "importance": "high",
+      "description": "티커: AVGO · EPS 컨센서스: $4.25 · 매출 컨센서스: $38.80B",
+      "url": "https://finance.yahoo.com/quote/AVGO",
       "origin": "yfinance_earnings"
     }
   ]
