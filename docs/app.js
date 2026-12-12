@@ -12,6 +12,7 @@
   const GITHUB_OWNER = "rsw0914-debug";
   const GITHUB_REPO = "stock-briefing";
   const GITHUB_BRANCH = "main";
+  const JOURNAL_REPO_PATH = "docs/data/journal.json";
 
   const STAGE_RULES = {
     pre_market: { label: "장전 브리핑(07:30)", short: "장전", cutoff: "07:25", sched: "07:30" },
@@ -120,9 +121,14 @@
     journalMoodFilter: "all",
 
     // Journal storage & sync
-    journalStore: { entries: {}, deleted: {} },
-    syncCfg: { pat: "", gistId: "", lastSyncAt: "" },
+    journalStore: { version: 1, updated_at: "", privacy_lock: false, entries: {}, deleted: {} },
+    journalSyncState: "local",
+    journalSyncDetail: "",
+    patValid: false,
+    journalCommitChain: Promise.resolve(),
+    syncCfg: { pat: "", gistId: "", lastSyncAt: "", verifiedPat: "" },
     saveTimer: null,
+    repoPushTimer: null,
     gistPushTimer: null,
   };
 
@@ -512,11 +518,12 @@
     bindEvents();
     applyTheme(getCurrentTheme());
 
-    const [uiCfg, idxData, evData, srcData] = await Promise.all([
+    const [uiCfg, idxData, evData, srcData, repoJournal] = await Promise.all([
       fetchJsonSafe("./data/ui_config.json"),
       fetchJsonSafe("./data/index.json"),
       fetchJsonSafe("./data/events.json"),
       fetchJsonSafe("./data/sources.json"),
+      fetchJsonSafe(`./data/journal.json?t=${Date.now()}`),
     ]);
 
     if (uiCfg && typeof uiCfg === "object") {
@@ -559,11 +566,8 @@
     state.selectedCalDate = initialDate;
 
     await loadDateData(initialDate);
+    await initJournalSync(repoJournal);
     renderCalendarAndJournal();
-
-    if (state.syncCfg.pat && state.syncCfg.gistId) {
-      syncJournalWithGist({ silent: true });
-    }
   }
 
   async function loadDateData(dateStr) {
@@ -1680,7 +1684,39 @@
     return btoa(binary);
   }
 
-  async function upsertGitHubRepoFile(path, contentStr, message, pat) {
+  function fromUtf8Base64(b64) {
+    const bin = atob(String(b64 || "").replace(/\s+/g, ""));
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) {
+      bytes[i] = bin.charCodeAt(i);
+    }
+    return new TextDecoder().decode(bytes);
+  }
+
+  async function readGitHubRepoFile(path, pat) {
+    const url = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}?ref=${GITHUB_BRANCH}&t=${Date.now()}`;
+    const res = await fetch(url, {
+      cache: "no-store",
+      headers: {
+        Accept: "application/vnd.github+json",
+        Authorization: `Bearer ${pat}`,
+      },
+    });
+    if (res.status === 404) {
+      return { exists: false, sha: "", text: "", status: 404 };
+    }
+    if (!res.ok) {
+      const errData = await res.json().catch(() => ({}));
+      const err = new Error(errData.message || `HTTP ${res.status}`);
+      err.status = res.status;
+      throw err;
+    }
+    const data = await res.json();
+    const text = data.content ? fromUtf8Base64(data.content) : "";
+    return { exists: true, sha: data.sha || "", text, status: res.status };
+  }
+
+  async function upsertGitHubRepoFile(path, contentStr, message, pat, knownSha = null) {
     const baseUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`;
     const headers = {
       Accept: "application/vnd.github+json",
@@ -1688,11 +1724,18 @@
       "Content-Type": "application/json",
     };
 
-    let sha = "";
-    const getRes = await fetch(`${baseUrl}?ref=${GITHUB_BRANCH}`, { headers });
-    if (getRes.ok) {
-      const getData = await getRes.json();
-      sha = getData.sha || "";
+    let sha = knownSha;
+    if (sha === null) {
+      const getRes = await fetch(`${baseUrl}?ref=${GITHUB_BRANCH}&t=${Date.now()}`, {
+        cache: "no-store",
+        headers,
+      });
+      if (getRes.ok) {
+        const getData = await getRes.json();
+        sha = getData.sha || "";
+      } else {
+        sha = "";
+      }
     }
 
     const body = {
@@ -1709,7 +1752,9 @@
     });
     if (!putRes.ok) {
       const errData = await putRes.json().catch(() => ({}));
-      throw new Error(errData.message || `HTTP ${putRes.status}`);
+      const err = new Error(errData.message || `HTTP ${putRes.status}`);
+      err.status = putRes.status;
+      throw err;
     }
     return putRes.json();
   }
@@ -1735,10 +1780,19 @@
   }
 
   // ---------- TAB 3: Calendar & Permanent Trading Journal ----------
+  function isPatAuthorized() {
+    return Boolean((state.syncCfg.pat || "").trim()) && state.patValid;
+  }
+
+  function isJournalLocked() {
+    return Boolean(state.journalStore && state.journalStore.privacy_lock) && !isPatAuthorized();
+  }
+
   function renderCalendarAndJournal() {
     renderCalendarGrid();
     renderSelectedDayPanel();
     renderJournalArchive();
+    applyPrivacyLockControl();
     updateSyncStatusUI();
   }
 
@@ -1811,13 +1865,16 @@
     }
 
     const maxChips = state.calView === "week" ? 6 : 3;
+    const locked = isJournalLocked();
     grid.innerHTML = cells
       .map((cell) => {
         const dayEvents = eventsByDate[cell.dateStr] || [];
-        const hasJournal = Boolean(
-          journalEntries[cell.dateStr] &&
-            (journalEntries[cell.dateStr].content || journalEntries[cell.dateStr].title)
-        );
+        const hasJournal =
+          !locked &&
+          Boolean(
+            journalEntries[cell.dateStr] &&
+              (journalEntries[cell.dateStr].content || journalEntries[cell.dateStr].title)
+          );
         const classes = ["cal-cell"];
         if (!cell.inMonth) classes.push("other-month");
         if (cell.dateStr === todayStr) classes.push("today");
@@ -1895,27 +1952,89 @@
         .join("");
     }
 
+    const locked = isJournalLocked();
+    const lockBox = $("journal-locked-notice");
+    const formEl = $("journal-editor-form");
+    const delBtn = $("btn-delete-journal");
+    if (lockBox && formEl && delBtn) {
+      lockBox.classList.toggle("hidden", !locked);
+      formEl.classList.toggle("hidden", locked);
+      delBtn.classList.toggle("hidden", locked);
+    }
+
+    if (locked) {
+      $("journal-save-indicator").textContent = "비공개 잠금";
+      return;
+    }
+
     const entry = (state.journalStore.entries || {})[ds] || { title: "", mood: "복기", content: "" };
     $("journal-title-input").value = entry.title || "";
     $("journal-mood-select").value = entry.mood || "복기";
     $("journal-content-input").value = entry.content || "";
-    $("journal-save-indicator").textContent = entry.updatedAt
-      ? `저장 ${formatIsoTime(entry.updatedAt)}`
-      : "입력 시 즉시 자동 저장";
+    if (entry.updatedAt) {
+      const label = state.journalSyncState === "saved" ? "저장됨" : "로컬 임시 저장";
+      $("journal-save-indicator").textContent = `${label} · ${formatIsoTime(entry.updatedAt)}`;
+    } else {
+      $("journal-save-indicator").textContent = state.syncCfg.pat ? "GitHub 자동 동기화" : "로컬 임시 저장";
+    }
   }
 
-  // ---------- Journal Persistence & GitHub Gist Sync ----------
+  // ---------- Journal Persistence & GitHub Repo Sync (docs/data/journal.json) ----------
+  function normalizeJournalEntriesMap(rawEntries) {
+    const out = {};
+    const idBest = {};
+    const list = Array.isArray(rawEntries)
+      ? rawEntries
+      : rawEntries && typeof rawEntries === "object"
+      ? Object.entries(rawEntries).map(([k, v]) => ({ ...(v || {}), date: (v && v.date) || k }))
+      : [];
+
+    for (const raw of list) {
+      if (!raw || typeof raw !== "object") continue;
+      const ds = String(raw.date || "").trim();
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(ds)) continue;
+      const id = String(raw.id || `journal_${ds}`).trim();
+      const normalized = {
+        id,
+        date: ds,
+        title: String(raw.title || ""),
+        mood: String(raw.mood || "복기"),
+        content: String(raw.content || ""),
+        updatedAt: String(raw.updatedAt || raw.updated_at || ""),
+      };
+      if (!normalized.title.trim() && !normalized.content.trim()) continue;
+
+      const prevByDate = out[ds];
+      if (prevByDate && prevByDate.updatedAt > normalized.updatedAt) continue;
+
+      const prevById = idBest[id];
+      if (prevById && prevById.date !== ds) {
+        if (prevById.updatedAt > normalized.updatedAt) continue;
+        delete out[prevById.date];
+      }
+      out[ds] = normalized;
+      idBest[id] = normalized;
+    }
+    return out;
+  }
+
+  function normalizeJournalStore(raw) {
+    const obj = raw && typeof raw === "object" ? raw : {};
+    return {
+      version: Number(obj.version || 1),
+      updated_at: String(obj.updated_at || ""),
+      lockUpdatedAt: String(obj.lockUpdatedAt || ""),
+      privacy_lock: Boolean(obj.privacy_lock),
+      entries: normalizeJournalEntriesMap(obj.entries),
+      deleted: obj.deleted && typeof obj.deleted === "object" ? { ...obj.deleted } : {},
+    };
+  }
+
   function loadLocalJournalAndSyncCfg() {
     try {
       const rawJ = localStorage.getItem(JOURNAL_KEY);
       if (rawJ) {
-        const parsed = JSON.parse(rawJ);
-        if (parsed && typeof parsed === "object") {
-          state.journalStore = {
-            entries: parsed.entries || {},
-            deleted: parsed.deleted || {},
-          };
-        }
+        state.journalStore = normalizeJournalStore(JSON.parse(rawJ));
       }
     } catch (e) {}
 
@@ -1928,10 +2047,14 @@
             pat: parsed.pat || "",
             gistId: parsed.gistId || "",
             lastSyncAt: parsed.lastSyncAt || "",
+            verifiedPat: parsed.verifiedPat || "",
           };
         }
       }
     } catch (e) {}
+
+    state.patValid = Boolean(state.syncCfg.pat && state.syncCfg.verifiedPat === state.syncCfg.pat);
+    state.journalSyncState = state.syncCfg.pat ? "syncing" : "local";
   }
 
   function saveJournalStoreLocal() {
@@ -1947,28 +2070,66 @@
     updateSyncStatusUI();
   }
 
+  function setJournalSyncStatus(syncState, detail = "") {
+    state.journalSyncState = syncState;
+    state.journalSyncDetail = detail;
+    updateSyncStatusUI();
+  }
+
+  function applyPrivacyLockControl() {
+    const chk = $("toggle-privacy-lock");
+    if (!chk) return;
+    chk.checked = Boolean(state.journalStore.privacy_lock);
+    chk.disabled = isJournalLocked();
+  }
+
   function updateSyncStatusUI() {
     const dot = $("sync-status-dot");
-    const globalStatus = $("journal-global-status");
-    const hasSync = Boolean(state.syncCfg.pat && state.syncCfg.gistId);
-    if (dot) dot.classList.toggle("connected", hasSync);
-    if (globalStatus) {
-      globalStatus.textContent = hasSync
-        ? `로컬 + GitHub Gist 동기화 연결됨${
-            state.syncCfg.lastSyncAt ? ` (${formatIsoTime(state.syncCfg.lastSyncAt)})` : ""
-          }`
-        : "로컬 자동 저장 활성화 (설정에서 Gist 동기화 가능)";
+    const globalPill = $("journal-global-status");
+    const globalDot = $("journal-global-dot");
+    const globalText = $("journal-global-status-text");
+    const hasPat = Boolean((state.syncCfg.pat || "").trim());
+
+    if (dot) dot.classList.toggle("connected", hasPat && state.patValid);
+    if (!globalPill || !globalDot || !globalText) return;
+
+    globalPill.classList.remove("is-saved", "is-syncing", "is-error");
+    globalDot.classList.remove("live", "closed");
+
+    if (state.journalSyncState === "syncing") {
+      globalPill.classList.add("is-syncing");
+      globalDot.classList.add("live");
+      globalText.textContent = "동기화 중";
+      globalPill.title = "GitHub 저장소(docs/data/journal.json)와 동기화하는 중입니다.";
+    } else if (state.journalSyncState === "saved" && hasPat) {
+      globalPill.classList.add("is-saved");
+      globalDot.classList.add("live");
+      globalText.textContent = "저장됨";
+      globalPill.title = state.syncCfg.lastSyncAt
+        ? `GitHub docs/data/journal.json 동기화 완료 (${formatIsoTime(state.syncCfg.lastSyncAt)})`
+        : "GitHub docs/data/journal.json 저장 완료";
+    } else if (state.journalSyncState === "error") {
+      globalPill.classList.add("is-error");
+      globalDot.classList.add("closed");
+      globalText.textContent = "로컬 임시 저장 (동기화 실패)";
+      globalPill.title = state.journalSyncDetail || "GitHub 저장소 동기화에 실패해 로컬에 임시 저장했습니다.";
+    } else {
+      globalDot.classList.add("closed");
+      globalText.textContent = "로컬 임시 저장";
+      globalPill.title = "GitHub 토큰 미등록 상태 — 브라우저 localStorage에 임시 저장됩니다.";
     }
   }
 
   function handleJournalInputChange() {
+    if (isJournalLocked()) return;
     const ds = state.selectedCalDate || todayKstStr();
     const title = $("journal-title-input").value.trim();
     const mood = $("journal-mood-select").value;
     const content = $("journal-content-input").value;
     const nowIso = new Date().toISOString();
+    const hasPat = Boolean((state.syncCfg.pat || "").trim());
 
-    $("journal-save-indicator").textContent = "저장 중...";
+    $("journal-save-indicator").textContent = hasPat ? "동기화 중..." : "저장 중...";
     clearTimeout(state.saveTimer);
     state.saveTimer = setTimeout(() => {
       if (!title && !content.trim()) {
@@ -1976,7 +2137,9 @@
         state.journalStore.deleted[ds] = nowIso;
       } else {
         delete state.journalStore.deleted[ds];
+        const prev = state.journalStore.entries[ds];
         state.journalStore.entries[ds] = {
+          id: (prev && prev.id) || `journal_${ds}`,
           date: ds,
           title,
           mood,
@@ -1984,30 +2147,55 @@
           updatedAt: nowIso,
         };
       }
+      state.journalStore.updated_at = nowIso;
       saveJournalStoreLocal();
       renderCalendarGrid();
       renderJournalArchive();
-      $("journal-save-indicator").textContent = `자동 저장됨 (${new Date().toLocaleTimeString("ko-KR")})`;
 
-      if (state.syncCfg.pat && state.syncCfg.gistId) {
+      if (hasPat) {
+        setJournalSyncStatus("syncing");
+        $("journal-save-indicator").textContent = "동기화 중...";
+        clearTimeout(state.repoPushTimer);
+        state.repoPushTimer = setTimeout(() => {
+          commitJournalToRepo({ silent: true, indicatorEl: $("journal-save-indicator") });
+        }, 1000);
+      } else {
+        setJournalSyncStatus("local");
+        $("journal-save-indicator").textContent = `로컬 임시 저장 (${new Date().toLocaleTimeString("ko-KR")})`;
+      }
+
+      if (hasPat && state.syncCfg.gistId) {
         clearTimeout(state.gistPushTimer);
         state.gistPushTimer = setTimeout(() => {
           pushJournalToGist({ silent: true });
-        }, 1200);
+        }, 1400);
       }
     }, 300);
   }
 
   function deleteCurrentDayJournal() {
+    if (isJournalLocked()) return;
     const ds = state.selectedCalDate || todayKstStr();
     if (!state.journalStore.entries[ds]) return;
+    const nowIso = new Date().toISOString();
     delete state.journalStore.entries[ds];
-    state.journalStore.deleted[ds] = new Date().toISOString();
+    state.journalStore.deleted[ds] = nowIso;
+    state.journalStore.updated_at = nowIso;
     saveJournalStoreLocal();
     renderSelectedDayPanel();
     renderCalendarGrid();
     renderJournalArchive();
-    if (state.syncCfg.pat && state.syncCfg.gistId) {
+
+    const hasPat = Boolean((state.syncCfg.pat || "").trim());
+    if (hasPat) {
+      setJournalSyncStatus("syncing");
+      $("journal-save-indicator").textContent = "동기화 중...";
+      commitJournalToRepo({ silent: true, indicatorEl: $("journal-save-indicator") });
+    } else {
+      setJournalSyncStatus("local");
+      $("journal-save-indicator").textContent = `로컬 임시 저장 (${new Date().toLocaleTimeString("ko-KR")})`;
+    }
+    if (hasPat && state.syncCfg.gistId) {
       pushJournalToGist({ silent: true });
     }
   }
@@ -2015,6 +2203,23 @@
   function renderJournalArchive() {
     const listEl = $("journal-archive-list");
     const countEl = $("journal-archive-count");
+    const toolbarEl = $("journal-backup-toolbar");
+
+    if (isJournalLocked()) {
+      if (toolbarEl) toolbarEl.classList.add("hidden");
+      countEl.textContent = "비공개 잠금";
+      listEl.innerHTML = `
+        <div class="journal-locked-box" style="margin-top:8px;">
+          <div class="locked-icon" aria-hidden="true">🔒</div>
+          <p class="locked-title">매매일지가 비공개 잠금 상태입니다</p>
+          <p class="locked-desc">설정(⚙)에 유효한 GitHub Personal Access Token을 등록하면 저장된 매매일지 목록을 열람할 수 있습니다.</p>
+          <button type="button" class="btn-outline btn-sm" id="btn-open-settings-from-archive">⚙ 토큰 설정 열기</button>
+        </div>
+      `;
+      return;
+    }
+
+    if (toolbarEl) toolbarEl.classList.remove("hidden");
     const entries = Object.values(state.journalStore.entries || {}).sort((a, b) =>
       (b.date || "").localeCompare(a.date || "")
     );
@@ -2066,9 +2271,11 @@
       .join("");
   }
 
-  function mergeJournalStores(localStore, remoteStore) {
-    const mergedEntries = { ...(localStore.entries || {}) };
-    const mergedDeleted = { ...(localStore.deleted || {}) };
+  function mergeJournalStores(localRaw, remoteRaw) {
+    const localStore = normalizeJournalStore(localRaw);
+    const remoteStore = normalizeJournalStore(remoteRaw);
+    const mergedEntries = { ...localStore.entries };
+    const mergedDeleted = { ...localStore.deleted };
 
     for (const [ds, remEntry] of Object.entries(remoteStore.entries || {})) {
       const locEntry = mergedEntries[ds];
@@ -2088,7 +2295,220 @@
       }
     }
 
-    return { entries: mergedEntries, deleted: mergedDeleted };
+    const dedupedEntries = normalizeJournalEntriesMap(mergedEntries);
+    const localLockAt = localStore.lockUpdatedAt || localStore.updated_at || "";
+    const remoteLockAt = remoteStore.lockUpdatedAt || remoteStore.updated_at || "";
+    const useRemoteLock = Boolean(remoteRaw) && remoteLockAt >= localLockAt;
+    const privacyLock = useRemoteLock ? remoteStore.privacy_lock : localStore.privacy_lock;
+    const latestUpdated =
+      localStore.updated_at >= remoteStore.updated_at ? localStore.updated_at : remoteStore.updated_at;
+
+    return {
+      version: 1,
+      updated_at: latestUpdated,
+      lockUpdatedAt: useRemoteLock ? remoteLockAt : localLockAt,
+      privacy_lock: Boolean(privacyLock),
+      entries: dedupedEntries,
+      deleted: mergedDeleted,
+    };
+  }
+
+  function serializeJournalForRepo(store) {
+    const cleanEntries = normalizeJournalEntriesMap(store.entries);
+    const orderedEntries = {};
+    for (const key of Object.keys(cleanEntries).sort()) {
+      orderedEntries[key] = cleanEntries[key];
+    }
+    return `${JSON.stringify(
+      {
+        version: 1,
+        updated_at: store.updated_at || new Date().toISOString(),
+        lockUpdatedAt: store.lockUpdatedAt || store.updated_at || "",
+        privacy_lock: Boolean(store.privacy_lock),
+        entries: orderedEntries,
+        deleted: store.deleted || {},
+      },
+      null,
+      2
+    )}\n`;
+  }
+
+  function hasStoreContentDifferences(aRaw, bRaw) {
+    const a = normalizeJournalStore(aRaw);
+    const b = normalizeJournalStore(bRaw);
+    if (Boolean(a.privacy_lock) !== Boolean(b.privacy_lock)) return true;
+    const aKeys = Object.keys(a.entries).sort();
+    const bKeys = Object.keys(b.entries).sort();
+    if (aKeys.length !== bKeys.length) return true;
+    for (let i = 0; i < aKeys.length; i++) {
+      const k = aKeys[i];
+      if (k !== bKeys[i]) return true;
+      const ae = a.entries[k];
+      const be = b.entries[k];
+      if (ae.title !== be.title || ae.mood !== be.mood || ae.content !== be.content || ae.updatedAt !== be.updatedAt) {
+        return true;
+      }
+    }
+    return JSON.stringify(a.deleted) !== JSON.stringify(b.deleted);
+  }
+
+  async function initJournalSync(staticRemoteJournal) {
+    const pat = (state.syncCfg.pat || "").trim();
+    if (!pat) {
+      if (staticRemoteJournal && staticRemoteJournal.privacy_lock) {
+        state.journalStore.privacy_lock = true;
+        if (staticRemoteJournal.lockUpdatedAt || staticRemoteJournal.updated_at) {
+          state.journalStore.lockUpdatedAt = staticRemoteJournal.lockUpdatedAt || staticRemoteJournal.updated_at;
+        }
+        saveJournalStoreLocal();
+      } else if (staticRemoteJournal && typeof staticRemoteJournal === "object") {
+        state.journalStore = mergeJournalStores(state.journalStore, staticRemoteJournal);
+        saveJournalStoreLocal();
+      }
+      setJournalSyncStatus("local");
+      return;
+    }
+
+    await syncJournalWithRepo({ silent: true, fallbackStaticRemote: staticRemoteJournal });
+  }
+
+  async function syncJournalWithRepo({ silent = false, fallbackStaticRemote = null } = {}) {
+    const pat = (state.syncCfg.pat || "").trim();
+    const fb = $("modal-sync-feedback");
+    if (!pat) {
+      state.patValid = false;
+      setJournalSyncStatus("local");
+      if (!silent && fb) fb.textContent = "GitHub PAT를 입력해 주세요.";
+      return false;
+    }
+
+    setJournalSyncStatus("syncing");
+    try {
+      const fileInfo = await readGitHubRepoFile(JOURNAL_REPO_PATH, pat);
+      state.patValid = true;
+      state.syncCfg.verifiedPat = pat;
+
+      let remoteObj = fallbackStaticRemote || { version: 1, privacy_lock: false, entries: {}, deleted: {} };
+      if (fileInfo.exists && fileInfo.text) {
+        try {
+          remoteObj = JSON.parse(fileInfo.text);
+        } catch (e) {}
+      }
+
+      const merged = mergeJournalStores(state.journalStore, remoteObj);
+      const needsUpload = !fileInfo.exists || hasStoreContentDifferences(merged, remoteObj);
+      state.journalStore = merged;
+      saveJournalStoreLocal();
+
+      if (needsUpload) {
+        state.journalStore.updated_at = new Date().toISOString();
+        saveJournalStoreLocal();
+        await upsertGitHubRepoFile(
+          JOURNAL_REPO_PATH,
+          serializeJournalForRepo(state.journalStore),
+          `chore(journal): sync trading journal (${todayKstStr()})`,
+          pat,
+          fileInfo.exists ? fileInfo.sha : ""
+        );
+      }
+
+      state.syncCfg.lastSyncAt = new Date().toISOString();
+      saveSyncCfgLocal();
+      setJournalSyncStatus("saved");
+      renderCalendarAndJournal();
+
+      if (state.syncCfg.gistId) {
+        await pushJournalToGist({ silent: true });
+      }
+      if (!silent && fb) {
+        fb.textContent = needsUpload
+          ? "저장소(docs/data/journal.json)에 병합·저장되었습니다."
+          : "저장소(docs/data/journal.json)와 최신 상태로 동기화되었습니다.";
+      }
+      return true;
+    } catch (err) {
+      if (err && (err.status === 401 || err.status === 403)) {
+        state.patValid = false;
+        state.syncCfg.verifiedPat = "";
+        saveSyncCfgLocal();
+        if (fallbackStaticRemote && fallbackStaticRemote.privacy_lock) {
+          state.journalStore.privacy_lock = true;
+        }
+      }
+      setJournalSyncStatus("error", err ? err.message : "");
+      renderCalendarAndJournal();
+      if (!silent && fb) {
+        fb.textContent = `저장소 동기화 오류: ${err.message}. PAT에 repo 권한이 있는지 확인해 주세요.`;
+      }
+      return false;
+    }
+  }
+
+  function commitJournalToRepo({ silent = true, indicatorEl = null } = {}) {
+    const pat = (state.syncCfg.pat || "").trim();
+    if (!pat) {
+      setJournalSyncStatus("local");
+      return Promise.resolve(false);
+    }
+
+    state.journalCommitChain = state.journalCommitChain
+      .catch(() => {})
+      .then(async () => {
+        setJournalSyncStatus("syncing");
+        for (let attempt = 0; attempt < 2; attempt++) {
+          const fileInfo = await readGitHubRepoFile(JOURNAL_REPO_PATH, pat);
+          state.patValid = true;
+          state.syncCfg.verifiedPat = pat;
+
+          if (fileInfo.exists && fileInfo.text) {
+            try {
+              const latestRemote = JSON.parse(fileInfo.text);
+              state.journalStore = mergeJournalStores(state.journalStore, latestRemote);
+              saveJournalStoreLocal();
+            } catch (e) {}
+          }
+
+          const payloadText = serializeJournalForRepo(state.journalStore);
+          try {
+            await upsertGitHubRepoFile(
+              JOURNAL_REPO_PATH,
+              payloadText,
+              `chore(journal): update trading journal (${todayKstStr()})`,
+              pat,
+              fileInfo.exists ? fileInfo.sha : ""
+            );
+            state.syncCfg.lastSyncAt = new Date().toISOString();
+            saveSyncCfgLocal();
+            setJournalSyncStatus("saved");
+            if (indicatorEl) {
+              indicatorEl.textContent = `저장됨 · ${new Date().toLocaleTimeString("ko-KR")}`;
+            }
+            return true;
+          } catch (putErr) {
+            if ((putErr.status === 409 || putErr.status === 422) && attempt === 0) {
+              continue;
+            }
+            throw putErr;
+          }
+        }
+        return false;
+      })
+      .catch((err) => {
+        if (err && (err.status === 401 || err.status === 403)) {
+          state.patValid = false;
+          state.syncCfg.verifiedPat = "";
+        }
+        setJournalSyncStatus("error", err ? err.message : "");
+        if (indicatorEl) {
+          indicatorEl.textContent = "로컬 임시 저장 (동기화 오류)";
+        }
+        if (!silent) {
+          alert(`GitHub 저장소 반영 실패: ${err.message}`);
+        }
+        return false;
+      });
+
+    return state.journalCommitChain;
   }
 
   async function syncJournalWithGist({ silent = false } = {}) {
@@ -2202,7 +2622,8 @@
   }
 
   function exportJournalJson() {
-    const blob = new Blob([JSON.stringify(state.journalStore, null, 2)], { type: "application/json" });
+    if (isJournalLocked()) return;
+    const blob = new Blob([serializeJournalForRepo(state.journalStore)], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
@@ -2214,15 +2635,19 @@
   }
 
   function importJournalJson(file) {
-    if (!file) return;
+    if (!file || isJournalLocked()) return;
     const reader = new FileReader();
     reader.onload = () => {
       try {
         const parsed = JSON.parse(String(reader.result || "{}"));
-        const imported = { entries: parsed.entries || {}, deleted: parsed.deleted || {} };
+        const imported = normalizeJournalStore(parsed);
         state.journalStore = mergeJournalStores(state.journalStore, imported);
+        state.journalStore.updated_at = new Date().toISOString();
         saveJournalStoreLocal();
         renderCalendarAndJournal();
+        if ((state.syncCfg.pat || "").trim()) {
+          commitJournalToRepo({ silent: true, indicatorEl: $("journal-save-indicator") });
+        }
         alert("매매일지 JSON 백업을 성공적으로 병합했습니다.");
       } catch (e) {
         alert("올바른 JSON 백업 파일이 아닙니다.");
@@ -2424,6 +2849,10 @@
     });
 
     $("journal-archive-list").addEventListener("click", (e) => {
+      if (e.target.closest("#btn-open-settings-from-archive")) {
+        openSettingsModal();
+        return;
+      }
       const calBtn = e.target.closest("[data-jump-cal]");
       if (calBtn) {
         const ds = calBtn.getAttribute("data-jump-cal");
@@ -2442,6 +2871,40 @@
       }
     });
 
+    const lockSettingsBtn = $("btn-open-settings-from-lock");
+    if (lockSettingsBtn) {
+      lockSettingsBtn.addEventListener("click", openSettingsModal);
+    }
+
+    const privacyToggle = $("toggle-privacy-lock");
+    if (privacyToggle) {
+      privacyToggle.addEventListener("change", (e) => {
+        if (isJournalLocked()) {
+          e.target.checked = true;
+          openSettingsModal();
+          return;
+        }
+        const nextLocked = Boolean(e.target.checked);
+        const pat = (state.syncCfg.pat || "").trim();
+        if (nextLocked && !pat) {
+          e.target.checked = false;
+          openSettingsModal();
+          $("modal-sync-feedback").textContent =
+            "비공개 잠금을 켜려면 먼저 유효한 GitHub PAT(repo 권한)를 등록해 주세요.";
+          return;
+        }
+        const nowIso = new Date().toISOString();
+        state.journalStore.privacy_lock = nextLocked;
+        state.journalStore.lockUpdatedAt = nowIso;
+        state.journalStore.updated_at = nowIso;
+        saveJournalStoreLocal();
+        renderCalendarAndJournal();
+        if (pat) {
+          commitJournalToRepo({ silent: false, indicatorEl: $("journal-save-indicator") });
+        }
+      });
+    }
+
     $("btn-export-journal").addEventListener("click", exportJournalJson);
     $("btn-modal-export").addEventListener("click", exportJournalJson);
     $("input-import-journal").addEventListener("change", (e) => {
@@ -2449,10 +2912,10 @@
       e.target.value = "";
     });
     $("btn-sync-now-inline").addEventListener("click", () => {
-      if (!state.syncCfg.pat || !state.syncCfg.gistId) {
+      if (!(state.syncCfg.pat || "").trim()) {
         openSettingsModal();
       } else {
-        syncJournalWithGist({ silent: false }).then(() => alert("Gist 동기화를 실행했습니다."));
+        syncJournalWithRepo({ silent: false });
       }
     });
 
@@ -2546,18 +3009,27 @@
       }
     });
     $("btn-create-gist").addEventListener("click", createPrivateGist);
-    $("btn-save-sync-cfg").addEventListener("click", () => {
-      state.syncCfg.pat = $("cfg-github-pat").value.trim();
-      state.syncCfg.gistId = $("cfg-gist-id").value.trim();
+    $("btn-save-sync-cfg").addEventListener("click", async () => {
+      const nextPat = $("cfg-github-pat").value.trim();
+      const nextGistId = $("cfg-gist-id").value.trim();
+      if (nextPat !== state.syncCfg.pat) {
+        state.patValid = false;
+        state.syncCfg.verifiedPat = "";
+      }
+      state.syncCfg.pat = nextPat;
+      state.syncCfg.gistId = nextGistId;
       saveSyncCfgLocal();
-      syncJournalWithGist({ silent: false });
+      await syncJournalWithRepo({ silent: false });
     });
     $("btn-clear-sync-cfg").addEventListener("click", () => {
-      state.syncCfg = { pat: "", gistId: "", lastSyncAt: "" };
+      state.syncCfg = { pat: "", gistId: "", lastSyncAt: "", verifiedPat: "" };
+      state.patValid = false;
+      setJournalSyncStatus("local");
       $("cfg-github-pat").value = "";
       $("cfg-gist-id").value = "";
       saveSyncCfgLocal();
-      $("modal-sync-feedback").textContent = "저장된 GitHub 토큰과 Gist 연결을 초기화했습니다.";
+      renderCalendarAndJournal();
+      $("modal-sync-feedback").textContent = "저장된 GitHub 토큰과 동기화 연결을 초기화했습니다.";
     });
   }
 

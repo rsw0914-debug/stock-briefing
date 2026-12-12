@@ -261,7 +261,17 @@
           <button type="button" class="pill active" data-cal-subtab="calendar">일정 캘린더</button>
           <button type="button" class="pill" data-cal-subtab="journal">매매일지 모아보기</button>
         </div>
-        <div class="journal-sync-badge" id="journal-global-status">로컬 자동 저장 활성화</div>
+        <div class="journal-bar-right">
+          <span class="journal-state-pill" id="journal-global-status">
+            <span class="status-dot closed" id="journal-global-dot" aria-hidden="true"></span>
+            <span id="journal-global-status-text">로컬 임시 저장</span>
+          </span>
+          <label class="privacy-toggle-label" for="toggle-privacy-lock" title="켜두면 설정에 유효한 GitHub 토큰이 등록된 브라우저에서만 매매일지를 열람할 수 있습니다">
+            <input type="checkbox" id="toggle-privacy-lock" class="privacy-checkbox" />
+            <span class="privacy-switch-track" aria-hidden="true"></span>
+            <span class="privacy-switch-text">비공개 잠금 (토큰 등록 시 열람)</span>
+          </label>
+        </div>
       </div>
 
       <!-- Sub-tab 1: Calendar + Day Journal Editor -->
@@ -304,15 +314,21 @@
             <div id="selected-day-events-list" class="feed-list"></div>
           </div>
 
-          <div class="surface">
+          <div class="surface" id="journal-editor-card">
             <div class="section-header">
               <div class="title-with-meta">
                 <h3 class="section-title" id="selected-day-journal-title">2026-12-09 매매일지</h3>
-                <span class="meta-inline" id="journal-save-indicator">입력 시 즉시 자동 저장</span>
+                <span class="meta-inline" id="journal-save-indicator">로컬 임시 저장</span>
               </div>
               <button type="button" class="btn-ghost btn-sm text-danger" id="btn-delete-journal">삭제</button>
             </div>
-            <div class="journal-form">
+            <div id="journal-locked-notice" class="journal-locked-box hidden">
+              <div class="locked-icon" aria-hidden="true">🔒</div>
+              <p class="locked-title">비공개 잠금 상태입니다</p>
+              <p class="locked-desc">설정(⚙)에서 유효한 GitHub Personal Access Token을 등록하면 매매일지를 열람·작성할 수 있습니다.</p>
+              <button type="button" class="btn-outline btn-sm" id="btn-open-settings-from-lock">⚙ 토큰 설정 열기</button>
+            </div>
+            <div class="journal-form" id="journal-editor-form">
               <div class="journal-form-row">
                 <input type="text" id="journal-title-input" class="text-input" placeholder="매매 한줄 요약 (예: 반도체 눌림목 분할 매수)" />
                 <select id="journal-mood-select" class="select-input" aria-label="매매 결과 태그">
@@ -350,13 +366,13 @@
             </div>
           </div>
 
-          <div class="backup-toolbar">
+          <div class="backup-toolbar" id="journal-backup-toolbar">
             <button type="button" class="btn-outline btn-sm" id="btn-export-journal">JSON 내보내기</button>
             <label class="btn-outline btn-sm file-upload-btn">
               JSON 불러오기
               <input type="file" id="input-import-journal" accept="application/json,.json" hidden />
             </label>
-            <button type="button" class="btn-outline btn-sm" id="btn-sync-now-inline">Gist 지금 동기화</button>
+            <button type="button" class="btn-outline btn-sm" id="btn-sync-now-inline">저장소 지금 동기화</button>
           </div>
 
           <div id="journal-archive-list" class="feed-list"></div>
@@ -374,8 +390,7 @@
       </div>
       <div class="modal-body">
         <p class="modal-note">
-          매매일지는 브라우저 <code>localStorage</code>에 즉시 저장됩니다.
-          GitHub Personal Access Token(매매일지 동기화: <code>gist</code>, 구독 소스 GitHub 직접 반영: <code>repo</code> 권한)과 Gist ID를 입력하면 자동 연동됩니다.
+          매매일지는 브라우저 <code>localStorage</code>에 즉시 저장되며, GitHub Personal Access Token(<code>repo</code> 권한)을 등록하면 저장소 <code>docs/data/journal.json</code>에 자동 커밋·동기화됩니다. (구독 소스 관리와 동일한 토큰을 사용합니다.)
         </p>
 
         <div class="form-group">
@@ -383,13 +398,16 @@
           <input type="password" id="cfg-github-pat" class="text-input" placeholder="ghp_... 또는 github_pat_..." autocomplete="off" />
         </div>
 
-        <div class="form-group">
-          <label for="cfg-gist-id">GitHub Gist ID</label>
-          <div class="input-with-btn">
-            <input type="text" id="cfg-gist-id" class="text-input" placeholder="예: a1b2c3d4e5f6..." />
-            <button type="button" class="btn-outline btn-sm" id="btn-create-gist">새 비밀 Gist 생성</button>
+        <details class="legacy-gist-box">
+          <summary>선택 사항: 기존 GitHub Gist 백업 병행 (미사용 시 비워두세요)</summary>
+          <div class="form-group" style="margin-top:10px;">
+            <label for="cfg-gist-id">GitHub Gist ID</label>
+            <div class="input-with-btn">
+              <input type="text" id="cfg-gist-id" class="text-input" placeholder="예: a1b2c3d4e5f6..." />
+              <button type="button" class="btn-outline btn-sm" id="btn-create-gist">새 비밀 Gist 생성</button>
+            </div>
           </div>
-        </div>
+        </details>
 
         <div class="modal-actions">
           <button type="button" class="btn-primary" id="btn-save-sync-cfg">저장 &amp; 동기화</button>
