@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12T16:28:03+09:00",
+  "updated_at": "2026-12-12T18:03:43+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,19 +54,29 @@
   },
   "key_news": [
     {
-      "headline": "美 증시, 유가 급락 속 반도체 저가 매수세 유입에 나스닥 1.1% 반등",
-      "summary": "전일 폭락에 대한 반발 매수세와 국제유가 6% 급락 호재가 맞물리며 나스닥 지수가 1.1% 상승 마감했습니다. 필라델피아 반도체 지수가 4% 이상 급등한 반면 다우 지수는 하락하며 종목별 온도가 엇갈리는 장세가 전개되었습니다.",
+      "headline": "미 증시 기술주 반발 매수·유가 급락 속 혼조…나스닥 1.1%↑",
+      "summary": "전일 급락에 따른 저가 반발 매수가 유입되며 나스닥 지수가 1.1% 반등했습니다. 국제유가가 6% 급락하며 원자재 비용 부담이 완화된 점과 반도체 지수의 4% 이상 강한 반등이 기술주 위주의 증시 상방을 지지했습니다.",
       "impact_tag": "미국증시",
-      "source_title": "기술주 반발 매수 속 혼조 마감 … 나스닥 1.1%↑ [뉴욕 증시 브리핑]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364956?sid=101",
-      "press": "hankyung.com",
-      "published_at": "2026-12-12T07:54:00+09:00",
+      "source_title": "뉴욕 증시 , 유가 6%급락 속 혼조 마감 ... 나스닥 1.1%↑",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49680",
+      "press": "newstopkorea.com",
+      "published_at": "2026-12-12T08:00:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "'AI 부채 공포' 글로벌 증시 확산…코스피, 외국인 2.7조 매도에 5.3% 급락",
-      "summary": "미국 AI 인프라 자금 조달 불안으로 기술주가 폭락하면서 국내 증시에서도 코스피 지수가 5.36% 급락했습니다. 외국인이 2.7조 원을 순매도하며 삼성전자와 SK하이닉스 등 주요 대형 반도체주가 일제히 폭락세를 기록했습니다.",
+      "headline": "미 연준 금리 인상에 환율 1330원대 진입…긴축 장기화 경계",
+      "summary": "미 연준의 0.25%p 금리 인상과 긴축 장기화 우려로 원·달러 환율이 1330원대에 진입했습니다. 미국 물가 충격과 글로벌 위험회피 심리가 심화되면서 달러 강세 기조가 외환시장 및 외국인 수급에 지속적인 상방 압력을 가하고 있습니다.",
       "impact_tag": "거시경제",
+      "source_title": "[다음주 환율 전망] 美 물가 충격에 1330원대 진입…달러 강세 이어지나",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294410",
+      "press": "goodkyung.com",
+      "published_at": "2026-12-12T07:00:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "AI 인프라 불확실성에 외국인 대규모 매도…코스피 5%대 급락",
+      "summary": "미 증시의 AI 인프라 자금 조달 우려 여파로 국내 증시에서 외국인이 2.7조 원을 순매도하며 코스피가 5% 넘게 급락했습니다. 삼성전자와 SK하이닉스 등 반도체 대장주를 중심으로 매도세가 집중되며 증시 하방 압력을 높였습니다.",
+      "impact_tag": "수급",
       "source_title": "‘ AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워",
       "url": "https://n.news.naver.com/mnews/article/023/0004014933?sid=101",
       "press": "chosun.com",
@@ -74,33 +84,23 @@
       "session": "장전"
     },
     {
-      "headline": "미 연준 긴축 장기화 경계감 고조…원·달러 환율 1330원 진입에 수급 불안",
-      "summary": "미 연준의 추가 금리 인상 가능성과 고금리 기조 장기화 우려가 심화되면서 원·달러 환율이 1330원대로 상승했습니다. 글로벌 위험회피 심리가 확산함에 따라 국내 증시 내 외국인 자금 유출과 환율 상방 압력이 지속될 전망입니다.",
-      "impact_tag": "정책",
-      "source_title": "미 연준, 1월 금리 인상 확률 70% 육박…월가 긴축 장기화에 초긴장",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=851318",
-      "press": "jemin.com",
-      "published_at": "2026-12-12T00:04:00+09:00",
-      "session": "장전"
+      "headline": "TS트릴리온, 우노머티리얼즈 피인수 소식에 시간외 24% 급등",
+      "summary": "TS트릴리온이 우노머티리얼즈에 총 305억 원 규모로 인수된다는 소식에 시간외 거래에서 24% 급등했습니다. 구주 매각을 포함한 경영권 양도 계약 체결이 강력한 호재로 작용하며 개별 종목 수급 쏠림 현상을 끌어냈습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] TS트릴리온, 우노머티리얼즈가 305억에 인수 … 시간외 24% 급등",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9500",
+      "press": "moneystorm.kr",
+      "published_at": "2026-12-12T09:15:00+09:00",
+      "session": "장후"
     },
     {
-      "headline": "국내 반도체 대장주 수급 차별화…SK하이닉스 동반 매도 vs 삼성전자 매수",
-      "summary": "국내 증시에서 외국인, 기관, 개인 투자자 모두가 SK하이닉스를 일제히 순매도한 반면 삼성전자에 대해서는 반대로 매수세를 나타냈습니다. AI 투자 불확실성에 따라 대표 반도체 종목 간 수급 쏠림과 차별화 행보가 극명해졌습니다.",
-      "impact_tag": "반도체",
-      "source_title": "외국인·기관·개인 모두 SK하이닉스 팔았다⋯삼성전자는 '반대로' - 뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sdU5KQ3BXQVBwREdsMzBtZmp0Qmx1bHdod202UDRmaGRjMVY3Y1ZOTmFvVUNTTlNyS25MYkVVNC1KNzEzTWNsZmtwOXMwMFM3U0M3UjFxU2sydmlSSkE?oc=5",
-      "press": "뉴스투데이",
-      "published_at": "2026-12-12T07:06:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "서학개미, 반도체 3배 ETF '속슬' 6700억 쏟아부었으나 33% 폭락 직격탄",
-      "summary": "국내 서학개미들이 AI 반도체 강세에 동조해 3배 레버리지 ETF 'SOXL'을 6700억 원 넘게 순매수했으나 주가가 33% 폭락하며 직격탄을 맞았습니다. 고변동성 상품으로의 자금 쏠림이 하락장에서 거대한 손실로 이어졌습니다.",
-      "impact_tag": "수급",
-      "source_title": "[머니플로우] 서학개미, 3배 ETF '속슬' 6.7천억 넣었는데…33% 급락",
-      "url": "https://n.news.naver.com/mnews/article/001/0016495118?sid=101",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-12T08:00:00+09:00",
+      "headline": "글로벌 악재 속 개별 로봇주 강세…브릴스·하이젠알앤엠 급등",
+      "summary": "AI 투자 우려와 긴축 경계감으로 대형 기술주가 일제히 급락한 가운데, 국내 증시에서는 브릴스와 하이젠알앤엠 등 로봇 관련주가 급등세를 나타냈습니다. 시장 하락 국면 속에서도 실적 및 로봇 테마에 강한 매수세가 쏠렸습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "브릴스·하이젠알앤엠 급등…로봇株 강세",
+      "url": "http://www.kjdaily.com/article.php?aid=1797002492695184276",
+      "press": "kjdaily.com",
+      "published_at": "2026-12-12T00:24:00+09:00",
       "session": "장전"
     }
   ],
@@ -1071,7 +1071,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "after_market_diff": [],
+    "after_market_diff": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "moneystorm.kr",
+        "title": "[ 특징주 ] TS트릴리온, 우노머티리얼즈가 305억에 인수 … 시간외 24% 급등",
+        "description": "TS트릴리온이 우노머티리얼즈(옛 폴라리스우노)의 경영권 인수 소식에 급등 했다. 약 305억원 규모의 거래 를... 우노머티리얼즈는 알이에스 외 4인으로부터 구주 69만3312주를 약 155억원에 인수한다. 계약금 약...",
+        "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9500",
+        "original_url": "https://www.moneystorm.kr/news/articleView.html?idxno=9500",
+        "published_at": "2026-12-12T09:15:00+09:00",
+        "id": "url:9edf35a371e420ecd2e8",
+        "stage": "after_market",
+        "stage_badge": "장후 신규",
+        "ai_summary": "TS트릴리온이 우노머티리얼즈(옛 폴라리스우노)에 인수된다는 소식에 시간외 거래에서 24% 급등했다. 우노머티리얼즈는 알이에스 외 4인으로부터 구주 69만3312주를 약 155억원에 인수하는 등 총 305억원 규모의 거래를 진행한다. 경영권 매각 소식이 강한 호재로 작용하며 투자자들의 관심이 쏠린 것으로 분석된다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "final_diff": []
   },
   "sources": {
@@ -1116,5 +1132,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-12T16:28:03+09:00"
+  "news_synced_at": "2026-12-12T18:03:43+09:00"
 }
