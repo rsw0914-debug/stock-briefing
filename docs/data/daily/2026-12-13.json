@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T08:01:21+09:00",
+  "updated_at": "2026-12-13T09:07:47+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,53 +54,53 @@
   },
   "key_news": [
     {
-      "headline": "美 반도체주 급등 및 기술주 반등…마이크론 실적 발표 주시",
-      "summary": "브로드컴의 실적 호조와 마이크론의 AI 메모리 신제품 호재에 힘입어 필라델피아 반도체 지수가 4.24% 급등하고 나스닥 지수가 1.09% 상승 마감했다. 투자자들은 다가오는 마이크론과 오라클 등 주요 반도체·AI 기업들의 분기 실적 발표를 주시하고 있다.",
-      "impact_tag": "반도체",
-      "source_title": "5000선 턱걸이 코스피…美 반도체 반등에 되살아날까",
-      "url": "https://www.kbmaeil.com/article/20261213500012",
-      "press": "kbmaeil.com",
-      "published_at": "2026-12-13T06:14:00+09:00",
-      "session": "장전"
+      "headline": "[이번주 증시 ] 반등 시도할 듯...마이크론 실적 주목해야",
+      "summary": "지난주 개인의 2조 7000억 원 순매수에도 불구하고 외국인과 기관(9000억 원 순매도)의 매도세에 증시가 약세를 보였다. 이번 주 국내 증시는 반등을 시도할 것으로 예상되는 가운데, 마이크론의 실적 발표 결과가 시장의 주요 관심사로 떠오르고 있다.",
+      "impact_tag": "시장주요",
+      "source_title": "[이번주 증시 ] 반등 시도할 듯...마이크론 실적 주목해야",
+      "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148263",
+      "press": "opinionnews.co.kr",
+      "published_at": "2026-12-13T09:00:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "앤트로픽, 상장 한 달 만에 나스닥100·러셀1000 지수 전격 편입",
-      "summary": "AI 핵심 기업 앤트로픽이 나스닥100 지수 조정과 FTSE 러셀1000 지수에 잇따라 편입이 확정되었다. 새 구성 지수는 14일부터 순차 반영되며, 지수 편입에 따라 수십조 원 규모의 패시브 자금이 유입될 것이라는 기대감이 한층 높아지고 있다.",
-      "impact_tag": "미국증시",
-      "source_title": "앤트로픽, 상장 한 달 만에 나스닥 100 편입...코어위브 제외",
-      "url": "https://n.news.naver.com/mnews/article/092/0002449324?sid=105",
-      "press": "zdnet.co.kr",
-      "published_at": "2026-12-13T07:51:00+09:00",
-      "session": "장전"
+      "headline": "AI 투자 불안에 흔들린 코스피…반등의 열쇠 쥔 오라클·마이크론 [주간...",
+      "summary": "AI 투자 불안감으로 코스피가 흔들린 가운데 외국인과 기관이 각각 2조 6647억 원, 5203억 원을 순매도했다. 증권가에서는 외국인 수급 회복이 국내 증시 반등의 관건이 될 것으로 보고 있다. 오라클과 마이크론의 실적이 향후 시장 향방을 결정할 열쇠가 될 전망이다.",
+      "impact_tag": "시장주요",
+      "source_title": "AI 투자 불안에 흔들린 코스피…반등의 열쇠 쥔 오라클·마이크론 [주간...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261213022212433",
+      "press": "ekn.kr",
+      "published_at": "2026-12-13T09:00:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "젠슨 황 엔비디아 CEO GPU 임대 사업 선언…AI 연산 종목 급락",
-      "summary": "젠슨 황 엔비디아 CEO가 GPU 임대 사업을 선언하자 코어위브, 네비우스 등 AI 연산 서비스 관련 종목 주가가 일제히 급락했다. 엔비디아의 공급 정책 변화 리스크가 부각되면서 델테크놀로지스를 포함한 AI 인프라 업계 전반으로 파장이 확대되고 있다.",
-      "impact_tag": "특징주",
-      "source_title": "젠슨 황 GPU 임대 선언…삼성전자·SK하이닉스에 미칠 영향은?",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299547",
+      "headline": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간 증시 전망]",
+      "summary": "지난주 코스피가 5000선에 턱걸이한 가운데 외국인과 기관은 유가증권시장에서 각각 5조 7752억 원 규모를 순매도하며 수급 부담을 가중시켰다. 증시는 미국 연방공개시장위원회(FOMC) 정례회의와 국내 선물·옵션 동시 만기 등 굵직한 이벤트를 앞두고 있다. 향후 미국 물가 지표와 주요 반도체 기업들의 실적 결과에 따라 시장 향방이 결정될 것으로 보인다.",
+      "impact_tag": "시장주요",
+      "source_title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간 증시 전망]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424421?sid=101",
+      "press": "edaily.co.kr",
+      "published_at": "2026-12-13T08:56:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "국내증시 주간 전망, 삼성전자·SK하이닉스 반등에 필요한 조건은",
+      "summary": "반도체 수출이 243.8% 늘어났음에도 유가증권시장에서 외국인이 약 2조 7000억 원, 기관이 약 5400억 원을 순매도하며 코스피가 급락했다. 개인이 약 2조 3500억 원을 순매수하며 방어에 나섰으나 수급 공백을 메우기에는 역부족이었다. 삼성전자와 SK하이닉스 등 주요 반도체 종목의 투자심리 회복 여부가 증시 반등의 핵심 조건으로 꼽힌다.",
+      "impact_tag": "시장주요",
+      "source_title": "국내증시 주간 전망, 삼성전자·SK하이닉스 반등에 필요한 조건은",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299749",
       "press": "topstarnews.net",
-      "published_at": "2026-12-12T15:48:00+09:00",
-      "session": "장전"
+      "published_at": "2026-12-13T08:02:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "美 연준 금리 인상 및 긴축 경계감…코스피 5000선 턱걸이 위기",
-      "summary": "미 연준의 기준금리 인상과 트럼프발 관세·통화 불안감이 증시를 압박하면서 코스피 지수가 5000선에 턱걸이했다. 고금리 기조 고착화와 외국인 자금 이탈 경계감이 이어지는 가운데 주요 기업 실적과 환율 향방이 국내 증시의 반등을 결정지을 전망이다.",
-      "impact_tag": "거시경제",
-      "source_title": "'AI 데이터센터'발 폭락장…삼전닉스에서 안랩으로 향한 시선 [주간 증시...",
-      "url": "https://n.news.naver.com/mnews/article/665/0000008759?sid=101",
-      "press": "thescoop.co.kr",
-      "published_at": "2026-12-12T11:42:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "국제유가 4개월 만에 최저치 급락…미국 증시 기술주 반등 견인",
-      "summary": "국제유가가 급락하며 4개월 만에 최저치를 기록하자 인플레이션 우려가 진정되면서 뉴욕증시 3대 지수가 기술주를 중심으로 반등했다. 유가 안정과 기술주 매도세 소강 상태가 투자 심리 개선에 기여하며 나스닥과 S&P500 지수 상승을 끌어냈다.",
-      "impact_tag": "원자재",
-      "source_title": "Stocks Rebound as Oil Prices Plunge - Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSGRFQ2JvR09LNkU3WWk0M1Q0MjBuODRzMkpWbnhCMkh1UlZzNGpaNWhETmQ2Vk5NYXFxR1R1bkFwbDl0bm4xNDNwRnpKb0wyVEhablNEVHB3SURMVXFPeWRDejZwYjRvUnpoeXRnXzc5R3Z3WXp5NEFZeGRXUkZvT05QY1RfUQ?oc=5",
-      "press": "Barchart.com",
-      "published_at": "2026-12-12T06:42:15+09:00",
+      "headline": "뉴욕 증시 , 2018년 연말 급락장 닮았다…산타랠리 약세장 경고",
+      "summary": "뉴욕 증시는 국제유가 하락과 AI 데이터센터 관련 종목의 안정세에 힘입어 혼조세로 마감했다. 나스닥 종합지수는 1.1% 오른 2만3587.96을 기록한 반면 다우존스30 지수는 0.3% 하락한 4만8993.88에 마감했다. 지지력 형성에도 불구하고 2018년 연말 급락장과의 유사성이 제기되며 산타랠리 약세에 대한 경고가 이어졌다.",
+      "impact_tag": "시장주요",
+      "source_title": "뉴욕 증시 , 2018년 연말 급락장 닮았다…산타랠리 약세장 경고",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97440",
+      "press": "thefairnews.co.kr",
+      "published_at": "2026-12-13T07:56:00+09:00",
       "session": "장전"
     }
   ],
@@ -737,7 +737,113 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "midday": [],
+    "midday": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "opinionnews.co.kr",
+        "title": "[이번주 증시 ] 반등 시도할 듯...마이크론 실적 주목해야",
+        "description": "개인 투자자들이 2조7000억원 규모를 사들였으나 외국인 의 매도를 막기에는 역부족이었다. 기관 투자자들은 9000억원 매도 우위를 기록했다. 이번주 국내증시 는 반등을 시도할 것으로 예상된다. 지난 11일 코스피...",
+        "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148263",
+        "original_url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148263",
+        "published_at": "2026-12-13T09:00:00+09:00",
+        "id": "url:200f4d04985fa64332ed",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "지난주 개인의 2조 7000억 원 순매수에도 불구하고 외국인과 기관(9000억 원 순매도)의 매도세에 증시가 약세를 보였다. 이번 주 국내 증시는 반등을 시도할 것으로 예상되는 가운데, 마이크론의 실적 발표 결과가 시장의 주요 관심사로 떠오르고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ekn.kr",
+        "title": "AI 투자 불안에 흔들린 코스피…반등의 열쇠 쥔 오라클·마이크론 [주간...",
+        "description": "완화와 외국인 수급 회복이 국내 증시 반등의 관건이 될 것으로 보고 있다. 13일 금융투자업계에 따르면... 이튿날 코스피 시장에서는 외국인 과 기관 이 각각 2조6647억원과 5203억원을 순매도했다. 다만 증권가에서는...",
+        "url": "https://www.ekn.kr/web/view.php?key=20261213022212433",
+        "original_url": "https://www.ekn.kr/web/view.php?key=20261213022212433",
+        "published_at": "2026-12-13T09:00:00+09:00",
+        "id": "url:9b3f36ca40a1d5dc21da",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "AI 투자 불안감으로 코스피가 흔들린 가운데 외국인과 기관이 각각 2조 6647억 원, 5203억 원을 순매도했다. 증권가에서는 외국인 수급 회복이 국내 증시 반등의 관건이 될 것으로 보고 있다. 오라클과 마이크론의 실적이 향후 시장 향방을 결정할 열쇠가 될 전망이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "edaily.co.kr",
+        "title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간 증시 전망]",
+        "description": "(사진=연합뉴스) 지난주 국내 증시 는 미국 연방공개시장위원회(FOMC) 정례회의와 국내 선물·옵션 동시... 수급 측면에서도 외국인 의 매도세가 두드러졌다. 지난주 유가증권시장에서 외국인 과 기관 은 각각 5조7752억원...",
+        "url": "https://n.news.naver.com/mnews/article/018/0006424421?sid=101",
+        "original_url": "https://www.edaily.co.kr/News/Read?newsId=01184086645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "published_at": "2026-12-13T08:56:00+09:00",
+        "id": "url:27b66e40a0df781370a1",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "지난주 코스피가 5000선에 턱걸이한 가운데 외국인과 기관은 유가증권시장에서 각각 5조 7752억 원 규모를 순매도하며 수급 부담을 가중시켰다. 증시는 미국 연방공개시장위원회(FOMC) 정례회의와 국내 선물·옵션 동시 만기 등 굵직한 이벤트를 앞두고 있다. 향후 미국 물가 지표와 주요 반도체 기업들의 실적 결과에 따라 시장 향방이 결정될 것으로 보인다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "topstarnews.net",
+        "title": "국내증시 주간 전망, 삼성전자·SK하이닉스 반등에 필요한 조건은",
+        "description": "국내증시 전망, 반도체 투심 회복 조건. (사진=연합뉴스) 반도체 수출이 243.8% 늘었지만 코스피는 급락했다.... 유가증권시장에서 외국인 은 약 2조7000억원, 기관 은 약 5400억원을 순매도했다. 개인이 약 2조3500억원을...",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299749",
+        "original_url": "https://www.topstarnews.net/news/articleView.html?idxno=16299749",
+        "published_at": "2026-12-13T08:02:00+09:00",
+        "id": "url:228fc80e4e46bdd633b3",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "반도체 수출이 243.8% 늘어났음에도 유가증권시장에서 외국인이 약 2조 7000억 원, 기관이 약 5400억 원을 순매도하며 코스피가 급락했다. 개인이 약 2조 3500억 원을 순매수하며 방어에 나섰으나 수급 공백을 메우기에는 역부족이었다. 삼성전자와 SK하이닉스 등 주요 반도체 종목의 투자심리 회복 여부가 증시 반등의 핵심 조건으로 꼽힌다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "metroseoul.co.kr",
+        "title": "SK하이닉스 ‘20조 매수’ 끝난다…글로벌 IB도 韓 반도체 ‘신중론’",
+        "description": "외국인 의 순매도가 이어지는 상황에서 이를 대신할 개인과 기관 의 매수 여력이 충분하지 않은 만큼 국내 증시 의 수급 부담도 확대될 수 있다. 이상연 신영증권 연구원은 “연초 이후 외국인 의 순매도를 개인과...",
+        "url": "https://www.metroseoul.co.kr/article/20261210500812",
+        "original_url": "https://www.metroseoul.co.kr/article/20261210500812",
+        "published_at": "2026-12-13T07:28:00+09:00",
+        "id": "url:0f82f9a538478ecfd15d",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인의 순매도가 지속되는 상황에서 글로벌 IB들 사이에서 한국 반도체 업종에 대한 신중론이 제기되고 있다. 외국인의 매도 물량을 대신 받아줄 개인과 기관의 매수 여력이 충분하지 않아 국내 증시의 수급 부담이 확대될 수 있다. 연초 이후 이어진 수급 불균형 해결이 향후 증시 향방에 주요 과제로 남아있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news1.kr",
+        "title": "AI 우려에 5000선 위태로운 코스피…오라클·마이크론에 쏠린 눈",
+        "description": "외국인 은 7~11일 코스피 시장에서 5조 8079억 원을 순매도했다. 기관 도 약 8288억 원을 순매도했고, 개인은 약... 따른 채권금리와 환율 변동, 18일 미국 선물·옵션 만기에 따른 수급 변화도 국내 증시 에 영향을 줄 변수다.",
+        "url": "https://n.news.naver.com/mnews/article/421/0009341650?sid=101",
+        "original_url": "https://www.news1.kr/finance/general-stock/6384317",
+        "published_at": "2026-12-13T06:00:00+09:00",
+        "id": "url:48c28e142ea1fc00aff1",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "AI 투자 우려로 코스피 5000선이 위태로운 가운데 외국인과 기관이 각각 5조 8079억 원, 8288억 원을 순매도하며 지수를 압박했다. 오라클과 마이크론의 실적 발표에 시장의 관심이 쏠리고 있다. 채권금리와 환율 변동성, 18일 미국 선물·옵션 만기에 따른 수급 변화 역시 국내 증시에 영향을 줄 주요 변수로 꼽힌다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "tfmedia.co.kr",
+        "title": "[N위크] 李대통령 페루行 K방산 들썩...국산 잠수함 첫 남미수출 눈앞",
+        "description": "이들 기관 은 10월까지 5대 중점분야에 170조9천억원을 공급해 목표를 조기 달성했다. 전력 수급 기본계획을... 글로벌 증시 의 투자심리 회복 여부와 국내 증시 의 외국인 자금 흐름, 수출업체의 달러 매도 규모가 환율...",
+        "url": "https://www.tfmedia.co.kr/news/article.html?no=209696",
+        "original_url": "https://www.tfmedia.co.kr/news/article.html?no=209696",
+        "published_at": "2026-12-13T04:48:00+09:00",
+        "id": "url:c5569c00664cc70648b8",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "대통령의 페루 순방으로 국산 잠수함의 첫 남미 수출 가능성이 열리며 K방산 산업에 대한 관심이 고조되고 있다. 한편 금융기관들은 10월까지 5대 중점분야에 170조 9천억 원의 자금을 조기 공급했다. 환율 변동성 측면에서는 글로벌 증시의 투자심리와 국내 증시의 외국인 자금 흐름, 수출업체의 달러 매도 규모가 주요 변수로 작용할 전망이다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "regular_close": [],
     "after_market_diff": [],
     "final_diff": []
@@ -749,5 +855,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-13T08:01:21+09:00"
+  "news_synced_at": "2026-12-13T09:07:47+09:00"
 }
