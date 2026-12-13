@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T21:46:08+09:00",
-  "count": 55,
+  "updated_at": "2026-12-14T08:29:54+09:00",
+  "count": 71,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -285,6 +285,16 @@
     },
     {
       "date": "2026-12-14",
+      "title": "오라클 실적 발표",
+      "category": "실적발표",
+      "importance": "high",
+      "description": "AI 데이터센터 자금 조달 우려 속 오라클의 분기 실적 발표",
+      "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148283",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-14-b52677315220"
+    },
+    {
+      "date": "2026-12-14",
       "title": "오라클 회계연도 2분기 실적 발표",
       "category": "실적발표",
       "importance": "high",
@@ -292,6 +302,58 @@
       "url": "https://n.news.naver.com/mnews/article/008/0005454217?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-14-03fa75424ba5"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "G20 정상회의 및 미·중 정상회담",
+      "category": "주요 이벤트",
+      "importance": "high",
+      "description": "G20 정상회의 개막과 도널드 트럼프 미국 대통령 및 시진핑 중국 국가주석의 정상회담 진행",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549018?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-14-594c27d3228e"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "미국 11월 생산자물가지수(PPI) 및 12월 뉴욕 연은 제조업지수 발표",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국 11월 생산자물가지수(도매물가) 및 12월 뉴욕 연은 제조업지수 발표",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97389",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-15-feb08b752df0"
+    },
+    {
+      "id": "macro-2026-12-15-18b36904ff99",
+      "date": "2026-12-15",
+      "time": "22:30 KST",
+      "title": "미국 근원 생산자물가지수(PPI MoM)",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "발표시각: 22:30 KST · 예상: 0.2% · 이전: 0.3%",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "id": "macro-2026-12-15-aa10293556f6",
+      "date": "2026-12-15",
+      "time": "22:30 KST",
+      "title": "미국 생산자물가지수(PPI MoM)",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "발표시각: 22:30 KST · 예상: -0.2% · 이전: 0.3%",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "중국 11월 소매판매 발표",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "중국의 11월 소매판매 등 실물 경제지표 발표",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855554?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-15-fcff2bab5873"
     },
     {
       "id": "ant-2026-12-15-1deaec1e1e56",
@@ -316,6 +378,50 @@
       "origin": "antwiki"
     },
     {
+      "id": "macro-2026-12-16-e524f681fe9a",
+      "date": "2026-12-16",
+      "time": "22:30 KST",
+      "title": "미국 근원 소매판매(MoM)",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "발표시각: 22:30 KST · 예상: -0.1% · 이전: 0.6%",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "id": "macro-2026-12-16-58d50b698288",
+      "date": "2026-12-16",
+      "time": "22:30 KST",
+      "title": "미국 소매판매(MoM)",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "발표시각: 22:30 KST · 예상: 0.0% · 이전: 0.2%",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "id": "macro-2026-12-17-f7f814265367",
+      "date": "2026-12-17",
+      "time": "22:30 KST",
+      "title": "미국 Philly Fed Manufacturing Index",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "발표시각: 22:30 KST · 예상: 11.8 · 이전: 6.3",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "id": "ant-2026-12-17-226fd18e2f3d",
+      "date": "2026-12-17",
+      "time": "",
+      "title": "청약",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "제논",
+      "url": "https://www.ant.wiki/schedule/event/user_f283258916214a1a?d=2026-12-17&t=0158J0",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-17-6679aa66b072",
       "date": "2026-12-17",
       "time": "",
@@ -333,9 +439,31 @@
       "title": "마이크론(MU) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: MU · EPS 컨센서스: $38.28 · 매출 컨센서스: $61.94B",
+      "description": "티커: MU · EPS 컨센서스: $38.32 · 매출 컨센서스: $61.99B",
       "url": "https://finance.yahoo.com/quote/MU",
       "origin": "yfinance_earnings"
+    },
+    {
+      "id": "macro-2026-12-19-e141ac97fb56",
+      "date": "2026-12-19",
+      "time": "00:00 KST",
+      "title": "미국 Revised UoM Consumer Sentiment",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "발표시각: 00:00 KST · 예상: 55.8 · 이전: 55.7",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "id": "macro-2026-12-19-67a113b838fc",
+      "date": "2026-12-19",
+      "time": "00:00 KST",
+      "title": "미국 Revised UoM Inflation Expectations",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "발표시각: 00:00 KST · 이전: 3.5%",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
     },
     {
       "id": "ant-2026-12-22-a52cb36e9ccd",
@@ -459,6 +587,50 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2027-01-01-375bac98e61d",
+      "date": "2027-01-01",
+      "time": "",
+      "title": "EU, 러시아산 LNG 기존 장기계약 수입금지 시행",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "시장 전체 출처: EUR-Lex EU의 기존 러시아산 LNG 장기공급계약 수입금지가 2027년 1월 1일부터 적용된다. 적용 계약과 경과규정은 EU 규정 2026/261 제4조를 따른다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_d3642fb24e5478d6bccd5114?d=2027-01-01",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-01-8c4aab4fba67",
+      "date": "2027-01-01",
+      "time": "",
+      "title": "국내 증시 휴장 · 신정",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 다음 거래일은 2027년 1월 4일(월)입니다.",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2027-01-01?d=2027-01-01",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-01-e8f24fdc31ed",
+      "date": "2027-01-01",
+      "time": "",
+      "title": "미국, 캐나다산 자동차·부품·철강 50% 관세 인상 시행",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "시장 전체 출처: toptownquant 트럼프 대통령, 2027년 1월 1일부터 캐나다산 승용차·트럭·자동차 부품·철강에 50% 관세 인상 발표",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_92106a62924fd230660a3466?d=2027-01-01",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-01-2c2835c16a82",
+      "date": "2027-01-01",
+      "time": "",
+      "title": "삼성전기, 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "삼성전기 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 출처: hedgehara 삼성전기가 글로벌 클라우드 고객사와 AI 서버용 소형·고용량 MLCC 공급계약(4,540억원, 2027년 1년간) 체결",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_1c9f7c57644741849d15cdd3?d=2027-01-01&t=009150",
+      "origin": "antwiki"
+    },
+    {
       "id": "earnings-2027-01-14-8f8ab0008b97",
       "date": "2027-01-14",
       "time": "미국 현지 기준",
@@ -520,7 +692,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.10B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.08B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },
@@ -564,7 +736,7 @@
       "title": "알파벳 A(GOOGL) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: GOOGL · EPS 컨센서스: $3.25 · 매출 컨센서스: $142.31B",
+      "description": "티커: GOOGL · EPS 컨센서스: $3.25 · 매출 컨센서스: $142.30B",
       "url": "https://finance.yahoo.com/quote/GOOGL",
       "origin": "yfinance_earnings"
     },
@@ -597,7 +769,7 @@
       "title": "브로드컴(AVGO) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: AVGO · EPS 컨센서스: $4.26 · 매출 컨센서스: $38.80B",
+      "description": "티커: AVGO · EPS 컨센서스: $3.83 · 매출 컨센서스: $38.80B",
       "url": "https://finance.yahoo.com/quote/AVGO",
       "origin": "yfinance_earnings"
     }
