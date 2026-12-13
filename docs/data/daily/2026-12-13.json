@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T13:19:48+09:00",
+  "updated_at": "2026-12-13T15:43:40+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,29 +54,29 @@
   },
   "key_news": [
     {
-      "headline": "코스피 반등 열쇠 쥔 오라클·마이크론 실적 발표",
-      "summary": "AI 투자 불안으로 코스피가 5000선까지 밀린 가운데, 시장은 오라클과 마이크론의 실적 발표를 반등의 분수령으로 주목하고 있다. 외국인과 기관의 대규모 순매도가 이어지는 상황에서 주요 반도체 기업의 실적 결과가 수급 회복과 증시 방향성을 결정할 핵심 변수가 될 전망이다.",
-      "impact_tag": "반도체|미국증시|수급",
-      "source_title": "AI 투자 불안에 흔들린 코스피…반등의 열쇠 쥔 오라클·마이크론 [주간...",
-      "url": "https://www.ekn.kr/web/view.php?key=20261213022212433",
-      "press": "ekn.kr",
-      "published_at": "2026-12-13T09:00:00+09:00",
-      "session": "장중"
+      "headline": "코스피 5.36% 급락…외국인 대규모 매도에 수급 공백 우려",
+      "summary": "외국인의 2조 6,918억 원 순매도 공세로 코스피가 5.36% 급락하며 5,000선에 턱걸이했다. 기관의 연속 매도세와 더불어 SK하이닉스의 자사주 매입 종료가 임박함에 따라 국내 증시의 수급 공백과 변동성 확대에 대한 우려가 커지고 있다.",
+      "impact_tag": "수급|미국증시|특징주",
+      "source_title": "[NZSI INDEX] 2026년 12월11일… 코스피 5.36% 급락, 변동성이 큰 주식시...",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=95018",
+      "press": "the-today.com",
+      "published_at": "2026-12-13T14:12:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "美 기술주 반등 속 반도체주 중심의 투자심리 개선",
-      "summary": "뉴욕 증시에서 필라델피아 반도체 지수가 4.24% 급등하는 등 기술주 중심의 반발 매수세가 유입되며 투자심리가 일부 개선되었다. 브로드컴의 실적 호조와 마이크론의 신제품 기대감이 반도체주 강세를 이끌었으며, 이러한 미 증시의 회복 흐름이 국내 증시의 저가 매수세를 자극할지 주목된다.",
-      "impact_tag": "미국증시|반도체|특징주",
-      "source_title": "미국증시 주간 전망, 엔비디아 320억달러 약정…마이크론 실적 촉각",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299747",
-      "press": "topstarnews.net",
-      "published_at": "2026-12-13T07:54:00+09:00",
+      "headline": "美 기술주 반등 속 마이크론·오라클 실적 발표 주목",
+      "summary": "미국 증시가 기술주 중심의 반발 매수세로 반등한 가운데, 국내 증시도 낙폭 과대에 따른 저가 매수 유입 여부가 관건이다. 시장은 향후 방향성을 결정할 주요 변수로 오라클과 마이크론의 실적 발표 및 미 FOMC 정례회의 결과를 주시하고 있다.",
+      "impact_tag": "반도체|미국증시|강세섹",
+      "source_title": "美물가·마이크론 실적 확인…코스피 낙폭 과대 매력 부각[주간증시전망...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014379801?sid=101",
+      "press": "newsis.com",
+      "published_at": "2026-12-13T07:00:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "앤트로픽, 나스닥 100 및 러셀 1000 지수 편입",
-      "summary": "AI 기업 앤트로픽이 상장 한 달 만에 나스닥 100과 FTSE 러셀 1000 지수에 동시 편입되었다. 이번 지수 조정으로 인해 수십조 원 규모의 패시브 자금 유입이 예상되며, AI 핵심 기업 간의 밸류에이션 재평가와 주가 변동성이 확대될 것으로 보인다.",
-      "impact_tag": "미국증시|수급|정책",
+      "headline": "앤트로픽, 나스닥 100 및 러셀 1000 지수 편입 확정",
+      "summary": "AI 기업 앤트로픽이 상장 한 달 만에 나스닥 100과 러셀 1000 지수에 동시 편입되었다. 이번 지수 개편으로 대규모 패시브 자금 유입이 기대되며, AI 핵심 기업 간 밸류에이션 재평가와 주가 변동성이 시장의 주요 관심사로 떠올랐다.",
+      "impact_tag": "강세섹터|수급",
       "source_title": "앤트로픽, 상장 한 달 만에 나스닥 100 편입...코어위브 제외",
       "url": "https://n.news.naver.com/mnews/article/092/0002449324?sid=105",
       "press": "zdnet.co.kr",
@@ -84,23 +84,23 @@
       "session": "장전"
     },
     {
-      "headline": "원·달러 환율 변동성 확대와 외국인 수급 영향",
-      "summary": "내년 원·달러 환율 전망치가 1,230원에서 1,460원까지 제시되는 등 금융기관 간 시각차가 엇갈리고 있다. 외국인 투자자의 국내 증시 수급 구조와 원화 가치의 연동성이 환율 향방의 핵심 변수로 꼽히며, 향후 한미 금리 차와 반도체 수출 대금 유입 여부가 시장의 주요 관전 포인트다.",
+      "headline": "환율 1,320~1,350원 공방…글로벌 긴축과 수출 네고 격돌",
+      "summary": "미국 긴축 경계감과 AI 수익성 우려에 따른 외국인 자금 이탈이 환율 상승 압력으로 작용하고 있다. 반면 반도체 수출 호조에 따른 달러 매도 물량이 하단을 방어하며, 원/달러 환율은 1,320원에서 1,350원 사이에서 치열한 공방을 벌일 전망이다.",
       "impact_tag": "거시경제|수급",
-      "source_title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없...",
-      "url": "https://n.news.naver.com/mnews/article/015/0005365028?sid=101",
-      "press": "hankyung.com",
-      "published_at": "2026-12-13T09:50:00+09:00",
-      "session": "장중"
+      "source_title": "美 긴축 경계·외국인 이탈 vs 수출 네고…환율 1320~1350원 공방 전망",
+      "url": "http://www.segyebiz.com/newsView/20261212504859?OutUrl=naver",
+      "press": "segyebiz.com",
+      "published_at": "2026-12-12T16:02:00+09:00",
+      "session": "장전"
     },
     {
-      "headline": "FOMC 정례회의 및 주요 경제지표 발표 앞둔 경계감",
-      "summary": "국내 증시는 미국 연방공개시장위원회(FOMC) 정례회의와 선물·옵션 동시 만기 등 굵직한 이벤트를 앞두고 관망세가 짙어지고 있다. 미국 물가 지표와 금리 정책 방향성에 따라 채권 금리 및 환율 변동성이 커질 수 있어 투자자들의 신중한 대응이 요구되는 시점이다.",
-      "impact_tag": "거시경제|정책",
-      "source_title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간 증시 전망]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424421?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-13T08:56:00+09:00",
+      "headline": "K방산 남미 수출 기대감 고조…정부 정책 지원 지속",
+      "summary": "대통령의 페루 순방을 계기로 국산 잠수함의 첫 남미 수출 가능성이 열리며 방산 섹터에 대한 투자 심리가 개선되고 있다. 금융권의 대규모 자금 공급과 맞물려 수출 모멘텀이 강화되면서 국내 증시의 주요 테마로 부상하고 있다.",
+      "impact_tag": "정책|강세섹터",
+      "source_title": "[N위크] 李대통령 페루行 K방산 들썩...국산 잠수함 첫 남미수출 눈앞",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209696",
+      "press": "tfmedia.co.kr",
+      "published_at": "2026-12-13T04:48:00+09:00",
       "session": "장중"
     }
   ],
@@ -889,7 +889,38 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "하루 8000억 매수세 사라진다…SK하이닉스 자사주 매입 종료 초읽기",
+        "description": "국내 증시 의 수급 버팀목 역할을 해온 SK하이닉스의 자사주 매입이 이번 주 마무리될 전망이다. 최근 SK하이닉스가 사들인 자사주 물량은 외국인 과 기관 의 순매도 물량을 합친 것보다 많았다. 인공지능(AI) 투자...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005618330?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612131332151799",
+        "published_at": "2026-12-13T15:07:00+09:00",
+        "id": "url:ab0ae891f99d0f316187",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "국내 증시의 강력한 수급 버팀목 역할을 해온 SK하이닉스의 대규모 자사주 매입이 이번 주 마무리될 전망이다. 그간 SK하이닉스가 매수한 물량은 외국인과 기관의 순매도 합을 상회하여 증시 안정에 기여해왔으나, 해당 매수세 종료로 인한 수급 공백 우려가 커지고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "the-today.com",
+        "title": "[NZSI INDEX] 2026년 12월11일… 코스피 5.36% 급락, 변동성이 큰 주식시...",
+        "description": "외국인 은 유가증권시장에서 2조6,918억원을 순매도하며 6거래일 연속 매도세를 이어갔다. 기관 도 5... 우려와 외국인 수급 변화에 상대적으로 취약한 구조임을 보여주는 대목이다. NZSI INDEX 1,616.85… 국내 증시 ...",
+        "url": "https://www.the-today.com/news/articleView.html?idxno=95018",
+        "original_url": "https://www.the-today.com/news/articleView.html?idxno=95018",
+        "published_at": "2026-12-13T14:12:00+09:00",
+        "id": "url:ee588a08c674138218ac",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "2026년 12월 11일 코스피가 외국인의 2조 6,918억 원 순매도 공세에 힘입어 5.36% 급락하며 큰 변동성을 기록했다. 기관도 매도에 동참하며 6거래일 연속 매도세를 이어갔고, 이는 국내 증시가 외국인 수급 변화와 대내외적 우려에 매우 취약한 구조임을 드러냈다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
@@ -900,5 +931,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-13T13:19:48+09:00"
+  "news_synced_at": "2026-12-13T15:43:40+09:00"
 }
