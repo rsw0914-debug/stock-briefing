@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14T18:44:07+09:00",
+  "updated_at": "2026-12-14T21:16:26+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3444,9 +3444,9 @@
   },
   "key_news": [
     {
-      "headline": "국내 증시, 저가 매수세 유입에 반등…코스피 5,100선 회복",
-      "summary": "지난주 급락에 따른 낙폭 과대 인식으로 저가 매수세가 유입되며 코스피가 1.32% 상승한 5,131.24에 마감했습니다. 코스닥은 3.71% 급등하며 시장 전반의 투자 심리 회복을 주도했으나, 외국인의 7거래일 연속 순매도세는 여전히 수급 부담 요인으로 작용하고 있습니다.",
-      "impact_tag": "미국증시|수급",
+      "headline": "국내 증시, 저가 매수세 유입에 힘입어 반등…코스피 5,100선 회복",
+      "summary": "지난주 급락에 따른 낙폭 과대 인식으로 저가 매수세가 유입되면서 코스피가 1.32% 반등하며 5100선을 회복했고, 코스닥은 3.71% 급등했습니다. 다만 외국인의 7거래일 연속 순매도세와 수급 공백 우려가 상단을 제한하는 변수로 작용하고 있습니다.",
+      "impact_tag": "강세섹터",
       "source_title": "[ 마감시황 ] 코스피 ,저가 매수세에 1.32% 반등... 코스닥 3.71% 상승",
       "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80199",
       "press": "hanyangeconomy.com",
@@ -3454,19 +3454,9 @@
       "session": "본장"
     },
     {
-      "headline": "AI 보안 위협 부각에 보안주 무더기 급등",
-      "summary": "AI 모델 고도화에 따른 사이버 공격 및 해킹 우려가 확산하며 보안 관련주가 강세를 보였습니다. 엔키화이트햇이 상한가를 기록하고 안랩이 52주 신고가를 경신하는 등 보안 테마 전반으로 매수세가 집중되며 시장의 주도 테마로 부상했습니다.",
-      "impact_tag": "강세섹터|특징주",
-      "source_title": "[ 특징주 ] 'AI발 보안 공포'에 보안주 무더기 상한가…엔키화이트햇 2연...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9574",
-      "press": "moneystorm.kr",
-      "published_at": "2026-12-14T17:01:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "SK하이닉스 자사주 매입 종료 임박…수급 공백 우려",
-      "summary": "국내 증시의 강력한 하방 지지선 역할을 해온 SK하이닉스의 대규모 자사주 매입이 이르면 15일 종료될 예정입니다. 외국인과 기관의 매도세가 지속되는 상황에서 핵심 수급 버팀목이 사라짐에 따라 향후 국내 증시의 변동성이 확대될 가능성이 제기됩니다.",
-      "impact_tag": "반도체|수급",
+      "headline": "SK하이닉스 자사주 매입 종료 임박…국내 증시 수급 변동성 확대 우려",
+      "summary": "외국인과 기관의 매도 공세 속에서 지수 하방을 든든하게 지탱해 온 SK하이닉스의 대규모 자사주 매입이 마무리 국면에 접어들었습니다. 강력한 매수 주체가 사라짐에 따라 대체 수급이 부재한 국내 증시는 향후 변동성 확대 국면에 진입할 가능성이 높습니다.",
+      "impact_tag": "수급",
       "source_title": "SK하닉 자사주 매입 '내일 끝'…버팀목 빠진 코스피 '변동성' 속으로",
       "url": "https://n.news.naver.com/mnews/article/421/0009343853?sid=101",
       "press": "news1.kr",
@@ -3474,24 +3464,34 @@
       "session": "본장"
     },
     {
-      "headline": "국제 유가 급락 및 대외 변수 속 증시 반등",
-      "summary": "국제 유가 하락이 글로벌 인플레이션 압력을 완화하며 국내 증시의 기술적 반등을 이끌었습니다. 다만 미국 물가 지표와 오라클 등 주요 기업 실적 발표를 앞두고 있어 시장의 반등 탄력은 제한적일 것이라는 신중론이 우세합니다.",
-      "impact_tag": "거시경제|원자재",
-      "source_title": "유가 떨어지자 증시 날았다",
-      "url": "https://n.news.naver.com/mnews/article/050/0000114518?sid=101",
-      "press": "magazine.hankyung.com",
-      "published_at": "2026-12-14T17:07:00+09:00",
+      "headline": "AI발 보안 공포 확산…엔키화이트햇·샌즈랩 등 보안주 무더기 급등",
+      "summary": "인공지능(AI) 모델 테스트 과정에서 기존 암호체계의 취약점이 드러나고 해킹 우려가 고조되면서 사이버 보안 관련주로 매수세가 강하게 유입됐습니다. 엔키화이트햇과 샌즈랩 등이 상한가를 기록하고 안랩이 52주 최고가를 경신하는 등 테마 전반이 강세를 보였습니다.",
+      "impact_tag": "반도체",
+      "source_title": "[ 특징주 ] 'AI발 보안 공포'에 보안주 무더기 상한가…엔키화이트햇 2연...",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9574",
+      "press": "moneystorm.kr",
+      "published_at": "2026-12-14T17:01:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "지역화폐 예산 확대 소식에 관련주 강세",
-      "summary": "내년도 지역사랑상품권 발행 규모 및 관련 예산이 두 배 확대된다는 소식이 전해지며 코나아이, 쿠콘 등 지역화폐 관련주에 매수세가 유입되었습니다. 정책적 수혜 기대감이 반영되며 관련 종목들이 시장 내 강세 흐름을 나타냈습니다.",
-      "impact_tag": "정책|강세섹터",
-      "source_title": "[ 특징주 ] 쿠콘, 지역화폐 예산 확대 기대감·AI·글로벌 결제 전략 부각...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306368",
-      "press": "widedaily.com",
-      "published_at": "2026-12-14T15:02:00+09:00",
-      "session": "본장"
+      "headline": "국제유가 급락·미국 기술주 반등 호재 속 글로벌 대형 이벤트 대기",
+      "summary": "국제유가 급락이 인플레이션 압력을 완화하고 미국 기술주가 반등하며 국내 증시의 투자 심리를 개선시켰습니다. 다만 시장은 미국 물가 지표 발표, 오라클 실적, G20 정상회의 등 주요 대외 거시경제 이벤트를 앞두고 경계감을 유지하고 있습니다.",
+      "impact_tag": "거시경제",
+      "source_title": "코스피, 유가 급락·美 기술주 반등에 5,100선",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935978?sid=101",
+      "press": "yonhapnewstv.co.kr",
+      "published_at": "2026-12-14T10:35:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "에이비엘바이오, 유방암 병용임상 효과 확인에 22%대 급등",
+      "summary": "에이비엘바이오가 미국 샌안토니오 유방암 심포지엄(SABCS)에서 발표된 유방암 병용임상 결과의 호재에 힘입어 코스닥 시장에서 22% 넘게 급등했습니다. 바이오 섹터 전반으로 투자 심리가 확산되며 지수 상승에 일조했습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] 에이비엘바이오, 유방암 병용임상 효과 확인으로 22.52% 급등",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36952",
+      "press": "biotimes.co.kr",
+      "published_at": "2026-12-14T19:00:00+09:00",
+      "session": "장후"
     }
   ],
   "news": {
@@ -4972,7 +4972,53 @@
       }
     ],
     "after_market_diff": [],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Benzinga",
+        "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Hints at Renewed US Offensive Against Iran - Benzinga",
+        "description": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Hints at Renewed US Offensive Against Iran Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeWwwN2xtbFltaEVLMldoNTdZb2wxZ3pfenotWnBKbDJJaFlNOExMdlk2TUtPdmN0dHMyZnFfc0RZUnFoWEh4djVYMHlCcDY4eF9BMktsa191T3hHeTFtekpiNTFKMy1Ec1c0UkwtbjlfcGJTWjZieFBfSnA3Wlh3STFaUnZBUm1DLXVaZFJLLWxjSzc0R1RBOGFJTXlYd3ZrLUwxVjNEeXgxVlJoczFPUFkxeTd3WFRlS3BLYlRUNEljVGpWUjZNTW45RmljSElVNE1BclR6N29zdzJZeDFtWVl4U0lmcC1aYmNmVWZ3SXBrR3pkdVJiczZmbm5OQTlvN1JQY1dZOWdNS1lLRHc?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeWwwN2xtbFltaEVLMldoNTdZb2wxZ3pfenotWnBKbDJJaFlNOExMdlk2TUtPdmN0dHMyZnFfc0RZUnFoWEh4djVYMHlCcDY4eF9BMktsa191T3hHeTFtekpiNTFKMy1Ec1c0UkwtbjlfcGJTWjZieFBfSnA3Wlh3STFaUnZBUm1DLXVaZFJLLWxjSzc0R1RBOGFJTXlYd3ZrLUwxVjNEeXgxVlJoczFPUFkxeTd3WFRlS3BLYlRUNEljVGpWUjZNTW45RmljSElVNE1BclR6N29zdzJZeDFtWVl4U0lmcC1aYmNmVWZ3SXBrR3pkdVJiczZmbm5OQTlvN1JQY1dZOWdNS1lLRHc?oc=5",
+        "published_at": "2026-12-14T19:12:16+09:00",
+        "id": "url:c5ff94ae717020a6af0f",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "트럼프의 대이란 공세 재개 시사 발언 속에서도 다우존스와 S&P 500 선물 지수는 상승세를 기록하며 증시가 반응하고 있습니다. 지정학적 리스크와 증시 움직임 간의 상관관계에 주목할 필요가 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biotimes.co.kr",
+        "title": "[ 특징주 ] 에이비엘바이오, 유방암 병용임상 효과 확인으로 22.52% 급등",
+        "description": "14일 코스닥 시장에서 에이비엘바이오는 직전 거래 일보다 9,650원(22.52%) 오른 5만2,500원에 정규장을... 에이비엘바이오는 지난 9일(현지 시간 ) 미국 텍사스주 샌안토니오에서 열린 '샌안토니오 유방암 심포지엄(SABCS...",
+        "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36952",
+        "original_url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36952",
+        "published_at": "2026-12-14T19:00:00+09:00",
+        "id": "url:e8830bf7fc91cf364b46",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "에이비엘바이오가 유방암 병용임상 효과 확인에 힘입어 코스닥 시장에서 직전 거래일 대비 22.52% 급등한 5만2,500원에 마감했습니다. 이번 상승은 최근 미국 샌안토니오 유방암 심포지엄(SABCS)에서 발표된 임상 결과가 호재로 작용한 덕분입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Yahoo Finance",
+        "title": "US Stock Futures Advance Ahead of Oracle Earnings, Central Bank Decisions and G20 Summit: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+        "description": "US Stock Futures Advance Ahead of Oracle Earnings, Central Bank Decisions and G20 Summit: Dow Jones, S&P, Nasdaq, Wall Street Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGtGcDZLcEhYMXY3MU9rdWJPLXZpNjBrY0Z3VU1IcG54Y0w0R3Z5cUhhMkhLNVVjcmJWVklmdWpaU21YTFM1OG53Q0t2Y0Z0LXRaVXF4aDFHVnZhcFFMYkNQamtGaEZ1eDA2NU44N092M0pmYlhvNnpEZHpVaDJ4bUhpV0JGV2NaZmVTZk9HbEIxY2hCbDVFT3MwNA?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGtGcDZLcEhYMXY3MU9rdWJPLXZpNjBrY0Z3VU1IcG54Y0w0R3Z5cUhhMkhLNVVjcmJWVklmdWpaU21YTFM1OG53Q0t2Y0Z0LXRaVXF4aDFHVnZhcFFMYkNQamtGaEZ1eDA2NU44N092M0pmYlhvNnpEZHpVaDJ4bUhpV0JGV2NaZmVTZk9HbEIxY2hCbDVFT3MwNA?oc=5",
+        "published_at": "2026-12-14T18:54:42+09:00",
+        "id": "url:e75c539b2f762f93b259",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "오라클 실적 발표와 주요 중앙은행의 금리 결정, 그리고 G20 정상회의를 앞두고 미국 주식시장 선물 지수가 상승세를 보이고 있습니다. 대형 이벤트와 통화정책 결정을 대기하며 투자자들의 경계감과 기대감이 혼재된 양상입니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "sources": {
     "pre_market": [],
@@ -4997,7 +5043,25 @@
       }
     ],
     "after_market_diff": [],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "주덕의 실전투자",
+        "title": "내일 하이닉스 자사주 매입 종료 어떻게 될까｜유가 급락에 강하게 수급이 몰린 곳｜오늘의 시황",
+        "description": "✅ 주덕의 시황/트레이딩/차트분석 오피셜 공식텔레 : https://t.me/joodeok 매일 시황을 올릴 수 없는 상황에서 이곳에서 시황을 공유하도록 하겠습니다. 그 외에도 다양한 코멘트, 중요 뉴스, 트레이딩 관련 콘텐츠 공유 중입니다. ✅ 네이버에 '주덕아카데미' 검색 월 꾸준한 수익을 위한 종목선정, 일정, 차트분석이 궁금하다면? https://naver.me/Fd7ybSqT ✅ 타임라인 00:00 좋았던 분위기, 결국 전강후약으로 끝난 이유 00:09 여러 악재에도 미장이 반등한 이유 00:35 유가 급락의 배경, 네타냐후가 끝났다 01:06 중동 종전 기대, 시장의 반전 카드 될까 01:37 좋은 분위기에 또 찬물 끼얹은 연준 02:06 텍사스 데이터센터, 걱정이 과했나 03:16 AI 위협 대",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=OsEDWfL394E",
+        "published_at": "2026-12-14T18:45:31+09:00",
+        "id": "yt:OsEDWfL394E",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "중동 종전 기대감에 따른 유가 급락에도 불구하고 연준의 부담과 외국인 매도세로 시장이 전강후약 흐름을 보인 시황입니다. SK하이닉스의 자사주 매입 종료를 앞두고 반도체 대형주 수급 부담이 있는 가운데, AI 보안, 바이오, 로봇, 우주 등 개별주와 순환매 섹터로 자금이 이동하는 차별화 장세 대응 전략을 다룹니다.",
+        "overview_summary": "중동 종전 기대감에 따른 유가 급락에도 불구하고 연준의 부담과 외국인 매도세로 시장이 전강후약 흐름을 보인 시황입니다. SK하이닉스의 자사주 매입 종료를 앞두고 반도체 대형주 수급 부담이 있는 가운데, AI 보안, 바이오, 로봇, 우주 등 개별주와 순환매 섹터로 자금이 이동하는 차별화 장세 대응 전략을 다룹니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- **전강후약 장세 및 거시 환경**: 중동 종전 기대감과 유가 급락에도 불확실한 거시 요인과 외국인 매도세 지속으로 시장이 전강후약으로 마감.\n- **수급 이동과 개별주 장세**: SK하이닉스의 자사주 매입 종료를 앞두고 반도체 방어막 소멸 우려가 있으나, 유가 하락 및 빈집털이 심리로 코스닥과 다양한 개별 섹터로 자금이 이동.\n- **이벤트 및 이슈 분석**: 오라클 실적 발표, CES를 앞둔 기술주 순환매, 엔비디아의 GPU 임대 전환 검토, 앤트로픽 지수 편입 등 주요 일정과 모멘텀 점검.\n\n### 언급 종목 · 섹터\n- **SK하이닉스 / 삼성전자**: 호재에도 외국인 매도세가 멈추지 않는 가운데 하이닉스 자사주 매입 종료 이슈 부각.\n- **AI 보안주**: AI 위협 대응 예산 확대 및 SK증권의 새로운 성장 산업 평가 리포트에 힘입어 강세 연출.\n- **바이오(셀트리온)**: 바이오시밀러 규제 완화법 호재에 힘입어 전고점 돌파.\n- **로봇·우주**: CES 개최를 앞두고 기대감으로 순환매 지속.\n- **기타**: 지역화폐 관련주, 오라클, 엔비디아, 네오클라우드, 앤트로픽.\n\n### 주요 근거 · 수치\n- **앤트로픽**: 지수 편입 이슈 및 3억 주 보호예수 해제.\n- **일본**: 37년 만의 소비세 인하 언급.\n- **골드만삭스**: '리테일의 침묵' 코멘트를 통해 개인 자금 이탈 현상 지적.\n\n### 결론 및 대응 전략\n- 자사주 매입 종료가 무조건적인 급락을 의미하지는 않으나 대형주 수급 공백 가능성에 유의할 필요.\n- 오라클 실적 및 CES 주요 일정에 맞춰 개별 모멘텀이 있는 AI 보안, 바이오, 로봇·우주 섹터 중심의 순환매 대응 전략이 유효.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
-  "news_synced_at": "2026-12-14T15:37:32+09:00"
+  "news_synced_at": "2026-12-14T21:16:26+09:00"
 }
