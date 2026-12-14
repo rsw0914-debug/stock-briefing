@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14T13:50:25+09:00",
+  "updated_at": "2026-12-14T15:37:32+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3269,54 +3269,54 @@
   },
   "key_news": [
     {
-      "headline": "美 반도체 반등과 유가 급락에 코스피 5,160선 회복",
-      "summary": "미국 뉴욕증시에서 필라델피아 반도체 지수가 반등하고 국제유가가 급락함에 따라 국내 증시도 강한 반발 매수세가 유입되었습니다. 삼성전자와 SK하이닉스 등 시가총액 상위 반도체주가 동반 강세를 보이며 코스피는 5,160선을 회복했습니다.",
+      "headline": "美 기술주 반등과 국제유가 급락 호재에 코스피 5,100선 회복",
+      "summary": "미국 반도체 및 기술주의 강세 반등과 국제유가 급락 호재가 반영되며 코스피가 급락세를 딛고 5,100선을 탈환했다. 다만 연준의 금리 향방과 마이크론 실적 발표 등 대외 거시경제 변수가 여전히 잔존해 외국인 수급 복귀 여부가 관건이다.",
       "impact_tag": "미국증시",
-      "source_title": "코스피, 美 반도체주 훈풍에 5,160선 회복...삼전·하이닉스 동반 강세",
-      "url": "https://www.news2day.co.kr/article/20261214500095",
-      "press": "news2day.co.kr",
-      "published_at": "2026-12-14T10:16:00+09:00",
+      "source_title": "코스피, 유가 급락·美 기술주 반등에 5,100선",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935978?sid=101",
+      "press": "yonhapnewstv.co.kr",
+      "published_at": "2026-12-14T10:35:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "AI 사이버 공격 고도화 우려에 보안주 급등세 지속",
-      "summary": "인공지능(AI) 모델 테스트 과정에서 기존 암호체계의 취약점이 드러나고 사이버 공격 우려가 고도화되면서 보안 테마에 강한 매수세가 쏠렸습니다. 신규 상장주인 엔키화이트햇이 상한가를 기록하고 안랩이 52주 신고가를 경신하는 등 관련주 전반이 급등했습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ]AI 사이버 공격 고도화에 보안주 강세…엔키화이트햇 등 '급등...",
-      "url": "https://www.ajunews.com/view/20261214092637547",
-      "press": "ajunews.com",
-      "published_at": "2026-12-14T09:48:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "SK하이닉스 자사주 매입 종료 임박…수급 절벽 우려",
-      "summary": "국내 증시의 핵심 수급 버팀목 역할을 해온 SK하이닉스의 대규모 자사주 매입이 이르면 15일 마무리될 전망입니다. AI 투자 심리 위축 속 외국인과 기관의 매도세가 거센 상황에서 대규모 매수 주체가 사라짐에 따라 수급 절벽에 대한 우려가 커지고 있습니다.",
+      "headline": "SK하이닉스 자사주 매입 종료 임박에 코스피 수급 버팀목 약화 우려",
+      "summary": "국내 증시 지수 하방을 지지하던 SK하이닉스의 대규모 자사주 매입이 이르면 15일 종료된다. 외국인과 기관의 매도 공세 속에서 대규모 매수 주체가 사라짐에 따라 지수 변동성이 확대되고 수급 절벽이 발생할 수 있다는 우려가 커지고 있다.",
       "impact_tag": "수급",
-      "source_title": "SK하이닉스 자사주 매입 막바지…외인 매도에 ' 수급 절벽' 비상",
-      "url": "https://www.g-enews.com/view.php?ud=202612141155569795923c501012_1",
-      "press": "g-enews.com",
-      "published_at": "2026-12-14T13:36:00+09:00",
+      "source_title": "SK하닉 자사주 매입 '내일 끝'…버팀목 빠진 코스피 '변동성' 속으로",
+      "url": "https://n.news.naver.com/mnews/article/421/0009343853?sid=101",
+      "press": "news1.kr",
+      "published_at": "2026-12-14T14:37:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "AI 사이버 공격 고도화 우려에 엔키화이트햇 상한가 등 보안주 급등",
+      "summary": "AI 모델 테스트 과정에서 기존 암호체계 취약점이 부각되며 사이버 보안 수요 확대 기대감이 증시를 자극했다. 코스닥 상장 2일 차인 엔키화이트햇이 상한가를 기록하고 안랩이 52주 신고가를 경신하는 등 보안 테마 전반에 강한 매수세가 쏠렸다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] AI 해킹 우려에 보안주 강세 지속…엔키화이트햇 상한가 ·안랩...",
+      "url": "https://www.etoday.co.kr/news/view/2660490",
+      "press": "etoday.co.kr",
+      "published_at": "2026-12-14T13:40:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "국제유가 6% 급락에 강달러 주춤…환율 1,320원선 시험",
-      "summary": "국제유가가 6%대 급락하면서 강달러 현상이 주춤해지고 원·달러 환율은 1,320원선 진입을 시험하고 있습니다. 유가 급락은 인플레이션 압력을 완화해 증시에 호재로 작용하지만, 연준의 매파적 금리 전망에 따른 불확실성은 여전히 잔존해 있습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "유가 6% 급락에 강달러 '주춤'… 환율 1320원선 시험대[외환브리핑]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424705?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-14T08:08:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "유가 급락 호재 속 기관 투자자 항공주 순매수 집중",
-      "summary": "국제유가 급락과 여객 수요 확대 기대감이 더해지며 항공 및 저가 항공사(LCC) 섹터가 시장 강세를 주도했습니다. 장중 수급 집계에 따르면 외국인은 삼성전자를 순매도한 반면 기관 투자자는 제주항공, 에어부산 등 항공주를 중심으로 매수세를 확대했습니다.",
-      "impact_tag": "특징주",
+      "headline": "국제유가 급락에 유류비 부담 경감 기대…기관 매수세 몰리며 항공주 강세",
+      "summary": "국제유가가 6% 급락함에 따라 에어부산, 제주항공 등 LCC를 중심으로 항공 섹터가 큰 폭의 상승세를 나타냈다. 수급 측면에서도 기관 투자자가 항공주를 집중 순매수하며 유가 하락과 실적 개선 모멘텀이 시장 상승을 견인했다.",
+      "impact_tag": "강세섹터",
       "source_title": "[특징주] 외국인 삼성전자·휴림로봇 매도… 기관 항공주 매수",
       "url": "https://www.newstnt.com/news/articleView.html?idxno=733874",
       "press": "newstnt.com",
       "published_at": "2026-12-14T11:42:00+09:00",
       "session": "장중"
+    },
+    {
+      "headline": "지역화폐 예산 확대 기대감에 쿠콘·코나아이 등 관련 종목 강세",
+      "summary": "내년도 지역사랑상품권 발행 규모 확대 및 지원 예산 증액 소식이 전해지며 지역화폐 테마에 강력한 매수세가 유입되었다. 쿠콘 등 관련 운영·결제 시스템 수혜주를 중심으로 상승세를 주도하며 주요 개별 이슈로 부각되었다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 쿠콘, 지역화폐 예산 확대 기대감·AI·글로벌 결제 전략 부각...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306368",
+      "press": "widedaily.com",
+      "published_at": "2026-12-14T15:02:00+09:00",
+      "session": "본장"
     }
   ],
   "news": {
@@ -4329,7 +4329,143 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 쿠콘, 지역화폐 예산 확대 기대감·AI·글로벌 결제 전략 부각...",
+        "description": "지역화폐 관련주 전반에 매수세가 유입된 배경으로는 내년도 지역 사랑상품권 발행 규모 확대와 지방자치단체 지원 예산 증액 기대감이 꼽힌다. 지역화폐 발행 규모가 커질 경우 상품권 운영 시스템과 함께 결제...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306368",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306368",
+        "published_at": "2026-12-14T15:02:00+09:00",
+        "id": "url:19db08f638c5c0116852",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "내년도 지역사랑상품권 발행 규모 확대와 지방자치단체 지원 예산 증액 기대감으로 지역화폐 관련주 전반에 매수세가 유입되고 있다. 쿠콘은 지역화폐 발행 확대에 따른 상품권 운영 시스템 및 결제 수혜 기대감과 함께 AI·글로벌 결제 전략이 부각되며 투자자들의 관심을 받고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sidae.com",
+        "title": "하이닉스 자사주 매입 종료, 코스피 수급 안전판 약해진다",
+        "description": "문제는 최근 국내 증시 의 수급 이 얇아지면서 자사주 매입에 대한 의존도가 커졌다는 점이다. 금융당국이... 같은 기간 외국인 과 기관 은 3조9749억원을 순매도했지만 SK하이닉스는 4조3253억원에 달하는 자사주를...",
+        "url": "https://n.news.naver.com/mnews/article/417/0001167830?sid=101",
+        "original_url": "https://www.sidae.com/article/2026121408520958771",
+        "published_at": "2026-12-14T14:43:00+09:00",
+        "id": "url:1404fe815841a9f7f063",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인과 기관이 3조 9,749억 원을 순매도하는 동안 SK하이닉스는 4조 3,253억 원 규모의 자사주를 매입하며 증시 하방을 지탱해 왔다. 그러나 최근 해당 자사주 매입이 종료됨에 따라 국내 증시의 수급 층이 얇아진 상황에서 코스피의 수급 안전판이 약화될 수 있다는 우려가 커지고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news1.kr",
+        "title": "SK하닉 자사주 매입 '내일 끝'…버팀목 빠진 코스피 '변동성' 속으로",
+        "description": "국내 증시 의 수급 버팀목 역할을 해 온 SK하이닉스의 대규모 자사주 매입이 이르면 오는 15일 종료된다. 외국인 · 기관 ·개인의 동반 매도세 속에서 증시 하방을 지탱해 온 대규모 매수세를 대체할 수급 주체가...",
+        "url": "https://n.news.naver.com/mnews/article/421/0009343853?sid=101",
+        "original_url": "https://www.news1.kr/finance/general-stock/6385960",
+        "published_at": "2026-12-14T14:37:00+09:00",
+        "id": "url:6576279714c589f066d0",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인·기관·개인의 동반 매도세 속에서 증시 버팀목 역할을 해온 SK하이닉스의 대규모 자사주 매입이 이르면 15일 종료된다. 지수 하방을 지지하던 강력한 매수 주체가 사라짐에 따라 이를 대체할 수급이 부재한 국내 증시는 향후 변동성 확대 국면에 진입할 가능성이 높다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ftoday.co.kr",
+        "title": "이 대통령 \"지금이 韓 증시 투자 적기\"…코스닥 반등 불씨 될까",
+        "description": "14일 국내 증시 , 특히 성장주와 기술주 비중이 높은 코스닥 시장의 투자심리 회복에 이 발언이 긍정적... 모색할 것으로 내다보고 있다. 외국인 · 기관 수급 개선과 낙폭이 컸던 기술주를 중심으로 한 반등 가능성이 거론된다.",
+        "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371974",
+        "original_url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371974",
+        "published_at": "2026-12-14T13:50:00+09:00",
+        "id": "url:7e7334e86cb2e7d3c3b8",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "대통령의 \"지금이 한국 증시 투자 적기\"라는 발언이 성장주와 기술주 비중이 높은 코스닥 시장의 투자심리 회복에 긍정적인 불씨를 지피고 있다. 시장에서는 외국인과 기관의 수급 개선 기대와 함께 최근 낙폭이 컸던 기술주를 중심으로 한 반등 가능성이 거론되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "미국발 훈풍에 국내 증시 반등…주요 테마주 강세 [이 시각 시황 ]",
+        "description": "■ 머니쇼 '이 시각 시황 ' - 김유민 지난 주말 미국 증시는 안정을 되찾았습니다. 유가와 국채 금리가 함께... 9% 상승으로 마감 했는데 현재 코스피 1.9% 오르면서 5160선 지나가고 있습니다. 코스닥 도 현재 1.9% 가깝게 상승해...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000549126?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000352483?division=NAVER",
+        "published_at": "2026-12-14T09:36:00+09:00",
+        "id": "url:dbc141b6f44344a42ab6",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "지난 주말 미국 증시가 유가와 국채 금리 안정에 힘입어 반등하면서 국내 증시에도 훈풍이 불고 있다. 코스피는 1.9% 상승하며 5,160선을 넘어섰고, 코스닥 역시 1.9% 가깝게 오르며 주요 테마주를 중심으로 강세를 나타내고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "joongangenews.com",
+        "title": "[개장 시황 ] 유가 급락·반도체 저가 매수에 숨 돌린 코스피",
+        "description": "|중앙이코노미뉴스 임이랑 기자| 코스피 지수는 98.84포인트(1.95%) 오른 5,163.16으로, 코스닥 은 14.... 5분 코스피 는 전 거래일보다 92.50포인트(1.83%) 오른 5156.82를 나타냈다. 11일 5.36% 급락해 5064.32에 마감 한 뒤...",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570848",
+        "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=570848",
+        "published_at": "2026-12-14T09:30:00+09:00",
+        "id": "url:c1083508d2afbf620fd3",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "지난 11일 5.36% 급락하며 5,064.32로 마감했던 코스피가 유가 급락과 반도체 저가 매수세 유입에 힘입어 반등에 성공했다. 개장 후 코스피는 98.84포인트(1.95%) 오른 5,163.16을 기록했고 코스닥도 14포인트 상승하며 숨고르기에 들어갔다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "lcnews.co.kr",
+        "title": "[개장 시황 ] 코스피 , 98.84포인트(+1.95%) 오른 5163.16 출발",
+        "description": "오전 9시 8분 현재, 코스피 는 5168.08, 코스닥 은 723.42, 원·달러 환율은 1326.2원을 기록 중이다.... 다우존스 산업지수 4만8993.88(-0.31%), S&P500 7066.17(+0.28%), 나스닥 종합 2만3587.96(+1.09%) 등 혼조 마감 했다.",
+        "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213004",
+        "original_url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213004",
+        "published_at": "2026-12-14T09:10:00+09:00",
+        "id": "url:18eecc71d735f6ee7691",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "국내 증시는 코스피가 98.84포인트(1.95%) 오른 5,163.16으로 상승 출발한 뒤 5,168 선을 형성하고 있으며 코스닥은 723.42를 기록 중이다. 미국 증시가 다우(-0.31%), S&P500(+0.28%), 나스닥(+1.09%) 등 혼조세로 마감한 가운데 원·달러 환율은 1,326.2원에서 흐름을 이어가고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsquest.co.kr",
+        "title": "[박정식의 국내 주식 시황 ] 美 반도체주 다시 살아났다… 코스피 5000선 반...",
+        "description": "혼조 마감 했다. 국제유가는 미국 서부텍사스산원유(WTI)를 중심으로 큰 폭 하락했다. 유가 하락은 에너지... 전 거래일인 12월 11일 국내증시는 코스피 5064.32(-5.36%), 코스닥 707.88(-3.53%)로 동반 급락했다. 미국의 추가 금리...",
+        "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307000",
+        "original_url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307000",
+        "published_at": "2026-12-14T08:18:00+09:00",
+        "id": "url:ad831faab4a31ae6b567",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "전 거래일인 12월 11일 코스피(5,064.32, -5.36%)와 코스닥(707.88, -3.53%)이 동반 급락했으나, 미국 반도체주 반등과 WTI 중심의 국제유가 하락에 힘입어 5,000선 재반등을 모색하고 있다. 다만 미국의 추가 금리 향방 등 거시 변수가 여전히 증시 향방의 변수로 작용하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ftoday.co.kr",
+        "title": "반도체 수출 244% 뛰어도 급락…산타랠리 열쇠 '달러·가산금리'",
+        "description": "14일 하나증권 리서치센터의 시황 보고서(DIN)에 따르면 지난주(11일 기준) 코스피 는 외국인의 2조 7000억원 규모 순매도 속에 전주 대비 3.38% 하락한 5064.32로 마감 했다. 11일 하루에만 5.36% 급락해 매도 사이드카가...",
+        "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371907",
+        "original_url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371907",
+        "published_at": "2026-12-14T07:58:00+09:00",
+        "id": "url:d7af032efbec6aa72ca4",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "반도체 수출이 244% 급증했음에도 불구하고 외국인이 2조 7,000억 원을 순매도하면서 코스피는 11일 하루에만 5.36% 급락해 매도 사이드카가 발동됐고 주간 3.38% 하락한 5,064.32로 마감했다. 증시 전문가들은 연말 산타랠리의 여부를 결정지을 핵심 열쇠로 달러 향방과 가산금리를 제시하고 있다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
@@ -4340,5 +4476,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-14T13:21:02+09:00"
+  "news_synced_at": "2026-12-14T15:37:32+09:00"
 }
