@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:20:04+09:00",
+  "updated_at": "2026-12-15T08:43:33+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -2088,6 +2088,70 @@
     "url:e8b0fbeab1b6b72e03b8": {
       "seen_at": "2026-12-15T08:20:04+09:00",
       "stage": "news_sync"
+    },
+    "url:a6e885e7a2f07196c3e9": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:11789ba70762b0ce90b5": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:acd4ab4a4039faf5679f": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:8f6bad76baf7f6a36c47": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:44571c791147b49b82c0": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:02ef2181f452dd7cad43": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:ea852df9dada5dccbd69": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:d75561fad402647b299d": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:68fe1998b24c02c2e9f9": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:ba7b34df286e415ee624": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:dcf758ec0755c356e2d2": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:27b619ba53f85a46670e": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:9f87f49ca8fbf94e69dd": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:d0d2666a23707d845795": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "url:cddf9de1d8cb7f1e33d3": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
+    },
+    "yt:MixYoV5GHSk": {
+      "seen_at": "2026-12-15T08:43:33+09:00",
+      "stage": "pre_market"
     }
   }
 }

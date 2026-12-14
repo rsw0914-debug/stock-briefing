@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T21:34:51+09:00",
-  "count": 74,
+  "updated_at": "2026-12-15T08:44:05+09:00",
+  "count": 79,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -344,6 +344,16 @@
       "id": "ai-2026-12-15-feb08b752df0"
     },
     {
+      "date": "2026-12-15",
+      "title": "미국 11월 생산자물가지수(PPI) 발표",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국의 11월 생산자물가지수(PPI) 등 주요 물가지표가 발표될 예정이다.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549018?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-15-c7d96dfe95cd"
+    },
+    {
       "id": "macro-2026-12-15-18b36904ff99",
       "date": "2026-12-15",
       "time": "22:30 KST",
@@ -361,7 +371,7 @@
       "title": "미국 생산자물가지수(PPI MoM)",
       "category": "거시지표",
       "importance": "high",
-      "description": "발표시각: 22:30 KST · 예상: -0.2% · 이전: 0.3%",
+      "description": "발표시각: 22:30 KST · 예상: -0.1% · 이전: 0.3%",
       "url": "https://www.forexfactory.com/calendar",
       "origin": "forexfactory"
     },
@@ -385,6 +395,16 @@
       "description": "",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Ade9653edc9fdd9c27236daf25a801e9067bf09ebef067b1fca9be21a7b4028db?d=2026-12-15&t=468670",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "G20 정상회의",
+      "category": "주요 이벤트",
+      "importance": "high",
+      "description": "주요 20개국(G20) 정상회의가 진행될 예정이다.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549018?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-15-b3319915824b"
     },
     {
       "date": "2026-12-15",
@@ -436,9 +456,19 @@
       "title": "미국 Philly Fed Manufacturing Index",
       "category": "거시지표",
       "importance": "medium",
-      "description": "발표시각: 22:30 KST · 예상: 11.8 · 이전: 6.3",
+      "description": "발표시각: 22:30 KST · 예상: 12.3 · 이전: 6.3",
       "url": "https://www.forexfactory.com/calendar",
       "origin": "forexfactory"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "마이크론 실적 발표",
+      "category": "실적발표",
+      "importance": "high",
+      "description": "AI 반도체 시장의 향방을 가늠할 핵심 메모리 기업 마이크론의 실적 발표가 예정되어 있다.",
+      "url": "https://n.news.naver.com/mnews/article/018/0006425352?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-17-ee1bef218126"
     },
     {
       "id": "ant-2026-12-17-226fd18e2f3d",
@@ -469,7 +499,7 @@
       "title": "마이크론(MU) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: MU · EPS 컨센서스: $38.36 · 매출 컨센서스: $62.07B",
+      "description": "티커: MU · EPS 컨센서스: $38.44 · 매출 컨센서스: $62.16B",
       "url": "https://finance.yahoo.com/quote/MU",
       "origin": "yfinance_earnings"
     },
@@ -537,6 +567,17 @@
       "importance": "medium",
       "description": "시장 전체 길리어드 Anito-cel PDUFA 결정 예정일 2026년 12월 23일",
       "url": "https://www.ant.wiki/schedule/event/schedevt_178202a0d9e2b1bb015371cd?d=2026-12-23",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-24-d5545321b0a6",
+      "date": "2026-12-24",
+      "time": "",
+      "title": "국민연금, 제9차 기금운용위원회 개최",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "시장 전체 출처: INSIGHTVALUELEE 국민연금이 12월 24일 제9차 기금운용위원회를 열어 국내주식 투자비중과 리밸런싱 기준 등을 검토할 예정이다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_819dfd1d3b15a7f7d9c86344?d=2026-12-24",
       "origin": "antwiki"
     },
     {
@@ -683,6 +724,17 @@
       "origin": "yfinance_earnings"
     },
     {
+      "id": "earnings-2027-01-22-af994625ed45",
+      "date": "2027-01-22",
+      "time": "미국 현지 기준",
+      "title": "넷플릭스(NFLX) 실적발표",
+      "category": "실적발표",
+      "importance": "high",
+      "description": "티커: NFLX · EPS 컨센서스: $0.68 · 매출 컨센서스: $13.45B",
+      "url": "https://finance.yahoo.com/quote/NFLX",
+      "origin": "yfinance_earnings"
+    },
+    {
       "id": "earnings-2027-01-27-6ac4cf5cc3c1",
       "date": "2027-01-27",
       "time": "미국 현지 기준",
@@ -777,7 +829,7 @@
       "title": "아마존(AMZN) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: AMZN · EPS 컨센서스: $2.49 · 매출 컨센서스: $244.98B",
+      "description": "티커: AMZN · EPS 컨센서스: $2.49 · 매출 컨센서스: $244.96B",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "origin": "yfinance_earnings"
     },
