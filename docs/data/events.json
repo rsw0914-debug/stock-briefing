@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T08:29:54+09:00",
-  "count": 71,
+  "updated_at": "2026-12-14T21:34:51+09:00",
+  "count": 74,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -288,8 +288,8 @@
       "title": "오라클 실적 발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "AI 데이터센터 자금 조달 우려 속 오라클의 분기 실적 발표",
-      "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148283",
+      "description": "AI 관련주 흐름에 영향을 미칠 오라클의 실적 발표",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549018?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-14-b52677315220"
     },
@@ -305,6 +305,16 @@
     },
     {
       "date": "2026-12-14",
+      "title": "G20 정상회의 (~15일)",
+      "category": "주요 이벤트",
+      "importance": "high",
+      "description": "주요 20개국(G20) 정상회의 개최 및 미·중 정상회담 등 주요국 정상 외교 일정",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549018?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-14-f6f2cd1c7f00"
+    },
+    {
+      "date": "2026-12-14",
       "title": "G20 정상회의 및 미·중 정상회담",
       "category": "주요 이벤트",
       "importance": "high",
@@ -312,6 +322,16 @@
       "url": "https://n.news.naver.com/mnews/article/374/0000549018?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-14-594c27d3228e"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "미국 11월 생산자물가(PPI) 및 뉴욕 연은 제조업지수 발표",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국의 11월 생산자물가(PPI) 및 12월 뉴욕 연방준비은행 제조업지수 발표",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549018?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-15-bba61e241ecd"
     },
     {
       "date": "2026-12-15",
@@ -365,6 +385,16 @@
       "description": "",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Ade9653edc9fdd9c27236daf25a801e9067bf09ebef067b1fca9be21a7b4028db?d=2026-12-15&t=468670",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "SK하이닉스 자사주 매입 종료",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "SK하이닉스의 20조원 규모 자사주 매입 일정 종료 예정",
+      "url": "https://n.news.naver.com/mnews/article/016/0002736615?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-15-e7c375c712e7"
     },
     {
       "id": "ant-2026-12-15-7a2840348645",
@@ -439,7 +469,7 @@
       "title": "마이크론(MU) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: MU · EPS 컨센서스: $38.32 · 매출 컨센서스: $61.99B",
+      "description": "티커: MU · EPS 컨센서스: $38.36 · 매출 컨센서스: $62.07B",
       "url": "https://finance.yahoo.com/quote/MU",
       "origin": "yfinance_earnings"
     },
@@ -692,7 +722,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.08B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.07B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },
