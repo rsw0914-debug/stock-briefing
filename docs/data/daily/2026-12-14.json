@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14T11:30:14+09:00",
+  "updated_at": "2026-12-14T13:21:02+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -481,28 +481,18 @@
   },
   "key_news": [
     {
-      "headline": "美 기술주 반등·유가 급락에 코스피 5,100선 회복",
-      "summary": "국제유가 급락과 미국 기술주 및 반도체 업종 반등 영향으로 코스피가 급락세를 딛고 5,100선을 탈환했습니다. 삼성전자와 SK하이닉스 등 시가총액 상위 반도체주가 상승을 견인했습니다. 다만 외국인 순매도세 속 기관 매수세와 대외 변수에 따른 수급 변화 관찰이 필요한 상황입니다.",
-      "impact_tag": "반도체",
-      "source_title": "코스피, 유가 급락·美 기술주 반등에 5,100선",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935978?sid=101",
-      "press": "yonhapnewstv.co.kr",
-      "published_at": "2026-12-14T10:35:00+09:00",
+      "headline": "코스피, 미 기술주 반등·유가 급락에 5,160선 회복",
+      "summary": "국제유가 급락과 미국 반도체 및 대형 기술주의 반발 매수세에 힘입어 코스피가 5,160선을 회복했습니다. 기관이 2,000억 원 이상 순매수하며 상승세를 주도한 가운데, 코스닥 지수도 3%대 강세를 나타내며 급락세를 딛고 투자심리가 개선되었습니다.",
+      "impact_tag": "거시경제",
+      "source_title": "국제유가 급락·美기술주 반등에 코스피 5160선 회복 … 코스닥은 3%대 ...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450075.html",
+      "press": "biz.newdaily.co.kr",
+      "published_at": "2026-12-14T10:18:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "국제유가 6% 급락에 강달러 주춤…환율 1320원선 시험",
-      "summary": "국제유가가 6%대 급락하며 강달러 현상이 주춤해진 결과 원·달러 환율이 1320원선 진입을 시험하고 있습니다. 유가 하락은 글로벌 인플레이션 압력을 완화해 에너지 의존도가 높은 국내 증시에 호재로 작용합니다. 다만 미국 연준의 매파적 금리 전망 영향으로 외환시장 불확실성은 지속되고 있습니다.",
-      "impact_tag": "원자재",
-      "source_title": "유가 6% 급락에 강달러 '주춤'… 환율 1320원선 시험대[외환브리핑]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424705?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-14T08:08:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "AI 사이버 위협 우려에 보안 테마 매수세 유입 강세",
-      "summary": "AI 기반 사이버 위협 증가 전망에 따라 보안 테마 전반으로 강한 매수세가 유입되었습니다. 안랩이 16.05% 상승해 52주 최고가를 경신하고 주요 주도주가 상한가를 기록하는 등 시장의 관심을 받았습니다. 이에 힘입어 샌즈랩, 윈스테크넷, 아우토크립트 등 관련 보안주들이 동반 급등했습니다.",
+      "headline": "AI 사이버 위협 경고에 안랩 신고가…보안 테마 급등",
+      "summary": "AI 기반 사이버 위협 증가 전망이 부각되면서 보안 테마 전반으로 강한 매수세가 유입되었습니다. 안랩이 52주 최고가를 경신한 것을 비롯해 샌즈랩, 아우토크립트, 윈스테크넷 등 관련 주도주들이 일제히 급등하며 시장의 주목을 받았습니다.",
       "impact_tag": "특징주",
       "source_title": "[ 특징주 ] 샌즈랩, 보안 테마 매수세 유입에 강세...AI 기반 사이버 위협...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306311",
@@ -511,9 +501,19 @@
       "session": "장중"
     },
     {
-      "headline": "G20 정상회의·오라클·마이크론 실적 등 대외 변수 주목",
-      "summary": "뉴욕증시와 글로벌 증시가 AI 데이터센터 자금 불안을 겪은 가운데 오라클과 마이크론의 실적 발표가 핵심 분수령으로 부각됩니다. 오라클의 클라우드 수주 잔고와 메모리 반도체 가격 전망이 투자심리를 결정할 예정입니다. 이와 함께 G20 정상회의와 미국 PPI 지표 발표 등 주요 대외 일정에 관심이 쏠립니다.",
-      "impact_tag": "미국증시",
+      "headline": "국제유가 6% 폭락에 강달러 주춤…환율 1,320원대 시험",
+      "summary": "국제유가가 6% 넘게 급락하면서 강달러 압력이 완화되어 원·달러 환율이 1,320원선 안착을 시험하고 있습니다. 유가 하락에 따른 글로벌 인플레이션 압력 완화는 에너지 수입 의존도가 높은 국내 증시의 위험선호 심리를 살리는 호재로 작용했습니다.",
+      "impact_tag": "원자재",
+      "source_title": "유가 6% 급락에 강달러 '주춤'… 환율 1320원선 시험대[외환브리핑]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424705?sid=101",
+      "press": "edaily.co.kr",
+      "published_at": "2026-12-14T08:08:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "AI 데이터센터 투자 우려 속 오라클·마이크론 실적 분수령",
+      "summary": "AI 인프라 자금 조달 우려와 속도 조절론이 제기되는 가운데 오라클과 마이크론의 실적 발표가 반도체 및 기술주 향방의 분수령으로 부각되었습니다. 메모리 가격 전망과 AI 클라우드 수주 잔고 결과에 따라 반도체주의 추가 반등 여부가 결정될 전망입니다.",
+      "impact_tag": "반도체",
       "source_title": "G20, 美·中 정상회담…오라클 실적·미국 PPI·소매판매 [주간경제일정...",
       "url": "https://n.news.naver.com/mnews/article/374/0000549106?sid=101",
       "press": "biz.sbs.co.kr",
@@ -521,13 +521,13 @@
       "session": "장전"
     },
     {
-      "headline": "SK하이닉스 자사주 매입 종료 임박…수급 변화 시험대",
-      "summary": "외국인 매도세를 완충하던 SK하이닉스의 자사주 매입이 이르면 15일 종료될 예정이라 관심이 모이고 있습니다. 그간 자사주 매입이 국내 증시 수급을 받치는 버팀목 역할을 해온 만큼 종료 이후의 외국인·기관 수급 향방이 핵심 이슈로 떠올랐습니다. 매입 종료 후 주가 복원력이 유지될 지가 관건입니다.",
+      "headline": "외국인 삼성전자 순매도 지속 vs 기관 항공주 집중 매수",
+      "summary": "장중 외국인과 기관의 수급이 뚜렷한 차별화를 보였습니다. 외국인은 삼성전자와 휴림로봇을 순매도 상위에 올리며 매도세를 이어간 반면, 기관 투자자는 유가 하락 수혜가 기대되는 대한항공, 제주항공 등 항공주를 중심에 두고 순매수를 확대했습니다.",
       "impact_tag": "수급",
-      "source_title": "코스피 반등 모색…美 AI 실적·하이닉스 자사주 매입 이슈 주목",
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317605",
-      "press": "straightnews.co.kr",
-      "published_at": "2026-12-14T09:02:00+09:00",
+      "source_title": "[특징주] 외국인 삼성전자·휴림로봇 매도… 기관 항공주 매수",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=733874",
+      "press": "newstnt.com",
+      "published_at": "2026-12-14T11:42:00+09:00",
       "session": "장중"
     }
   ],
@@ -1419,6 +1419,36 @@
         "stage_badge": "장중",
         "ai_summary": "지난주 5%대 급락을 딛고 미국 기술주 반등과 유가 급락에 힘입어 코스피가 5,100선을 회복했습니다. 그러나 기관이 1,175억 원을 순매도하는 등 현·선물 수급이 엇갈리고 외국인 현물 매도세가 이어지고 있어 지속적인 수급 확인이 필요합니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstnt.com",
+        "title": "[특징주] 외국인 삼성전자·휴림로봇 매도… 기관 항공주 매수",
+        "description": "14일 오전 국내 증시 에서 키움증권 창구를 통한 장중 수급 을 집계한 결과, 외국인 은 아주IB투자와 SG, 한국전력을 순매수 상위권에 올렸으며 기관 은 제주항공과 에어부산, 대한항공 등 항공주를 중심으로...",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=733874",
+        "original_url": "https://www.newstnt.com/news/articleView.html?idxno=733874",
+        "published_at": "2026-12-14T11:42:00+09:00",
+        "id": "url:2b0285780c1aed2eecff",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "14일 오전 키움증권 창구를 통한 장중 수급 집계 결과, 외국인은 아주IB투자, SG, 한국전력을 주로 순매수한 반면 삼성전자와 휴림로봇은 매도했습니다. 반면 기관 투자자는 제주항공, 에어부산, 대한항공 등 항공주를 중심에 두고 매수세를 확대했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "뉴스티앤티",
+        "title": "[특징주] 외국인 삼성전자·휴림로봇 매도…기관 항공주 매수 - 뉴스티앤티",
+        "description": "[특징주] 외국인 삼성전자·휴림로봇 매도…기관 항공주 매수 뉴스티앤티",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HbFVWWlA1TlpkdUl1NEtNSzY0RjAzWm5sTVhrN0xPSVdDbU5jZmxfbVJ4Y2JXVWFJdVdWNGtUZEE3dnpKaWQzZFBzVENDMWV6MVRwN29yM0h2R3NUWDA1ZldlM3BQU2JadHc?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HbFVWWlA1TlpkdUl1NEtNSzY0RjAzWm5sTVhrN0xPSVdDbU5jZmxfbVJ4Y2JXVWFJdVdWNGtUZEE3dnpKaWQzZFBzVENDMWV6MVRwN29yM0h2R3NUWDA1ZldlM3BQU2JadHc?oc=5",
+        "published_at": "2026-12-14T11:40:23+09:00",
+        "id": "url:98e0805d818654409748",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "14일 국내 증시에서 외국인과 기관 투자자의 수급이 명확히 엇갈리는 모습입니다. 외국인은 삼성전자와 휴림로봇을 매도 상위에 올린 반면, 기관 투자자는 항공주를 중심으로 순매수하며 차별화된 매매 행보를 보였습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -1432,5 +1462,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-14T11:30:14+09:00"
+  "news_synced_at": "2026-12-14T13:21:02+09:00"
 }
