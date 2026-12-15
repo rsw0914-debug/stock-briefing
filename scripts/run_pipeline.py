@@ -33,7 +33,21 @@ from scripts.utils import (
 
 logger = get_logger("run_pipeline")
 
-PIPELINE_MODES = (*VALID_MODES, "news_sync")
+PIPELINE_MODES = (*VALID_MODES, "news_sync", "auto")
+
+
+def infer_mode_for_kst(hhmm: str | None = None) -> str:
+    """Resolve current KST HH:MM to scheduled briefing mode (08:30/12:00/15:40/19:00/21:00)."""
+    t = hhmm or now_kst().strftime("%H:%M")
+    if t < "10:30":
+        return "pre_market"
+    if t < "15:25":
+        return "midday"
+    if t < "18:30":
+        return "regular_close"
+    if t < "20:30":
+        return "after_market"
+    return "final_close"
 
 ALL_NEWS_BUCKETS = ("final_diff", "after_market_diff", "regular_close", "midday", "pre_market")
 
@@ -230,6 +244,9 @@ def run_pipeline(
     """Execute market collection, diff news/sources, batch AI summarization, and event sync."""
     if mode not in PIPELINE_MODES:
         raise ValueError(f"Invalid mode '{mode}'. Must be one of {PIPELINE_MODES}.")
+    if mode == "auto":
+        mode = infer_mode_for_kst()
+        print(f"[PIPELINE] Auto-resolved KST mode -> {mode}")
 
     load_env()
     config = load_config()
@@ -276,7 +293,7 @@ def run_pipeline(
     seen_keys = diff.get("seen_keys", [])
 
     # 3. Batch AI Summarization
-    # Note: In final_close (20:05), existing 16:05 + 19:30 news/sources/sectors already have summaries,
+    # Note: In final_close (21:00), existing 15:40 + 19:00 news/sources/sectors already have summaries,
     # so only newly discovered final_diff items (and any unsummarized sectors) trigger Gemini.
     if new_news or new_sources:
         combined_pending = new_news + new_sources

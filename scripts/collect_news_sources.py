@@ -644,13 +644,13 @@ def _build_news_queries(mode: str, daily_data: dict[str, Any] | None) -> tuple[l
 def infer_stage_for_kst(hhmm: str | None = None) -> str:
     """Map current KST HH:MM to the active briefing bucket stage for news_sync."""
     t = hhmm or now_kst().strftime("%H:%M")
-    if t < "09:00":
+    if t < "10:30":
         return "pre_market"
-    if t < "15:30":
+    if t < "15:25":
         return "midday"
-    if t < "16:30":
+    if t < "18:30":
         return "regular_close"
-    if t < "19:30":
+    if t < "20:30":
         return "after_market"
     return "final_close"
 

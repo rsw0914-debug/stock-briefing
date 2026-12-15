@@ -14,12 +14,22 @@
   const GITHUB_BRANCH = "main";
   const JOURNAL_REPO_PATH = "docs/data/journal.json";
 
+  function getGitHubApiOrigin() {
+    try {
+      const host = window.location.hostname;
+      if ((host === "127.0.0.1" || host === "localhost") && new URLSearchParams(window.location.search).get("mock_gh") === "1") {
+        return `${window.location.origin}/__mock_gh__`;
+      }
+    } catch (e) {}
+    return "https://api.github.com";
+  }
+
   const STAGE_RULES = {
-    pre_market: { label: "장전 브리핑(07:30)", short: "장전", cutoff: "07:25", sched: "07:30" },
+    pre_market: { label: "장전 브리핑(08:30)", short: "장전", cutoff: "08:25", sched: "08:30" },
     midday: { label: "장중 브리핑(12:00)", short: "장중", cutoff: "11:55", sched: "12:00" },
-    regular_close: { label: "본장 브리핑(16:05)", short: "본장", cutoff: "16:00", sched: "16:05" },
-    after_market: { label: "장후 브리핑(19:30)", short: "장후", cutoff: "19:25", sched: "19:30" },
-    final_close: { label: "장 마감 브리핑(20:05)", short: "마감", cutoff: "20:00", sched: "20:05" },
+    regular_close: { label: "본장 브리핑(15:40)", short: "본장", cutoff: "15:35", sched: "15:40" },
+    after_market: { label: "장후 브리핑(19:00)", short: "장후", cutoff: "18:55", sched: "19:00" },
+    final_close: { label: "장 마감 브리핑(21:00)", short: "마감", cutoff: "20:55", sched: "21:00" },
   };
 
   const INDEX_GROUPS = [
@@ -121,7 +131,7 @@
     journalMoodFilter: "all",
 
     // Journal storage & sync
-    journalStore: { version: 1, updated_at: "", privacy_lock: false, entries: {}, deleted: {} },
+    journalStore: { version: 1, updated_at: "", privacy_lock: false, entries: {}, deleted: {}, deletedIds: {} },
     journalSyncState: "local",
     journalSyncDetail: "",
     patValid: false,
@@ -523,7 +533,7 @@
       fetchJsonSafe("./data/index.json"),
       fetchJsonSafe("./data/events.json"),
       fetchJsonSafe("./data/sources.json"),
-      fetchJsonSafe(`./data/journal.json?t=${Date.now()}`),
+      (state.syncCfg.pat || "").trim() ? Promise.resolve(null) : fetchJsonSafe(`./data/journal.json?t=${Date.now()}`),
     ]);
 
     if (uiCfg && typeof uiCfg === "object") {
@@ -906,7 +916,7 @@
       const msg =
         daily && daily.market_status && daily.market_status.kr_open === false
           ? "한국 증시 휴장일에는 강세 섹터 데이터를 수집하지 않습니다."
-          : "본장 브리핑(16:05) 이후 강세 섹터/테마가 표시됩니다.";
+          : "본장 브리핑(15:40) 이후 강세 섹터/테마가 표시됩니다.";
       container.innerHTML = `<div class="empty-state" style="grid-column:1/-1">${msg}</div>`;
       return;
     }
@@ -1090,7 +1100,7 @@
       daily && daily.market_status && daily.market_status.kr_open === false
         ? "한국 증시 휴장일입니다."
         : pool.length === 0
-        ? "본장 브리핑(16:05) 이후 강세 특징주가 표시됩니다."
+        ? "본장 브리핑(15:40) 이후 강세 특징주가 표시됩니다."
         : `상승률 ${state.minChg}% 이상 & 거래대금 ${state.minVal}억 이상 종목이 없습니다.`;
 
     $("kr-strong-container").innerHTML = renderKrStockTable(filtered, msg, false);
@@ -1106,7 +1116,7 @@
     const msg =
       daily && daily.market_status && daily.market_status.kr_open === false
         ? "한국 증시 휴장일입니다."
-        : "본장 브리핑(16:05) 이후 거래대금 상위 종목이 표시됩니다.";
+        : "본장 브리핑(15:40) 이후 거래대금 상위 종목이 표시됩니다.";
 
     $("kr-topval-container").innerHTML = renderKrStockTable(sliced, msg, false);
   }
@@ -1117,12 +1127,12 @@
     const capturedAt = daily && daily.kr_stocks && daily.kr_stocks.after_market_captured_at;
     $("nxt-meta").textContent = capturedAt
       ? `스냅샷 ${formatIsoTime(capturedAt)} · 상위 ${nxtList.length}종목`
-      : "19:30 이후 활성화";
+      : "19:00 이후 활성화";
 
     const msg =
       daily && daily.market_status && daily.market_status.kr_open === false
         ? "한국 증시 휴장일에는 NXT 애프터마켓 데이터가 없습니다."
-        : "19:30 장후 브리핑 이후 NXT 애프터마켓 특징주가 표시됩니다.";
+        : "19:00 장후 브리핑 이후 NXT 애프터마켓 특징주가 표시됩니다.";
 
     $("kr-nxt-container").innerHTML = renderKrStockTable(nxtList, msg, true);
   }
@@ -1694,7 +1704,7 @@
   }
 
   async function readGitHubRepoFile(path, pat) {
-    const url = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}?ref=${GITHUB_BRANCH}&t=${Date.now()}`;
+    const url = `${getGitHubApiOrigin()}/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}?ref=${GITHUB_BRANCH}&t=${Date.now()}`;
     const res = await fetch(url, {
       cache: "no-store",
       headers: {
@@ -1717,7 +1727,7 @@
   }
 
   async function upsertGitHubRepoFile(path, contentStr, message, pat, knownSha = null) {
-    const baseUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`;
+    const baseUrl = `${getGitHubApiOrigin()}/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`;
     const headers = {
       Accept: "application/vnd.github+json",
       Authorization: `Bearer ${pat}`,
@@ -1794,6 +1804,7 @@
     renderJournalArchive();
     applyPrivacyLockControl();
     updateSyncStatusUI();
+    updateLocalModeBanner();
   }
 
   function shiftDateDays(dateStr, deltaDays) {
@@ -2027,6 +2038,7 @@
       privacy_lock: Boolean(obj.privacy_lock),
       entries: normalizeJournalEntriesMap(obj.entries),
       deleted: obj.deleted && typeof obj.deleted === "object" ? { ...obj.deleted } : {},
+      deletedIds: obj.deletedIds && typeof obj.deletedIds === "object" ? { ...obj.deletedIds } : {},
     };
   }
 
@@ -2070,10 +2082,18 @@
     updateSyncStatusUI();
   }
 
+  function updateLocalModeBanner() {
+    const banner = $("journal-local-banner");
+    if (!banner) return;
+    const hasPat = Boolean((state.syncCfg.pat || "").trim());
+    banner.classList.toggle("hidden", hasPat);
+  }
+
   function setJournalSyncStatus(syncState, detail = "") {
     state.journalSyncState = syncState;
     state.journalSyncDetail = detail;
     updateSyncStatusUI();
+    updateLocalModeBanner();
   }
 
   function applyPrivacyLockControl() {
@@ -2133,13 +2153,20 @@
     clearTimeout(state.saveTimer);
     state.saveTimer = setTimeout(() => {
       if (!title && !content.trim()) {
+        const prevEmpty = state.journalStore.entries[ds];
+        state.journalStore.deletedIds = state.journalStore.deletedIds || {};
+        if (prevEmpty && prevEmpty.id) {
+          state.journalStore.deletedIds[prevEmpty.id] = nowIso;
+        }
         delete state.journalStore.entries[ds];
         state.journalStore.deleted[ds] = nowIso;
       } else {
         delete state.journalStore.deleted[ds];
         const prev = state.journalStore.entries[ds];
         state.journalStore.entries[ds] = {
-          id: (prev && prev.id) || `journal_${ds}`,
+          id:
+            (prev && prev.id) ||
+            `journal_${ds}_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
           date: ds,
           title,
           mood,
@@ -2176,7 +2203,12 @@
   function deleteCurrentDayJournal() {
     if (isJournalLocked()) return;
     const ds = state.selectedCalDate || todayKstStr();
-    if (!state.journalStore.entries[ds]) return;
+    const prev = state.journalStore.entries[ds];
+    if (!prev) return;
+    if (prev.id) {
+      state.journalStore.deletedIds = state.journalStore.deletedIds || {};
+      state.journalStore.deletedIds[prev.id] = new Date().toISOString();
+    }
     const nowIso = new Date().toISOString();
     delete state.journalStore.entries[ds];
     state.journalStore.deleted[ds] = nowIso;
@@ -2276,22 +2308,43 @@
     const remoteStore = normalizeJournalStore(remoteRaw);
     const mergedEntries = { ...localStore.entries };
     const mergedDeleted = { ...localStore.deleted };
+    const mergedDeletedIds = { ...(localStore.deletedIds || {}) };
+    const remDeletedIds = remoteStore.deletedIds || {};
 
     for (const [ds, remEntry] of Object.entries(remoteStore.entries || {})) {
       const locEntry = mergedEntries[ds];
-      const locDel = mergedDeleted[ds];
-      if (locDel && locDel > (remEntry.updatedAt || "")) continue;
-      if (!locEntry || (remEntry.updatedAt || "") > (locEntry.updatedAt || "")) {
+      const remId = remEntry.id || "";
+      const locDelId = remId ? mergedDeletedIds[remId] : "";
+      if (locDelId && locDelId >= (remEntry.updatedAt || "")) continue;
+      const isLegacyId = !remId || remId === `journal_${ds}`;
+      const locDel = isLegacyId ? mergedDeleted[ds] : "";
+      if (locDel && locDel >= (remEntry.updatedAt || "")) continue;
+      if (!locEntry || (remEntry.updatedAt || "") >= (locEntry.updatedAt || "")) {
         mergedEntries[ds] = remEntry;
-        delete mergedDeleted[ds];
+        if (remId) delete mergedDeletedIds[remId];
+        if (isLegacyId) delete mergedDeleted[ds];
+      }
+    }
+
+    for (const [delId, remDelAt] of Object.entries(remDeletedIds)) {
+      if (!mergedDeletedIds[delId] || remDelAt > mergedDeletedIds[delId]) {
+        mergedDeletedIds[delId] = remDelAt;
+      }
+      for (const [ds, entry] of Object.entries(mergedEntries)) {
+        if (entry && entry.id === delId && remDelAt >= (entry.updatedAt || "")) {
+          delete mergedEntries[ds];
+        }
       }
     }
 
     for (const [ds, remDelAt] of Object.entries(remoteStore.deleted || {})) {
-      const locEntry = mergedEntries[ds];
-      if (!locEntry || remDelAt > (locEntry.updatedAt || "")) {
-        delete mergedEntries[ds];
+      if (!mergedDeleted[ds] || remDelAt > mergedDeleted[ds]) {
         mergedDeleted[ds] = remDelAt;
+      }
+      const locEntry = mergedEntries[ds];
+      const isLegacyLoc = locEntry && (!locEntry.id || locEntry.id === `journal_${ds}`);
+      if (locEntry && isLegacyLoc && remDelAt >= (locEntry.updatedAt || "")) {
+        delete mergedEntries[ds];
       }
     }
 
@@ -2310,6 +2363,7 @@
       privacy_lock: Boolean(privacyLock),
       entries: dedupedEntries,
       deleted: mergedDeleted,
+      deletedIds: mergedDeletedIds,
     };
   }
 
@@ -2327,6 +2381,7 @@
         privacy_lock: Boolean(store.privacy_lock),
         entries: orderedEntries,
         deleted: store.deleted || {},
+        deletedIds: store.deletedIds || {},
       },
       null,
       2
@@ -2345,11 +2400,20 @@
       if (k !== bKeys[i]) return true;
       const ae = a.entries[k];
       const be = b.entries[k];
-      if (ae.title !== be.title || ae.mood !== be.mood || ae.content !== be.content || ae.updatedAt !== be.updatedAt) {
+      if (
+        ae.id !== be.id ||
+        ae.title !== be.title ||
+        ae.mood !== be.mood ||
+        ae.content !== be.content ||
+        ae.updatedAt !== be.updatedAt
+      ) {
         return true;
       }
     }
-    return JSON.stringify(a.deleted) !== JSON.stringify(b.deleted);
+    return (
+      JSON.stringify(a.deleted) !== JSON.stringify(b.deleted) ||
+      JSON.stringify(a.deletedIds || {}) !== JSON.stringify(b.deletedIds || {})
+    );
   }
 
   async function initJournalSync(staticRemoteJournal) {
@@ -2384,32 +2448,52 @@
 
     setJournalSyncStatus("syncing");
     try {
-      const fileInfo = await readGitHubRepoFile(JOURNAL_REPO_PATH, pat);
-      state.patValid = true;
-      state.syncCfg.verifiedPat = pat;
+      let didUpload = false;
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const fileInfo = await readGitHubRepoFile(JOURNAL_REPO_PATH, pat);
+        state.patValid = true;
+        state.syncCfg.verifiedPat = pat;
 
-      let remoteObj = fallbackStaticRemote || { version: 1, privacy_lock: false, entries: {}, deleted: {} };
-      if (fileInfo.exists && fileInfo.text) {
-        try {
-          remoteObj = JSON.parse(fileInfo.text);
-        } catch (e) {}
-      }
+        let remoteObj = fallbackStaticRemote || {
+          version: 1,
+          privacy_lock: false,
+          entries: {},
+          deleted: {},
+          deletedIds: {},
+        };
+        if (fileInfo.exists && fileInfo.text) {
+          try {
+            remoteObj = JSON.parse(fileInfo.text);
+          } catch (e) {}
+        }
 
-      const merged = mergeJournalStores(state.journalStore, remoteObj);
-      const needsUpload = !fileInfo.exists || hasStoreContentDifferences(merged, remoteObj);
-      state.journalStore = merged;
-      saveJournalStoreLocal();
+        const merged = mergeJournalStores(state.journalStore, remoteObj);
+        const needsUpload = !fileInfo.exists || hasStoreContentDifferences(merged, remoteObj);
+        state.journalStore = merged;
+        saveJournalStoreLocal();
 
-      if (needsUpload) {
+        if (!needsUpload) {
+          break;
+        }
+
         state.journalStore.updated_at = new Date().toISOString();
         saveJournalStoreLocal();
-        await upsertGitHubRepoFile(
-          JOURNAL_REPO_PATH,
-          serializeJournalForRepo(state.journalStore),
-          `chore(journal): sync trading journal (${todayKstStr()})`,
-          pat,
-          fileInfo.exists ? fileInfo.sha : ""
-        );
+        try {
+          await upsertGitHubRepoFile(
+            JOURNAL_REPO_PATH,
+            serializeJournalForRepo(state.journalStore),
+            `chore(journal): sync trading journal (${todayKstStr()})`,
+            pat,
+            fileInfo.exists ? fileInfo.sha : ""
+          );
+          didUpload = true;
+          break;
+        } catch (putErr) {
+          if ((putErr.status === 409 || putErr.status === 422) && attempt === 0) {
+            continue;
+          }
+          throw putErr;
+        }
       }
 
       state.syncCfg.lastSyncAt = new Date().toISOString();
@@ -2421,7 +2505,7 @@
         await pushJournalToGist({ silent: true });
       }
       if (!silent && fb) {
-        fb.textContent = needsUpload
+        fb.textContent = didUpload
           ? "저장소(docs/data/journal.json)에 병합·저장되었습니다."
           : "저장소(docs/data/journal.json)와 최신 상태로 동기화되었습니다.";
       }
@@ -2431,7 +2515,11 @@
         state.patValid = false;
         state.syncCfg.verifiedPat = "";
         saveSyncCfgLocal();
-        if (fallbackStaticRemote && fallbackStaticRemote.privacy_lock) {
+        let lockFallback = fallbackStaticRemote;
+        if (!lockFallback) {
+          lockFallback = await fetchJsonSafe(`./data/journal.json?t=${Date.now()}`);
+        }
+        if (lockFallback && lockFallback.privacy_lock) {
           state.journalStore.privacy_lock = true;
         }
       }
@@ -2460,12 +2548,21 @@
           state.patValid = true;
           state.syncCfg.verifiedPat = pat;
 
+          let mergedWithRemote = false;
           if (fileInfo.exists && fileInfo.text) {
             try {
               const latestRemote = JSON.parse(fileInfo.text);
-              state.journalStore = mergeJournalStores(state.journalStore, latestRemote);
+              const nextStore = mergeJournalStores(state.journalStore, latestRemote);
+              mergedWithRemote = hasStoreContentDifferences(nextStore, state.journalStore);
+              state.journalStore = nextStore;
               saveJournalStoreLocal();
             } catch (e) {}
+          }
+
+          if (mergedWithRemote) {
+            renderCalendarGrid();
+            renderJournalArchive();
+            applyPrivacyLockControl();
           }
 
           const payloadText = serializeJournalForRepo(state.journalStore);
@@ -3021,6 +3118,10 @@
       saveSyncCfgLocal();
       await syncJournalWithRepo({ silent: false });
     });
+    const bannerBtn = $("btn-open-settings-from-banner");
+    if (bannerBtn) {
+      bannerBtn.addEventListener("click", openSettingsModal);
+    }
     $("btn-clear-sync-cfg").addEventListener("click", () => {
       state.syncCfg = { pat: "", gistId: "", lastSyncAt: "", verifiedPat: "" };
       state.patValid = false;

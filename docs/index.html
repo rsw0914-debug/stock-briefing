@@ -4,9 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>일일 주식 브리핑 & 매매일지</title>
+  <meta name="theme-color" content="#0D0F12" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="./manifest.json?v=3" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=3" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
-  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./style.css?v=3" />
   <script>
     (function () {
       try {
@@ -60,19 +67,19 @@
         </div>
 
         <div class="stage-bar" id="stage-badges" aria-label="일일 브리핑 진행 상태">
-          <span class="stage-item" data-stage="pre_market" title="장전 브리핑(07:30)">
+          <span class="stage-item" data-stage="pre_market" title="장전 브리핑(08:30)">
             <span class="stage-dot"></span><span class="stage-label">장전</span><span class="stage-time num"></span>
           </span>
           <span class="stage-item" data-stage="midday" title="장중 브리핑(12:00)">
             <span class="stage-dot"></span><span class="stage-label">장중</span><span class="stage-time num"></span>
           </span>
-          <span class="stage-item" data-stage="regular_close" title="본장 브리핑(16:05)">
+          <span class="stage-item" data-stage="regular_close" title="본장 브리핑(15:40)">
             <span class="stage-dot"></span><span class="stage-label">본장</span><span class="stage-time num"></span>
           </span>
-          <span class="stage-item" data-stage="after_market" title="장후 브리핑(19:30)">
+          <span class="stage-item" data-stage="after_market" title="장후 브리핑(19:00)">
             <span class="stage-dot"></span><span class="stage-label">장후</span><span class="stage-time num"></span>
           </span>
-          <span class="stage-item" data-stage="final_close" title="장 마감 브리핑(20:05)">
+          <span class="stage-item" data-stage="final_close" title="장 마감 브리핑(21:00)">
             <span class="stage-dot"></span><span class="stage-label">마감</span><span class="stage-time num"></span>
           </span>
         </div>
@@ -272,6 +279,11 @@
             <span class="privacy-switch-text">비공개 잠금 (토큰 등록 시 열람)</span>
           </label>
         </div>
+      </div>
+
+      <div class="journal-local-banner hidden" id="journal-local-banner" role="status">
+        <span class="journal-local-banner-text">로컬 전용 모드 — 다른 기기와 동기화하려면 ⚙에서 GitHub 토큰을 등록하세요</span>
+        <button type="button" class="btn-outline btn-sm" id="btn-open-settings-from-banner">⚙ 토큰 등록</button>
       </div>
 
       <!-- Sub-tab 1: Calendar + Day Journal Editor -->
@@ -490,6 +502,6 @@
     <p>Personal Stock Briefing &amp; Trading Journal</p>
   </footer>
 
-  <script src="./app.js"></script>
+  <script src="./app.js?v=3"></script>
 </body>
 </html>
