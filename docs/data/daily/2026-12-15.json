@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T21:31:18+09:00",
+  "updated_at": "2026-12-15T23:32:05+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3609,9 +3609,9 @@
   },
   "key_news": [
     {
-      "headline": "외국인 2.8조원 투매에 코스피 5000선 턱걸이…원/달러 환율 급등",
-      "summary": "AI 규제 및 투자 불확실성 여파로 외국인이 2조 8,000억 원 넘는 매도 폭탄을 쏟아내며 코스피가 2.36% 하락한 5010.04로 마감했다. 장중 4,900선까지 내줬으나 개인·기관 순매수로 5,000선은 방어했으며, 환율도 22원 급등해 변동성이 확대되었다.",
-      "impact_tag": "수급",
+      "headline": "외국인 2.8조 매도 폭탄에 코스피 5000선 턱걸이 마감",
+      "summary": "외국인의 8거래일 연속 순매도(2.8조 원) 여파로 코스피가 장중 4900선까지 밀리는 등 극심한 변동성을 보인 끝에 5010.04로 마감했다. AI 투자 불확실성과 수급 공백 우려가 지수 하락을 주도했으나, 기관과 개인의 방어 매수세로 간신히 5000선을 지켜냈다.",
+      "impact_tag": "수급|특징주",
       "source_title": "코스피 5000선 턱걸이…AI규제 우려에 외인 2.8조 매도[ 시황 종합]",
       "url": "https://n.news.naver.com/mnews/article/421/0009346671?sid=101",
       "press": "news1.kr",
@@ -3619,44 +3619,44 @@
       "session": "본장"
     },
     {
-      "headline": "SK하이닉스 자사주 매입 종료 임박…대형 반도체주 수급 공백 우려",
-      "summary": "그간 외국인 매도세를 소화하던 SK하이닉스의 20조 원 규모 자사주 매입이 막바지에 다다르며 지수 하방을 받치던 고정 수요 둔화 우려가 대두되었다. 삼성전자 시가총액도 장중 1천조 원을 하회하는 등 대형 반도체주의 약세가 코스피 하방 압력을 높였다.",
-      "impact_tag": "반도체",
-      "source_title": "SK하이닉스 20조원 자사주 매입 종료 임박…코스피 수급 공백 우려",
-      "url": "https://www.mediapen.com/news/view/1144823",
-      "press": "mediapen.com",
-      "published_at": "2026-12-15T12:08:00+09:00",
+      "headline": "삼성전자 시총 1천조 붕괴…SK하이닉스 자사주 매입 종료 임박",
+      "summary": "외국인의 대규모 매도세로 삼성전자 시가총액이 장중 1천조 원을 하회했으며, SK하이닉스 역시 자사주 매입 종료가 임박함에 따라 수급 공백 우려가 가중되고 있다. 반도체 대형주 중심의 약세가 국내 증시 전반의 하방 압력을 높이는 핵심 요인으로 작용 중이다.",
+      "impact_tag": "반도체|수급",
+      "source_title": "[속보]\"개미 다죽겠네\"…삼성전자 시총 장중 1천조원 붕괴, SK하이닉스도...",
+      "url": "https://n.news.naver.com/mnews/article/088/0001045946?sid=101",
+      "press": "imaeil.com",
+      "published_at": "2026-12-15T13:25:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "미 11월 PPI 발표 앞두고 3대 주요 지수 선물 프리마켓 상승",
-      "summary": "미국 11월 생산자물가지수(PPI) 데이터 공개를 앞두고 미 3대 주요 주식 선물 지수가 장전 거래에서 일제히 상승세를 나타냈다. 물가 인플레이션 지표가 향후 미 증시 및 연준 금리 경로에 미칠 영향에 투자자들의 관심이 집중되고 있다.",
-      "impact_tag": "미국증시",
+      "headline": "오라클 실적 호조에 미 증시 선물 반등…AI 투자 우려 완화",
+      "summary": "오라클의 견조한 실적 발표가 AI 인프라 투자 지속성에 대한 시장의 불안감을 해소하며 미국 주식 선물 지수의 상승을 견인하고 있다. AI 관련 지출 둔화 공포가 진정되면서 기술주 중심의 투자 심리가 개선되는 모습이다.",
+      "impact_tag": "미국증시|반도체",
+      "source_title": "U.S. stock futures rise as Oracle earnings calm AI spending fears - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11Tlh6eUtpaGpya08tUHNnaTZvSDZpdHBPX0p4MWlJSUZKaFp0QmpyRE5XVWNKc2J4UUF4UEowRHVEbzBGZnVjWGJwSU9ITU5UVXNSZzY3anozd05fLXVUUHRlN0d2X05CVVdOYkFYSzFlM1JybGpFQkc3NEg?oc=5",
+      "press": "Quartz",
+      "published_at": "2026-12-15T22:39:57+09:00",
+      "session": "장후"
+    },
+    {
+      "headline": "지역화폐·AI 로봇 테마 강세…쿠콘 등 관련주 급등",
+      "summary": "지역화폐 예산 확대 기대감과 AI 로봇 관제 실증 성공 등 정책 모멘텀이 부각되며 관련 섹터에 매수세가 집중되었다. 쿠콘이 상한가를 기록하는 등 전자결제 및 지능형 로봇 관련주가 시장 하락세 속에서도 강한 개별 종목 장세를 연출했다.",
+      "impact_tag": "강세섹터|정책",
+      "source_title": "[ 오늘 의 특징주 ] 하나금융지주·쿠콘·에이엘로봇",
+      "url": "https://www.bigtanews.co.kr/article/view/big202612150013",
+      "press": "bigtanews.co.kr",
+      "published_at": "2026-12-15T16:30:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "美 11월 PPI 발표 앞두고 시장 경계감 속 선물 상승",
+      "summary": "미국 11월 생산자물가지수(PPI) 발표를 앞두고 인플레이션 지표가 향후 증시 방향성에 미칠 영향에 시장의 이목이 쏠리고 있다. 물가 지표 공개 전 투자자들의 기대감이 반영되며 미국 주요 지수 선물이 강세 흐름을 나타내고 있다.",
+      "impact_tag": "거시경제|미국증시",
       "source_title": "Three Major US Stock Futures Rise Pre-Market Ahead of November PPI Data - TradingKey",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMExGakM3ZkdjZV9qLWJ0SXBWSE5NRENBV2xLcVRITml6VG92MUlQRTk5cTNxWlZpdG9LbTdFZTNTTVIyRE9QcWtjNGlvTEdrREZMOXg2VHhDTzRBSzVOQkxZcmgxLVFnTWotZXBEeE1pLW1lZkNlYnZQOFo3cW1vZnVNeXczQXppdnNWQWhFOTBHNWhYUWNocVo0TkZMNU5WX2FYTjduclBGUm53?oc=5",
       "press": "TradingKey",
       "published_at": "2026-12-15T20:50:08+09:00",
       "session": "장후"
-    },
-    {
-      "headline": "내년 지역화폐 예산 확대 기대에 쿠콘·코나아이 등 관련주 급등",
-      "summary": "정부의 내년 지역화폐 예산 편성 기대감과 AI·글로벌 결제 사업 확대 모멘텀이 맞물리며 지역화폐 및 전자결제 섹터가 강세를 보였다. 쿠콘이 상한가를 기록하고 코나아이가 22% 급등하는 등 디지털 금융 테마로 자금 유입이 집중되었다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 코나아이 22% 급등…이젠 한준호 테마주로 변신?",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9609",
-      "press": "moneystorm.kr",
-      "published_at": "2026-12-15T15:37:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "맥쿼리 \"코스피 5천선 매력적 진입 시점\"…비반도체 순환매 주목",
-      "summary": "맥쿼리증권은 최근 증시 조정에도 기업 이익 전망은 견조하다며 지수 5,000선 부근을 매력적인 매수 시점으로 제시했다. 반도체 대형주에 쏠렸던 수급이 약화되면서 자동차, 로봇, 조선 등 비반도체 업종으로의 순환매 가능성도 부각되고 있다.",
-      "impact_tag": "특징주",
-      "source_title": "맥쿼리 \"내년 코스피 5천∼1만…5천선은 매력적 진입 시점\"",
-      "url": "https://www.tjb.co.kr/news05/bodo/view/id/107304",
-      "press": "tjb.co.kr",
-      "published_at": "2026-12-15T17:18:00+09:00",
-      "session": "본장"
     }
   ],
   "news": {
@@ -5633,6 +5633,66 @@
         "stage_badge": "장후 신규",
         "ai_summary": "2026년 12월 15일 화요일 장 마감 시황과 오늘의 핵심 테마 정리 정보입니다. 당일 증시의 주요 흐름과 시장을 주도한 테마 섹터에 대한 요약 내용을 담고 있습니다. 투자자들은 해당 자료를 통해 당일 증시 마무리 현황과 주요 모멘텀을 확인할 수 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Quartz",
+        "title": "U.S. stock futures rise as Oracle earnings calm AI spending fears - Quartz",
+        "description": "U.S. stock futures rise as Oracle earnings calm AI spending fears Quartz",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11Tlh6eUtpaGpya08tUHNnaTZvSDZpdHBPX0p4MWlJSUZKaFp0QmpyRE5XVWNKc2J4UUF4UEowRHVEbzBGZnVjWGJwSU9ITU5UVXNSZzY3anozd05fLXVUUHRlN0d2X05CVVdOYkFYSzFlM1JybGpFQkc3NEg?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11Tlh6eUtpaGpya08tUHNnaTZvSDZpdHBPX0p4MWlJSUZKaFp0QmpyRE5XVWNKc2J4UUF4UEowRHVEbzBGZnVjWGJwSU9ITU5UVXNSZzY3anozd05fLXVUUHRlN0d2X05CVVdOYkFYSzFlM1JybGpFQkc3NEg?oc=5",
+        "published_at": "2026-12-15T22:39:57+09:00",
+        "id": "url:68e5d2a9798060a54fda",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "오라클의 실적 발표가 AI 인프라 투자 지속성에 대한 시장의 우려를 완화하며 미국 주식 선물 지수 상승을 견인하고 있다. AI 관련 지출 둔화 공포가 진정되면서 투자 심리가 개선되는 모습이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Bloomberg",
+        "title": "US Premarket Movers for December 15, 2026 - Bloomberg",
+        "description": "US Premarket Movers for December 15, 2026 Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVmg3T3UzNDZKZVV1SE1KUnUwSzRCUU5KYjhLeFpvWllQX1BWXzBySWFObFYyRy0zY3Q4ZFd5c2x1WnoxellDeTV3cGVBRElhSUZXbExsV3Z0czZKdmJyaFpsMlRMMUNHNUJ4VDVidFhsMDZTN0pYRDhQUVRjdTNNRmZGZXlGS2RPUTNta2tsVEtKd1k1cHBZejB3OFZXZGJxdk53dHFMeHBvQzh5NEtJ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVmg3T3UzNDZKZVV1SE1KUnUwSzRCUU5KYjhLeFpvWllQX1BWXzBySWFObFYyRy0zY3Q4ZFd5c2x1WnoxellDeTV3cGVBRElhSUZXbExsV3Z0czZKdmJyaFpsMlRMMUNHNUJ4VDVidFhsMDZTN0pYRDhQUVRjdTNNRmZGZXlGS2RPUTNta2tsVEtKd1k1cHBZejB3OFZXZGJxdk53dHFMeHBvQzh5NEtJ?oc=5",
+        "published_at": "2026-12-15T22:02:07+09:00",
+        "id": "url:31667bc9eec9fcdc25ff",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "2026년 12월 15일 미국 증시 프리마켓에서 주요 종목들의 변동성이 관찰되고 있다. 시장은 개장 전 거래 흐름을 통해 당일의 투자 심리와 주요 섹터별 등락을 가늠하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "The Globe and Mail",
+        "title": "Premarket: Wall Street futures rebound as Oracle results ease AI nervousness - The Globe and Mail",
+        "description": "Premarket: Wall Street futures rebound as Oracle results ease AI nervousness The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLVJBVUhFRmhWNWhXZEdKZFNPU2lnNDBzMkpHcTdyQVd3Ukw1TDV1RmxycUtqWnVkNDdqWWFVODBiTTFXaUZ3eDcxMWtfVHRPUkc2aWNnREh3SURmaTZzZHpycm4xZkl5eEpsd2ZqZW01aXVVbTEyeURvWmxBTHo4MHNSNmRWbENxNWJJUkZ5MjE4N2dqTkVvT1duYjdVZGlLMWNvUG5aQTBHamVTLTJZUkdOU2RSbUthcEYzcTJLTnBTamJ0bDFFOUs0a3BPaUMwNGwyWU9rU1BzTnVVZkJObmpPZDBIZWZ0dlVycklzVQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLVJBVUhFRmhWNWhXZEdKZFNPU2lnNDBzMkpHcTdyQVd3Ukw1TDV1RmxycUtqWnVkNDdqWWFVODBiTTFXaUZ3eDcxMWtfVHRPUkc2aWNnREh3SURmaTZzZHpycm4xZkl5eEpsd2ZqZW01aXVVbTEyeURvWmxBTHo4MHNSNmRWbENxNWJJUkZ5MjE4N2dqTkVvT1duYjdVZGlLMWNvUG5aQTBHamVTLTJZUkdOU2RSbUthcEYzcTJLTnBTamJ0bDFFOUs0a3BPaUMwNGwyWU9rU1BzTnVVZkJObmpPZDBIZWZ0dlVycklzVQ?oc=5",
+        "published_at": "2026-12-15T19:23:50+09:00",
+        "id": "url:3c80017ffa3698fc1525",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "오라클의 견조한 실적이 AI 산업 전반에 대한 투자자들의 불안감을 해소하며 월스트리트 선물 지수의 반등을 이끌었다. 기술주 중심의 투자 심리가 회복되면서 시장의 하방 압력이 완화되는 추세다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Benzinga",
+        "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Mulls Sending American Crude to China for Re - Benzinga",
+        "description": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Mulls Sending American Crude to China for Re Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMUZmeUgzcFNFZ2xjZjBGQWdiTERRVEEtMEpiSnl2b3BwY3dFOURNaTdPR1RTZDB2N3dZTE5CU1R5MFBUNVFvU2llRXExbUFEVTBxV2E5djI0R3JIeEVWZjFVY19Ma29LbndkVXdLT1Y2LUZKUmFnTjVqYUJJWVVmTmhvODZrcTh6R0JuZzRRNnNvMlNQb1NzSk91TXgwZ3dHSktucktSOEZqR2hDWkt1ZUQzc0ZpcmpveDJTQk8xVmgtY2g2OUloRGt6a3JBUnN0NU8tWnBsZERDcEJTN3Z0d0p6LVlUU3NNUWJOTnR6eTF5Y2JKeXk3Y01BWUhnRFF2Z0J3Rzg1eUFpMFdUSkVKUUdVLU5tZzlF?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMUZmeUgzcFNFZ2xjZjBGQWdiTERRVEEtMEpiSnl2b3BwY3dFOURNaTdPR1RTZDB2N3dZTE5CU1R5MFBUNVFvU2llRXExbUFEVTBxV2E5djI0R3JIeEVWZjFVY19Ma29LbndkVXdLT1Y2LUZKUmFnTjVqYUJJWVVmTmhvODZrcTh6R0JuZzRRNnNvMlNQb1NzSk91TXgwZ3dHSktucktSOEZqR2hDWkt1ZUQzc0ZpcmpveDJTQk8xVmgtY2g2OUloRGt6a3JBUnN0NU8tWnBsZERDcEJTN3Z0d0p6LVlUU3NNUWJOTnR6eTF5Y2JKeXk3Y01BWUhnRFF2Z0J3Rzg1eUFpMFdUSkVKUUdVLU5tZzlF?oc=5",
+        "published_at": "2026-12-15T19:01:35+09:00",
+        "id": "url:d1a5c726c09b24c90313",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "트럼프 당선인이 미국산 원유의 대중국 수출을 검토한다는 소식이 전해지며 다우존스와 S&P 500 선물이 상승세를 보이고 있다. 에너지 정책 변화 가능성이 시장의 주요 변수로 작용하며 투자자들의 주목을 받고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ]
   },
@@ -5731,5 +5791,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-15T21:31:18+09:00"
+  "news_synced_at": "2026-12-15T23:32:05+09:00"
 }
