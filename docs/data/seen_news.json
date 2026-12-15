@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:35:08+09:00",
+  "updated_at": "2026-12-15T15:37:25+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -2296,6 +2296,66 @@
     "url:45c37de3b5885895766b": {
       "seen_at": "2026-12-15T13:35:08+09:00",
       "stage": "midday"
+    },
+    "url:53e24f18f0ae99ad797c": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:98a20fe768e0af8813f7": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:42982f985566a1da5484": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:de2dc7e9ae5d76bdf94c": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:a7aa238f68e81e89e016": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:9806dba433b0463f4b32": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:6a9d255a0b1be438bda3": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:96baf49aaeb43965456b": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:0ca36739ca92f86f283b": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:e085f50cbac468909235": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:dc740f5cdc94efe0e7cc": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:0abe1dee0eae1a3aae8a": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:67c02f43bb5bf7a09716": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "url:a507d1813fb0d05af318": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
+    },
+    "yt:qORFN2ntDaA": {
+      "seen_at": "2026-12-15T15:37:25+09:00",
+      "stage": "news_sync"
     }
   }
 }
