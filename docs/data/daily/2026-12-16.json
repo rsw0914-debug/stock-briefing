@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T12:40:08+09:00",
+  "updated_at": "2026-12-16T13:44:25+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2972,54 +2972,54 @@
   },
   "key_news": [
     {
-      "headline": "코스피, 美 긴축·AI 우려에 5000선 붕괴 후 반등",
-      "summary": "미국 물가 쇼크와 AI 투자 불확실성으로 코스피가 장중 4860선까지 급락했으나, 개인과 기관의 저가 매수세가 유입되며 5000선을 회복했습니다. 외국인의 9거래일 연속 매도세와 원·달러 환율 상승이 지수 하방 압력으로 작용하고 있습니다.",
-      "impact_tag": "거시경제|미국증시|수급",
-      "source_title": "코스피, 장중 4860선 추락 딛고 상승 전환...5000선 회복",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514724",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2026-12-16T12:02:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "자율주행 테마 급등…퓨런티어 등 관련주 상한가",
-      "summary": "테슬라의 자율주행 호재와 로보택시 기대감이 반영되며 퓨런티어, 스마트레이더시스템이 상한가를 기록했습니다. 넥스트칩, 팅크웨어 등 전장 영상인식 관련주 전반으로 매수세가 확산하며 강세 섹터를 주도하고 있습니다.",
-      "impact_tag": "강세섹터|특징주",
-      "source_title": "[ 특징주 ] 넥스트칩, 자율주행 테마 수급 집중에 급등 ...차량용 영상인식...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306494",
+      "headline": "[ 특징주 ] 유라클, 지역화폐 테마 1위 속 웹케시와 동반 강세...AI·모바일...",
+      "summary": "유라클이 전일 상한가(29.95%)를 기록한 데 이어 지역화폐 이용 확대 기대감으로 웹케시와 동반 강세를 보이고 있다. 모바일 서비스 확장 수혜가 기대되나, 시가총액 300억 원대의 소형주 특성상 단기 급등 후 장중 등락 폭이 커지고 있어 변동성에 주의가 필요하다.",
+      "impact_tag": "시장주요",
+      "source_title": "[ 특징주 ] 유라클, 지역화폐 테마 1위 속 웹케시와 동반 강세...AI·모바일...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306503",
       "press": "widedaily.com",
-      "published_at": "2026-12-16T10:54:00+09:00",
+      "published_at": "2026-12-16T13:36:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "지역화폐 예산 확대 기대감에 관련주 강세",
-      "summary": "내년 지역사랑상품권 발행 규모 확대 및 지자체 지원 예산 증가 전망에 힘입어 웹케시 등 지역화폐 관련주가 14%대 급등했습니다. 정책 모멘텀이 유입되며 핀테크 및 관련 테마주 전반에 투자심리가 개선되고 있습니다.",
-      "impact_tag": "정책|강세섹터",
-      "source_title": "[ 특징주 ] 웹케시 주가, 14%대↑... 지역화폐 확대 기대감",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199795",
-      "press": "ggilbo.com",
-      "published_at": "2026-12-16T09:22:00+09:00",
+      "headline": "코스피, 반도체 매수세 전환에 반등 5000선 회복…코스닥은 약보합",
+      "summary": "코스피 지수가 반도체 매수세 전환에 힘입어 반등하며 5000선을 회복한 반면 코스닥은 약보합을 나타냈다. 수급 측면에서는 개인과 기관이 각각 1,078억 원, 1,480억 원을 순매수하며 지수를 이끌었으나, 향후 미국 통화정책 지표와 외국인 수급에 따라 변동성이 확대될 수 있다.",
+      "impact_tag": "시장주요",
+      "source_title": "코스피, 반도체 매수세 전환에 반등 5000선 회복…코스닥은 약보합",
+      "url": "https://n.news.naver.com/mnews/article/654/0000217427?sid=101",
+      "press": "kado.net",
+      "published_at": "2026-12-16T13:34:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "유수홀딩스, 공개매수 및 상장폐지 추진에 급등",
-      "summary": "유수홀딩스가 공개매수와 상장폐지 추진 소식을 밝히며 20%대 급등해 52주 신고가를 경신했습니다. 인수 추진에 따른 경영권 이슈가 부각되며 투자자들의 매수세가 집중되는 모습입니다.",
-      "impact_tag": "특징주",
-      "source_title": "[ 특징주 ] 유수홀딩스, 공개매수·상장폐지 추진에 20%대 급등",
-      "url": "https://www.viva100.com/article/20261216500271",
-      "press": "viva100.com",
-      "published_at": "2026-12-16T09:26:00+09:00",
+      "headline": "美 금리인상 우려에 하락했던 코스피, '상승 반전'…5000 회복",
+      "summary": "미국 금리인상 우려와 마이크론 실적 발표 대기 심리로 하락 출발했던 코스피가 상승 반전하며 5000선을 회복했다. 키움증권은 미 증시 약세에도 불구하고 전날 수급 이슈로 급락했던 업종 중심으로 저가 매수세가 유입되면서 지수 반등을 이끌었다고 분석했다.",
+      "impact_tag": "시장주요",
+      "source_title": "美 금리인상 우려에 하락했던 코스피, '상승 반전'…5000 회복",
+      "url": "https://n.news.naver.com/mnews/article/008/0005456125?sid=101",
+      "press": "mt.co.kr",
+      "published_at": "2026-12-16T13:34:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "원·달러 환율 1340원대 급등…외환시장 변동성 확대",
-      "summary": "미국 연준의 매파적 점도표와 물가 상승 압력으로 달러 인덱스가 강세를 보이면서 원·달러 환율이 1340원대 중후반으로 급등했습니다. 외국인 자금 이탈과 역송금 수요가 겹치며 국내 증시의 수급 부담을 가중시키고 있습니다.",
-      "impact_tag": "거시경제|원자재",
-      "source_title": "환율 , 1340원대 중후반까지 올라…주요국 금리 결정 앞두고 변동성 확대",
-      "url": "https://www.news2day.co.kr/article/20261216500131",
-      "press": "news2day.co.kr",
-      "published_at": "2026-12-16T09:34:00+09:00",
-      "session": "장전"
+      "headline": "[김대호 진단] 죽음의 십자가 \"데드크로스\"",
+      "summary": "나스닥 100 지수의 추세적 하락 및 데드크로스는 글로벌 기관 투자자들의 위험자산 회피 심리를 강하게 자극하고 있다. 이러한 영향으로 유동성이 풍부하고 수출 의존도가 높은 국내 증시에서 외국인 투자 자금의 이탈이 가속화될 가능성이 높다.",
+      "impact_tag": "시장주요",
+      "source_title": "[김대호 진단] 죽음의 십자가 \"데드크로스\"",
+      "url": "https://www.g-enews.com/view.php?ud=202612160909059106906806b77b_1",
+      "press": "g-enews.com",
+      "published_at": "2026-12-16T13:00:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "“모두의 AI야, 너희 회사 주가는 왜…” 네이버·카카오 동반 -6% 급락 ...",
+      "summary": "AI 투자 지속 가능성에 대한 의구심과 외국인의 매도 폭탄 여파로 네이버와 카카오 주가가 동반 -6% 급락했다. 그동안 외국인 매물을 받아내던 기관마저 이날은 네이버·카카오에 대해 동반 매도 우위를 보이며 주가 하락 압력을 높였다.",
+      "impact_tag": "시장주요",
+      "source_title": "“모두의 AI야, 너희 회사 주가는 왜…” 네이버·카카오 동반 -6% 급락 ...",
+      "url": "https://n.news.naver.com/mnews/article/081/0003709362?sid=101",
+      "press": "seoul.co.kr",
+      "published_at": "2026-12-16T12:42:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -4405,6 +4405,96 @@
         "stage_badge": "장중",
         "ai_summary": "내년 지역사랑상품권 발행 규모와 지자체 지원 예산이 늘어날 것이라는 기대감에 쿠콘을 비롯한 지역화폐 관련주가 일제히 급등했다. 지역화폐 발행량이 증가함에 따라 결제 및 정산 시스템에 대한 수요도 함께 확대될 것이라는 전망이 주가 상승을 견인했다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 유라클, 지역화폐 테마 1위 속 웹케시와 동반 강세...AI·모바일...",
+        "description": "전일 상한가 (29.95%)에 이어 강세를 보이고 있다. 유라클 역시 지역화폐 이용 확대에 따른 모바일 서비스와... 특히 시가총액 300억원대 소형주에 전 거래일에 이어 단기 급등 세가 이어지고 장중 등락 폭도 커진 만큼...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306503",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306503",
+        "published_at": "2026-12-16T13:36:00+09:00",
+        "id": "url:4bb742edc51d915959e3",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "유라클이 전일 상한가(29.95%)를 기록한 데 이어 지역화폐 이용 확대 기대감으로 웹케시와 동반 강세를 보이고 있다. 모바일 서비스 확장 수혜가 기대되나, 시가총액 300억 원대의 소형주 특성상 단기 급등 후 장중 등락 폭이 커지고 있어 변동성에 주의가 필요하다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kado.net",
+        "title": "코스피, 반도체 매수세 전환에 반등 5000선 회복…코스닥은 약보합",
+        "description": "수급 상황을 살펴보면 코스피 시장에서는 개인과 기관 이 각각 1078억원, 1480억원을 순매수하며 지수... 향후 국내 증시 는 미국의 통화정책 관련 지표 발표와 외국인 수급 방향성에 따라 변동성이 확대될...",
+        "url": "https://n.news.naver.com/mnews/article/654/0000217427?sid=101",
+        "original_url": "https://www.kado.net/news/articleView.html?idxno=2091824",
+        "published_at": "2026-12-16T13:34:00+09:00",
+        "id": "url:05f37485547417a0819b",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피 지수가 반도체 매수세 전환에 힘입어 반등하며 5000선을 회복한 반면 코스닥은 약보합을 나타냈다. 수급 측면에서는 개인과 기관이 각각 1,078억 원, 1,480억 원을 순매수하며 지수를 이끌었으나, 향후 미국 통화정책 지표와 외국인 수급에 따라 변동성이 확대될 수 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mt.co.kr",
+        "title": "美 금리인상 우려에 하락했던 코스피, '상승 반전'…5000 회복",
+        "description": "한지영 키움증권 연구원은 \" 국내 증시 도 미국 증시 의 장 중 하락 전환, 한국시간으로 오는 18일 새벽 공개되는 마이크론 실적 대기심리 등으로 하락 출발했다\"며 \"다만 전날 수급 이슈로 급락한 업종 중심의 저가...",
+        "url": "https://n.news.naver.com/mnews/article/008/0005456125?sid=101",
+        "original_url": "https://www.mt.co.kr/stock/2026/12/16/2026121613282167107",
+        "published_at": "2026-12-16T13:34:00+09:00",
+        "id": "url:7f39f085b6c356396283",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 금리인상 우려와 마이크론 실적 발표 대기 심리로 하락 출발했던 코스피가 상승 반전하며 5000선을 회복했다. 키움증권은 미 증시 약세에도 불구하고 전날 수급 이슈로 급락했던 업종 중심으로 저가 매수세가 유입되면서 지수 반등을 이끌었다고 분석했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "g-enews.com",
+        "title": "[김대호 진단] 죽음의 십자가 \"데드크로스\"",
+        "description": "나스닥 100 지수의 추세적 하락은 글로벌 기관 투자자들의 위험자산 회피 심리를 자극해 신흥국 시장, 그중에서도 유동성이 풍부한 국내 증시 에서의 외국인 자금 이탈을 부추길 가능성이 높다. 수출 의존도가 높은 한국...",
+        "url": "https://www.g-enews.com/view.php?ud=202612160909059106906806b77b_1",
+        "original_url": "https://www.g-enews.com/view.php?ud=202612160909059106906806b77b_1",
+        "published_at": "2026-12-16T13:00:00+09:00",
+        "id": "url:81d5df3a2ea30fe7f94b",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "나스닥 100 지수의 추세적 하락 및 데드크로스는 글로벌 기관 투자자들의 위험자산 회피 심리를 강하게 자극하고 있다. 이러한 영향으로 유동성이 풍부하고 수출 의존도가 높은 국내 증시에서 외국인 투자 자금의 이탈이 가속화될 가능성이 높다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "seoul.co.kr",
+        "title": "“모두의 AI야, 너희 회사 주가는 왜…” 네이버·카카오 동반 -6% 급락 ...",
+        "description": "AI 투자의 지속 가능성에 대한 의구심과 더불어 국내 증시 에 닥친 외국인 의 ‘매도 폭탄’이 동시에... 그간 외국인 의 매물을 받아내던 기관 도 이날 ‘네카오’에 대해서는 동반 매도 우위다. 특히 ‘모두의 AI’와...",
+        "url": "https://n.news.naver.com/mnews/article/081/0003709362?sid=101",
+        "original_url": "https://www.seoul.co.kr/news/economy/securities/2026/12/16/20261216500120?wlog_tag3=naver",
+        "published_at": "2026-12-16T12:42:00+09:00",
+        "id": "url:594f7dae1b0128540fa9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "AI 투자 지속 가능성에 대한 의구심과 외국인의 매도 폭탄 여파로 네이버와 카카오 주가가 동반 -6% 급락했다. 그동안 외국인 매물을 받아내던 기관마저 이날은 네이버·카카오에 대해 동반 매도 우위를 보이며 주가 하락 압력을 높였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[국고3년 3.50% 하회] 호키시할 때마다 강해져…듀레이션 더 늘려도 될까",
+        "description": "이날 3.5%(주황색 선)를 하회했다.연합인포맥스 간밤 미 연준 인사의 호키시한 발언과 증시 조정, 외국인 ... 한 증권사의 채권 딜러는 \" 국내 증시 가 추세 하락한 지는 좀 됐다\"면서 \"이미 듀레이션을 충분히 늘려놨어야...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449884",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449884",
+        "published_at": "2026-12-16T12:42:00+09:00",
+        "id": "url:7a5391e0af20b99c4cd7",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미 연준 인사의 매파적(호키시) 발언과 증시 조정 속에서 국고채 3년물 금리가 3.50%를 하회했다. 채권 시장 전문가는 국내 증시의 추세적 하락세를 언급하며 포트폴리오의 듀레이션을 충분히 늘려 대응해야 하는 시점이라고 평가했다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -4436,5 +4526,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-16T11:45:31+09:00"
+  "news_synced_at": "2026-12-16T13:44:25+09:00"
 }
