@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T10:59:26+09:00",
+  "updated_at": "2026-12-16T11:45:31+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -471,28 +471,28 @@
   },
   "key_news": [
     {
-      "headline": "美 긴축 우려와 AI 투자 불안에 코스피 4900선 붕괴…반도체주 동반 급락",
-      "summary": "미국의 추가 금리 인상 우려와 AI 투자 수익성 의구심이 겹치면서 국내 증시가 2%대 급락해 4900선 아래로 추락했습니다. 엔비디아의 대중국 출하 중단 여파로 삼성전자와 SK하이닉스 등 반도체 대형주가 급락세를 보이며 지수 하락을 주도했습니다. 외국인 투자자의 연속 매도세가 이어지며 증시 전반의 수급 부담이 가중되는 모습입니다.",
-      "impact_tag": "반도체",
-      "source_title": "코스피, 美 추가 긴축 우려에 4900선 붕괴…SK하이닉스 4%대 급락 [투자...",
-      "url": "https://n.news.naver.com/mnews/article/016/0002737590?sid=101",
-      "press": "biz.heraldcorp.com",
-      "published_at": "2026-12-16T09:30:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "자율주행 테마 수급 집중…넥스트칩·퓨런티어 등 전장 관련주 동반 급등",
-      "summary": "자율주행 테마로 강한 매수세가 쏠리면서 넥스트칩과 스마트레이더시스템, 퓨런티어 등 전장 영상인식 관련 종목들이 동반 급등했습니다. 별다른 공시 없이 수급 유입만으로 상한가 및 고점 경신을 기록하며 시장 내 차별화된 강세를 나타냈습니다. 다만 단기 급등에 따른 차익 실현 물량 출회 가능성에 대한 주의가 요구됩니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 넥스트칩, 자율주행 테마 수급 집중에 급등 ...차량용 영상인식...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306494",
-      "press": "widedaily.com",
-      "published_at": "2026-12-16T10:54:00+09:00",
+      "headline": "美 긴축 우려·AI 불안에 코스피 5000선 붕괴",
+      "summary": "미국의 물가 상승 압력과 추가 긴축 우려, AI 투자 불안감이 겹치며 국내 증시가 급락했습니다. 외국인과 기관의 동반 순매도 속에 코스피는 장 초반 5000선과 4900선을 잇따라 하회했습니다. 반도체 대형주를 중심으로 대형주 전반에 지수 하방 압력이 가중되었습니다.",
+      "impact_tag": "거시경제",
+      "source_title": "코스피, 美 추가 긴축·AI 투자 우려에 장초반 1%대 하락…5000선 붕괴",
+      "url": "http://www.beyondpost.co.kr/view.php?ud=202612161014408957be44c0aacd_30",
+      "press": "beyondpost.co.kr",
+      "published_at": "2026-12-16T10:20:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "美 긴축 지속 전망에 원·달러 환율 1340원대 급등…외환 변동성 확대",
-      "summary": "미 연준의 매파적 점도표 여파와 글로벌 위험회피 심리 강화로 원·달러 환율이 하루 만에 22원 오른 1340원대 후반을 기록했습니다. 달러인덱스가 장중 106선을 돌파하는 등 달러 강세 기조가 지속되며 외환시장 변동성이 크게 확대되었습니다. 외국인 자금 이탈 우려와 맞물려 국내 증시 하방 압력을 높이고 있습니다.",
+      "headline": "美 물가쇼크에 긴축 우려 재확산…엔비디아 52주 최저가",
+      "summary": "미국 11월 생산자물가지수(PPI)가 예상을 상회하며 연준의 추가 긴축 우려로 뉴욕증시 3대 지수가 동반 하락했습니다. 대중국 반도체 수출 통제 경계감과 AI 투자 불안이 겹치며 엔비디아가 52주 최저가를 기록했고 글로벌 기술주 투심이 냉각되었습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "커지는 미국 물가상승 우려…엔비디아 '또' 52주 최저가[뉴스새벽배송]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426062?sid=101",
+      "press": "edaily.co.kr",
+      "published_at": "2026-12-16T08:10:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "美 연준 매파 기조에 원·달러 환율 1340원대 급등",
+      "summary": "주요국 금리 결정을 앞두고 원·달러 환율이 하루 만에 22원 급등하며 1340원대 중후반까지 진입했습니다. 연준의 매파적 점도표가 달러화 강세를 뒷받침하는 가운데, 외국인 자금 이탈 및 위험회피 심리가 확산되며 외환시장 변동성이 크게 확대되었습니다.",
       "impact_tag": "거시경제",
       "source_title": "환율 , 1340원대 중후반까지 올라…주요국 금리 결정 앞두고 변동성 확대",
       "url": "https://www.news2day.co.kr/article/20261216500131",
@@ -501,18 +501,18 @@
       "session": "장전"
     },
     {
-      "headline": "美 증시 긴축 우려·AI 투자 경계감에 하락…엔비디아 급락 및 혼조세",
-      "summary": "미국 11월 PPI 예상치 상회와 연준의 긴축 장기화 우려로 뉴욕 3대 지수가 올해 상승분을 반납하며 일제히 하락 마감했습니다. 오라클의 실적 호조에도 불구하고 엔비디아가 대중국 수출 통제 악재 등으로 급락하며 기술주 전반의 투자심리가 냉각됐습니다. 고금리 장기화 우려가 글로벌 증시의 주요 변수로 떠올랐습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "[뉴욕증시] 긴축·AI 불안에 이틀째 하락, 반도체 '혼조'···오라클 9%↑·엔비디아 '반토막' - 서울파이낸스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mUkZsd09XdkNFYTBzbnhiR3l3dFZ0R05jamRFSlFNdGdEdHhTRWM0MjBxMS1DdTAyOFh0djNKdmtNRXRORlhVX3FyMTZ1LXByc2JzNEttZGtkeGNFWTFlNlhaaUlyYmtUQUE?oc=5",
-      "press": "서울파이낸스",
-      "published_at": "2026-12-16T08:19:01+09:00",
-      "session": "장전"
+      "headline": "자율주행 테마 수급 집중에 넥스트칩·퓨런티어 급등",
+      "summary": "장중 자율주행 테마에 강력한 매수세가 유입되면서 전장용 영상인식 관련주들이 동반 급등했습니다. 스마트레이더시스템과 퓨런티어가 상한가를 기록했으며, 넥스트칩과 팅크웨어 등 관련 종목으로 수급이 집중되며 섹터 전반의 강세를 이끌었습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 넥스트칩, 자율주행 테마 수급 집중에 급등 ...차량용 영상인식...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306494",
+      "press": "widedaily.com",
+      "published_at": "2026-12-16T10:54:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "유수홀딩스, 사모펀드 공개매수 및 상장폐지 추진 소식에 20%대 급등",
-      "summary": "유수홀딩스가 스틱인베스트먼트 및 미리캐피탈의 공개매수 및 상장폐지 추진 소식에 20%대 급등하며 52주 신고가를 경신했습니다. 경영권 확보 및 상장폐지 절차 진행 기대감이 반영되면서 2거래일 연속 강한 매수세가 유입되었습니다. 대규모 자금 유입 발표가 단기 주가 상승 모멘텀으로 작용하고 있습니다.",
+      "headline": "유수홀딩스, 공개매수 및 상장폐지 추진 소식에 20%대 급등",
+      "summary": "유수홀딩스가 공개매수와 상장폐지 추진 소식에 장중 20%대 급등하며 52주 신고가를 경신했습니다. 사모펀드의 인수 추진으로 투자심리가 크게 개선되었으며, 2거래일 연속 상한가 기록 이후에도 개별 재료에 힘입은 강한 수급 유입이 지속되고 있습니다.",
       "impact_tag": "특징주",
       "source_title": "[ 특징주 ] 유수홀딩스, 공개매수·상장폐지 추진에 20%대 급등",
       "url": "https://www.viva100.com/article/20261216500271",
@@ -1799,6 +1799,66 @@
         "stage_badge": "장중",
         "ai_summary": "유수홀딩스가 공개매수 및 상장폐지 추진 소식에 20%대 급등하며 장중 1만 2,850원으로 52주 신고가를 경신했다. 스틱인베스트먼트와 미국 미리캐피탈의 인수 추진으로 투자심리가 개선되며 2거래일 연속 상한가에 이어 강세를 이어가고 있다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstnt.com",
+        "title": "[특징주] 외국인 '카카오페이·더즌' 매도… 기관 '제주항공·엔키AX' 매수",
+        "description": "키움증권 창구 장중 수급 에서는 외국인 이 SFA반도체와 드림시큐리티를, 기관 은 제주항공과 엔키AX를 순매수 상위에 올렸다. ◆ 국내 증시 … 외국인 양 시장서 9,127억 원 순매도 이날 오전 11시 19분 기준 코스피는...",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=734373",
+        "original_url": "https://www.newstnt.com/news/articleView.html?idxno=734373",
+        "published_at": "2026-12-16T11:34:00+09:00",
+        "id": "url:a080a31e06382a7e1585",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시 장중 수급에서 외국인은 카카오페이, 더즌, SFA반도체 등을 매도하고 SFA반도체와 드림시큐리티 등을 순매수했다. 반면 기관은 제주항공과 엔키AX 등을 순매수 상위에 올렸으며, 외국인은 양 시장에서 9,127억 원을 순매도했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "뉴스티앤티",
+        "title": "[특징주] 외국인 '카카오페이·더즌' 매도…기관 '제주항공·엔키AX' 매수 - 뉴스티앤티",
+        "description": "[특징주] 외국인 '카카오페이·더즌' 매도…기관 '제주항공·엔키AX' 매수 뉴스티앤티",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96aTlTR2xGR0Nsbk03S3dQSUp5MVBGSVMzRk5mTGtjZVRIdWQyempRS3l3X1NfNkdwVXY3ZTR1eDVGMDdwSzVYdFA2cm9NM3BKTEQtaklSYUFEU1dKQ3QwaEhFRHh1Yl85SUE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96aTlTR2xGR0Nsbk03S3dQSUp5MVBGSVMzRk5mTGtjZVRIdWQyempRS3l3X1NfNkdwVXY3ZTR1eDVGMDdwSzVYdFA2cm9NM3BKTEQtaklSYUFEU1dKQ3QwaEhFRHh1Yl85SUE?oc=5",
+        "published_at": "2026-12-16T11:32:27+09:00",
+        "id": "url:ccafb28a1a821bf59272",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인은 카카오페이와 더즌 등을 매도한 반면, 기관은 제주항공과 엔키AX 등을 매수하며 엇갈린 수급 흐름을 보였다. 해당 종목들의 특징주 장세 속에서 투자자들의 수급 동향이 주목받고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "businesskorea.co.kr",
+        "title": "[개장 시황] 美 물가 쇼크에 코스피 4,800대 출발…외인 매도·환율 압박...",
+        "description": "12월 16일 오전 11시 현재 국내 증시 는 연말을 앞두고 거시경제의 역풍과 수급 공방이 맞물리며 거친... 코스닥 시장에서도 주요 시가총액 상위 종목들이 외국인 · 기관 매도세 속에 동반 약세 흐름을 이어가며 720선...",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283882",
+        "original_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283882",
+        "published_at": "2026-12-16T11:24:00+09:00",
+        "id": "url:36fe9898c66b41d5de7b",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 물가 쇼크 여파로 코스피가 하락 출발하며 거시경제 역풍을 맞았다. 외국인과 기관의 매도세와 환율 압박 속에서 코스닥 시가총액 상위 종목들도 동반 약세를 기록했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "job-post.co.kr",
+        "title": "[오늘의 증시 ] 12월 16일 코스피 4967.66·코스닥 728.82… 외국인 매도세...",
+        "description": "16일 국내 증시 가 외국인 과 기관 의 동반 매도세에 하락세를 나타내고 있다. 코스피는 5000선을 밑돌고... 원·달러 환율 상승… 외국인 수급 주목 이날 외국인 은 코스피와 코스닥 양대 시장에서 총 8994억원을...",
+        "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245529",
+        "original_url": "https://www.job-post.co.kr/news/articleView.html?idxno=245529",
+        "published_at": "2026-12-16T11:20:00+09:00",
+        "id": "url:9da6fc959280139b9c04",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "12월 16일 코스피와 코스닥 지수가 외국인과 기관의 동반 매도세로 하락세를 보였다. 코스피는 5000선을 밑돌았고, 양대 시장에서 외국인은 총 8,994억 원을 순매도하며 원·달러 환율 상승과 함께 주요 수급 변수로 작용했다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -1830,5 +1890,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-16T10:59:26+09:00"
+  "news_synced_at": "2026-12-16T11:45:31+09:00"
 }
