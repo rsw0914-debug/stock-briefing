@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T19:42:10+09:00",
+  "updated_at": "2026-12-16T20:45:53+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3441,8 +3441,8 @@
   },
   "key_news": [
     {
-      "headline": "미·중 반도체 협력 호재에 코스피 5,000선 회복…삼성전자·SK하이닉스 반등",
-      "summary": "장 초반 4,800선까지 급락했던 코스피가 미·중 정상의 반도체 협력 소식과 대형주 저가 매수세 유입에 힘입어 5,039.69로 상승 마감했습니다. 반면 코스닥은 외국인과 기관의 매도세로 1.08% 하락하며 양 시장 간 차별화가 뚜렷했습니다.",
+      "headline": "코스피, 미·중 반도체 협력 소식 및 저가 매수세에 5000선 회복",
+      "summary": "장 초반 4,800선까지 급락했던 코스피가 미·중 정상의 반도체 협력 합의 소식과 대형 반도체주의 반등에 힘입어 0.59% 상승한 5039.69에 마감했습니다. 기관과 저가 매수세가 지수를 끌어올렸으나 코스닥은 외국인·기관의 순매도로 1.08% 하락하며 양 시장 간 차별화가 이어졌습니다.",
       "impact_tag": "반도체",
       "source_title": "미중 반도체 합의에 코스피 5000선 '상승 전환'…삼전닉스 반등 성공[시...",
       "url": "https://n.news.naver.com/mnews/article/421/0009349027?sid=101",
@@ -3451,8 +3451,8 @@
       "session": "본장"
     },
     {
-      "headline": "트럼프 '알래스카 LNG' 프로젝트 재언급에 KBI동양철관 등 강관주 급등",
-      "summary": "트럼프 전 대통령의 알래스카 LNG 사업 재가동 언급 소식에 힘입어 동양철관이 27% 급등하는 등 강관 및 가스관 관련주가 시장 강세 섹터로 부각되었습니다. 막대한 사업비와 경제성 논란은 향후 주가 추이의 주요 변수가 될 전망입니다.",
+      "headline": "트럼프 알래스카 LNG 프로젝트 재언급에 강관·가스관주 강세",
+      "summary": "트럼프 전 대통령의 알래스카 LNG 사업 재언급으로 KBI동양철관, 하이스틸 등 국내 강관 업체들이 일제히 급등세를 나타냈습니다. 강관업체 및 가스관 테마로 매수세가 유입되었으나 막대한 사업비와 경제성 논란 등은 향후 주가 변동성 요소로 지목됩니다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 트럼프 '알래스카 LNG' 재점화…동양철관 27% 급등",
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9683",
@@ -3461,8 +3461,8 @@
       "session": "본장"
     },
     {
-      "headline": "테슬라 자율주행 EU 승인 기대감…스마트레이더시스템 상한가 기록",
-      "summary": "유럽연합(EU)의 테슬라 감독형 자율주행 승인 기대감이 확산되면서 국내 자율주행 관련 종목에 매수세가 집중되었습니다. 특히 스마트레이더시스템이 상한가를 기록하며 자율주행 테마 전반의 투자 심리를 크게 개선시켰습니다.",
+      "headline": "테슬라 EU 자율주행 승인 기대에 스마트레이더시스템 상한가",
+      "summary": "유럽연합(EU)의 테슬라 감독형 자율주행 승인 기대감이 확산되면서 국내 자율주행 관련 테마주가 급등했습니다. 스마트레이더시스템이 상한가를 기록하는 등 테슬라 관련 호재가 자율주행 기술 기업 전반의 투자 심리를 대폭 개선시켰습니다.",
       "impact_tag": "특징주",
       "source_title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자율주행주 급등 - www.ppss.kr",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsSGtRc1J2ZGoxaTJUN3VaWHRHSVJvaVFFcTU0WnBHQ0cybGNvOTVBRXRTVnpZc0VrNWwxRUl5U1JwamppVFh2aUpuRnFUcGZLeGtmZEdBbU5sRVVhZXdPQzItdm0?oc=5",
@@ -3471,19 +3471,19 @@
       "session": "본장"
     },
     {
-      "headline": "외국인 9거래일 연속 '팔자' 행진…기관·개인 수급 지지 속 변동성 지속",
-      "summary": "외국인이 9,400억 원 이상 순매도하며 9거래일 연속 매도 우위를 이어갔으나 기관과 기타법인의 저가 매수로 5000선을 방어했습니다. 신용융자 잔고가 계속 늘어나는 가운데 증시 대기자금 변동성이 시장의 관전 포인트입니다.",
-      "impact_tag": "수급",
-      "source_title": "이틀째 깨졌다 되찾은 '5천피'…외국인 9일째 '팔자'",
-      "url": "https://n.news.naver.com/mnews/article/079/0004221005?sid=101",
-      "press": "nocutnews.co.kr",
-      "published_at": "2026-12-16T16:33:00+09:00",
-      "session": "본장"
+      "headline": "미 증시 선물, 소매판매 지표 발표 앞두고 반도체주 랠리에 상승",
+      "summary": "미국 증시 선물 지수가 주요 소매판매 지표 발표를 앞두고 반도체 종목들의 강세에 힘입어 상승 흐름을 보이고 있습니다. 투자자들은 지표 공개 전 반도체주 랠리가 끌어올리는 지수 선물의 추가 상승 여부와 매크로 경제 지표 결과에 주목하고 있습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "Stock Market Today, Dec. 16: Futures Rise as Chip Stocks Rally Ahead of Retail Sales - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0FydjlXbDRaNjBjUnA2Ml9ydlg1Tzk4Zk5sM3FnNmJKWWVqRVpOWUZUOTJ0amRZeDdmS0N3QlRFTHpLcXU5YS1aNnRMWjJWTXVLdmdFQUxISXdiZGt0a19JbUNkdHppQ3VVNUxHaFRPbUxmbjlCRjZfaDlDYUFwdUxHUTMzTTdxcEZWN3l4WUwxZ052VTZjR2lBUHp6RjVpN3RjeXJPUE03SWFLVHRBLQ?oc=5",
+      "press": "TipRanks",
+      "published_at": "2026-12-16T19:38:01+09:00",
+      "session": "장후"
     },
     {
-      "headline": "AI 투자 비용 우려 부각에 네이버 5%대 약세…코스닥 지수 1%대 하락",
-      "summary": "AI 투자 확대에 따른 수익성 우려가 부각되면서 네이버 주가가 5% 넘게 하락세를 나타냈습니다. 이에 따른 기술주 전반의 투심 위축 속에 코스닥 지수도 외국인과 기관의 동반 순매도에 밀려 732.52로 내림세 마감했습니다.",
-      "impact_tag": "거시경제",
+      "headline": "네이버, AI 투자 비용 우려 부각되며 5%대 하락세 기록",
+      "summary": "네이버 주가가 AI 분야 투자 비용에 대한 우려가 부각되면서 5% 넘게 하락 마감했습니다. 이에 따라 코스닥 시장에서도 외국인과 기관의 순매도가 이어지며 지수가 1.08% 하락하는 등 기술주 및 성장주 전반에 대한 투자 심리가 위축된 모습을 보였습니다.",
+      "impact_tag": "특징주",
       "source_title": "[오늘의 주목주] 'AI 투자 우려' 네이버 주가 5%대 내려, 코스피 ' 기관 ...",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454645",
       "press": "businesspost.co.kr",
@@ -5735,7 +5735,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "TipRanks",
+        "title": "Stock Market Today, Dec. 16: Futures Rise as Chip Stocks Rally Ahead of Retail Sales - TipRanks",
+        "description": "Stock Market Today, Dec. 16: Futures Rise as Chip Stocks Rally Ahead of Retail Sales TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0FydjlXbDRaNjBjUnA2Ml9ydlg1Tzk4Zk5sM3FnNmJKWWVqRVpOWUZUOTJ0amRZeDdmS0N3QlRFTHpLcXU5YS1aNnRMWjJWTXVLdmdFQUxISXdiZGt0a19JbUNkdHppQ3VVNUxHaFRPbUxmbjlCRjZfaDlDYUFwdUxHUTMzTTdxcEZWN3l4WUwxZ052VTZjR2lBUHp6RjVpN3RjeXJPUE03SWFLVHRBLQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0FydjlXbDRaNjBjUnA2Ml9ydlg1Tzk4Zk5sM3FnNmJKWWVqRVpOWUZUOTJ0amRZeDdmS0N3QlRFTHpLcXU5YS1aNnRMWjJWTXVLdmdFQUxISXdiZGt0a19JbUNkdHppQ3VVNUxHaFRPbUxmbjlCRjZfaDlDYUFwdUxHUTMzTTdxcEZWN3l4WUwxZ052VTZjR2lBUHp6RjVpN3RjeXJPUE03SWFLVHRBLQ?oc=5",
+        "published_at": "2026-12-16T19:38:01+09:00",
+        "id": "url:ef6995b5ab10e12c86b7",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "12월 16일 미 증시 선물 지수는 소매판매 지표 발표를 앞두고 반도체 관련 종목의 강세에 힘입어 상승세를 보이고 있습니다. 투자자들은 주요 소매판매 데이터 공개를 앞두고 반도체주 랠리가 이끄는 지수 선물의 움직임에 주목하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "sources": {
     "pre_market": [
@@ -5780,5 +5796,5 @@
     ],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-16T18:51:47+09:00"
+  "news_synced_at": "2026-12-16T20:45:53+09:00"
 }
