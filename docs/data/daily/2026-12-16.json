@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T17:55:19+09:00",
+  "updated_at": "2026-12-16T18:51:47+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3120,29 +3120,19 @@
   },
   "key_news": [
     {
-      "headline": "코스피, 장중 4,860선 급락 딛고 반도체 반등에 5,039선 회복 마감",
-      "summary": "미국 증시 약세 여파로 장 초반 2.5% 이상 급락했던 코스피가 삼성전자와 SK하이닉스 등 대형 반도체주의 저가 매수세 유입으로 5,039.69선까지 극적으로 반등 마감했습니다. 반면 코스닥은 외국인과 기관의 동반 매도로 1.08% 하락했습니다.",
-      "impact_tag": "반도체",
-      "source_title": "코스피, 4,862선 추락 딛고 5,039.69 마감…삼성전자·SK하이닉스 반등 주...",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=852260",
-      "press": "jemin.com",
-      "published_at": "2026-12-16T17:00:00+09:00",
+      "headline": "코스피, 장중 4800선 급락 딛고 반도체 반등에 5000선 사수",
+      "summary": "미국 증시 약세와 외국인의 9거래일 연속 매도세로 장중 4800선까지 밀렸던 코스피가 반도체 대형주 중심의 저가 매수세 유입에 힘입어 0.59% 상승한 5039.69로 마감했습니다. 반면 코스닥은 외국인과 기관의 동반 매도로 1.08% 하락하며 양 시장 간 차별화된 흐름이 뚜렷했습니다.",
+      "impact_tag": "미국증시|수급|특징주",
+      "source_title": "[ 마감시황 ] 코스피 0.59% 반등해 5,039.69 마감 … 코스닥 은 1.08% 하락",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=932528",
+      "press": "namdonews.com",
+      "published_at": "2026-12-16T17:02:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "테슬라 EU 자율주행 승인 기대감 확산…스마트레이더시스템 상한가",
-      "summary": "유럽연합(EU)의 테슬라 감독형 자율주행 시스템 승인 기대감이 확산되면서 국내 자율주행 관련 기술주로 투자 심리가 크게 개선되었습니다. 이 영향으로 스마트레이더시스템이 상한가를 기록하고 관련 개별 종목들이 동반 강세를 보였습니다.",
-      "impact_tag": "특징주",
-      "source_title": "[ 오늘 의 특징주 ] 스마트레이더시스템 상한가 …테슬라 EU 승인 기대에 자...",
-      "url": "https://www.ppss.kr/news/articleView.html?idxno=326986",
-      "press": "ppss.kr",
-      "published_at": "2026-12-16T17:25:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "트럼프 알래스카 LNG 사업 재언급…동양철관 등 강관 관련주 급등",
-      "summary": "트럼프의 알래스카 LNG 프로젝트 재점화 발언으로 에너지 인프라 수혜 기대감이 형성되며 국내 강관 및 가스관 업체들에 매수세가 쏠렸습니다. 동양철관이 27% 급등하고 KBI동양철관과 하이스틸 등 섹터 전반이 높은 상승률을 나타냈습니다.",
-      "impact_tag": "강세섹터",
+      "headline": "트럼프 '알래스카 LNG' 재언급에 강관주 급등",
+      "summary": "트럼프의 알래스카 LNG 프로젝트 재언급 소식에 KBI동양철관 등 강관 및 가스관 관련주가 강세를 보였습니다. 다만 대규모 사업비와 경제성 논란 등 향후 투자 구조의 불확실성이 남아 있어 투자 시 주의가 요구됩니다.",
+      "impact_tag": "강세섹터|정책",
       "source_title": "[ 특징주 ] 트럼프 '알래스카 LNG' 재점화…동양철관 27% 급등",
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9683",
       "press": "moneystorm.kr",
@@ -3150,23 +3140,33 @@
       "session": "본장"
     },
     {
-      "headline": "외국인 9일 연속 '팔자' 공세…기관 저가 매수 유입에 지수 5000선 사수",
-      "summary": "외국인 투자자가 9거래일 연속 순매도를 이어가며 유가증권시장에서 9천억 원 이상을 팔아치워 수급 불안을 키웠습니다. 그러나 기관과 기타법인의 저가 매수세가 유입되면서 증시 하방을 지지하고 코스피 5000선 방어에 성공했습니다.",
-      "impact_tag": "수급",
-      "source_title": "이틀째 깨졌다 되찾은 '5천피'…외국인 9일째 '팔자'",
-      "url": "https://n.news.naver.com/mnews/article/079/0004221005?sid=101",
-      "press": "nocutnews.co.kr",
-      "published_at": "2026-12-16T16:33:00+09:00",
+      "headline": "테슬라 EU 자율주행 승인 기대감에 관련주 강세",
+      "summary": "유럽연합(EU)의 테슬라 감독형 자율주행 시스템 승인 기대감이 확산되면서 스마트레이더시스템 등 국내 자율주행 관련주가 급등했습니다. 테슬라의 호재가 관련 기술 기업 전반의 투자 심리를 개선하며 시장의 주목을 받았습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자율주행주 급등 - www.ppss.kr",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsSGtRc1J2ZGoxaTJUN3VaWHRHSVJvaVFFcTU0WnBHQ0cybGNvOTVBRXRTVnpZc0VrNWwxRUl5U1JwamppVFh2aUpuRnFUcGZLeGtmZEdBbU5sRVVhZXdPQzItdm0?oc=5",
+      "press": "www.ppss.kr",
+      "published_at": "2026-12-16T17:25:41+09:00",
       "session": "본장"
     },
     {
-      "headline": "네이버, AI 투자 비용 우려 부각에 5%대 내림세…코스닥 1%대 약세",
-      "summary": "AI 서비스 투자 확대에 따른 비용 부담 우려가 부각되면서 네이버 주가가 5%대 하락했습니다. 기술주에 대한 관망세가 짙어진 가운데 외국인과 기관이 동반 순매도에 나서며 코스닥 지수는 1.08% 내린 732.52로 약세 마감했습니다.",
-      "impact_tag": "특징주",
-      "source_title": "[오늘의 주목주] 'AI 투자 우려' 네이버 주가 5%대 내려, 코스피 ' 기관 ...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454645",
-      "press": "businesspost.co.kr",
-      "published_at": "2026-12-16T17:24:00+09:00",
+      "headline": "AI 투자 우려 및 경기침체 공포에 네이버 등 관련주 조정",
+      "summary": "AI 산업에 대한 투자 우려가 부각되며 네이버 주가가 5%대 하락하는 등 관련주가 조정을 받았습니다. 글로벌 유동성 위축 우려와 장단기 금리 역전 현상이 맞물리며 시장 전반에 경기침체 공포가 확산되는 양상입니다.",
+      "impact_tag": "거시경제|특징주",
+      "source_title": "“반도체株 이상 와르르” 금융株... AI發 조정 넘어 경기침체 우려 확...",
+      "url": "https://www.mediawatch.kr/news/article.html?no=262150",
+      "press": "mediawatch.kr",
+      "published_at": "2026-12-16T16:54:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "국내 ETF 시장 성숙기 진입, 분할·병합 논의 활발",
+      "summary": "국내 ETF 시장이 성숙기에 접어들면서 상품의 액면 분할 및 병합에 대한 논의가 재점화되고 있습니다. 시장 효율성을 높이기 위한 제도적 변화가 논의되는 가운데, 연말 외국인 수급 움직임과 맞물려 투자자들의 관심이 집중되고 있습니다.",
+      "impact_tag": "정책|수급",
+      "source_title": "성숙기 접어든 韓 ETF 시장…분할·병합 논의 재점화",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426491?sid=101",
+      "press": "edaily.co.kr",
+      "published_at": "2026-12-16T16:42:00+09:00",
       "session": "본장"
     }
   ],
@@ -5382,7 +5382,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "after_market_diff": [],
+    "after_market_diff": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 위메이드맥스, 지배구조 변화 기대감 지속에 강세...글로벌 게...",
+        "description": "위메이드맥스는 전날 정규장에서 12.93% 오른 4280원에 마감한 데 이어 넥스트레이드 애프터마켓 에서도 11.92% 추가 상승했으며, 이날 정규장 시세에도 시간외 상승분과 후속 매수세가 함께 반영되는 모습이다. 주가...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306480",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306480",
+        "published_at": "2026-12-16T09:12:00+09:00",
+        "id": "url:df14f44937b7376026ef",
+        "stage": "after_market",
+        "stage_badge": "장후 신규",
+        "ai_summary": "위메이드맥스가 지배구조 변화에 대한 기대감 지속으로 강세를 보이고 있다. 전일 정규장에서 12.93% 상승한 4,280원에 거래를 마친 데 이어 넥스트레이드 애프터마켓에서도 11.92% 추가 상승했다. 금일 정규장 역시 시간외 상승분과 후속 매수세가 함께 반영되며 주가 상승세를 이어가는 모습이다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "final_diff": []
   },
   "sources": {
@@ -5407,8 +5423,26 @@
     ],
     "midday": [],
     "regular_close": [],
-    "after_market_diff": [],
+    "after_market_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "주덕의 실전투자",
+        "title": "좋은 눌림목 구간 쉽게 이해하기｜나에게 월급을 주는 단타 꿀팁｜차트스터디",
+        "description": "단타를 하더라도 제일 어려운 건 '어떤 종목에서 하느냐'입니다. 최근 1~2주 로봇·보안·양자 주도 테마에서 여러 번 매매했던 레인보우로보틱스와 엑스게이트 차트를 놓고, 왜 같은 구간에서 반복해서 기회가 나왔는지 풀어봤습니다. 일봉이 헷갈릴 때 주봉으로 큰 그림을 보는 법, '주봉의 첫 눌림'과 주도 테마를 함께 확인하는 기준, 그리고 2·3등주나 엉뚱한 테마를 고르는 흔한 실수와 오늘 손절한 이유까지 담았습니다. ✅ 월 꾸준한 수익을 위한 종목선정, 일정, 차트분석이 궁금하다면? 네이버에 '주덕아카데미' 검색 https://contents.premium.naver.com/joodeok/jduniverse ✅ 주덕의 시황/트레이딩/차트분석 오피셜 공식텔레 : https://t.me/joodeok 매일 시황을",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=Of6szo_Rifw",
+        "published_at": "2026-12-16T18:35:37+09:00",
+        "id": "yt:Of6szo_Rifw",
+        "stage": "after_market",
+        "stage_badge": "장후 신규",
+        "ai_summary": "로봇·보안·양자 등 주도 테마를 바탕으로 단타 및 스윙 트레이딩 시 안정적인 매매 기회를 제공하는 '주봉 첫 눌림' 활용법을 다룬 영상입니다. 레인보우로보틱스와 엑스게이트의 실제 매매 및 손절 사례를 통해 주도 테마 1등주 선정과 주봉 차트 분석 중심의 현실적인 투자 전략을 제시합니다.",
+        "overview_summary": "로봇·보안·양자 등 주도 테마를 바탕으로 단타 및 스윙 트레이딩 시 안정적인 매매 기회를 제공하는 '주봉 첫 눌림' 활용법을 다룬 영상입니다. 레인보우로보틱스와 엑스게이트의 실제 매매 및 손절 사례를 통해 주도 테마 1등주 선정과 주봉 차트 분석 중심의 현실적인 투자 전략을 제시합니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 단타 매매의 성공 여부는 '종목 선정'에 있으며, 일봉이 헷갈릴 때는 주봉으로 큰 그림을 보는 것이 유효함\n- 초보자도 부담이 적고 회복 가능성이 높은 '주봉의 첫 눌림'과 주도 테마를 결합한 매매 기준 제시\n- 테마 선정 오류 및 섹터 내 2·3등주 선택 등 흔히 발생하는 매매 실수 경계 및 쌍봉 가능성 발생 시 손절 대응의 중요성 강조\n\n### 언급 종목 · 섹터\n- 레인보우로보틱스 (로봇): CES를 앞둔 삼성 휴머노이드 이슈와 연계하여 2주간 지속 매매 진행\n- 엑스게이트 (보안·양자): 주도 테마 내 상승 이후 눌림목 구간 재매매 사례로 활용\n- SK하이닉스 (반도체): 급락 및 저점 관련 시장 상황 코멘트로 짧게 언급\n\n### 주요 근거 · 수치\n- 삼성 휴머노이드 첫 공개 일정(CES) 및 모멘텀 활용\n- 주봉 차트상의 첫 번째 눌림목 구간을 핵심 매수 타점으로 제시\n\n### 결론 및 대응 전략\n- '주봉 첫 눌림 + 주도 테마 + 1등주 우선순위' 3가지 원칙을 준수하여 물려도 회복할 수 있는 종목에서 단타/스윙 진행\n- 차트상 쌍봉 가능성이 나타나는 등 기술적 위험 신호 발생 시 즉시 손절 후 새로운 재진입 시점을 확인하는 유연한 대응 필요",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-16T17:55:19+09:00"
+  "news_synced_at": "2026-12-16T18:51:47+09:00"
 }
