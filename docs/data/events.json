@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:34:15+09:00",
+  "updated_at": "2026-12-16T21:40:14+09:00",
   "count": 91,
   "events": [
     {
@@ -476,7 +476,7 @@
       "title": "마이크론 실적 발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "마이크론의 실적 발표로 AI 투자 지속성 및 반도체 업황 점검",
+      "description": "반도체 및 AI 시장 향방의 가늠자가 될 마이크론 실적 발표",
       "url": "https://n.news.naver.com/mnews/article/018/0006425352?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-17-ee1bef218126"
@@ -906,7 +906,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.05B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.51 · 매출 컨센서스: $29.05B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },
