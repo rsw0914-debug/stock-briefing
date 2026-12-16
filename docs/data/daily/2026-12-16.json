@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T09:37:07+09:00",
+  "updated_at": "2026-12-16T10:59:26+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -471,28 +471,8 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 긴축 우려·AI 불안에 이틀째 하락…코스피 5000선 붕괴",
-      "summary": "간밤 뉴욕증시가 미국의 11월 근원 PPI 상승에 따른 추가 긴축 우려와 인공지능(AI) 투자 불안으로 일제히 하락했습니다. 이 여파로 국내 증시에서도 외국인 매도세가 이어지며 코스피가 2%대 급락해 5000선이 무너졌고 반도체 대형주가 약세를 보였습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "코스피 2%대 하락, 장중 또 5천피 아래로…코스닥 1%대↓(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016501756?sid=101",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-16T09:28:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "원·달러 환율 1340원대 급등…주요국 금리 앞두고 변동성 확대",
-      "summary": "주요국 중앙은행의 금리 결정을 앞두고 원·달러 환율이 하루 만에 급등하며 1340원대 중후반까지 올랐습니다. 연준의 매파적 점도표와 달러인덱스 강세가 맞물리며 외환시장 변동성이 확대되어 국내 증시에 부담을 가중시키고 있습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "환율 , 1340원대 중후반까지 올라…주요국 금리 결정 앞두고 변동성 확대",
-      "url": "https://www.news2day.co.kr/article/20261216500131",
-      "press": "news2day.co.kr",
-      "published_at": "2026-12-16T09:34:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "엔비디아 급락 및 대중국 반도체 악재…삼성전자·SK하이닉스 약세",
-      "summary": "뉴욕증시에서 엔비디아가 대중국 반도체 출하 중단 및 AI 투자 심리 악화로 급락세를 기록했습니다. 이에 영향을 받아 국내 증시에서도 삼성전자와 SK하이닉스 등 반도체 대형주들이 동반 급락하며 지수 하락을 주도했습니다.",
+      "headline": "美 긴축 우려와 AI 투자 불안에 코스피 4900선 붕괴…반도체주 동반 급락",
+      "summary": "미국의 추가 금리 인상 우려와 AI 투자 수익성 의구심이 겹치면서 국내 증시가 2%대 급락해 4900선 아래로 추락했습니다. 엔비디아의 대중국 출하 중단 여파로 삼성전자와 SK하이닉스 등 반도체 대형주가 급락세를 보이며 지수 하락을 주도했습니다. 외국인 투자자의 연속 매도세가 이어지며 증시 전반의 수급 부담이 가중되는 모습입니다.",
       "impact_tag": "반도체",
       "source_title": "코스피, 美 추가 긴축 우려에 4900선 붕괴…SK하이닉스 4%대 급락 [투자...",
       "url": "https://n.news.naver.com/mnews/article/016/0002737590?sid=101",
@@ -501,24 +481,44 @@
       "session": "장전"
     },
     {
-      "headline": "미국 증시 올해 상승분 반납…고금리 장기화 경계감 확산",
-      "summary": "뉴욕 증시가 연방준비제도의 매파적 긴축 기조 확인 이후 올해 상승분을 대부분 반납하며 하락 마감했습니다. 주식과 달러 등 주요 자산 가격이 동반 조정을 받으며 고금리 장기화에 따른 글로벌 투자 심리 위축이 심화되었습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "[뉴욕마켓워치] 다우·나스닥 올해 상승분 다 토해내…주식·달러↓채권...",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449782",
-      "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-16T08:36:00+09:00",
+      "headline": "자율주행 테마 수급 집중…넥스트칩·퓨런티어 등 전장 관련주 동반 급등",
+      "summary": "자율주행 테마로 강한 매수세가 쏠리면서 넥스트칩과 스마트레이더시스템, 퓨런티어 등 전장 영상인식 관련 종목들이 동반 급등했습니다. 별다른 공시 없이 수급 유입만으로 상한가 및 고점 경신을 기록하며 시장 내 차별화된 강세를 나타냈습니다. 다만 단기 급등에 따른 차익 실현 물량 출회 가능성에 대한 주의가 요구됩니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 넥스트칩, 자율주행 테마 수급 집중에 급등 ...차량용 영상인식...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306494",
+      "press": "widedaily.com",
+      "published_at": "2026-12-16T10:54:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "美 긴축 지속 전망에 원·달러 환율 1340원대 급등…외환 변동성 확대",
+      "summary": "미 연준의 매파적 점도표 여파와 글로벌 위험회피 심리 강화로 원·달러 환율이 하루 만에 22원 오른 1340원대 후반을 기록했습니다. 달러인덱스가 장중 106선을 돌파하는 등 달러 강세 기조가 지속되며 외환시장 변동성이 크게 확대되었습니다. 외국인 자금 이탈 우려와 맞물려 국내 증시 하방 압력을 높이고 있습니다.",
+      "impact_tag": "거시경제",
+      "source_title": "환율 , 1340원대 중후반까지 올라…주요국 금리 결정 앞두고 변동성 확대",
+      "url": "https://www.news2day.co.kr/article/20261216500131",
+      "press": "news2day.co.kr",
+      "published_at": "2026-12-16T09:34:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "반도체 섹터 내 차별화…엔비디아 급락 속 AMD·브로드컴 방어",
-      "summary": "뉴욕증시 반도체 매도세 속에서 엔비디아가 큰 폭으로 주가가 하락한 반면, 경쟁사인 AMD와 브로드컴은 하락장에 맞서며 대조적인 주가 흐름을 보였습니다. AI 반도체 진영 내에서도 종목별 수급 차별화 장세가 뚜렷하게 나타나고 있습니다.",
-      "impact_tag": "특징주",
-      "source_title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOHJGcnZFZEotaTZCOE5uaUFHSlJOSVlIMUdtOExuMDF2Qi1PQVV1X3Zzd2VwOGZnX2o4eWdBRGpMWlJpT2hTN2EyT0hnTE5MeFhZbVlsQlY4Uy0zVTJxZkJKcHNqMC1STEgwVHpOTVBtQnJPYlNYdUlWOEoxMWhBc3FLbS1lQS1SSE5ackRacExhS3pp?oc=5",
-      "press": "Yahoo Finance",
-      "published_at": "2026-12-16T07:11:35+09:00",
+      "headline": "美 증시 긴축 우려·AI 투자 경계감에 하락…엔비디아 급락 및 혼조세",
+      "summary": "미국 11월 PPI 예상치 상회와 연준의 긴축 장기화 우려로 뉴욕 3대 지수가 올해 상승분을 반납하며 일제히 하락 마감했습니다. 오라클의 실적 호조에도 불구하고 엔비디아가 대중국 수출 통제 악재 등으로 급락하며 기술주 전반의 투자심리가 냉각됐습니다. 고금리 장기화 우려가 글로벌 증시의 주요 변수로 떠올랐습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "[뉴욕증시] 긴축·AI 불안에 이틀째 하락, 반도체 '혼조'···오라클 9%↑·엔비디아 '반토막' - 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mUkZsd09XdkNFYTBzbnhiR3l3dFZ0R05jamRFSlFNdGdEdHhTRWM0MjBxMS1DdTAyOFh0djNKdmtNRXRORlhVX3FyMTZ1LXByc2JzNEttZGtkeGNFWTFlNlhaaUlyYmtUQUE?oc=5",
+      "press": "서울파이낸스",
+      "published_at": "2026-12-16T08:19:01+09:00",
       "session": "장전"
+    },
+    {
+      "headline": "유수홀딩스, 사모펀드 공개매수 및 상장폐지 추진 소식에 20%대 급등",
+      "summary": "유수홀딩스가 스틱인베스트먼트 및 미리캐피탈의 공개매수 및 상장폐지 추진 소식에 20%대 급등하며 52주 신고가를 경신했습니다. 경영권 확보 및 상장폐지 절차 진행 기대감이 반영되면서 2거래일 연속 강한 매수세가 유입되었습니다. 대규모 자금 유입 발표가 단기 주가 상승 모멘텀으로 작용하고 있습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] 유수홀딩스, 공개매수·상장폐지 추진에 20%대 급등",
+      "url": "https://www.viva100.com/article/20261216500271",
+      "press": "viva100.com",
+      "published_at": "2026-12-16T09:26:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -1634,7 +1634,173 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "midday": [],
+    "midday": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "startuptoday.co.kr",
+        "title": "[오늘 증시 ] 코스피, AI·금리· 수급 '삼중고'…외인 매도세 지속",
+        "description": "증권가에서는 AI 투자 불확실성과 긴축 우려 외에도 연말 수급 요인이 외국인 매도세에 영향을 미치고 있다는 분석이 나온다. 한지영 키움증권 연구원은 \"최근 국내 증시 의 취약한 흐름에는 AI 불안, 매크로...",
+        "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822061",
+        "original_url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822061",
+        "published_at": "2026-12-16T10:56:00+09:00",
+        "id": "url:b9d3b9f7e8c80127cfa8",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 AI 투자 불확실성, 금리 긴축 우려, 연말 수급 부담이라는 삼중고로 약세를 보이며 외국인 매도세가 지속되고 있다. 키움증권 한지영 연구원은 최근 국내 증시의 취약한 흐름이 AI 불안과 매크로 불확실성, 연말 수급 요인에 기인했다고 분석했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 넥스트칩, 자율주행 테마 수급 집중에 급등 ...차량용 영상인식...",
+        "description": "테마 내에서는 스마트레이더시스템(+30.00%)과 퓨런티어(+29.98%)가 나란히 상한가 에 진입했고 팅크웨어(+21.63%), 스트라드비젼(+16.79%), 모트렉스(+13.99%), 텔레칩스(+10.04%) 등이 동반 급등 하고 있다. 2019년 1월 설립돼...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306494",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306494",
+        "published_at": "2026-12-16T10:54:00+09:00",
+        "id": "url:98e0a746236fa040ad1a",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "자율주행 테마로 수급이 집중되며 넥스트칩을 비롯한 관련 종목들이 동반 급등했다. 스마트레이더시스템(+30.00%)과 퓨런티어(+29.98%)가 상한가를 기록했으며 팅크웨어(+21.63%), 스트라드비젼(+16.79%), 모트렉스(+13.99%), 텔레칩스(+10.04%) 등 전장 영상인식 관련주에 강력한 매수세가 유입되었다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 퓨런티어, 자율주행 테마 매수세 유입에 상한가 ...전장용 카메...",
+        "description": "78% 추가 상승한 퓨런티어는 이날 개장 이후 별도의 개별 공시나 단독 보도가 없었음에도 장 초반 상한가 ... 단기 급등 이 나타난 만큼, 향후 실제 전장 카메라 장비 수주와 실적 흐름을 확인해야 하며 장중 차익 실현...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306493",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306493",
+        "published_at": "2026-12-16T10:28:00+09:00",
+        "id": "url:e44cf91c9354ad1b24c9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "퓨런티어가 별도 공시 없이 자율주행 테마 매수세 유입으로 장 초반 상한가를 기록하며 78% 추가 상승을 나타냈다. 단기 급등에 따른 차익 실현 경계감이 존재하므로 향후 실제 전장 카메라 장비 수주 및 실적 흐름을 지속적으로 확인할 필요가 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sentv.co.kr",
+        "title": "美 금리인상 우려에 외인 '팔자'…코스피 5000선 하회",
+        "description": "더해져 국내 증시 도 약세로 출발했다\"고 밝혔다. 수급 별로는 개인이 3544억원을 순매수하고 있다. 반면 외국인 과 기관 은 각각 3691억원, 247억원을 순매도하며 지수를 끌어내리고 있다. 업종별로는 전 업종이...",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612160069",
+        "original_url": "https://www.sentv.co.kr/article/view/sentv202612160069",
+        "published_at": "2026-12-16T10:24:00+09:00",
+        "id": "url:62c887f2fc9201904d89",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 금리인상 우려로 국내 증시가 약세로 출발하며 코스피가 5000선을 하회했다. 수급 측면에서는 개인이 3,544억 원을 순매수하며 방어에 나선 반면, 외국인과 기관이 각각 3,691억 원, 247억 원을 순매도하며 지수를 끌어내리고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "smedaily.co.kr",
+        "title": "AI투자·美긴축 우려에 코스피 4920대로 수급 악재도 부담…SK하이닉스 ...",
+        "description": "유가증권시장에서는 외국인 과 기관 이 각각 4800억원, 570억원어치를 순매도하며 지수 하락을 주도... 연구원은 \"최근 국내 증시 의 취약한 흐름에는 AI 불안, 매크로 불확실성뿐만 아니라 연말 수급 부담도...",
+        "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367577",
+        "original_url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367577",
+        "published_at": "2026-12-16T10:22:00+09:00",
+        "id": "url:998ac5a65dade7e5edc9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 AI 투자 및 미국 긴축 우려, 연말 수급 악재로 4920대까지 밀렸다. 유가증권시장에서 외국인과 기관이 각각 4,800억 원, 570억 원을 순매도하며 지수 하락을 주도하고 있으며 매크로 불확실성도 하방 압력으로 작용하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "beyondpost.co.kr",
+        "title": "코스피, 美 추가 긴축·AI 투자 우려에 장초반 1%대 하락…5000선 붕괴",
+        "description": "키움증권 한지영 연구원은 \"이날 국내 증시 는 미국 증시 의 장중 하락 전환과 이번 주 예정된 마이크론 실적 발표를 앞둔 경계심리 등으로 하락 출발할 것\"이라며 \"전일 수급 이슈로 급락한 업종을 중심으로 저가...",
+        "url": "http://www.beyondpost.co.kr/view.php?ud=202612161014408957be44c0aacd_30",
+        "original_url": "http://www.beyondpost.co.kr/view.php?ud=202612161014408957be44c0aacd_30",
+        "published_at": "2026-12-16T10:20:00+09:00",
+        "id": "url:09c298a8aa1853fd5bf9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 미국 추가 긴축 및 AI 투자 우려, 마이크론 실적 발표를 앞둔 경계심리로 장 초반 1%대 하락하며 5000선이 붕괴되었다. 키움증권 한지영 연구원은 경계심 속에 하락 출발했으나 전일 수급 이슈로 급락한 업종 중심의 저가 매수세 유입 가능성을 전망했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news2day.co.kr",
+        "title": "코스피, 2%대 하락 4,900선 후퇴…AI 수익성 우려·美 추가 긴축 부담",
+        "description": "수급 별로는 외국인 과 기관 이 각각 3804억원과 638억원어치 순매도하며 지수를 끌어내리고 있다. 반면... 경계심에 국내 증시 도 하락 출발할 전망\"이라며 \"다만 전날 수급 여파로 급락한 반도체와 은행주 등을...",
+        "url": "https://www.news2day.co.kr/article/20261216500151",
+        "original_url": "https://www.news2day.co.kr/article/20261216500151",
+        "published_at": "2026-12-16T10:04:00+09:00",
+        "id": "url:9d4b085b2f978eda2b76",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "AI 수익성 우려와 미국 추가 긴축 부담에 코스피가 2%대 하락하며 4,900선으로 후퇴했다. 외국인과 기관이 각각 3,804억 원, 638억 원을 순매도 중이나, 전날 급락했던 반도체 및 은행주를 중심으로 한 수급 반등 여부도 관심 요소다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "자본시장뉴스",
+        "title": "[개장시황] 코스피 4900선 하회…외국인·기관 동반 매도 - 자본시장뉴스",
+        "description": "[개장시황] 코스피 4900선 하회…외국인·기관 동반 매도 자본시장뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uMFgyTWJEbmMzNnRhS2lDd0EtM2swQ1Fqa2ZWNHktTXVwWVNicGozRWhtR3Z5YUN0ZlcwWUlPM0hmcFphVTNpQXdmd01MTzRqMGF4c2RaczBjRFZKZUJfY1VfcVlreDVm?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uMFgyTWJEbmMzNnRhS2lDd0EtM2swQ1Fqa2ZWNHktTXVwWVNicGozRWhtR3Z5YUN0ZlcwWUlPM0hmcFphVTNpQXdmd01MTzRqMGF4c2RaczBjRFZKZUJfY1VfcVlreDVm?oc=5",
+        "published_at": "2026-12-16T09:52:13+09:00",
+        "id": "url:dce7d99b423376a6413d",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "개장 시황 기준 코스피 지수가 4900선을 하회하며 약세를 나타내고 있다. 외국인과 기관 투자자의 동반 순매도 물량이 출회되면서 지수 하락을 견인하는 흐름이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ppss.kr",
+        "title": "코스피, 5000선 다시 붕괴… 외국인 9거래일째 '팔자'에 4870대로 추락",
+        "description": "미국발 인공지능(AI) 투자 불확실성과 추가 긴축 우려가 국내 증시 를 짓누르고 있다. 코스피가 이틀... 수급 별로는 외국인 과 기관 이 각각 2867억원과 461억원어치를 순매도하며 지수를 끌어내리고 있다. 개인은...",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=326892",
+        "original_url": "https://www.ppss.kr/news/articleView.html?idxno=326892",
+        "published_at": "2026-12-16T09:51:00+09:00",
+        "id": "url:b06b8d497536bd395e32",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국발 AI 투자 불확실성과 추가 긴축 우려로 코스피가 5000선 붕괴에 이어 4870대로 추락했다. 외국인이 9거래일 연속 매도세를 나타내며 2,867억 원, 기관이 461억 원을 순매도한 반면 개인 홀로 순매수 기조를 보이고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "inews24.com",
+        "title": "코스피, 장 초반 4900선 '추락'⋯美 추가 긴축 가능성 부각",
+        "description": "이번 주 후반부터는 외국인 의 매도 부담이 완화될 것이라는 분석도 제기된다. 한 연구원은 최근 국내 증시 의 부진에 AI 산업과 거시경제 불확실성뿐 아니라 연말 수급 부담도 작용하고 있다고 분석했다....",
+        "url": "https://n.news.naver.com/mnews/article/031/0001084399?sid=101",
+        "original_url": "http://www.inews24.com/view/2037893",
+        "published_at": "2026-12-16T09:51:00+09:00",
+        "id": "url:b74911332238d63bc8a7",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 추가 긴축 가능성과 연말 수급 부담으로 코스피가 장 초반 4900선 밑으로 하락했다. 다만 증권가에서는 이번 주 후반부터 외국인의 매도 부담이 점차 완화될 수 있다는 분석도 함께 제기된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "viva100.com",
+        "title": "[ 특징주 ] 유수홀딩스, 공개매수·상장폐지 추진에 20%대 급등",
+        "description": "직전 2거래일 동안 상한가 를 기록한 유수홀딩스는 이날 장중 1만2850원까지 오르며 52주 신고가를 경신했다. 스틱인베스트먼트와 미국 자산운용사 미리캐피탈이 유수홀딩스 인수에 나서면서 투자심리가 개선된...",
+        "url": "https://www.viva100.com/article/20261216500271",
+        "original_url": "https://www.viva100.com/article/20261216500271",
+        "published_at": "2026-12-16T09:26:00+09:00",
+        "id": "url:d5ecbec33bc3e5ef7346",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "유수홀딩스가 공개매수 및 상장폐지 추진 소식에 20%대 급등하며 장중 1만 2,850원으로 52주 신고가를 경신했다. 스틱인베스트먼트와 미국 미리캐피탈의 인수 추진으로 투자심리가 개선되며 2거래일 연속 상한가에 이어 강세를 이어가고 있다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "regular_close": [],
     "after_market_diff": [],
     "final_diff": []
@@ -1664,5 +1830,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-16T09:37:07+09:00"
+  "news_synced_at": "2026-12-16T10:59:26+09:00"
 }
