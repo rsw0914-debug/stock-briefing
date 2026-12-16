@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T14:40:02+09:00",
+  "updated_at": "2026-12-16T15:52:43+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2972,28 +2972,18 @@
   },
   "key_news": [
     {
-      "headline": "미국 AI 불안 및 금리 인상 여파, 코스피 5000선 붕괴",
-      "summary": "미국 증시가 AI 투자 우려와 연준의 추가 긴축 및 물가 압력으로 하락한 가운데, 국내 코스피도 외국인 매도세가 집중되며 장중 5000선 아래로 추락했습니다. 삼성전자와 SK하이닉스 등 대형 반도체주가 큰 폭의 약세를 보이며 지수 하방 압력을 가중시켰습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "코스피 5000선 또 붕괴…외국인 9일째 '팔자'",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000093925",
-      "press": "jnilbo.com",
-      "published_at": "2026-12-16T09:33:00+09:00",
-      "session": "장전"
+      "headline": "코스피, 장초반 급락 딛고 반등…5030선 회복 마감",
+      "summary": "장 초반 미국 긴축 우려와 외국인 매도세로 4800선까지 급락했던 코스피가 반도체 대형주 및 기관의 저가 매수세 유입에 힘입어 0.59% 오른 5039.69로 상승 마감했습니다. 다만 AI 불안과 외환시장 경계감은 여전히 시장 부담 요인으로 남았습니다.",
+      "impact_tag": "반도체",
+      "source_title": "코스피 5039.69 마감…장 초반 급락 딛고 반등 이끈 '주역'은?",
+      "url": "https://www.wikitree.co.kr/articles/1183807",
+      "press": "wikitree.co.kr",
+      "published_at": "2026-12-16T15:38:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "코스피, 반도체 저가 매수세 유입에 장중 5000선 탈환",
-      "summary": "장 초반 미국발 악재로 급락세를 보였던 코스피는 삼성전자와 SK하이닉스 등 주요 반도체 대형주로 저가 매수세가 유입되면서 낙폭을 좁히고 5000선을 회복했습니다. 외국인의 지속적인 매도 속에서도 개인과 기관의 매수세가 지수 반등을 견인했습니다.",
-      "impact_tag": "수급",
-      "source_title": "“코스피 5000선 탈환”…반도체주 반등에 장중 저점서 200포인트 상승",
-      "url": "https://n.news.naver.com/mnews/article/138/0002252324?sid=101",
-      "press": "ddaily.co.kr",
-      "published_at": "2026-12-16T14:35:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "원·달러 환율 1340대 중후반 급등, 외환시장 변동성 확대",
-      "summary": "주요국 중앙은행의 금리 결정을 앞두고 매파적 통화정책 경계감이 확산되면서 원·달러 환율이 하루 만에 급등해 1340원대 중후반까지 올랐습니다. 달러인덱스 강세와 맞물려 국내 외환시장 전반의 변동성이 크게 확대되었습니다.",
+      "headline": "美 긴축 우려 재자극에 환율 1340원대 급등…증시 변동성 확대",
+      "summary": "미국 11월 근원 생산자물가지수(PPI)가 예상을 상회하며 연준의 추가 긴축 가능성이 부각되자 원·달러 환율이 하루 만에 22원 급등해 1340원대 중후반으로 올라섰습니다. 달러 강세와 위험회피 심리가 확산되며 국내 증시의 변동성을 키웠습니다.",
       "impact_tag": "거시경제",
       "source_title": "환율 , 1340원대 중후반까지 올라…주요국 금리 결정 앞두고 변동성 확대",
       "url": "https://www.news2day.co.kr/article/20261216500131",
@@ -3002,8 +2992,8 @@
       "session": "장전"
     },
     {
-      "headline": "자율주행·전장 테마주 강세, 퓨런티어 등 관련주 급등",
-      "summary": "테슬라 자율주행 및 로보택시 기대감과 전장 테마로 수급이 집중되면서 넥스트칩, 퓨런티어, 스마트레이더시스템 등 영상인식 및 관련 부품주들에 강력한 매수세가 유입되었습니다. 단기 급등에 따른 변동성 확대에는 주의가 필요합니다.",
+      "headline": "자율주행 테마 수급 집중…퓨런티어·스마트레이더시스템 상한가",
+      "summary": "테슬라 자율주행 호재와 로보택시 기대감이 반영되며 전장 카메라 및 영상인식 관련주로 강한 매수세가 유입되었습니다. 스마트레이더시스템과 퓨런티어가 상한가를 기록하고 넥스트칩, 팅크웨어 등 자율주행 테마 전반이 급등세를 나타냈습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 넥스트칩, 자율주행 테마 수급 집중에 급등 ...차량용 영상인식...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306494",
@@ -3012,13 +3002,23 @@
       "session": "장중"
     },
     {
-      "headline": "지역화폐 확대 기대감 속 웹케시 등 관련 종목 강세",
-      "summary": "내년 지역사랑상품권 발행 규모 확대 및 지자체 지원 예산 증가 전망이 부각되면서 관련 테마 종목에 매수세가 유입되었습니다. 유라클과 웹케시 등 모바일 서비스 및 핀테크 관련주가 동반 상승세를 기록했습니다.",
+      "headline": "AI 투자 지속성 의구심…네이버·카카오 동반 6%대 급락",
+      "summary": "글로벌 빅테크의 AI 투자 지속 가능성에 대한 의구심과 매크로 불확실 여파로 외국인과 기관의 동반 매도가 출회되며 네이버와 카카오 주가가 -6% 급락했습니다. 그동안 시장을 지지하던 주요 수급 주체들이 매도 우위로 돌아서며 주가 하락 압력을 높였습니다.",
+      "impact_tag": "특징주",
+      "source_title": "“모두의 AI야, 너희 회사 주가는 왜…” 네이버·카카오 동반 -6% 급락 ...",
+      "url": "https://n.news.naver.com/mnews/article/081/0003709362?sid=101",
+      "press": "seoul.co.kr",
+      "published_at": "2026-12-16T12:42:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "지역화폐 예산 확대 기대감…유라클·웹케시 등 관련주 강세",
+      "summary": "지역화폐 예산 확대 기대감과 핀테크 관련 매수세 유입에 힘입어 유라클과 웹케시 등 지역화폐 테마 종목들이 동반 강세를 기록했습니다. 정부 육성 정책 기대감에 핀테크 및 모바일 서비스 관련주로 수급이 몰리며 섹터 상승을 이끌었습니다.",
       "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 웹케시 주가, 14%대↑... 지역화폐 확대 기대감",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199795",
-      "press": "ggilbo.com",
-      "published_at": "2026-12-16T09:22:00+09:00",
+      "source_title": "[ 특징주 ] 유라클, 지역화폐 테마 1위 속 웹케시와 동반 강세...AI·모바일...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306503",
+      "press": "widedaily.com",
+      "published_at": "2026-12-16T13:36:00+09:00",
       "session": "장중"
     }
   ],
@@ -4527,7 +4527,173 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "smedaily.co.kr",
+        "title": "' 기관 저가매수'에 코스피 5030대로 AI·긴축은 경계…SK하이닉스 2%↑",
+        "description": "출발했으나 기관 의 저가 매수세가 유입되며 상승 탄력을 받았다. 한지영 키움증권 연구원은 \"최근 국내 증시 의 취약한 흐름에는 AI 불안, 매크로 불확실성뿐만 아니라 연말 수급 부담도 작용하고 있는 상황...",
+        "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367621",
+        "original_url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367621",
+        "published_at": "2026-12-16T15:50:00+09:00",
+        "id": "url:0c85d124a715a6f10975",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "기관의 저가 매수세 유입에 힘입어 코스피가 5030선을 회복하며 상승 마감했습니다. 다만 AI 불안과 매크로 불확실성, 연말 수급 부담 등으로 인해 시장의 경계감은 지속되는 양상을 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.mtn.co.kr",
+        "title": "기관 매수세에 오천피 사수… 코스닥 1%↓ [MTN 마감시황 ]",
+        "description": "사진=MTN기관의 매수세에 코스피 가 5000선을 겨우 지켰다.16일 한국거래소에 따르면 코스피 는 전장보다... 말했다. 코스닥 지수는 전 거래일 대비 8.00포인트(1.08%) 내린 732.52로 마감 했다. 개인이 3570억원 순매수한...",
+        "url": "https://news.mtn.co.kr/article/2026121615453456981",
+        "original_url": "https://news.mtn.co.kr/article/2026121615453456981",
+        "published_at": "2026-12-16T15:46:00+09:00",
+        "id": "url:07b762eca6899c6e2750",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "기관의 매수세 유입 덕분에 코스피는 5000선을 지키며 마감했으나, 코스닥 지수는 개인이 3570억원을 순매수한 가운데 1.08% 하락한 732.52를 기록하며 약세를 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fieldnews.kr",
+        "title": "[ 마감 시황 ] 코스피 , 상승 마감 …SK스퀘어·삼성전기 강세",
+        "description": "미국 증시 약세 속 외국인 매도가 이어진 가운데 코스피 는 상승, 코스닥 은 하락 마감 했다. 16일 코스피 는 전 거래일보다 29.65포인트(0.59%) 오른 5039.69로 마감 했다. 코스닥 은 전 거래일보다 8.00포인트(1.08...",
+        "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33969",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=33969",
+        "published_at": "2026-12-16T15:42:00+09:00",
+        "id": "url:1cd44f23e4431a28b8f9",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국 증시 약세와 외국인 매도 공세 속에서도 코스피는 반도체 등 저가 매수세에 힘입어 0.59% 오른 5039.69로 상승 마감했습니다. 반면 코스닥은 하락세를 기록하며 대조를 이뤘습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "m-i.kr",
+        "title": "4800대에서 돌아선 코스피 ...반도체 매수에 5000대 회복 [ 마감시황 ]",
+        "description": "매일일보 = 정수연 기자 | 2% 넘게 하락 출발한 코스피 가 반도체 저가매수세에 힘입어 상승 전환하며... 코스닥 지수는 전 거래일보다 8.00p(1.08%) 내린 732.52에 마감 했다. 서울 외환시장에서 원/달러 환율은 전...",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2031898",
+        "original_url": "https://www.m-i.kr/news/articleView.html?idxno=2031898",
+        "published_at": "2026-12-16T15:42:00+09:00",
+        "id": "url:de76d4e773ace0df5987",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "장 초반 2% 넘게 하락하며 4800대까지 밀렸던 코스피가 반도체 대형주 중심의 저가 매수세 유입으로 반등에 성공하며 5000선을 회복했습니다. 서울 외환시장에서 원달러 환율도 함께 주목받았습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wikitree.co.kr",
+        "title": "코스피 5039.69 마감…장 초반 급락 딛고 반등 이끈 '주역'은?",
+        "description": "12월 16일 국내 증시 에서 코스피 지수는 기관 매수세와 반도체 대형주 반등에 힘입어 장 초반 급락세를 딛고 전 거래일보다 29.65포인트(0.59%) 오른 5039.69에 마감했다. 코스닥 지수는 외국인 과 기관 의 동반...",
+        "url": "https://www.wikitree.co.kr/articles/1183807",
+        "original_url": "https://www.wikitree.co.kr/articles/1183807",
+        "published_at": "2026-12-16T15:38:00+09:00",
+        "id": "url:4a3f7dcb47bf33ff39dd",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "16일 국내 증시는 장 초반 급락세를 딛고 기관 매수세와 반도체 대형주의 반등에 힘입어 코스피가 0.59% 상승한 5039.69로 마감했습니다. 코스닥은 외국인과 기관의 동반 매도로 하락했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsway.co.kr",
+        "title": "외국인 220조원 팔아도 올랐다…달라진 코스피 수급 지도[2026 증시 결산...",
+        "description": "하나증권 리서치센터는 \"반도체 중심의 기업이익 성장과 함께 국내 기관 및 법인의 매수세가 외국인 매도 물량을 상당 부분 소화하면서 국내 증시 의 수급 기반이 과거보다 강화됐다\"며 \"기업이익 증가와 현금 창출력...",
+        "url": "https://www.newsway.co.kr/news/view?ud=2026121613570741819",
+        "original_url": "https://www.newsway.co.kr/news/view?ud=2026121613570741819",
+        "published_at": "2026-12-16T15:38:00+09:00",
+        "id": "url:a7d87f9c814cb2db793d",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인의 대규모 매도세에도 불구하고 반도체 중심의 기업 이익 성장과 국내 기관 및 법인의 적극적인 매수가 유입되었습니다. 이를 통해 국내 증시의 수급 기반이 과거보다 한층 강화된 모습을 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ziksir.com",
+        "title": "[금융 직썰] 외인 떠나고 개인 실탄 마르고…코스피 '5000 방어선' 흔들...",
+        "description": "정의정 한국주식투자자연합회 대표는 \" 국내 증시 에서는 외국인 과 기관 의 수급 이 가장 중요하고, 개인투자자들의 매수 역시 지수를 뒷받침하는 역할을 한다\"며 \"그동안 국내 주식을 대규모로 순매도한 외국인 이...",
+        "url": "https://www.ziksir.com/news/articleView.html?idxno=157217",
+        "original_url": "https://www.ziksir.com/news/articleView.html?idxno=157217",
+        "published_at": "2026-12-16T15:00:00+09:00",
+        "id": "url:7275c42f5326a25aef74",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인의 이탈과 개인투자자의 실탄 부족이 겹치면서 코스피 5000선 방어선이 흔들리는 모습을 보였습니다. 시장 전문가들은 외국인과 기관의 수급 주도권 및 개인의 지지 역할 중요성을 강조했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "joongangenews.com",
+        "title": "[개장 시황 ] 4885.21로 출발한 코스피 … 외국인 9거래일 연속 팔자",
+        "description": "|중앙이코노미뉴스 임이랑 기자| 코스피 는 전 거래일보다 126.73p(2.53%) 내린 4,883.31, 코스닥 지수는 8.76p(1.... 나스닥종합지수와 필라델피아 반도체지수는 약보합으로 마감 했다. 이런 분위기가 미국 AI 기술주...",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=571426",
+        "original_url": "https://www.joongangenews.com/news/articleView.html?idxno=571426",
+        "published_at": "2026-12-16T09:52:00+09:00",
+        "id": "url:61e754c9770aa21bc007",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국 AI 기술주 약세와 긴축 공포 여파로 코스피가 2.53% 하락한 4,883.31로 출발했습니다. 외국인은 9거래일 연속 순매도 기조를 이어가며 투자 심리에 부담을 주었습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "nocutnews.co.kr",
+        "title": "어제 가까스로 5천선 넘겼는데… 코스피 5천 붕괴로 출발",
+        "description": "개장 시황 코스피 2%대 하락 외국인 9거래일째 '팔자' 삼전 16만 원대, 하이닉스 110만 원대 코스피 가 16일... 이 여파로 삼성전자의 시가총액은 같은 1천조 원을 밑돌았다. 같은 시각 코스닥 지수는 1.52% 내린 729.26이다.",
+        "url": "https://n.news.naver.com/mnews/article/079/0004220718?sid=101",
+        "original_url": "https://www.nocutnews.co.kr/news/6622463?utm_source=naver&utm_medium=article&utm_campaign=20261216094623",
+        "published_at": "2026-12-16T09:47:00+09:00",
+        "id": "url:5e6c1b3dd5d4e8990e70",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "전일 가까스로 5000선을 회복했던 코스피가 외국인의 9거래일 연속 순매도 여파로 5000선이 붕괴된 채 출발했습니다. 삼성전자 시가총액이 1천조 원을 밑도는 등 대형주들이 약세를 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "코스피 4900선 붕괴…외국인 매도에 지역화폐·보안주 강세 [이 시각 시...",
+        "description": "우선 코스피 가 어제(15일) 5천선을 사수하면서 마감 했는데 현재 2% 넘게 조정 받으면서 4900선도 다시 반납했습니다. 코스닥 은 어제 장 후반 뒷심을 발휘하면서 상승으로 전환했는데요. 현재 1.3% 넘게 밀리면서 730선...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000549633?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000353049?division=NAVER",
+        "published_at": "2026-12-16T09:40:00+09:00",
+        "id": "url:4ce2b67c3459f8782f31",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인의 지속적인 매도 공세로 코스피가 4900선을 다시 내주며 급락세를 나타냈습니다. 반면 코스닥 역시 730선이 밀리는 등 전반적인 시장 조정 속에서 지역화폐 및 보안주 등 일부 테마주가 강세를 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pointdaily.co.kr",
+        "title": "[ 시황 ] 코스피 , 美 AI 기술주 급락·긴축 공포에 4880선 주저앉아 개장…...",
+        "description": "턱걸이했던 코스피 지수는 개장 직후 5000선과 4900선을 동시에 내주며 4880선으로 밀려났고, 코스닥 지수... 전날 장중 5000선이 무너졌다가 종가 기준 5010.04로 턱걸이 마감 했던 코스피 는 이날 개장과 동시에...",
+        "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330192",
+        "original_url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330192",
+        "published_at": "2026-12-16T09:36:00+09:00",
+        "id": "url:4f23e4601d6858f7aee9",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국 AI 기술주 급락과 긴축 공포의 직격탄을 맞은 코스피가 개장 직후 5000선과 4900선을 동시에 내주며 4880선까지 주저앉았습니다. 전일 턱걸이로 지켜냈던 5000선이 하루 만에 다시 무너졌습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
@@ -4556,5 +4722,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-16T14:40:02+09:00"
+  "news_synced_at": "2026-12-16T15:52:43+09:00"
 }
