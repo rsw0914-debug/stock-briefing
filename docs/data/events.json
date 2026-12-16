@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T08:44:05+09:00",
-  "count": 79,
+  "updated_at": "2026-12-16T09:34:15+09:00",
+  "count": 91,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -450,6 +450,17 @@
       "origin": "forexfactory"
     },
     {
+      "id": "ant-2026-12-16-a928c5eebb78",
+      "date": "2026-12-16",
+      "time": "",
+      "title": "영광와이케이엠씨 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 1,810,204주 · 지분 12.50% · 보유 1개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_085a3a3f5d4297649c473909b7b5e19b56b490be046f354a31dc791d85e167dd?d=2026-12-16&t=345290",
+      "origin": "antwiki"
+    },
+    {
       "id": "macro-2026-12-17-f7f814265367",
       "date": "2026-12-17",
       "time": "22:30 KST",
@@ -465,10 +476,21 @@
       "title": "마이크론 실적 발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "AI 반도체 시장의 향방을 가늠할 핵심 메모리 기업 마이크론의 실적 발표가 예정되어 있다.",
+      "description": "마이크론의 실적 발표로 AI 투자 지속성 및 반도체 업황 점검",
       "url": "https://n.news.naver.com/mnews/article/018/0006425352?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-17-ee1bef218126"
+    },
+    {
+      "id": "ant-2026-12-17-39a4373d8720",
+      "date": "2026-12-17",
+      "time": "",
+      "title": "옵토닉스 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 730,724주 · 지분 7.64% · 보유 1개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_f701865fac7858edcaabd960105ee3751d93ef3710b8ee5b5720791745c2abe2?d=2026-12-17&t=493260",
+      "origin": "antwiki"
     },
     {
       "id": "ant-2026-12-17-226fd18e2f3d",
@@ -477,7 +499,7 @@
       "title": "청약",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "제논",
+      "description": "청약 제논",
       "url": "https://www.ant.wiki/schedule/event/user_f283258916214a1a?d=2026-12-17&t=0158J0",
       "origin": "antwiki"
     },
@@ -488,7 +510,7 @@
       "title": "카카오 임시주주총회 (인적분할 의안)",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "카카오 인적분할 승인을 위한 임시주주총회 개최",
+      "description": "임시주주총회 (인적분할 의안) 카카오 인적분할 승인을 위한 임시주주총회 개최",
       "url": "https://www.ant.wiki/schedule/event/schedevt_0aadca082be7918de1bc9a8d?d=2026-12-17&t=035720",
       "origin": "antwiki"
     },
@@ -502,6 +524,17 @@
       "description": "티커: MU · EPS 컨센서스: $38.44 · 매출 컨센서스: $62.16B",
       "url": "https://finance.yahoo.com/quote/MU",
       "origin": "yfinance_earnings"
+    },
+    {
+      "id": "ant-2026-12-18-0f145c3cb5dd",
+      "date": "2026-12-18",
+      "time": "",
+      "title": "에이엘로봇 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 3,008주 · 지분 0.02% · 보유 1개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_865a6d98ed24dbb2a2b882e8031f476ad3a2b7712e3d1255ae2ebac61f5ebaba?d=2026-12-18&t=471800",
+      "origin": "antwiki"
     },
     {
       "id": "macro-2026-12-19-e141ac97fb56",
@@ -526,14 +559,36 @@
       "origin": "forexfactory"
     },
     {
+      "id": "ant-2026-12-21-7921dc110949",
+      "date": "2026-12-21",
+      "time": "",
+      "title": "네오사피엔스 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 1,874,375주 · 지분 15.34% · 보유 3개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_5ec931c90056daa12b097f40b1a55dbe98430e6f2d6b3f066fe6ad04eb764760?d=2026-12-21&t=0161M0",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-22-a52cb36e9ccd",
       "date": "2026-12-22",
       "time": "",
       "title": "MLYS, 로룬드로스타트 FDA 심사 목표일",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: Trillion_labs 미국 FDA가 심사 중인 로룬드로스타트의 PDUFA 목표일은 2026년 12월 22일이다.",
+      "description": "MLYS, 로룬드로스타트 FDA 심사 목표일 시장 전체 출처: Trillion_labs 미국 FDA가 심사 중인 로룬드로스타트의 PDUFA 목표일은 2026년 12월 22일이다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_dcc6a0646cb15647845701cb?d=2026-12-22",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-22-0e0bc378cd27",
+      "date": "2026-12-22",
+      "time": "",
+      "title": "플래티어, 그루비 MCP 커넥터 베타 고객 제공",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "플래티어 그루비 MCP 커넥터 베타 고객 제공 그루비 MCP 커넥터 베타 고객 제공 출처: growthresearch 플래티어가 AI 마케팅 솔루션 그루비의 MCP 커넥터 베타를 2026년 12월 22일부터 기존 고객사에 제공한다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_32f516908a0bb9fe58be630d?d=2026-12-22&t=367000",
       "origin": "antwiki"
     },
     {
@@ -543,7 +598,7 @@
       "title": "pce",
       "category": "거시지표",
       "importance": "high",
-      "description": "시장 전체",
+      "description": "pce 시장 전체",
       "url": "https://www.ant.wiki/schedule/event/user_539e5e18eb5645f5?d=2026-12-23",
       "origin": "antwiki"
     },
@@ -554,7 +609,7 @@
       "title": "미국, 11월 PCE 물가지수 발표",
       "category": "거시지표",
       "importance": "high",
-      "description": "시장 전체 출처: DaolMacro 미국의 2026년 11월 PCE 물가지수가 12월 23일 발표될 예정이다.",
+      "description": "미국, 11월 PCE 물가지수 발표 시장 전체 출처: DaolMacro 미국의 2026년 11월 PCE 물가지수가 12월 23일 발표될 예정이다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_b45eb80df5884602bb56a0a9?d=2026-12-23",
       "origin": "antwiki"
     },
@@ -565,8 +620,19 @@
       "title": "길리어드 사이언스 Anito-cel PDUFA 결정",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 길리어드 Anito-cel PDUFA 결정 예정일 2026년 12월 23일",
+      "description": "길리어드 사이언스 Anito-cel PDUFA 결정 시장 전체 길리어드 Anito-cel PDUFA 결정 예정일 2026년 12월 23일",
       "url": "https://www.ant.wiki/schedule/event/schedevt_178202a0d9e2b1bb015371cd?d=2026-12-23",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-23-8641da036177",
+      "date": "2026-12-23",
+      "time": "",
+      "title": "와이즈플래닛컴퍼니 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 245,563주 · 지분 2.45% · 보유 3개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_8186cea4d6f92b4aca915403b5c5e3f315cd58d67fcf4c1429dcfa624057c83b?d=2026-12-23&t=0010S0",
       "origin": "antwiki"
     },
     {
@@ -576,8 +642,19 @@
       "title": "국민연금, 제9차 기금운용위원회 개최",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: INSIGHTVALUELEE 국민연금이 12월 24일 제9차 기금운용위원회를 열어 국내주식 투자비중과 리밸런싱 기준 등을 검토할 예정이다.",
+      "description": "국민연금, 제9차 기금운용위원회 개최 시장 전체 출처: INSIGHTVALUELEE 국민연금이 12월 24일 제9차 기금운용위원회를 열어 국내주식 투자비중과 리밸런싱 기준 등을 검토할 예정이다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_819dfd1d3b15a7f7d9c86344?d=2026-12-24",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-24-c0d108e485f4",
+      "date": "2026-12-24",
+      "time": "",
+      "title": "엠비디 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 4,537,926주 · 지분 31.64% · 보유 1개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_59b01bfa6d7a1d49608af6ba4b432e1f1f5f33bc5fe4e322ca14fc7982f5836f?d=2026-12-24&t=498150",
       "origin": "antwiki"
     },
     {
@@ -587,7 +664,7 @@
       "title": "국내 증시 휴장 · 성탄절",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 다음 거래일은 2026년 12월 28일(월)입니다.",
+      "description": "국내 증시 휴장 · 성탄절 시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 다음 거래일은 2026년 12월 28일(월)입니다.",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2026-12-25?d=2026-12-25",
       "origin": "antwiki"
     },
@@ -598,8 +675,30 @@
       "title": "비아트리스, MR-107A-02 PDUFA 심사 결정",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 비아트리스의 통증 치료제 MR-107A-02 FDA PDUFA 심사 결정 예정",
+      "description": "비아트리스, MR-107A-02 PDUFA 심사 결정 시장 전체 비아트리스의 통증 치료제 MR-107A-02 FDA PDUFA 심사 결정 예정",
       "url": "https://www.ant.wiki/schedule/event/schedevt_c1809ca74352dc2f7021ce66?d=2026-12-27",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-29-6e8f87bec41a",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "빅웨이브로보틱스 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 958,180주 · 지분 9.33% · 보유 3개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_bbb1e59933a4a8d49a85f1b9fa1a02df6c83b77608390b4c298489c17a60ade7?d=2026-12-29&t=0035S0",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-29-07f9e623903f",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "져스텍 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 192,075주 · 지분 1.59% · 보유 6개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_8bd8e4fc65a8b8e51c2d8372539c2c3df9edd372914f74056ad2530bbef9a5e9?d=2026-12-29&t=153890",
       "origin": "antwiki"
     },
     {
@@ -609,7 +708,7 @@
       "title": "카카오게임즈, 오딘Q 지역별 사전예약 시작",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "카카오게임즈 오딘Q 지역별 사전예약 시작 출처: ssi_game 카카오게임즈가 2026년 12월 29일부터 한국·대만·일본에서 '오딘Q' 사전예약을 시작한다.",
+      "description": "카카오게임즈 오딘Q 지역별 사전예약 시작 오딘Q 지역별 사전예약 시작 출처: ssi_game 카카오게임즈가 2026년 12월 29일부터 한국·대만·일본에서 '오딘Q' 사전예약을 시작한다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_117d438f34a14adcd3e74ca1?d=2026-12-29&t=293490",
       "origin": "antwiki"
     },
@@ -631,8 +730,41 @@
       "title": "국내 증시 폐장일 · 2026년 마지막 거래일",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: 한국거래소 2026년 코스피·코스닥의 마지막 정규장 거래일입니다. 12월 31일(목)은 연말 휴장이며, 2027년 개장일(첫 거래일)은 1월 4일(월)입니다.",
+      "description": "국내 증시 폐장일 · 2026년 마지막 거래일 시장 전체 출처: 한국거래소 2026년 코스피·코스닥의 마지막 정규장 거래일입니다. 12월 31일(목)은 연말 휴장이며, 2027년 개장일(첫 거래일)은 1월 4일(월)입니다.",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_session_close_2026-12-30?d=2026-12-30",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-30-6c6e30dcb9f2",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "덕산넵코어스 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 272,781주 · 지분 1.44% · 보유 3개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_04dcbe8688db88538e107e58988220cff5e5c5298c96289043f47c2f60d35c7d?d=2026-12-30&t=266690",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-30-2166075e7972",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "스트라드비젼 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 1,271,808주 · 지분 2.39% · 보유 6개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_e4c7be69e0619ff195a4a81431572ac1214ccb8d8865783acc8ccd5c8d7e6c5d?d=2026-12-30&t=475040",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-30-bcfc8bfcffaa",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "유캐스트 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 469,481주 · 지분 7.96% · 보유 1개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_009b9a58be44b8b76701d0dd608dcfe9cc4312343d778cdae852943ab8a1b9b7?d=2026-12-30&t=0175C0",
       "origin": "antwiki"
     },
     {
@@ -642,7 +774,7 @@
       "title": "국내 증시 연말 휴장",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 2026년 폐장일(마지막 거래일)은 12월 30일(수)입니다. 2027년 개장일(첫 거래일)은 1월 4일(월)입니다.",
+      "description": "국내 증시 연말 휴장 시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 2026년 폐장일(마지막 거래일)은 12월 30일(수)입니다. 2027년 개장일(첫 거래일)은 1월 4일(월)입니다.",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2026-12-31?d=2026-12-31",
       "origin": "antwiki"
     },
@@ -653,7 +785,7 @@
       "title": "브랜드501(닥터멜락신) 인수 거래종결 예정",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: 매일경제",
+      "description": "브랜드501(닥터멜락신) 인수 거래종결 예정 시장 전체 출처: 매일경제",
       "url": "https://www.ant.wiki/schedule/event/user_d354b602cb485c66a4aba1d3894bdcfc?d=2026-12-31",
       "origin": "antwiki"
     },
@@ -664,7 +796,7 @@
       "title": "EU, 러시아산 LNG 기존 장기계약 수입금지 시행",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: EUR-Lex EU의 기존 러시아산 LNG 장기공급계약 수입금지가 2027년 1월 1일부터 적용된다. 적용 계약과 경과규정은 EU 규정 2026/261 제4조를 따른다.",
+      "description": "EU, 러시아산 LNG 기존 장기계약 수입금지 시행 시장 전체 출처: EUR-Lex EU의 기존 러시아산 LNG 장기공급계약 수입금지가 2027년 1월 1일부터 적용된다. 적용 계약과 경과규정은 EU 규정 2026/261 제4조를 따른다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_d3642fb24e5478d6bccd5114?d=2027-01-01",
       "origin": "antwiki"
     },
@@ -675,7 +807,7 @@
       "title": "국내 증시 휴장 · 신정",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 다음 거래일은 2027년 1월 4일(월)입니다.",
+      "description": "국내 증시 휴장 · 신정 시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 다음 거래일은 2027년 1월 4일(월)입니다.",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2027-01-01?d=2027-01-01",
       "origin": "antwiki"
     },
@@ -686,7 +818,7 @@
       "title": "미국, 캐나다산 자동차·부품·철강 50% 관세 인상 시행",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "시장 전체 출처: toptownquant 트럼프 대통령, 2027년 1월 1일부터 캐나다산 승용차·트럭·자동차 부품·철강에 50% 관세 인상 발표",
+      "description": "미국, 캐나다산 자동차·부품·철강 50% 관세 인상 시행 시장 전체 출처: toptownquant 트럼프 대통령, 2027년 1월 1일부터 캐나다산 승용차·트럭·자동차 부품·철강에 50% 관세 인상 발표",
       "url": "https://www.ant.wiki/schedule/event/schedevt_92106a62924fd230660a3466?d=2027-01-01",
       "origin": "antwiki"
     },
@@ -697,7 +829,7 @@
       "title": "삼성전기, 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "삼성전기 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 출처: hedgehara 삼성전기가 글로벌 클라우드 고객사와 AI 서버용 소형·고용량 MLCC 공급계약(4,540억원, 2027년 1년간) 체결",
+      "description": "삼성전기 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 출처: hedgehara 삼성전기가 글로벌 클라우드 고객사와 AI 서버용 소형·고용량 MLCC 공급계약(4,540억원, 2027년 1년간) 체결",
       "url": "https://www.ant.wiki/schedule/event/schedevt_1c9f7c57644741849d15cdd3?d=2027-01-01&t=009150",
       "origin": "antwiki"
     },
@@ -708,7 +840,7 @@
       "title": "TSMC(TSM) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSM · EPS 컨센서스: $5.16 · 매출 컨센서스: $1710.37B",
+      "description": "티커: TSM · EPS 컨센서스: $5.16 · 매출 컨센서스: $1711.76B",
       "url": "https://finance.yahoo.com/quote/TSM",
       "origin": "yfinance_earnings"
     },
@@ -774,7 +906,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.07B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.05B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },
@@ -818,7 +950,7 @@
       "title": "알파벳 A(GOOGL) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: GOOGL · EPS 컨센서스: $3.25 · 매출 컨센서스: $142.30B",
+      "description": "티커: GOOGL · EPS 컨센서스: $3.25 · 매출 컨센서스: $142.27B",
       "url": "https://finance.yahoo.com/quote/GOOGL",
       "origin": "yfinance_earnings"
     },
