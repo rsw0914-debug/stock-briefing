@@ -1,10 +1,10 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T08:33:01+09:00",
+  "updated_at": "2026-12-17T09:00:42+09:00",
   "stages": {
     "pre_market": {
-      "completed": false,
-      "updated_at": null
+      "completed": true,
+      "updated_at": "2026-12-17T08:56:54+09:00"
     },
     "midday": {
       "completed": false,
@@ -26,18 +26,440 @@
   "market_status": {
     "kr_open": true,
     "kr_last_trading_date": "2026-12-17",
+    "kr_market_status": "PREOPEN",
     "holiday_notice": ""
   },
   "indices": {
-    "kospi200_night_futures": null,
-    "snapshots": [],
-    "updated_at": null
+    "kospi200_night_futures": {
+      "name": "코스피200 야간선물",
+      "contract": "F 2703",
+      "close": 791.25,
+      "change": 25.8,
+      "change_pct": 3.37,
+      "regular_close": 765.45,
+      "observed_at": "2026-12-17T06:00:01+09:00",
+      "captured_at": "2026-12-17T08:56:58+09:00",
+      "source": "hangon",
+      "url": "https://hangon.co.kr/kospi-night-futures"
+    },
+    "snapshots": [
+      {
+        "key": "nasdaq_futures",
+        "name": "나스닥100 선물",
+        "symbol": "NQ=F",
+        "market": "US_FUT",
+        "unit": "pt",
+        "close": 26588.75,
+        "change": 840.25,
+        "change_pct": 3.26,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "sp500_futures",
+        "name": "S&P500 선물",
+        "symbol": "ES=F",
+        "market": "US_FUT",
+        "unit": "pt",
+        "close": 7045.5,
+        "change": 146.5,
+        "change_pct": 2.12,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "nasdaq",
+        "name": "나스닥 종합",
+        "symbol": "^IXIC",
+        "market": "US",
+        "unit": "pt",
+        "close": 23448.5,
+        "change": 342.07,
+        "change_pct": 1.48,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "sp500",
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "market": "US",
+        "unit": "pt",
+        "close": 6974.08,
+        "change": 80.62,
+        "change_pct": 1.17,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "dow",
+        "name": "다우존스",
+        "symbol": "^DJI",
+        "market": "US",
+        "unit": "pt",
+        "close": 47916.42,
+        "change": 202.91,
+        "change_pct": 0.43,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "sox",
+        "name": "필라델피아 반도체",
+        "symbol": "^SOX",
+        "market": "US",
+        "unit": "pt",
+        "close": 9369.93,
+        "change": 529.74,
+        "change_pct": 5.99,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "kospi",
+        "name": "코스피",
+        "symbol": "^KS11",
+        "market": "KR",
+        "unit": "pt",
+        "close": 5039.69,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "trade_date": "2026-12-17"
+      },
+      {
+        "key": "kosdaq",
+        "name": "코스닥",
+        "symbol": "^KQ11",
+        "market": "KR",
+        "unit": "pt",
+        "close": 732.52,
+        "change": 0.0,
+        "change_pct": 0.0,
+        "trade_date": "2026-12-17"
+      },
+      {
+        "key": "usdkrw",
+        "name": "원/달러 환율",
+        "symbol": "KRW=X",
+        "market": "FX",
+        "unit": "원",
+        "close": 1354.31,
+        "change": 31.07,
+        "change_pct": 2.35,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "dxy",
+        "name": "달러인덱스",
+        "symbol": "DX-Y.NYB",
+        "market": "FX",
+        "unit": "pt",
+        "close": 106.59,
+        "change": 0.87,
+        "change_pct": 0.82,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "wti",
+        "name": "WTI 원유",
+        "symbol": "CL=F",
+        "market": "CMDTY",
+        "unit": "$",
+        "close": 78.82,
+        "change": 2.74,
+        "change_pct": 3.6,
+        "trade_date": "2026-12-16"
+      },
+      {
+        "key": "gold",
+        "name": "국제 금",
+        "symbol": "GC=F",
+        "market": "CMDTY",
+        "unit": "$",
+        "close": 3681.9,
+        "change": -56.2,
+        "change_pct": -1.5,
+        "trade_date": "2026-12-16"
+      }
+    ],
+    "updated_at": "2026-12-17T08:56:59+09:00"
   },
   "us_stocks": {
-    "captured_at": null,
-    "m8": [],
-    "semiconductors": [],
-    "watchlist": []
+    "captured_at": "2026-12-17T08:56:59+09:00",
+    "m8": [
+      {
+        "symbol": "AAPL",
+        "name": "애플",
+        "close": 326.57,
+        "change": -1.11,
+        "change_pct": -0.34,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/AAPL",
+        "news": [
+          {
+            "title": "[뉴욕마켓워치] 애플 ·마이크론 끌고 소비가 밀고…주식·달러↑채권↓",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011",
+            "source": "news.einfomax.co.kr"
+          }
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "마이크로소프트",
+        "close": 422.29,
+        "change": 0.01,
+        "change_pct": 0.0,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/MSFT",
+        "news": [
+          {
+            "title": "Microsoft Stock (MSFT) Slips amid a GTA VI Achievement Ban Controversy - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclRZZXI0YW5wY01WMlBkTFJReVpDXzN3WFlqMDAyeGFmUmJGNnBkNWRtcFFpQkhEQXVXYy1wTE8xRjdtOVd4ZUpqRm1ILThFV3N0YWh1XzBPODJrdUtXZDlLMnF1cTV2TUxfOU5ITXZ2TlRvLXJRWk53NHExZ0V0Y1Q4RURJZnJFX1kzZ2trMkdYcmdoeU93UmVGVlhiTk0?oc=5",
+            "source": "TipRanks"
+          },
+          {
+            "title": "How to Play MSFT Stock as Microsoft Faces a Perfect Storm - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMUYtd3VsZ0FGUF9BWjV2TUd4RVBQUTZZMXFnZm95azFpWV9ZbGJLLTFidzV0T0pvZ0tQY1JfVzd3ejVpeVlNSkVGQlZUeEVRNlhUay1NWnBDanhzemVMUl9MZEdVU1U1N1RPRWVxNnJZbXVBVFQyQVB0Xzh5TW9WQXBLSTVFV0NySDVHUVZ0WmM4ME9MNzNmZ1NrbU0?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "name": "엔비디아",
+        "close": 123.28,
+        "change": 4.06,
+        "change_pct": 3.41,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/NVDA",
+        "news": [
+          {
+            "title": "[김대호 인물] 공매도 저승사자 마이클 버리... 엔비디아 상승 베팅",
+            "url": "https://www.g-enews.com/view.php?ud=202612170846227914906806b77b_1",
+            "source": "g-enews.com"
+          }
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "아마존",
+        "close": 250.29,
+        "change": -0.58,
+        "change_pct": -0.23,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/AMZN",
+        "news": [
+          {
+            "title": "How Has Amazon Stock's Story Changed? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkFaaklCZEkyMi1SeGdsSXNsRWZYQ3NDZjdiV2o0YXNlNzR1aE9PWE5ya2FHb0JnZ0toRVZrQXNyRk8tVTc3RnRPVFJBR3V2Z2liUUJaNElab2s4OE4ycVpwd2lGRGVJY1pmclBET21sUjZzWnRlNnIxXzhQcGhmdVVuNm5tVHpwazN3RE9MUjNoWlZ0VFp3?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Amazon Stock Slides: What's Going On? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMThveTZwZ3pGWnBod01FdF9qQ0gxajBiWmc0bGRoRTlwSU9udkN3R20yTEhWem9DaDVobERPWmFVMU9wM29ZMk9waFlSUW5ndHNRd09JQmF5VUxqV2N2VDRST0dvbHBEMTd3aDZpTC1UQm90SHFvaUJzS2Q4SlhSSmd0eUczRFZsWnpucGpLY0xXZkhCVnB1TFlEWQ?oc=5",
+            "source": "Benzinga"
+          }
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "알파벳 A",
+        "close": 266.0,
+        "change": 3.43,
+        "change_pct": 1.31,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/GOOGL",
+        "news": [
+          {
+            "title": "Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400 - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnpXMXVJb2RXOHdVTVhaUWFRcmVUcTdBYl9yUExNWG1keExwalVRbFVBZ1RraXA5UUtZaklfRmJSTDFQOXNvbXRZNzNZdzFzSW9uZ0p6UGlOaUEwRlgxX004NnFrZjNlY0xybXJiUE9veTE2R2hwZTZlMVdkZUV1V3RjYm1nTG1hdWZobnAxV19GMFV4WHd2UkcwZ2Eyczd0MXdtdg?oc=5",
+            "source": "TipRanks"
+          },
+          {
+            "title": "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year? - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZW4tcVFwN3VtTEhJX0Z2SmktT0xxcGpuanJkdzZ4NlpORWNEbVJJYjdSdUw4dERXWkRyRU8wVEoyMDlLaTdZZGRRVWtjM2pUUTkyeDFTdWdLRzh6bzBJYmRHZWg0SFRiUXFPaUx6cjBDTDRSanVQdEdUV005X1otekxUb1ZqQ3J6TkZMLWNfUWZGN0FNeUh2NUtOOGozRGZPU1RCeDVrazN2M0M5NmtJeFQtNjBnaDZPd2cxUmhuQQ?oc=5",
+            "source": "24/7 Wall St."
+          }
+        ]
+      },
+      {
+        "symbol": "META",
+        "name": "메타",
+        "close": 677.91,
+        "change": 20.19,
+        "change_pct": 3.07,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/META",
+        "news": [
+          {
+            "title": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNS1FcGtOWU1tV1pwZ1dxNWJ0cFU2bUR1S2J0ay1sVUZNc1R5TVVhYlBXSlBqMV96TV9LWjkxcjRPeHNoYmNiTWNvT2VFYkRaem9hV3JIT3lGcTJSajd3Rno2enhUZVJEaFVTOGdDTVM1dEFrdklmODg0OUZWNGluZnZOVTFpUVIzMlh2cFBoNHVKRUJ5T3l0dGs3cWdmZ1M1c2c?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Meta Platforms Stock (META) Climbs Amid New Teen Safety Rules Rollout - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2lXbVlsU3ZfTlBjeFhEOE92QXJGZFc1WTNTVlZrRW45RTFsY2VZUm5oNVQ3akdrbDlLZjN4LUxMT0dOWlBJTUdGZGYzUmZyZUJ3SGRXZm81bnlYcGFVQks1MkVVMjFIQlhvR2d4NzA3cnJuQmdUanN6eGs1ZjVUYzZvVEpKOGJjNnJxb0NZeDEwNFNzaUl3R2I5RF9ydw?oc=5",
+            "source": "TipRanks"
+          }
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "테슬라",
+        "close": 363.56,
+        "change": -2.62,
+        "change_pct": -0.72,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/TSLA",
+        "news": [
+          {
+            "title": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYzFwUmtjZEplQ0ZZSF9YQ2E5eXEyNkNyWGJSdEUwdUVCMjVjQWlGQnpPMkw0TzFhcVFJSGZHMXlLSmVQSjItUDRtMEgxQjBHOTN0MEZZTXM1ZUNXUWNXQjc3ZjVZWmk5cnRJS3F2ZEcyWG0zOVdUU3hHSjNPdHA5M0M5dFZqSjlMTnk5R2FvWkVhTUVKb1pJY1l3?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Tesla Stock Jumps After EU Approves Driving Tech - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVmFlUXA4eGJ0eUlrRE9jN2luTVo1TF8tYUhOOHk2WEJ5MlNkRk1EU2lmM21WRGxGZkdKb0diNFdBRXhzN3Qxa21CcmVIYzQtWDQ0c25sUEpuMXNITTZpQVRBOWhndXRyc0ZXQjdSM2hlM2MwVjFrRWpqRmRXRm5sSjloT29oNmhLeEpIeHlpaXJjZ3N3TlJCdDhDWHNneENYN2dmM1VWb2lnVE1sTkE?oc=5",
+            "source": "Benzinga"
+          }
+        ]
+      },
+      {
+        "symbol": "AVGO",
+        "name": "브로드컴",
+        "close": 360.68,
+        "change": 10.73,
+        "change_pct": 3.07,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/AVGO",
+        "news": [
+          {
+            "title": "AI 구축보다 수익화 시대…UBS, \"내년 유망주 스페이스X· 브로드컴 \"",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449993",
+            "source": "news.einfomax.co.kr"
+          }
+        ]
+      }
+    ],
+    "semiconductors": [
+      {
+        "symbol": "MU",
+        "name": "마이크론",
+        "close": 801.79,
+        "change": 58.53,
+        "change_pct": 7.87,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/MU",
+        "news": [
+          {
+            "title": "[뉴욕마켓워치] 애플· 마이크론 끌고 소비가 밀고…주식·달러↑채권↓",
+            "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011",
+            "source": "news.einfomax.co.kr"
+          },
+          {
+            "title": "엔비디아· 마이크론 쌍끌이 반등…수직 상승의 이유는?",
+            "url": "https://www.wikitree.co.kr/articles/1183930",
+            "source": "wikitree.co.kr"
+          }
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "name": "TSMC",
+        "close": 333.4,
+        "change": 15.99,
+        "change_pct": 5.04,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/TSM",
+        "news": [
+          {
+            "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch. - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3hQSUowcHlERm9yaE5nNXc2MzNUd3pyQ00yb0lpRzVQWG5iSTQ4WDlyMGJ6dWVGV3lZTUxubzBZMWZjRC02QUhObnpWckJ6MkRvSTBaTzFhWGxMQXZlRDJzYnBRVUZ3QnQyNU5mV0ZNb0NXQlNDa2ttcW9hRm1JRUhra3p6aFlmdk9jTTlSV1pVMGd1M1dlWGtGSE5KUjMzSnZkY3B3?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "4 stocks to watch on Wednesday: ORCL, O, TSM, and UNH (SPX:) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaE81R1BWXzZ6am1nSDN3QTZ3SFZ4aUdaaUt1T0pVM2JqNnRiUzc0VjlJMjA5SzloOU9jT3hjTldhX2dkckVQUFRXOVVXcTJySE1mQWxoMGFTUEtQeVZrN1BVcUd3Y3Z3Wmd4TFpwUExyZzhURmpLT0xGaFFSNlgwRGlKbDFyTjBxSGdxdEhCSE8?oc=5",
+            "source": "Seeking Alpha"
+          }
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "close": 454.45,
+        "change": 38.66,
+        "change_pct": 9.3,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/AMD",
+        "news": [
+          {
+            "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWS1IdVUwaExTbUNmdEJwZkVZWkFhZnBRNGJ4T1hXR3hYSWRZR0g5Smc0MVdFb0pzX05VbkVFM256M0tNZkk5Nk5fX09CMHpOUlY5Si1CRDVEeXBtQ1N5MVlDUzBMYk9KUFJaZHFYWWM0aWFKc3lOSm03M1QwQ2FsTzVlMmNVVE9adkI3R3NYSE5yNzktcmg1UXJRUU1xREo2bm5yaVpubFVNaTVDS0xCd29mUG81SVFK?oc=5",
+            "source": "The Motley Fool"
+          }
+        ]
+      },
+      {
+        "symbol": "ASML",
+        "name": "ASML",
+        "close": 1329.46,
+        "change": 57.47,
+        "change_pct": 4.52,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/ASML",
+        "news": [
+          {
+            "title": "Why ASML Holding Stock Popped Today - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeTNFVDltdXJncmo2OERvU0hYajZ4cUJpdmlVUmZhVDgwSFRfSEVaYnFxcnEycHZZSXM5R3ZZZjhrdUVlem9XaVFucXlqYTJxQUxrd0RpczZJWkpyZ240dkhVV3BXRDI4dU1HNkxzZUZtbjA5cF9oRWktOFU5RzA1TFdPY1Z0QnBISnZaVTBFQVJaV3l0RFVYdmFR?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0R6S0laLXZqNWs5SFZXTlRIU0FfWVg1azNVMDU4a2ozTVFQaVRlU0ZGdmctYU5DRl9pXzFwNElpUEFpM3dxMmI3VXZDTWlaVUIyV3I1bmMtRE1nV1NhWWRvZnAzam9LS2pBNWZsN3JSeXIxRmZmTmliOFlLekJyT1hCbWIyQWtKcVhTeHZDakVkbmdFSGxKUVZmdWJhcWp2QTlQRWlXcEhRUQ?oc=5",
+            "source": "The Motley Fool"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "symbol": "PLTR",
+        "name": "팔란티어",
+        "close": 182.96,
+        "change": 5.0,
+        "change_pct": 2.81,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/PLTR",
+        "news": [
+          {
+            "title": "팔란티어 , 뉴욕증시 약세에도 상승…AI 모델 개발 협력에 민간 사업 확...",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=852188",
+            "source": "jemin.com"
+          }
+        ]
+      },
+      {
+        "symbol": "NFLX",
+        "name": "넷플릭스",
+        "close": 59.6,
+        "change": 1.03,
+        "change_pct": 1.76,
+        "trade_date": "2026-12-16",
+        "url": "https://finance.yahoo.com/quote/NFLX",
+        "news": [
+          {
+            "title": "Netflix (NFLX) Stock Cheaper Than Disney: JPM Sees 38% Upside - Netflix (NASDAQ:NFLX) - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVhQRHE2ZUY5eFFVZUlzRVh5b0t4cWRzRDNISWNURjBUeVp1RmJtVndTWVBCRllHRGhpOVc3Ni1DU2dmYW1xR2dDM3o0Ql9vY2Q4ZmxpT1Y5X3hJdUMyekJsZ3BWSDdtTWNmbDh0M1pzQ093aGppbWNFVklCa21uSFBSUjUwV29LLXBQZVZsVGptNWxoYURnNnl6WEdueEg4bUhr?oc=5",
+            "source": "Benzinga"
+          },
+          {
+            "title": "Netflix Stock Jumped in a Week When the S&P 500 Sank. History Says What Came Next the Other 6 Times It Happened. - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZXVuRjN3eDBVSzhSOTFYazUxU1NCblBQQUIyMk50SWlkNzZjYzdyci1jTHllRThHaXFsWEQxTk85QW11Y3JSWHJyNTh1TjZKRU02REQtUW5ISVI4eDhFR2dxMjJOWGZtZDE1emZfN0wwS0M3TlJLOVk3ekRTdWo2V2x1VzBrVkNMVkcxTzVXdk1Da3U4U3A4?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
+      }
+    ]
   },
   "sectors": {
     "captured_at": null,
@@ -54,8 +476,18 @@
   },
   "key_news": [
     {
+      "headline": "뉴욕증시 AI 반도체 훈풍에 반등…필라델피아 반도체지수 5.99% 급등",
+      "summary": "뉴욕증시 3대 지수가 AI 및 반도체주의 강력한 매수세에 힘입어 일제히 상승 마감했습니다. 필라델피아 반도체지수가 5.99% 폭등하고 나스닥 지수가 1.48% 오르는 등 기술주 중심의 반등세가 시장 전반의 투자심리를 대폭 개선시켰습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "뉴욕 증시 반등…필라델피아 반도체지수 5.99% 급등",
+      "url": "http://www.kjdaily.com/article.php?aid=1797465026695688276",
+      "press": "kjdaily.com",
+      "published_at": "2026-12-17T08:54:00+09:00",
+      "session": "장전"
+    },
+    {
       "headline": "애플·마이크론 11.5조원 메모리 동맹…미국서 저전력 D램 생산",
-      "summary": "애플과 마이크론이 85억 달러(약 11.5조 원) 규모의 저전력 D램 공급 협약을 체결했습니다. 마이크론의 AI 인프라 중심 수요가 소비자용 제품으로 확대되며 메모리 업황 전반에 호재로 작용했으며, 미중 반도체 리스크 완화 기대감과 함께 반도체 섹터 랠리를 주도했습니다.",
+      "summary": "애플과 마이크론이 85억 달러(약 11.5조 원) 규모의 전략적 메모리 공급 협약을 체결하고 미국에서 저전력 D램을 생산합니다. 마이크론은 AI 인프라 중심의 수요를 소비자용 제품으로 확장하는 계기를 마련하며 반도체 업종 전반의 랠리를 주도했습니다.",
       "impact_tag": "반도체",
       "source_title": "애플·마이크론, 11.5조원 메모리 동맹…美서 저전력 D램 생산",
       "url": "https://n.news.naver.com/mnews/article/031/0001084745?sid=105",
@@ -64,29 +496,29 @@
       "session": "장전"
     },
     {
-      "headline": "뉴욕증시, AI·반도체주 랠리에 반등…나스닥 1.48% 상승 마감",
-      "summary": "뉴욕증시 3대 지수가 AI 투자 위축 우려 완화와 반도체주 랠리에 힘입어 일제히 상승했습니다. 필라델피아 반도체 지수가 5.99% 급등한 가운데 나스닥 지수는 1.48% 오른 2만3448.50에 장을 마쳤으며, 다우지수도 5거래일 만에 상승 전환하며 증시 전반에 투자 심리가 회복되었습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "반도체주 랠리에 3대 지수 상승… 나스닥 1.48%↑ [뉴욕 증시 브리핑]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005366682?sid=101",
-      "press": "hankyung.com",
-      "published_at": "2026-12-17T07:14:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "美 반도체 훈풍에 삼성전자·SK하이닉스 장전 프리마켓 급등",
-      "summary": "미국 증시의 반도체주 랠리와 AI 투자 경계심 완화 소식에 힘입어 국내 증시의 반등 기대감이 고조되고 있습니다. 장전 프리마켓에서 삼성전자가 3~4%, SK하이닉스가 5~6% 상승세를 보이며 미국발 훈풍이 국내 대형 반도체주로 유입되는 모습입니다.",
+      "headline": "美 반도체 훈풍에 삼전·SK하이닉스 프리마켓서 4~5%대 급등",
+      "summary": "간밤 뉴욕증시의 반도체주 강세에 힘입어 삼성전자와 SK하이닉스 등 국내 대표 반도체주가 프리마켓에서 4~5%대 급등세를 보였습니다. 미중 반도체 교역 확대 기대와 마이크론 대형 계약 호재가 더해지며 국내 증시 상승 동력으로 가시화되고 있습니다.",
       "impact_tag": "특징주",
-      "source_title": "[핫스톡] 美 반도체 주 급등에 삼성전자 4%·SK하이닉스 6%↑",
-      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103377",
-      "press": "newsian.co.kr",
-      "published_at": "2026-12-17T08:26:00+09:00",
+      "source_title": "삼전닉스, 프리마켓서 4~5%대 급등…美 반도체 훈풍[특징주]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426747?sid=101",
+      "press": "edaily.co.kr",
+      "published_at": "2026-12-17T08:44:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "미 증시 반등에도 비트코인 부진…달러화 21개월래 최고치 기록",
-      "summary": "뉴욕증시의 기술주 반등에도 불구하고 달러화 가치가 21개월 만에 최고치를 기록하고 미 국채금리가 상승하는 등 연준의 긴축 경계감이 유지되었습니다. 이에 따라 가상자산 시장에서는 양자컴 보안 우려와 금리 부담으로 비트코인이 4만 3천 달러대에 머무는 차별화 흐름이 나타났습니다.",
+      "headline": "달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축 경계감",
+      "summary": "뉴욕증시 반등에도 불구하고 달러화 가치가 21개월 만에 최고치를 기록하고 미국 국채 수익률이 상승했습니다. 국제유가 급등과 AI 인프라 투자에 따른 인플레이션 우려가 지속되면서 연준의 추가 긴축 가능성에 대한 경계감과 안전자산 선호가 이어졌습니다.",
       "impact_tag": "거시경제",
+      "source_title": "[채권/외환] 달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축...",
+      "url": "https://www.newspim.com/news/view/20261217000051",
+      "press": "newspim.com",
+      "published_at": "2026-12-17T07:21:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "나스닥 반등에도 비트코인 4만3천달러대 부진…코인 시장 차별화",
+      "summary": "미국 뉴욕증시가 나스닥 1.48% 상승 등 기술주 중심으로 반등에 성공했으나 가상자산 시장은 부진을 면치 못했습니다. 양자컴 보안 우려와 금리 인상 전망에 투심이 위축되며 비트코인이 4만3천달러대에 머무는 등 증시와 코인 간 차별화 장세가 나타났습니다.",
+      "impact_tag": "수급",
       "source_title": "나스닥 반등했지만…비트코인 4만3천달러대[코인 모닝콜]",
       "url": "https://n.news.naver.com/mnews/article/018/0006426730?sid=101",
       "press": "edaily.co.kr",
@@ -1084,6 +1516,336 @@
         "stage": "pre_market",
         "stage_badge": "장전",
         "ai_summary": "다우지수가 200포인트 급등하며 5거래일 연속 하락세를 끊어냈다. 기술주의 강한 반등 속에 S&P 500 지수 역시 상승세를 지켜내며 반등 흐름에 동참했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kjdaily.com",
+        "title": "뉴욕 증시 반등…필라델피아 반도체지수 5.99% 급등",
+        "description": "사진=연합뉴스-다우 0.43%·S&P500 1.17%· 나스닥 1.48% 상승 -애플·마이크론 85억달러 규모 계약 체결 -美 대중국 반도체 수출 확대 기대감 -달러인덱스 21개월 만에 최고…국제유가 반등 미국 뉴욕 증시 3대 주요 지수가...",
+        "url": "http://www.kjdaily.com/article.php?aid=1797465026695688276",
+        "original_url": "http://www.kjdaily.com/article.php?aid=1797465026695688276",
+        "published_at": "2026-12-17T08:54:00+09:00",
+        "id": "url:879de4fd3ddb40026b1c",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕 증시 3대 지수(다우 0.43%, S&P500 1.17%, 나스닥 1.48%)와 필라델피아 반도체지수(5.99%)가 일제히 급등 마감했다. 애플과 마이크론의 85억 달러 규모 계약 체결 및 미국의 대중국 반도체 수출 확대 기대감이 호재로 작용했다. 한편 달러인덱스는 21개월 만에 최고치를 기록했으며 국제유가도 반등했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kjdaily.com",
+        "title": "[오늘 증시 ]美 반도체주 급등…반등 기대",
+        "description": "52에 마감 했다. 간밤 미국 뉴욕 증시 에서는 반도체주를 중심으로 매수세가 유입되며 3대 주요 지수가 동반 상승했다. 다우존스30 산업평균지수는 0.43%, 스탠더드앤드푸어스(S&P)500지수는 1.17%, 나스닥 종합지수는 1.48...",
+        "url": "http://www.kjdaily.com/article.php?aid=1797464794695687276",
+        "original_url": "http://www.kjdaily.com/article.php?aid=1797464794695687276",
+        "published_at": "2026-12-17T08:50:00+09:00",
+        "id": "url:9bdd555520eed55fa6b0",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "간밤 뉴욕 증시에서 반도체주를 중심으로 매수세가 유입되며 3대 주요 지수가 일제히 상승했다. 다우지수가 0.43%, S&P500지수가 1.17%, 나스닥지수가 1.48% 올랐다. 미국 반도체주의 급등세에 힘입어 국내 증시에서도 반등에 대한 기대감이 형성되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sentv.co.kr",
+        "title": "뉴욕 증시 , AI 반도체주 반등에 3대 지수 상승… 나스닥 1.48%↑",
+        "description": "미국 뉴욕 증시 3대 지수가 16일(현지시간) 인공지능(AI) 관련 반도체주 반등에 힘입어 일제히 올랐다. 이날 뉴욕증권거래소(NYSE)에서 다우존스30 산업평균지수는 전 거래일 대비 0.43% 상승한 4만7916.42에 장을 마감 하...",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612170013",
+        "original_url": "https://www.sentv.co.kr/article/view/sentv202612170013",
+        "published_at": "2026-12-17T08:50:00+09:00",
+        "id": "url:e76c725e6002ed0343e8",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "16일(현지시간) 뉴욕 증시 3대 지수가 인공지능(AI) 관련 반도체주의 강한 반등에 힘입어 일제히 상승했다. 다우존스30 산업평균지수는 전 거래일 대비 0.43% 상승한 4만7916.42에 마감했으며 나스닥 지수는 1.48% 올랐다. AI 반도체 종목들이 매수세를 이끌며 증시 전반의 상승세를 주도했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "babytimes.co.kr",
+        "title": "국내 증시 , 반도체 - AI 관련주 강한 반등 동참하나 '미국 증시 는 필반 6%...",
+        "description": "다행스럽게도 간밤 뉴욕증시 는 반도체 와 AI 주가 큰 폭으로 반등한 가운데 3대 주가지수가 일제히 상승한 채 장을 마쳤다. 다우존스30 산업평균지수는 0.43%, 스탠더드앤드푸어스(S&P) 500 지수는 1.17% 올랐고, 기술주...",
+        "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=75069",
+        "original_url": "http://www.babytimes.co.kr/news/articleView.html?idxno=75069",
+        "published_at": "2026-12-17T08:48:00+09:00",
+        "id": "url:717d433fe71926b5406d",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "간밤 뉴욕 증시에서 반도체와 AI 관련주가 큰 폭으로 반등하며 3대 지수가 일제히 오름세로 마쳤다. 필라델피아 반도체지수가 약 6% 급등한 가운데 다우 지수 0.43%, S&P500 지수가 1.17% 상승했다. 이에 발맞추어 국내 증시에서도 반도체 및 AI 관련주가 강한 반등 흐름에 동참할지 주목된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "cstimes.com",
+        "title": "뉴욕 증시 , AI 반도체주 강세에 상승",
+        "description": "컨슈머타임스=전은정 기자 | 미국 뉴욕 증시 가 AI 반도체주 강세에 힘입어 상승했다. 16일... 10, 기술주 중심의 나스닥 종합지수는 342.07포인트(1.48%) 오른 2만3448.50에 각각 마감 했다. 마이크론 주가가...",
+        "url": "https://www.cstimes.com/news/articleView.html?idxno=732304",
+        "original_url": "https://www.cstimes.com/news/articleView.html?idxno=732304",
+        "published_at": "2026-12-17T08:46:00+09:00",
+        "id": "url:40578c9a13ce3764a9fe",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕 증시가 AI 반도체주 강세에 힘입어 상승 마감했다. 마이크론 주가 상승 등 반도체 종목 호조 속에 기술주 중심의 나스닥 종합지수는 전일 대비 342.07포인트(1.48%) 오른 2만3448.50을 기록했다. 반도체 업종 전반에 매수세가 쏠리며 시장 상승을 견인했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsprime.co.kr",
+        "title": "[해외시황] 뉴욕증시 , 애플·마이크론發 반도체 훈풍에 '반등'…나스닥...",
+        "description": "뉴욕증시 가 인공지능( AI ) 관련 반도체 주의 강세에 힘입어 일제히 반등했다. 애플과 마이크론의 대규모 메모리 반도체 공급 계약에 미국의 대중국 반도체 수출 확대 기대감까지 더해지면서 투자심리가 개선됐다....",
+        "url": "http://www.newsprime.co.kr/news/article.html?no=759602",
+        "original_url": "http://www.newsprime.co.kr/news/article.html?no=759602",
+        "published_at": "2026-12-17T08:44:00+09:00",
+        "id": "url:51e46a90f30c5f8d87ed",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시가 AI 관련 반도체주의 강세에 힘입어 일제히 반등했다. 애플과 마이크론의 대규모 메모리 반도체 공급 계약이 체결된 데다 미국의 대중국 반도체 수출 확대 기대감이 더해졌다. 이러한 긍정적 호재들이 복합적으로 작용하며 투자자들의 심리를 대폭 개선시켰다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "edaily.co.kr",
+        "title": "삼전닉스, 프리마켓서 4~5%대 급등…美 반도체 훈풍[특징주]",
+        "description": "간밤 뉴욕증시 에서 반도체 주가 일제히 강세를 나타낸 영향으로 해석된다. 특히 마이크론이 애플과 약... 반도체 수출 확대 의향을 밝힌 것으로 알려진 점도 호재로 작용했다. 미국 민주당이 발표한 인공지능( AI )...",
+        "url": "https://n.news.naver.com/mnews/article/018/0006426747?sid=101",
+        "original_url": "https://www.edaily.co.kr/News/Read?newsId=01905686645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "published_at": "2026-12-17T08:44:00+09:00",
+        "id": "url:8856897f0aa2bbee12bd",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "간밤 뉴욕증시의 반도체주 강세 영향으로 삼성전자와 SK하이닉스 등 국내 대표 반도체주가 프리마켓에서 4~5%대 급등세를 보였다. 마이크론과 애플의 대규모 계약 및 미국의 대중국 반도체 수출 확대 의향 발표가 호재로 작용했다. 미국발 AI 및 반도체 훈풍이 국내 특징주 상승 동력으로 가시화되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[뉴욕마켓워치] 애플·마이크론 끌고 소비가 밀고…주식·달러↑채권↓",
+        "description": "S&P의 발표 직후 국채금리는 2년물을 중심으로 전반적인 레벨을 낮추기도 했으나 증시 강세가 이어지자 다시 방향을 전환했다. 국제유가가 급등한 것도 약세 재료로 일조했다. 나스닥 은 1.48% 상승 마감 했다. 이달...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011",
+        "published_at": "2026-12-17T08:42:00+09:00",
+        "id": "url:5fe6fc61c379b2f6e755",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시가 애플과 마이크론 등 주요 기술주의 상승과 소비 호조에 힘입어 오름세를 보였다. 나스닥 지수가 1.48% 상승 마감한 반면, 증시 강세와 국제유가 급등 영향으로 국채금리는 다시 상승하며 채권 가격이 하락했다. 주식과 달러는 강세를 기록한 반면 국채는 약세를 보이는 등 자산별 차별화가 나타났다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kor.theasian.asia",
+        "title": "[오늘의 신문] 헌재 조희대 대법원장 탄핵 첫 전원평의·이재명 대통령...",
+        "description": "한편 16일 뉴욕증시 는 대중국 반도체 수출 확대 기대감과 AI 관련 기술주 반등에 힘입어 상승 마감했다.일본, 고유가에 11월 무역적자 약 10조원…7개월 연속 적자일본 재무성이 발표한 11월 무역통계 속보치에 따르면...",
+        "url": "http://kor.theasian.asia/archives/426041",
+        "original_url": "http://kor.theasian.asia/archives/426041",
+        "published_at": "2026-12-17T08:42:00+09:00",
+        "id": "url:e17596b833a0e49a134f",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "16일 뉴욕증시는 대중국 반도체 수출 확대 기대감과 AI 기술주 반등에 힘입어 상승 마감했다. 반면 글로벌 경제 측면에서는 고유가 여파로 일본의 11월 무역적자가 약 10조 원을 기록하며 7개월 연속 적자 행진을 이어갔다. 지정학적 변수와 반도체 이슈가 국가별 지표에 직접적인 영향을 미치고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "opinionnews.co.kr",
+        "title": "[ 증시 포인트] 상승 출발 기대...외국인 매도 축소 여부 주목",
+        "description": "08로 거래를 마쳤고, 기술주 중심의 나스닥 종합지수는 전일대비 342.07포인트(1.48%) 오른 2만3448.50으로 거래를 마감 했다. 국제유가는 3% 안팎의 급등세를 보였다. 미국 의 원유 재고 감소 소식과, 중동 지역에서...",
+        "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148479",
+        "original_url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148479",
+        "published_at": "2026-12-17T08:40:00+09:00",
+        "id": "url:682ccc47b2668ba7b03a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "기술주 중심의 나스닥 지수가 342.07포인트(1.48%) 오른 2만3448.50으로 장을 마감하며 국내 증시의 상승 출발 기대감을 높였다. 국제유가는 미국 원유 재고 감소와 중동 불안으로 3% 안팎 급등했다. 뉴욕증시 훈풍 속 국내 증시에서 외국인 매도세가 축소될 수 있을지가 핵심 관전 포인트다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jnilbo.com",
+        "title": "코스피, 美 반도체 훈풍에 반등 이어갈까…SK하이닉스 ADR 9% 급등",
+        "description": "한편, 이날 정규장 마감 기준 SK하이닉스는 자사주 76만1851주를 매입했으며, 지난 10월29일부터 누적... 17% 올랐고, 기술주 중심의 나스닥 종합지수는 1.48% 상승했다. 전날 국내 증시 반등의 계기가 됐던 미국 의 대중국...",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094415",
+        "original_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094415",
+        "published_at": "2026-12-17T08:39:00+09:00",
+        "id": "url:aa6bd85b9cf1a227d4d5",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 반도체 훈풍 속에 나스닥이 1.48% 상승하고 대중국 수출 기대가 높아지면서 SK하이닉스 ADR이 9% 급등했다. SK하이닉스는 정규장 마감 기준 자사주 76만1851주를 매입하며 수급 개선 노력을 지속했다. 미국발 기술주 반등 호재가 국내 코스피의 연이은 반등세로 이어질지 관심이 쏠린다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ajunews.com",
+        "title": "[마켓 프리뷰] 美반도체 랠리 재점화… 코스피 상승 동력 이어질까",
+        "description": "이날 코스피 는 전장보다 29.65포인트(0.59%) 오른 5,039.69로 장을 마쳤다. [사진=연합뉴스] 미국 반도체주가... 미국발 반도체 훈풍은 국내 증시에도 상승 동력으로 작용할 전망 이다. 개장 전 거래에서도 반도체 대형주의...",
+        "url": "https://www.ajunews.com/view/20261217082848930",
+        "original_url": "https://www.ajunews.com/view/20261217082848930",
+        "published_at": "2026-12-17T08:38:00+09:00",
+        "id": "url:5f35d78afb4cbb4607e3",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "코스피가 전장 대비 29.65포인트(0.59%) 오른 5,039.69로 장을 마감한 가운데 미국 반도체 랠리가 훈풍을 더하고 있다. 개장 전 거래에서도 국내 반도체 대형주들이 강세를 보이며 상승 동력을 입증했다. 미국 반도체 시장의 재점화된 랠리가 국내 증시에 추가적인 상승 모멘텀을 제공할 것으로 기대된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "issuenbiz.com",
+        "title": "뉴욕 증시 , 반도체주 급등에 일제히 반등… 나스닥 1.48%↑",
+        "description": "/사진=연합뉴스 미국 뉴욕 증시 가 반도체주 강세에 힘입어 일제히 상승 마감 했다. 미국 과 중국의 반도체... 스탠더드앤드푸어스(S&P)500지수는 1.17% 상승한 6974.08, 나스닥 종합지수는 1.48% 오른 2만3448.50을 기록했다. S...",
+        "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82760",
+        "original_url": "http://www.issuenbiz.com/news/articleView.html?idxno=82760",
+        "published_at": "2026-12-17T08:36:00+09:00",
+        "id": "url:4257c4edd3c373d4d345",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕 증시가 미국과 중국의 반도체 관련 이슈 및 반도체주 강세에 힘입어 일제히 상승 마감했다. S&P500 지수는 1.17% 상승한 6,974.08을 기록했고, 나스닥 지수는 1.48% 오른 2만3,448.50으로 장을 마쳤다. 기술주 전반에 매수세가 유입되며 지수 반등을 이끌었다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "제민일보",
+        "title": "뉴욕증시, AI·반도체 랠리에 반등…나스닥 1.5%↑·연간 수익률 플러스 회복 - 제민일보",
+        "description": "뉴욕증시, AI·반도체 랠리에 반등…나스닥 1.5%↑·연간 수익률 플러스 회복 제민일보",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DbEJCUjFPQ2pab3dsMTlKd3RtRU8tV0NsTTJyS3hkNzR0LWNPSDZ2dkduS3hsOGVvanBqelV6Mk9XWmhXbVEtMkh6VVRwYkRDemYzMEpmZGNsMW1OVng5cHpBWGVhRDA?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DbEJCUjFPQ2pab3dsMTlKd3RtRU8tV0NsTTJyS3hkNzR0LWNPSDZ2dkduS3hsOGVvanBqelV6Mk9XWmhXbVEtMkh6VVRwYkRDemYzMEpmZGNsMW1OVng5cHpBWGVhRDA?oc=5",
+        "published_at": "2026-12-17T07:09:16+09:00",
+        "id": "url:5fed693c46b51a4a203f",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시가 AI 및 반도체 섹터의 강렬한 랠리에 힘입어 일제히 반등했다. 특히 나스닥 지수는 1.5% 급등하며 연간 수익률 플러스를 회복했다. AI·반도체주에 대한 투심 개선이 지수의 강세 전환을 견인했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "연합뉴스",
+        "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑(종합) - 연합뉴스",
+        "description": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑(종합) 연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Rjgtd1dYWVdXTW9DOXRmOEx4U3NoNVpmQUNfYXFUTDJtTTJqLVpmcFcydXlVM3NoQXVCRktkTlpfR1pmSlBjdkZUUHJ0cVRVN2ZUdGZEYU5qMlnSAWBBVV95cUxPRHhKdk5nWG9fMjdnbUNWQkRUMTAzVjl4aEhPa1VySG1KTXRrQmQ1cTcybVRYMjZRNjYwekI1b3p2b2lFaTBQMU8zLWh3MzNJTDl3eGZ0Sk9MTV9SbExINVo?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Rjgtd1dYWVdXTW9DOXRmOEx4U3NoNVpmQUNfYXFUTDJtTTJqLVpmcFcydXlVM3NoQXVCRktkTlpfR1pmSlBjdkZUUHJ0cVRVN2ZUdGZEYU5qMlnSAWBBVV95cUxPRHhKdk5nWG9fMjdnbUNWQkRUMTAzVjl4aEhPa1VySG1KTXRrQmQ1cTcybVRYMjZRNjYwekI1b3p2b2lFaTBQMU8zLWh3MzNJTDl3eGZ0Sk9MTV9SbExINVo?oc=5",
+        "published_at": "2026-12-17T07:00:04+09:00",
+        "id": "url:f4db5299f678e5f0d4fa",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시 3대 지수가 AI 반도체주의 동반 강세에 일제히 상승 마감했다. 나스닥 지수는 1.5% 오르며 상승세를 주도했다. AI 반도체 종목들에 매수세가 집중되면서 시장 전반의 반등을 이끌었다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "아시아경제",
+        "title": "[뉴욕증시]기술주 급등에 일제히 상승 마감…나스닥 1.48% ↑ - 아시아경제",
+        "description": "[뉴욕증시]기술주 급등에 일제히 상승 마감…나스닥 1.48% ↑ 아시아경제",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMRUVyaUgxa1NXR3BNUy14enFGVDhLN2N6VG9ELVZYVTJXbUdzTWdSNGZBdEVYRTUxcTRVQ1ZOZVlzb001Ry12enlZb0FNLXN3cG1mUldHbWNBVVlpM3FTNQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMRUVyaUgxa1NXR3BNUy14enFGVDhLN2N6VG9ELVZYVTJXbUdzTWdSNGZBdEVYRTUxcTRVQ1ZOZVlzb001Ry12enlZb0FNLXN3cG1mUldHbWNBVVlpM3FTNQ?oc=5",
+        "published_at": "2026-12-17T06:49:08+09:00",
+        "id": "url:cec535dce75b8c783972",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "기술주 급등세에 힘입어 뉴욕증시가 일제히 상승세로 장을 마쳤다. 나스닥 지수는 1.48% 올랐다. 매수세가 유입되며 최근 주가 흐름을 끌어올렸다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "TheStreet",
+        "title": "Cathie Wood sells $48.3 million of tumbling semiconductor stock - TheStreet",
+        "description": "Cathie Wood sells $48.3 million of tumbling semiconductor stock TheStreet",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkFwcXFIdlBTZTVUQXNUbExZalREX3Y5bmtlTURUTDhxZ0ZXWGxnMS1vN21Wc20ydURSQzEtdTFlUmVYTE1sd19FQzRiRVVsLXF2ZURQZWpYN2JvRjctM01Pa2otMlpJbmRCN0ZqYVlzMUhBZ0NyVTc3TnlETUFTZEdvblN0QmdRanhvOTAwWDVJYmt6RllmcVkwOTVxU2VTS3dmTkpxRW1LLXZ6YXF5NmlmUTEtQXhP?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkFwcXFIdlBTZTVUQXNUbExZalREX3Y5bmtlTURUTDhxZ0ZXWGxnMS1vN21Wc20ydURSQzEtdTFlUmVYTE1sd19FQzRiRVVsLXF2ZURQZWpYN2JvRjctM01Pa2otMlpJbmRCN0ZqYVlzMUhBZ0NyVTc3TnlETUFTZEdvblN0QmdRanhvOTAwWDVJYmt6RllmcVkwOTVxU2VTS3dmTkpxRW1LLXZ6YXF5NmlmUTEtQXhP?oc=5",
+        "published_at": "2026-12-17T06:20:22+09:00",
+        "id": "url:e36f093ffc2593bfa577",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "캐시 우드(Cathie Wood)가 주가 하락세를 보이는 반도체 주식 4,830만 달러 규모를 매도했다. 주요 기술주 투자자의 대규모 매도 행보에 시장의 관심이 쏠리고 있다. 반도체 섹터 내 변동성에 따른 포트폴리오 조정으로 풀이된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Yahoo Finance",
+        "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+        "description": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+        "published_at": "2026-12-17T06:05:16+09:00",
+        "id": "url:8466d064a772170469af",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "트럼프가 반도체 분야에서 협력하기로 약속했다는 중국 측 발표 이후 엔비디아가 반도체주의 상승을 이끌었다. 미·중 간 반도체 협력 기대감이 부각되며 관련 섹터 전반에 매수세가 유입되었다. 엔비디아를 필두로 반도체 종목들이 강세를 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Simply Wall St",
+        "title": "3 AI Chip Stocks Retail Investors Are Watching After Nvidia Regulatory Pressure - Simply Wall St",
+        "description": "3 AI Chip Stocks Retail Investors Are Watching After Nvidia Regulatory Pressure Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW40MmRqTkVHbVBEb1lmSjZDa3M5QXBONkxqOXVuby1LRXhDX1oydVpjQ0NiaUZUNFJUYzdvdmJZUHZkY1NjSG9rUkpheVN0anhmSU1ZZllfc0pxTTQ5X0ZranhtWVVPaksxQTEtRHQwU0tGaE05UUg4amRCVXV4eG0xUWU4VkU4d3lHbWlNZUVkZTZ0aE14bTZmUkFvemZDaWw2b1hsdEF0a3ltaTQ4Y2pKV3RmWXZId245R2JodVU1OWFoX3J4R2RieVNlZWpqZC00SHZmWWdvd9IB3wFBVV95cUxPTmNyVFdOekFNOWlfUFZwQWw0dXprY3VfT01MWUoxNFMxTGxBZWI3UVJEckZxWU0zcWxpQ1VCeTY4dGM0Uk8wcFVhU2ZGekJ6eER5Y0ItSkIxM1pHeFpXTjI2clRPYUNwUkYwTjhBdlhoQWpUcGJsSTJJd0UwcEQtcmw1UEhOTEljSDByRGdjZkNiUFdlX21pSTlOVnlBRDU4U0g3VVBKY0pOT09lbXdEZVpqLWtHaHFkb0ZKRk5rZnlWeHdaeHVZZjkwbVJmUUpjTzRKT1ZKdzl3aUZqMnBv?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW40MmRqTkVHbVBEb1lmSjZDa3M5QXBONkxqOXVuby1LRXhDX1oydVpjQ0NiaUZUNFJUYzdvdmJZUHZkY1NjSG9rUkpheVN0anhmSU1ZZllfc0pxTTQ5X0ZranhtWVVPaksxQTEtRHQwU0tGaE05UUg4amRCVXV4eG0xUWU4VkU4d3lHbWlNZUVkZTZ0aE14bTZmUkFvemZDaWw2b1hsdEF0a3ltaTQ4Y2pKV3RmWXZId245R2JodVU1OWFoX3J4R2RieVNlZWpqZC00SHZmWWdvd9IB3wFBVV95cUxPTmNyVFdOekFNOWlfUFZwQWw0dXprY3VfT01MWUoxNFMxTGxBZWI3UVJEckZxWU0zcWxpQ1VCeTY4dGM0Uk8wcFVhU2ZGekJ6eER5Y0ItSkIxM1pHeFpXTjI2clRPYUNwUkYwTjhBdlhoQWpUcGJsSTJJd0UwcEQtcmw1UEhOTEljSDByRGdjZkNiUFdlX21pSTlOVnlBRDU4U0g3VVBKY0pOT09lbXdEZVpqLWtHaHFkb0ZKRk5rZnlWeHdaeHVZZjkwbVJmUUpjTzRKT1ZKdzl3aUZqMnBv?oc=5",
+        "published_at": "2026-12-17T05:11:54+09:00",
+        "id": "url:2cf8cb2373caa889ce52",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "엔비디아가 당국의 규제 압력에 직면하면서 개인 투자자들의 시선이 대체 AI 칩 종목으로 쏠리고 있다. 리테일 투자자들은 엔비디아의 규제 리스크 속에서 유망한 3개 AI 반도체주를 주목하고 있다. 규제 여파에 따른 종목별 차별화 움직임이 구체화되는 양상이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Seeking Alpha",
+        "title": "S&P 500 rises after two back-to-back negative sessions, Nasdaq struggles to stay up on the year - Seeking Alpha",
+        "description": "S&P 500 rises after two back-to-back negative sessions, Nasdaq struggles to stay up on the year Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUy1sZFcwNlJfUERJMWRsZ0RPQ0pTZXJYc2RhYS12aUpaLUhxM0xHV0tjN3QxejNDdnlIY2pxQ0o4X2JDY1ZWYzVobXV2V2VlZnQxc0tNTVNVQkhoUkJwR3NPcGw1ZVRIV3lGVU1meDVFblN3U0dDeEpBOFlqbEFHOFpoOXdKcHVhQUE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUy1sZFcwNlJfUERJMWRsZ0RPQ0pTZXJYc2RhYS12aUpaLUhxM0xHV0tjN3QxejNDdnlIY2pxQ0o4X2JDY1ZWYzVobXV2V2VlZnQxc0tNTVNVQkhoUkJwR3NPcGw1ZVRIV3lGVU1meDVFblN3U0dDeEpBOFlqbEFHOFpoOXdKcHVhQUE?oc=5",
+        "published_at": "2026-12-17T02:04:42+09:00",
+        "id": "url:f1285f78b942b93fd13f",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "S&P500 지수가 이틀 연속 하락세를 뒤로하고 반등에 성공했다. 반면 나스닥 지수는 연간 수익률 플러스를 유지하는 데 어려움을 겪고 있다. 시장 내 지수별 방향성이 갈리며 혼조세 양상이 이어지고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "CEO Economy",
+        "title": "[미국주식 분석] 나스닥 고점 대비 16% 급락, 오라클만 9% 급등… AI주 디커플링에 버블 경계론 - CEO Economy",
+        "description": "[미국주식 분석] 나스닥 고점 대비 16% 급락, 오라클만 9% 급등… AI주 디커플링에 버블 경계론 CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51eEZyUkdWa1JJbkxjajNZbzJJMHJNakxmNndYX1lOa295dUcxc3FCVkczU3RmX2paQnBuQVRsR2gwcjhMNGFrc2lqb2hIQWhqckJIQVpXX3FuelAzVWp6VkdLZmFJZw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51eEZyUkdWa1JJbkxjajNZbzJJMHJNakxmNndYX1lOa295dUcxc3FCVkczU3RmX2paQnBuQVRsR2gwcjhMNGFrc2lqb2hIQWhqckJIQVpXX3FuelAzVWp6VkdLZmFJZw?oc=5",
+        "published_at": "2026-12-16T21:09:51+09:00",
+        "id": "url:c52d35a1ed7281f015bf",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "나스닥 지수가 고점 대비 16% 급락한 가운데 오라클만 9% 급등하며 AI 관련주 내 디커플링 현상이 나타나고 있다. 종목 간 희비가 엇갈리면서 시장에서는 AI 버블에 대한 경계론이 다시 대두되고 있다. 주가 양극화 속에 투자자들의 주의가 요구된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sedaily.com",
+        "title": "엔화값 5개월만에 최저…日 외환시장 개입 ‘촉각’",
+        "description": "달러당 엔 환율 이 이틀 연속 162엔 선을 돌파하면서 미일 공동 시장 개입이 이뤄진 7월 말 이후 가장 높은... 연준은 지난 10일 연방공개시장위원회( FOMC ) 회의에서 연방기금 금리 (FFR) 목표 범위를 4.00~4.25%로 인상했다....",
+        "url": "https://n.news.naver.com/mnews/article/011/0004693537?sid=104",
+        "original_url": "https://www.sedaily.com/article/20127549?ref=naver",
+        "published_at": "2026-12-16T17:36:00+09:00",
+        "id": "url:5e3e0fcecf74b79e15b4",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "달러당 엔 환율이 이틀 연속 162엔 선을 돌파하며 엔화 가치가 5개월 만에 최저치로 떨어졌다. 이에 따라 일본 당국의 외환시장 개입 여부에 시장의 관심이 집중되고 있다.한편 미 연준은 FOMC 회의에서 연방기금 금리를 4.00~4.25%로 인상했다.",
         "summary_mode": "gemini_batch"
       }
     ],
