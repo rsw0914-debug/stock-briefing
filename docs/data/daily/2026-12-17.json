@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T10:33:27+09:00",
+  "updated_at": "2026-12-17T11:44:46+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -476,18 +476,8 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 반도체 훈풍 속 3대 지수 반등",
-      "summary": "애플과 마이크론의 85억 달러 계약 및 대중국 반도체 수출 확대 기대감에 힘입어 뉴욕증시 3대 지수와 필라델피아 반도체지수가 일제히 급등했다. 기술주 중심의 매수세가 유입되며 글로벌 증시 전반의 투자 심리가 크게 개선되었다.",
-      "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 반등…필라델피아 반도체지수 5.99% 급등",
-      "url": "http://www.kjdaily.com/article.php?aid=1797465026695688276",
-      "press": "kjdaily.com",
-      "published_at": "2026-12-17T08:54:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "美 반도체 랠리 직격탄…코스피 5100선 회복",
-      "summary": "미국 뉴욕증시의 AI 및 반도체주 반등 훈풍에 힘입어 코스피가 1~2%대 상승세를 기록하며 5100선을 재탈환했다. 삼성전자와 SK하이닉스 등 국내 대형 반도체주가 동반 강세를 보였으나 외국인과 기관의 수급 공방도 이어졌다.",
+      "headline": "애플·마이크론 계약 및 美 반도체 급등에 코스피 5,100선 회복",
+      "summary": "애플과 마이크론의 85억 달러 메모리 공급 계약 체결과 필라델피아 반도체지수 급등에 힘입어 뉴욕증시 기술주가 반등했습니다. 이에 연동되어 국내 삼성전자와 SK하이닉스 등 대형 반도체주가 강세를 보이며 코스피가 1.8% 상승해 5,100선을 탈환했으나 외국인의 순매도세는 지속되었습니다.",
       "impact_tag": "반도체",
       "source_title": "“애플·마이크론 85억달러 계약에 반도체 들썩”…코스피 1.8% 상승, 510...",
       "url": "https://n.news.naver.com/mnews/article/138/0002252432?sid=101",
@@ -496,34 +486,34 @@
       "session": "장중"
     },
     {
-      "headline": "애플·마이크론, 11.5조원 규모 메모리 동맹",
-      "summary": "애플과 마이크론이 약 11.5조 원 규모의 전략적 메모리 공급 협약을 체결하고 미국 내 저전력 D램 생산을 추진하기로 했다. 이번 계약은 AI 인프라 수요를 소비자용 제품으로 확장하는 계기가 되며 글로벌 반도체 업황에 호재로 작용했다.",
+      "headline": "자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대감에 장중 상한가",
+      "summary": "자화전자가 글로벌 휴머노이드 로봇 3사의 공급망 진입 기대감과 증권사 긍정적 보고서 발간에 힘입어 장중 상한가를 기록했습니다. 로봇 핵심 부품 공급 기대감이 고조되면서 휴머노이드 부품주 전반의 투자심리가 대폭 개선되는 모습입니다.",
       "impact_tag": "특징주",
-      "source_title": "애플·마이크론, 11.5조원 메모리 동맹…美서 저전력 D램 생산",
-      "url": "https://n.news.naver.com/mnews/article/031/0001084745?sid=105",
-      "press": "inews24.com",
-      "published_at": "2026-12-17T08:28:00+09:00",
-      "session": "장전"
+      "source_title": "[ 특징주 ] 자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대감에 상한...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306562",
+      "press": "widedaily.com",
+      "published_at": "2026-12-17T10:44:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "앤트로픽발 자금 이슈와 나스닥100 편입 대기",
-      "summary": "앤트로픽발 127억 달러 규모의 대규모 자금 이슈와 나스닥100 지수 편입을 앞두고 미국 증시의 단기 변동성 확대가 우려되고 있다. 이는 국내 반도체주의 외국인 수급 변동성에도 간접적인 영향을 미칠 것으로 전망된다.",
-      "impact_tag": "수급",
+      "headline": "조선주, LNG선 수주 잭팟과 美 함정 수주 기대감에 강세 지속",
+      "summary": "조선 업종이 대규모 LNG선 수주 소식과 미국 함정 수주에 대한 기대감으로 증시 변동성 속에서도 순항하고 있습니다. 장중 수급 측면에서는 기관이 1,982억 원을 순매수하며 지수 상승을 견인한 반면 외국인은 매도세를 보였습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "LNG선 '잭팟'에 美 함정 수주 기대까지…조선株, 증시 역풍에도 순항",
+      "url": "https://n.news.naver.com/mnews/article/088/0001046385?sid=101",
+      "press": "imaeil.com",
+      "published_at": "2026-12-17T11:08:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "앤트로픽 127억달러 이슈… 나스닥100 편입 앞두고 미 증시 변동성 우려",
+      "summary": "앤트로픽발 127억 달러 규모의 자금 이슈와 나스닥100 지수 편입을 앞두고 미국 기술주 시장의 변동성 확대가 우려되고 있습니다. 이는 미국 IT 기술주 흐름에 민감한 국내 대형 반도체주의 외국인 수급 변동성에도 영향을 미칠 것으로 예상됩니다.",
+      "impact_tag": "미국증시",
       "source_title": "앤트로픽발 '127억달러 블랙홀' … 나스닥100 편입 앞두고 증시 '비상'",
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750067.html",
       "press": "biz.newdaily.co.kr",
       "published_at": "2026-12-17T09:54:00+09:00",
       "session": "장중"
-    },
-    {
-      "headline": "뉴욕마켓워치: 주식·달러 강세 속 국채금리 상승",
-      "summary": "주요 기술주의 반등과 소비 호조에 힘입어 뉴욕증시와 달러화가 강세를 보인 반면, 증시 훈풍과 유가 급등 영향으로 국채금리는 상승하고 채권 가격은 하락했다. 자산 시장 전반에 걸쳐 차별화된 흐름이 나타났다.",
-      "impact_tag": "거시경제",
-      "source_title": "[뉴욕마켓워치] 애플·마이크론 끌고 소비가 밀고…주식·달러↑채권↓",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011",
-      "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-17T08:42:00+09:00",
-      "session": "장전"
     }
   ],
   "news": {
@@ -2119,6 +2109,111 @@
         "stage_badge": "장중",
         "ai_summary": "개인투자자들이 100조 원이 넘는 자금을 국내 시장에 투입한 배경과 영향에 대한 분석이 제기되었다. 단순 외국인 탓을 넘어선 국내 증시의 수급 구조와 개인 자금의 흐름이 주목받고 있다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "imaeil.com",
+        "title": "LNG선 '잭팟'에 美 함정 수주 기대까지…조선株, 증시 역풍에도 순항",
+        "description": "수급 측면에서는 기관 투자자들의 매수세가 두드러졌다. 기관 은 해당 지수 구성 종목을 1982억원어치 순매수했으며 개인도 187억원어치를 사들였다. 반면 외국인 은 2170억원어치를 팔아치웠다. 기관 은...",
+        "url": "https://n.news.naver.com/mnews/article/088/0001046385?sid=101",
+        "original_url": "https://www.imaeil.com/page/view/2026121710535508454",
+        "published_at": "2026-12-17T11:08:00+09:00",
+        "id": "url:827cee83ce02339d5165",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "조선주가 LNG선 수주 잭팟과 미국 함정 수주 기대감에 힘입어 증시 역풍 속에서도 순항하고 있습니다. 수급 측면에서는 기관이 1,982억 원, 개인이 187억 원어치를 순매수한 반면, 외국인은 2,170억 원어치를 매도했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "businesskorea.co.kr",
+        "title": "[개장 시황] 뉴욕발 반도체 훈풍에 코스피 5,100선 회복…외인 매도 vs 기...",
+        "description": "12월 17일 목요일 오전 국내 증시 는 간밤 미국 뉴욕 증시 에서 불어온 반도체 강세 훈풍을 타고 상승 출발한... 외국인 '팔자' 지속 vs 기관 ·개인 대응 엇갈려 오전 장중 수급 구도는 외국인 투자자의 연속 순매도...",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283990",
+        "original_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283990",
+        "published_at": "2026-12-17T11:02:00+09:00",
+        "id": "url:12a2c82af9423776cc00",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "뉴욕발 반도체 훈풍의 영향으로 국내 코스피가 상승 출발하며 5,100선을 회복했습니다. 다만 장중 수급 구도에서는 외국인의 연속 순매도 기조가 이어지는 가운데 기관과 개인의 대응이 엇갈리는 모습을 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "startuptoday.co.kr",
+        "title": "[오늘 증시 ] 美 메모리주 급등에 삼전·하이닉스 '방긋'…AI 불안 덜었다",
+        "description": "일시적 수급 요인이 작용했다\"며 \"분배금 약 3조1500억 원 중 보유 현금 외에 마련해야 하는 2조2000억 원은 최근 9거래일 외국인 누적 순매도액(11조4000억 원)의 20% 수준\"이라고 설명했다. 이어 \"18일 지급과 국내 ...",
+        "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822225",
+        "original_url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822225",
+        "published_at": "2026-12-17T10:58:00+09:00",
+        "id": "url:2ea84e7ae634152d26e0",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 메모리주 급등에 힘입어 삼성전자와 SK하이닉스 등 국내 반도체 종목들이 수혜를 입으며 AI 관련 불안을 덜었습니다. 또한 최근 외국인의 누적 순매도액과 분배금 지급 이슈 등 일시적인 수급 요인들이 증시에 영향을 미쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "job-post.co.kr",
+        "title": "[오늘의 증시 ] 코스피 2%대 급등…코스닥도 743선 상승",
+        "description": "99% 급등하면서 국내 반도체 및 소재·부품·장비 관련 종목에도 긍정적인 영향을 미친 것으로 풀이된다. 코스피와 코스닥 모두 상승세를 유지하는 가운데 외국인 과 기관 의 수급 변화가 오후 증시 흐름의 주요...",
+        "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245880",
+        "original_url": "https://www.job-post.co.kr/news/articleView.html?idxno=245880",
+        "published_at": "2026-12-17T10:58:00+09:00",
+        "id": "url:0c0a5e665114b79e88fc",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 2%대 급등하고 코스닥도 743선을 기록하며 동반 상승세를 나타냈습니다. 해외 반도체 관련주의 급등세가 국내 반도체 및 소부장 종목 전반에 긍정적인 영향을 미쳤으며, 향후 외국인과 기관의 수급 변화가 주요 변수로 꼽힙니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "upkoreanews.kr",
+        "title": "[오늘 증시 전망] 코스피 5,000선 회복에도 외국인 매도 지속…미국 반...",
+        "description": "순매도했고 기관 역시 매도 우위를 보였다. 외국인 의 연속적인 매도는 국내 증시 의 반등 지속성을 제한하는... 원·달러 환율 1,350원선 접근… 외국인 수급 부담 16일 원·달러 환율은 오후 3시 30분 전후 공개된 자료에서 1...",
+        "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101774",
+        "original_url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101774",
+        "published_at": "2026-12-17T10:47:00+09:00",
+        "id": "url:2cc990851743977ad273",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 5,000선을 회복했음에도 불구하고 외국인의 지속적인 매도세가 지수의 반등 지속성을 제한하고 있습니다. 원·달러 환율이 1,350원선에 접근하면서 외국인 투자자들의 수급 부담 요인으로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대감에 상한...",
+        "description": "자화전자가 장중 상한가 로 직행했다. 17일 오전 10시 19분 기준 유가증권시장에서 자화전자는 전 거래일... 이날 주가 급등 은 개장 전후로 발간된 증권사 보고서와 휴머노이드 로봇 부품주 전반의 투자심리 개선이...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306562",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306562",
+        "published_at": "2026-12-17T10:44:00+09:00",
+        "id": "url:0726fab7ad603f92a4e5",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "자화전자가 글로벌 휴머노이드 로봇 3사의 공급망 진입 기대감에 힘입어 장중 상한가를 기록했습니다. 증권사 보고서 발간과 더불어 휴머노이드 부품주 전반의 투자심리가 개선된 것이 주가 급등의 주요 배경으로 작용했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Livemint",
+        "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data - Livemint",
+        "description": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data Livemint",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOE5wZ1pfZ0FXQlVVNnlwa3N6QVFha19KZndiUXVUUThmMjdpc0xQTEpURGhGV2RDamI1UXZIWHgzYV9NUjU3Uno3OTBUSzdVQVBscnJ0QklvTzJvXzhNbDJEN3VMaXlobVRLdWZVeTNEaFZ3YWZMd2JRUG5oXzdwc3pHNG00VHlHYktLT2UzbWRJUXRrZEtvR195bExJMnY5LVA1RmhJS2RkQ3B0dVNSd0Fwcmg2bEFUNlJWQW9CZzhTRmdzbmxLblhRSi1iNzJKNE8tY0NYYlltMVdLWDJhYlcwSE9DSGk0STI3UDVMZ1p3RnlwaEN1cFNDbTBhX1lNeXBheVFmOTB5bFJBYnfSAZMCQVVfeXFMTzhUQTZaZzA2TTBCcnpsYkxxVlptbEhuNjFSbEcxb3lsVllyLUxrRlRLaTh6X1p5amVOclE0RU13THJ6QW0xZ09oR0ItczFmOGJMOHpwSzFXYlVUUElidXNNSlVoVnJuNWJ5Unlua0Q0bTBxcWRwSEVlUUhaR21RQm1pWk1ZQ2hwNktVQ3lYMU5nSk5VdXczMF9CN0JqZzZoWEcxM3c3eFJfYVhuZnFudnRhcWVqVE5rTVpnaTYybWh5YndfZVVtTUp1bXkwN1hwbUlwNWJrUGRnQmx5V1R6WVg4SVFtcnBVYWpuTWxQN3dwQjRLYmg2dFVXZGUtQnBOQnNjblF6T0w0Q043cUdhSnpLQkE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOE5wZ1pfZ0FXQlVVNnlwa3N6QVFha19KZndiUXVUUThmMjdpc0xQTEpURGhGV2RDamI1UXZIWHgzYV9NUjU3Uno3OTBUSzdVQVBscnJ0QklvTzJvXzhNbDJEN3VMaXlobVRLdWZVeTNEaFZ3YWZMd2JRUG5oXzdwc3pHNG00VHlHYktLT2UzbWRJUXRrZEtvR195bExJMnY5LVA1RmhJS2RkQ3B0dVNSd0Fwcmg2bEFUNlJWQW9CZzhTRmdzbmxLblhRSi1iNzJKNE8tY0NYYlltMVdLWDJhYlcwSE9DSGk0STI3UDVMZ1p3RnlwaEN1cFNDbTBhX1lNeXBheVFmOTB5bFJBYnfSAZMCQVVfeXFMTzhUQTZaZzA2TTBCcnpsYkxxVlptbEhuNjFSbEcxb3lsVllyLUxrRlRLaTh6X1p5amVOclE0RU13THJ6QW0xZ09oR0ItczFmOGJMOHpwSzFXYlVUUElidXNNSlVoVnJuNWJ5Unlua0Q0bTBxcWRwSEVlUUhaR21RQm1pWk1ZQ2hwNktVQ3lYMU5nSk5VdXczMF9CN0JqZzZoWEcxM3c3eFJfYVhuZnFudnRhcWVqVE5rTVpnaTYybWh5YndfZVVtTUp1bXkwN1hwbUlwNWJrUGRnQmx5V1R6WVg4SVFtcnBVYWpuTWxQN3dwQjRLYmg2dFVXZGUtQnBOQnNjblF6T0w0Q043cUdhSnpLQkE?oc=5",
+        "published_at": "2026-12-16T21:19:23+09:00",
+        "id": "url:8e59ed85d3ca681ef254",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 증시에서 엔비디아, 앤스로픽 등 주요 반도체 및 기술주가 강세를 보이면서 나스닥 선물 지수가 상승했습니다. 시장은 소매판매 및 PMI 경제 지표 발표를 앞두고 긍정적인 투자 분위기를 이어가고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -2150,5 +2245,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-17T10:33:27+09:00"
+  "news_synced_at": "2026-12-17T11:44:46+09:00"
 }
