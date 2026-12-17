@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T16:57:18+09:00",
+  "updated_at": "2026-12-17T17:51:56+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3417,53 +3417,53 @@
   },
   "key_news": [
     {
-      "headline": "[ 마감시황 ] 코스피 2.26% 올라 5153.66···이틀 연속 상승해 5100선 회복",
-      "summary": "코스피가 미국 기술주 반등에 힘입어 전 거래일 대비 2.26% 오른 5153.66을 기록하며 이틀 연속 상승해 5100선을 회복했다. 코스닥 지수 역시 1.49% 상승한 743.46으로 장을 마감하며 국내 증시가 동반 강세를 보였다.",
-      "impact_tag": "시장주요",
-      "source_title": "[ 마감시황 ] 코스피 2.26% 올라 5153.66···이틀 연속 상승해 5100선 회복",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751033",
-      "press": "polinews.co.kr",
-      "published_at": "2026-12-17T16:44:00+09:00",
+      "headline": "美 반도체 랠리 훈풍에 코스피 2.26% 급등… 5,150선 회복",
+      "summary": "간밤 미국 증시의 반도체 및 AI 관련주 급등 훈풍으로 코스피가 2.26% 상승한 5,153.66에 마감했습니다. 삼성전자와 SK하이닉스 등 대형 반도체주가 강세를 주도했으며 기관이 8,000억 원 이상 순매수하며 지수를 이끌었습니다. 다만 외국인은 10거래일 연속 순매도를 이어가 수급 부담으로 남았습니다.",
+      "impact_tag": "반도체",
+      "source_title": "코스피, 美반도체 훈풍에 2.26%↑…3거래일 만에 5100선 회복",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103427",
+      "press": "newsian.co.kr",
+      "published_at": "2026-12-17T17:10:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "코스피, 미국 기술주 훈풍에 2%대 상승…5100선 회복",
-      "summary": "코스피는 미국 기술주 강세와 기관 투자자의 매수세 유입으로 2%대 상승하며 5100선을 되찾았다. 다만 외국인의 지속적인 매도세로 인해 수급 부담은 여전히 잔존하고 있는 상황이다.",
-      "impact_tag": "시장주요",
-      "source_title": "코스피, 미국 기술주 훈풍에 2%대 상승…5100선 회복",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1324645&inflow=N",
-      "press": "newstomato.com",
-      "published_at": "2026-12-17T16:44:00+09:00",
+      "headline": "해약환급금준비금 규제 완화 기대에 손해보험·생명보험주 동반 강세",
+      "summary": "금융당국의 해약환급금준비금 적립 부담 완화 및 배당 규제 개편 기대감에 보험주가 일제히 급등했습니다. 현대해상이 16% 이상 치솟고 삼성화재, 한화손해보험 등이 동반 상승하며 손해보험 및 생명보험 테마가 강세 섹터 상위에 올랐습니다. 외국인과 기관의 순매수세가 유입되며 주가 상승을 견인했습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ET 특징주 ] 해약환급금준비금 적립 부담 완화 개편에 수혜 기대감… 보...",
+      "url": "https://n.news.naver.com/mnews/article/030/0003497966?sid=101",
+      "press": "etnews.com",
+      "published_at": "2026-12-17T11:15:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "AI발 해킹 우려 및 보안 취약성 부각에 정보보안 관련주 폭발적 급등",
+      "summary": "AI 기술 확대에 따른 해킹 공포와 정보 보안 취약성 우려가 커지면서 관련 테마주로 투자자들의 매수세가 대거 쏠렸습니다. 안랩이 19% 이상 급등한 것을 비롯해 엔키화이트햇, 벨로크 등 주요 보안 종목들이 일제히 두 자릿수 상승률을 기록했습니다. 반도체 변동성 속 차별화된 수급 호조가 나타났습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "\"해킹 공포에 보안주 들썩\"…안랩 19%·엔키화이트햇 11%↑[ 특징주 ]",
+      "url": "https://n.news.naver.com/mnews/article/119/0003167522?sid=101",
+      "press": "dailian.co.kr",
+      "published_at": "2026-12-17T11:02:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "SK하이닉스 자사주 4000만 주 매입 완료… 향후 수급 향방 주목",
+      "summary": "SK하이닉스가 자사주 4,000만 주 매입을 마무리하며 외국인의 매도 물량을 흡수하고 증시 하단을 지지했습니다. 자사주 매입 일정이 종료됨에 따라 연말 및 내년 초 수급 공백을 기관과 외국인의 매수세가 얼마나 메울 수 있을지가 향후 주가의 핵심 변수로 떠올랐습니다.",
+      "impact_tag": "수급",
+      "source_title": "자사주 4000만주 사들인 SK하이닉스…내년 초 추가 매입이 변수",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515384",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2026-12-17T17:08:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "반도체 흔들릴 때 40% 점프…'AI 보안쇼크'에 웃는 IT서비스",
-      "summary": "AI 투자 불확실성과 외국인 매도세로 반도체 중심의 국내 증시가 흔들리는 가운데 대형 IT서비스사와 중소형 보안주가 폭발적인 주가 상승세를 기록했다. AI 보안 쇼크 반사이익과 투자 편의성이 수급 개선을 이끌었다는 분석이다.",
-      "impact_tag": "시장주요",
-      "source_title": "반도체 흔들릴 때 40% 점프…'AI 보안쇼크'에 웃는 IT서비스",
-      "url": "https://n.news.naver.com/mnews/article/008/0005456899?sid=101",
-      "press": "mt.co.kr",
-      "published_at": "2026-12-17T16:42:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "[오늘의 주목주] '해약환급금준비금 완화 기대' 삼성화재 주가 8%대 올라...",
-      "summary": "삼성화재 주가가 해약환급금준비금 완화 기대감에 힘입어 8%대 강세를 나타냈다. 17일 거래에서 외국인이 344억 원, 기관 투자자가 891억 원을 각각 순매수하며 주가를 끌어올린 반면 개인은 1,321억 원어치를 순매도했다.",
-      "impact_tag": "시장주요",
-      "source_title": "[오늘의 주목주] '해약환급금준비금 완화 기대' 삼성화재 주가 8%대 올라...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454757",
-      "press": "businesspost.co.kr",
-      "published_at": "2026-12-17T16:40:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "코스피, 美 반도체주 급등에 이틀 연속 상승…5100선 회복",
-      "summary": "미국 증시의 반도체주 급등에 힘입어 코스피가 이틀 연속 상승하며 5100선을 회복했다. 외국인은 10거래일 연속 매도 우위를 보였으나, 직전 9거래일간 일평균 순매도 규모가 1조 2,718억 원이었던 점과 비교하면 매도세는 한층 완화된 양상이다.",
-      "impact_tag": "시장주요",
-      "source_title": "코스피, 美 반도체주 급등에 이틀 연속 상승…5100선 회복",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=734321",
-      "press": "hidomin.com",
-      "published_at": "2026-12-17T16:38:00+09:00",
+      "headline": "휴머노이드 로봇 프레임 수주 소식에 삼기·자화전자 등 상한가 기록",
+      "summary": "삼기가 글로벌 로봇 기업으로부터 휴머노이드 상체 프레임 추가 수주 소식을 전하면서 상한가로 직행했습니다. 자화전자, 대호특수강 등 로봇 공급망 관련 기대감이 부각된 종목들도 동반 상한가를 기록하며 로봇 부품 및 공급망 테마에 대한 강한 매수세를 입증했습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 오늘 의 특징주 ] 삼기·자화전자 상한가 …휴머노이드 로봇 공급망 기대...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327193",
+      "press": "ppss.kr",
+      "published_at": "2026-12-17T17:46:00+09:00",
       "session": "본장"
     }
   ],
@@ -5827,6 +5827,96 @@
         "stage_badge": "본장",
         "ai_summary": "12월 17일 마감시황에 따르면 코스피는 2.26% 상승한 5153, 코스닥은 1.49% 상승한 743으로 동반 급등 마감했다. 특히 보안주의 폭발적인 반등세가 두드러진 하루였다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ppss.kr",
+        "title": "[ 오늘 의 특징주 ] 삼기·자화전자 상한가 …휴머노이드 로봇 공급망 기대...",
+        "description": "17일 국내 증시에서는 삼기(122350), 자화전자(033240), 대호특수강(021040), 대호특수강우(021045) 등이 상한가 를 기록했다. 삼기는 글로벌 로봇기업으로부터 휴머노이드 상체 프레임을 추가 수주했다는 소식에 급등 했고...",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=327193",
+        "original_url": "https://www.ppss.kr/news/articleView.html?idxno=327193",
+        "published_at": "2026-12-17T17:46:00+09:00",
+        "id": "url:eb3bc6c8eae56466645d",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "17일 국내 증시에서 삼기, 자화전자, 대호특수강 등이 상한가를 기록했다. 특히 삼기는 글로벌 로봇기업으로부터 휴머노이드 상체 프레임 추가 수주 소식이 전해지며 강세를 보였다. 로봇 공급망에 대한 시장의 기대감이 주가 급등을 이끌었다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "namdonews.com",
+        "title": "[ 마감시황 ] 코스피 , 3거래일 만에 5,100대 회복…2.26% 오른 5,153.66 마감",
+        "description": "코스닥 도 1%대 상승했고, 삼성전자와 SK하이닉스는 나란히 올랐다. 한국거래소에 따르면 이날 코스피 는 전 거래일보다 113.97포인트(2.26%) 오른 5,153.66에 장을 마감 했다. 전날 0.59% 반등한 데 이어 이틀째...",
+        "url": "https://www.namdonews.com/news/articleView.html?idxno=932654",
+        "original_url": "https://www.namdonews.com/news/articleView.html?idxno=932654",
+        "published_at": "2026-12-17T17:10:00+09:00",
+        "id": "url:b19db3070b88b6876f5c",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피 지수가 전 거래일 대비 113.97포인트(2.26%) 오른 5,153.66에 마감하며 3거래일 만에 5,100대를 회복했다. 삼성전자와 SK하이닉스가 나란히 상승세를 보였으며, 코스닥 지수도 1%대 오르며 이틀 연속 반등 흐름을 이어갔다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsian.co.kr",
+        "title": "코스피, 美반도체 훈풍에 2.26%↑…3거래일 만에 5100선 회복",
+        "description": "이날 국내 증시 의 상승 배경은 미국 반도체 업종의 투자심리 회복이다. 간밤 뉴욕 증시 에서 다우존스30... 다만 외국인 의 수급 은 두 종목 간 엇갈렸다. 외국인 은 삼성전자를 4235억원어치 순매도한 반면...",
+        "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103427",
+        "original_url": "https://www.newsian.co.kr/news/articleView.html?idxno=103427",
+        "published_at": "2026-12-17T17:10:00+09:00",
+        "id": "url:ba2b54c673a5d7b80ae1",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국 반도체 업종의 투자심리 회복에 힘입어 코스피가 2.26% 상승하며 3거래일 만에 5,100선을 회복했다. 다만 외국인 수급은 종목별로 엇갈려, 삼성전자는 4,235억 원을 순매도한 반면 SK하이닉스 등에는 다른 수급 양상을 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pinpointnews.co.kr",
+        "title": "자사주 4000만주 사들인 SK하이닉스…내년 초 추가 매입이 변수",
+        "description": "연말 국내 증시 의 수급 에 변화가 예상된다. 외국인 의 매도 물량을 받아내며 주가와 코스피를 뒷받침했던... 연말 증시 의 관건은 SK하이닉스가 빠진 매수 공백을 외국인 과 기관 의 수급 이 얼마나 메울 수 있느냐다....",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515384",
+        "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515384",
+        "published_at": "2026-12-17T17:08:00+09:00",
+        "id": "url:47f4783d4ee020f6df05",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "SK하이닉스가 자사주 4,000만 주를 매입해 외국인 매도세를 흡수하고 증시를 받쳤으나 내년 초 추가 매입 여부가 변수로 떠올랐다. 연말 증시의 관건은 SK하이닉스의 매수 공백을 외국인과 기관의 수급이 얼마나 메울 수 있는지에 달려 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "businesskorea.co.kr",
+        "title": "[ 마감 시황 ] 코스피 , 미국발 AI·반도체 랠리에 2.26% 급등한 5,150선 안착...",
+        "description": "17일 한국거래소에 따르면 코스피 지수는 전 거래일(5,039.69)보다 113.97포인트(2.26%) 오른 5,153.66으로 장을... 27%) 등 일부 2차전지 관련주도 차익 매물이 나오며 하락 마감 했다. 코스닥 시장에서는 SK하이닉스와...",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284045",
+        "original_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284045",
+        "published_at": "2026-12-17T17:00:00+09:00",
+        "id": "url:2a219da79722cf12fa1b",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국발 AI 및 반도체 랠리에 힘입어 코스피가 전 거래일 대비 113.97포인트(2.26%) 급등한 5,153.66으로 5,150선에 안착했다. 반면 일부 2차전지 관련주는 차익 실현 매물이 출회되며 하락해 종목별 차별화 장세가 나타났다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yonhapnewstv.co.kr",
+        "title": "반도체 훈풍에 코스피 상승 마감 …5,100선 회복",
+        "description": "상승 마감 했습니다. 국내 대형 반도체주가 나란히 상승하면서 5,100선을 지켰는데요. 자세한 마감 시황 ... 08% 오른 122만4,000원으로 마감 했습니다. 코스피 강세에 코스닥 도 동반 상승하며 어제(16일)보다 1.49% 오른...",
+        "url": "https://n.news.naver.com/mnews/article/422/0000937335?sid=101",
+        "original_url": "http://www.yonhapnewstv.co.kr/news/MYH20261217165627EXE",
+        "published_at": "2026-12-17T16:57:00+09:00",
+        "id": "url:1b2ce33fa0b575b4b27e",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "국내 대형 반도체주의 동반 상승에 힘입어 코스피가 5,100선을 회복하며 상승 마감했다. 코스닥 지수 역시 전 거래일 대비 1.49% 오른 122만 4,000원으로 마감하며 반도체 훈풍 속에 증시 전반이 강세를 보였다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -5875,5 +5965,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-17T16:57:18+09:00"
+  "news_synced_at": "2026-12-17T17:51:56+09:00"
 }
