@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T12:39:18+09:00",
+  "updated_at": "2026-12-17T13:42:54+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3090,39 +3090,29 @@
   },
   "key_news": [
     {
-      "headline": "[ET 특징주 ] 해약환급금준비금 적립 부담 완화 개편에 수혜 기대감… 보...",
-      "summary": "해약환급금준비금 적립 부담 완화 개편 기대감에 보험 관련주가 일제히 강세를 보이고 있다. 17일 오전 현대해상이 전 거래일 대비 16.04% 상승한 4만 4850원에 거래 중이며, 한화손해보험(12.71%), 삼성화재(6.56%), DB손해보험(5.02%) 등 주요 손해보험사 주가도 동반 상승세를 나타냈다.",
-      "impact_tag": "시장주요",
-      "source_title": "[ET 특징주 ] 해약환급금준비금 적립 부담 완화 개편에 수혜 기대감… 보...",
-      "url": "https://n.news.naver.com/mnews/article/030/0003497966?sid=101",
-      "press": "etnews.com",
-      "published_at": "2026-12-17T11:15:00+09:00",
+      "headline": "뉴욕증시, 애플·마이크론 호재에 반도체주 급등",
+      "summary": "미국 뉴욕증시에서 애플과 마이크론의 85억 달러 규모 메모리 계약 및 대중국 반도체 수출 확대 기대감에 힘입어 나스닥이 1.48% 상승했다. 필라델피아 반도체지수가 5.99% 급등하는 등 기술주 중심의 매수세가 유입되며 글로벌 증시 전반에 훈풍을 불어넣었다.",
+      "impact_tag": "미국증시",
+      "source_title": "뉴욕 증시 반등…필라델피아 반도체지수 5.99% 급등",
+      "url": "http://www.kjdaily.com/article.php?aid=1797465026695688276",
+      "press": "kjdaily.com",
+      "published_at": "2026-12-17T08:54:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "미국발 반도체 훈풍에 코스피 5,100선 회복",
+      "summary": "뉴욕증시 반도체 랠리의 영향으로 코스피가 5,100선을 회복하며 강세 흐름을 나타냈다. 삼성전자와 SK하이닉스 등 대형 반도체주가 상승을 주도했으나, 외국인 투자자의 연속 순매도 기조가 이어지며 수급 공방이 펼쳐졌다.",
+      "impact_tag": "반도체",
+      "source_title": "미국발 AI·반도체 훈풍…코스피 5,100선 흐름",
+      "url": "https://n.news.naver.com/mnews/article/422/0000937219?sid=101",
+      "press": "yonhapnewstv.co.kr",
+      "published_at": "2026-12-17T13:30:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "LNG선 '잭팟'에 美 함정 수주 기대까지…조선株, 증시 역풍에도 순항",
-      "summary": "조선주가 LNG선 수주 잭팟과 미국 함정 수주 기대감에 힘입어 증시 역풍 속에서도 순항하고 있습니다. 수급 측면에서는 기관이 1,982억 원, 개인이 187억 원어치를 순매수한 반면, 외국인은 2,170억 원어치를 매도했습니다.",
-      "impact_tag": "시장주요",
-      "source_title": "LNG선 '잭팟'에 美 함정 수주 기대까지…조선株, 증시 역풍에도 순항",
-      "url": "https://n.news.naver.com/mnews/article/088/0001046385?sid=101",
-      "press": "imaeil.com",
-      "published_at": "2026-12-17T11:08:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "[개장 시황] 뉴욕발 반도체 훈풍에 코스피 5,100선 회복…외인 매도 vs 기...",
-      "summary": "뉴욕발 반도체 훈풍의 영향으로 국내 코스피가 상승 출발하며 5,100선을 회복했습니다. 다만 장중 수급 구도에서는 외국인의 연속 순매도 기조가 이어지는 가운데 기관과 개인의 대응이 엇갈리는 모습을 보였습니다.",
-      "impact_tag": "시장주요",
-      "source_title": "[개장 시황] 뉴욕발 반도체 훈풍에 코스피 5,100선 회복…외인 매도 vs 기...",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283990",
-      "press": "businesskorea.co.kr",
-      "published_at": "2026-12-17T11:02:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "\"해킹 공포에 보안주 들썩\"…안랩 19%·엔키화이트햇 11%↑[ 특징주 ]",
-      "summary": "해킹 공포가 확산하면서 정보보안 관련주 전반으로 투자자들의 매수세가 몰리고 있다. 17일 오전 안랩은 전 거래일 대비 19.18%(4만 7000원) 급등한 29만 2000원에 거래되고 있으며, 엔키화이트햇을 비롯한 주요 보안 종목들도 10% 이상 상승하며 동반 강세를 시현 중이다.",
-      "impact_tag": "시장주요",
+      "headline": "해킹 공포 확산 속 안랩 등 정보보안주 급등",
+      "summary": "AI발 해킹 공포와 보안 취약성 우려가 고조되면서 안랩과 엔키화이트햇 등 주요 정보보안 관련주들이 두 자릿수 급등세를 기록했다. 증권가에서는 AI 인프라주와 차별화된 보안 테마 중심의 접근이 유효하다고 진단했다.",
+      "impact_tag": "강세섹터",
       "source_title": "\"해킹 공포에 보안주 들썩\"…안랩 19%·엔키화이트햇 11%↑[ 특징주 ]",
       "url": "https://n.news.naver.com/mnews/article/119/0003167522?sid=101",
       "press": "dailian.co.kr",
@@ -3130,13 +3120,23 @@
       "session": "장중"
     },
     {
-      "headline": "[오늘 증시 ] 美 메모리주 급등에 삼전·하이닉스 '방긋'…AI 불안 덜었다",
-      "summary": "미국 메모리주 급등에 힘입어 삼성전자와 SK하이닉스 등 국내 반도체 종목들이 수혜를 입으며 AI 관련 불안을 덜었습니다. 또한 최근 외국인의 누적 순매도액과 분배금 지급 이슈 등 일시적인 수급 요인들이 증시에 영향을 미쳤습니다.",
-      "impact_tag": "시장주요",
-      "source_title": "[오늘 증시 ] 美 메모리주 급등에 삼전·하이닉스 '방긋'…AI 불안 덜었다",
-      "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822225",
-      "press": "startuptoday.co.kr",
-      "published_at": "2026-12-17T10:58:00+09:00",
+      "headline": "해약환급금준비금 개편 기대감에 손해보험주 강세",
+      "summary": "당국의 해약환급금준비금 적립 부담 완화 개편 기대감에 힘입어 현대해상과 한화손해보험 등 주요 보험주가 일제히 급등했다. 규제 완화 수혜가 가시화되면서 투자자들의 매수세가 집중되며 손해보험 및 생명보험 테마 상승을 이끌었다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ET 특징주 ] 해약환급금준비금 적립 부담 완화 개편에 수혜 기대감… 보...",
+      "url": "https://n.news.naver.com/mnews/article/030/0003497966?sid=101",
+      "press": "etnews.com",
+      "published_at": "2026-12-17T11:15:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대",
+      "summary": "자화전자가 글로벌 휴머노이드 로봇 3사의 공급망 진입 기대감이 부각되며 장중 상한가를 기록하는 등 강한 매수세가 유입됐다. 증권사 호평과 함께 로봇 부품 테마 전반의 투자심리가 동반 개선되는 모습을 보였다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] 자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대감에 상한...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306562",
+      "press": "widedaily.com",
+      "published_at": "2026-12-17T10:44:00+09:00",
       "session": "장중"
     }
   ],
@@ -4898,6 +4898,36 @@
         "stage_badge": "장중",
         "ai_summary": "코스닥 시장의 반등과 맞물려 안랩과 휴네시온 등 국내 정보보안 관련주가 동반 급등하고 있다. 매수세 유입으로 종목 전반이 강세를 시현 중이나, 이번 상승을 견인한 구체적인 신규 공시나 개별 명확한 호재는 확인되지 않은 상태다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 벨로크, 해킹 우려 속 정보 보안주 급등에 11%대 상승",
+        "description": "지난 16일 보도에 따르면 양현경 iM증권 연구원은 AI 인프라 관련주 가 약세를 보이는 반면 AI 관련 보안주 는 양호한 장세를 나타내고 있어 두 분야를 차별화해 접근할 필요가 있다고 진단했다. 임은혜 삼성증권...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306570",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306570",
+        "published_at": "2026-12-17T13:34:00+09:00",
+        "id": "url:43fabae466c9ec4ca376",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "벨로크가 해킹 우려와 정보 보안주 급등세에 힘입어 11% 이상 상승했다. 증권가에서는 AI 인프라주가 약세를 보이는 반면 AI 보안주는 양호한 흐름을 보여 차별화된 접근이 필요하다고 진단했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yonhapnewstv.co.kr",
+        "title": "미국발 AI·반도체 훈풍…코스피 5,100선 흐름",
+        "description": "수급 별로는 외국인 투자자들이 10거래일 연속 순매도 행진을 이어가고 있지만, 기관 이 지수 상승을 뒷받침하고 있습니다. 오늘(17일) 국내 증시 를 끌어올린 건 간밤 미국 증시 에서 확인된 반도체주 강세입니다. 애플과...",
+        "url": "https://n.news.naver.com/mnews/article/422/0000937219?sid=101",
+        "original_url": "http://www.yonhapnewstv.co.kr/news/MYH20261217132926Nou",
+        "published_at": "2026-12-17T13:30:00+09:00",
+        "id": "url:4214c7ed45a1dda293cd",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국발 AI와 반도체 훈풍에 힘입어 코스피가 강세를 보였다. 외국인 투자자들이 10거래일 연속 순매도를 지속한 가운데, 기관이 매수세를 보이며 지수 상승을 이끌었다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -4929,5 +4959,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-17T11:44:46+09:00"
+  "news_synced_at": "2026-12-17T13:42:54+09:00"
 }
