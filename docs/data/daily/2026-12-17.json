@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T09:00:42+09:00",
+  "updated_at": "2026-12-17T09:05:59+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -476,8 +476,8 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시 AI 반도체 훈풍에 반등…필라델피아 반도체지수 5.99% 급등",
-      "summary": "뉴욕증시 3대 지수가 AI 및 반도체주의 강력한 매수세에 힘입어 일제히 상승 마감했습니다. 필라델피아 반도체지수가 5.99% 폭등하고 나스닥 지수가 1.48% 오르는 등 기술주 중심의 반등세가 시장 전반의 투자심리를 대폭 개선시켰습니다.",
+      "headline": "애플·마이크론 호재에 뉴욕증시 반등 및 필반지수 급등",
+      "summary": "애플과 마이크론의 85억 달러 규모 공급 계약과 대중국 반도체 수출 확대 기대감에 힘입어 뉴욕증시 3대 지수가 일제히 상승했다. 특히 필라델피아 반도체지수가 5.99% 급등하며 기술주 중심의 강력한 반도체 랠리를 주도했다.",
       "impact_tag": "미국증시",
       "source_title": "뉴욕 증시 반등…필라델피아 반도체지수 5.99% 급등",
       "url": "http://www.kjdaily.com/article.php?aid=1797465026695688276",
@@ -486,8 +486,28 @@
       "session": "장전"
     },
     {
-      "headline": "애플·마이크론 11.5조원 메모리 동맹…미국서 저전력 D램 생산",
-      "summary": "애플과 마이크론이 85억 달러(약 11.5조 원) 규모의 전략적 메모리 공급 협약을 체결하고 미국에서 저전력 D램을 생산합니다. 마이크론은 AI 인프라 중심의 수요를 소비자용 제품으로 확장하는 계기를 마련하며 반도체 업종 전반의 랠리를 주도했습니다.",
+      "headline": "미국발 반도체 훈풍에 국내 대형주 프리마켓 강세",
+      "summary": "간밤 뉴욕증시의 반도체주 급등 훈풍이 국내 시장으로 유입되며 삼성전자와 SK하이닉스 등 국내 대표 반도체주가 프리마켓에서 3~5%대 급등세를 기록했다. 외국인 매도 축소와 함께 국내 코스피 반등 기대감을 한층 높이고 있다.",
+      "impact_tag": "반도체",
+      "source_title": "삼전닉스, 프리마켓서 4~5%대 급등…美 반도체 훈풍[특징주]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426747?sid=101",
+      "press": "edaily.co.kr",
+      "published_at": "2026-12-17T08:44:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "뉴욕증시 상승 속 달러화 강세 및 국채금리 상승",
+      "summary": "주요 기술주 상승과 소비 호조로 뉴욕증시와 달러화가 강세를 보인 반면, 증시 반등과 유가 상승 여파로 미국 국채금리는 상승하고 채권 가격은 하락했다. 자산별 차별화 장세와 함께 연준의 추가 긴축 경계감이 공존하고 있다.",
+      "impact_tag": "거시경제",
+      "source_title": "[뉴욕마켓워치] 애플·마이크론 끌고 소비가 밀고…주식·달러↑채권↓",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450011",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-17T08:42:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "애플-마이크론 11.5조원 규모 메모리 동맹 체결",
+      "summary": "애플과 마이크론이 약 11.5조원 규모의 전략적 메모리 공급 협약을 맺고 미국 내에서 저전력 D램을 생산하기로 했다. 이는 AI 인프라 중심의 수요가 소비자용 제품으로 확장되는 계기로 작용하며 반도체 업종 전반에 호재가 됐다.",
       "impact_tag": "반도체",
       "source_title": "애플·마이크론, 11.5조원 메모리 동맹…美서 저전력 D램 생산",
       "url": "https://n.news.naver.com/mnews/article/031/0001084745?sid=105",
@@ -496,33 +516,13 @@
       "session": "장전"
     },
     {
-      "headline": "美 반도체 훈풍에 삼전·SK하이닉스 프리마켓서 4~5%대 급등",
-      "summary": "간밤 뉴욕증시의 반도체주 강세에 힘입어 삼성전자와 SK하이닉스 등 국내 대표 반도체주가 프리마켓에서 4~5%대 급등세를 보였습니다. 미중 반도체 교역 확대 기대와 마이크론 대형 계약 호재가 더해지며 국내 증시 상승 동력으로 가시화되고 있습니다.",
-      "impact_tag": "특징주",
-      "source_title": "삼전닉스, 프리마켓서 4~5%대 급등…美 반도체 훈풍[특징주]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006426747?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-17T08:44:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축 경계감",
-      "summary": "뉴욕증시 반등에도 불구하고 달러화 가치가 21개월 만에 최고치를 기록하고 미국 국채 수익률이 상승했습니다. 국제유가 급등과 AI 인프라 투자에 따른 인플레이션 우려가 지속되면서 연준의 추가 긴축 가능성에 대한 경계감과 안전자산 선호가 이어졌습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "[채권/외환] 달러 21개월래 최고·美 국채 수익률 상승…연준 추가 긴축...",
-      "url": "https://www.newspim.com/news/view/20261217000051",
-      "press": "newspim.com",
-      "published_at": "2026-12-17T07:21:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "나스닥 반등에도 비트코인 4만3천달러대 부진…코인 시장 차별화",
-      "summary": "미국 뉴욕증시가 나스닥 1.48% 상승 등 기술주 중심으로 반등에 성공했으나 가상자산 시장은 부진을 면치 못했습니다. 양자컴 보안 우려와 금리 인상 전망에 투심이 위축되며 비트코인이 4만3천달러대에 머무는 등 증시와 코인 간 차별화 장세가 나타났습니다.",
-      "impact_tag": "수급",
-      "source_title": "나스닥 반등했지만…비트코인 4만3천달러대[코인 모닝콜]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006426730?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-17T08:26:00+09:00",
+      "headline": "미·중 리스크 완화 및 엔비디아 대규모 판매 추진",
+      "summary": "애플과 마이크론의 빅딜과 함께 미·중 리스크가 완화되며 투자 심리가 크게 개선됐다. 엔비디아가 오라클에 157억 달러 규모의 AI 반도체 판매를 추진하는 등 관련 대형 호재가 반도체 및 기술주 반등을 강력하게 뒷받침했다.",
+      "impact_tag": "정책",
+      "source_title": "[굿모닝 오늘의 증시 ] 애플·마이크론 빅딜, 미·중 리스크 완화…활기...",
+      "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005985787",
+      "press": "mbnmoney.mbn.co.kr",
+      "published_at": "2026-12-17T07:30:00+09:00",
       "session": "장전"
     }
   ],
@@ -1847,6 +1847,111 @@
         "stage_badge": "장전",
         "ai_summary": "달러당 엔 환율이 이틀 연속 162엔 선을 돌파하며 엔화 가치가 5개월 만에 최저치로 떨어졌다. 이에 따라 일본 당국의 외환시장 개입 여부에 시장의 관심이 집중되고 있다.한편 미 연준은 FOMC 회의에서 연방기금 금리를 4.00~4.25%로 인상했다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstopkorea.com",
+        "title": "뉴욕 증시 , 마이크론·AMD 급등… 나스닥 1.48%↑",
+        "description": "미국 뉴욕 증시 3대 지수가 16일(현지시간) 일제히 반등했다. 애플과 마이크론테크놀로지가 대규모... 나스닥 에 상장된 SK하이닉스 미국 주식예탁증서(ADR)는 9.27% 뛴 128.35달러에 마감 했다. 샌디스크(11.87%)와...",
+        "url": "https://www.newstopkorea.com/ko-kr/articles/49770",
+        "original_url": "https://www.newstopkorea.com/ko-kr/articles/49770",
+        "published_at": "2026-12-17T09:04:00+09:00",
+        "id": "url:45993ea45d16e75ed73f",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕 증시 3대 지수가 16일(현지시간) 일제히 반등한 가운데 나스닥 지수가 1.48% 상승했다. 마이크론테크놀로지, AMD, 애플 등 주요 IT 종목이 급등했으며 샌디스크가 11.87%, SK하이닉스 미국 주식예탁증서(ADR)가 9.27% 오른 128.35달러에 마감했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "YTN",
+        "title": "뉴욕 증시, AI 반도체 주 강세에 일제히 상승 마감 - YTN",
+        "description": "뉴욕 증시, AI 반도체 주 강세에 일제히 상승 마감 YTN",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53c0pNWEFOVWhfTHo3ekgwNW9fZk5PQXdBN0RWRWo1clFKQjZxM0hnRmhOSWFKaG5fOWZURW1EN0ZsSXBJYnF3Z09DQWxsV2o0UXhRSWhFaWFFWWNXU0pZZVFfa2M2TTBoVk9aS25xQQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53c0pNWEFOVWhfTHo3ekgwNW9fZk5PQXdBN0RWRWo1clFKQjZxM0hnRmhOSWFKaG5fOWZURW1EN0ZsSXBJYnF3Z09DQWxsV2o0UXhRSWhFaWFFWWNXU0pZZVFfa2M2TTBoVk9aS25xQQ?oc=5",
+        "published_at": "2026-12-17T06:41:00+09:00",
+        "id": "url:8cd0ce99a6c1d66423e8",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕 증시가 AI 반도체 종목들의 동반 강세에 힘입어 3대 지수 모두 상승 마감했다. 인공지능 관련 반도체 기술주에 대한 투자 수요가 크게 늘어나며 증시 전체의 반등세를 견인한 것으로 분석된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "초이스경제",
+        "title": "미국증시 마감 60분 前..나스닥·마이크론·엔비디아 '급등', 비트코인 '뚝' - 초이스경제",
+        "description": "미국증시 마감 60분 前..나스닥·마이크론·엔비디아 '급등', 비트코인 '뚝' 초이스경제",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LLWtQODNPRThFY3FJNHpkNFFWOW5ZZnVXdGxCejZuQ21XM01VUDNkS1Znd3EtMlFfelFCODRSaXFBMi03eEY4d0RwbnVHVDlhb2h6VzloRy1FaFhyZnpPT3dFRl9tN2hudDBKMzRRV0TSAXNBVV95cUxPREVETlRqd1R4NmRxTFpVUjhFLVRqTWJHSmtzQ201V3hpaS0yUVkzeUtJLUFyNEo4NzJXTDhGMGw5M05vVDN5YnNoZlhkSm16XzdQSFQzTV9FaERaTzF1b0ZyeE1NMFF3NlhUaGZvbmZYZk9F?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LLWtQODNPRThFY3FJNHpkNFFWOW5ZZnVXdGxCejZuQ21XM01VUDNkS1Znd3EtMlFfelFCODRSaXFBMi03eEY4d0RwbnVHVDlhb2h6VzloRy1FaFhyZnpPT3dFRl9tN2hudDBKMzRRV0TSAXNBVV95cUxPREVETlRqd1R4NmRxTFpVUjhFLVRqTWJHSmtzQ201V3hpaS0yUVkzeUtJLUFyNEo4NzJXTDhGMGw5M05vVDN5YnNoZlhkSm16XzdQSFQzTV9FaERaTzF1b0ZyeE1NMFF3NlhUaGZvbmZYZk9F?oc=5",
+        "published_at": "2026-12-17T05:32:03+09:00",
+        "id": "url:1aced712ef529da16345",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시 마감 60분 전 나스닥 지수가 상승폭을 확대한 가운데 대표 반도체주인 마이크론과 엔비디아가 급등세를 나타냈다. 반면 같은 시각 가상자산 시장의 비트코인은 약세를 보이며 주식 시장과 상반된 흐름을 기록했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mk.co.kr",
+        "title": "“이젠 정말 버티기 힘들다”…미 금리 인상 충격에 강남·한강벨트 급...",
+        "description": "미 연준은 지난 9일(현지시간) 연방공개시장위원회( FOMC ) 정례회의에서 기준 금리 를 0.25%포인트 인상해 연 4.00... 한미 금리 역전 폭 확대에 따른 외국인 자본 유출과 원/달러 환율 상승 압력을 방어하기 위해서는 추가...",
+        "url": "https://n.news.naver.com/mnews/article/009/0005778736?sid=101",
+        "original_url": "https://www.mk.co.kr/article/12235694",
+        "published_at": "2026-12-16T16:17:00+09:00",
+        "id": "url:cecee973d812b5693fe8",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미 연방준비제도(Fed)가 FOMC 정례회의에서 기준금리를 0.25%포인트 인상해 연 4.00%로 올렸다. 한미 금리 역전 폭이 확대됨에 따라 외국인 자본 유출 우려와 원/달러 환율 상승 압력을 방어하기 위한 추가 대응 필요성이 높아지고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "metroseoul.co.kr",
+        "title": "달러값 ‘고공행진’…연말 원·달러 환율 도 ‘위태’",
+        "description": "원·달러 환율 도 빠르게 상승(원화값 하락)했다. 미 연방준비제도(Fed·연준)의 금리 전망과 인공지능(AI)에... 연방공개시장위원회( FOMC )를 개최하고 만장일치로 25bp(1bp=0.01%p)의 기준 금리 인상을 결정했다. 시장에서는 당초...",
+        "url": "https://www.metroseoul.co.kr/article/20261216500522",
+        "original_url": "https://www.metroseoul.co.kr/article/20261216500522",
+        "published_at": "2026-12-16T15:42:00+09:00",
+        "id": "url:fb617d837697ad5f5a47",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미 연준이 FOMC에서 만장일치로 기준금리 25bp(0.25%p) 인상을 결정하면서 원/달러 환율이 빠르게 상승하고 있다. 연준의 금리 전망과 AI 산업에 대한 기대가 맞물려 달러 강세가 이어지며 연말 환율 변동성 위험이 커지는 양상이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hankookilbo.com",
+        "title": "美 이어 유럽·영국·일본 ' 금리 인상 슈퍼위크'… 한은만 다른 길?",
+        "description": "미국 연방공개시장위원회( FOMC ) 부의장인 존 윌리엄스 뉴욕 연방준비은행(연은) 총재는 15일 연설에서... 10년물 금리 는 연 4.83%대에서 움직였다. 16일 원·달러 환율 은 장중 1,351.7원까지 올라 이틀 새 30원 가까이...",
+        "url": "https://n.news.naver.com/mnews/article/469/0000971782?sid=104",
+        "original_url": "https://www.hankookilbo.com/news/article/A2026121609340003987?did=NA",
+        "published_at": "2026-12-16T15:02:00+09:00",
+        "id": "url:539e5473dddc5b0b0b6e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미 연준 핵심 인사들의 발언 속에 미국 10년물 국채 금리가 연 4.83%대에서 거래됐다. 주요국의 금리 인상 기조와 금리 수준 상향 속에 16일 원·달러 환율은 장중 1,351.7원까지 올라 이틀 만에 30원 가까이 급등했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wikitree.co.kr",
+        "title": "오늘 금가격(금값), 3일 연속 상승... 국제 금시세 약세 속 국내 시장이...",
+        "description": "금리 인상 전망에 하락세를 보였음에도 이날 국내 금가격은 오히려 상승세를 나타냈다.원·달러 환율 과... 이에 따라 시장에서는 연준이 내년 1월 연방공개시장위원회( FOMC )에서 기준 금리 를 추가로 인상할 가능성을...",
+        "url": "https://www.wikitree.co.kr/articles/1183759",
+        "original_url": "https://www.wikitree.co.kr/articles/1183759",
+        "published_at": "2026-12-16T14:34:00+09:00",
+        "id": "url:84b275a5b0bbc43c180c",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "글로벌 금리 인상 전망과 연준의 내년 1월 FOMC 추가 금리 인상 가능성으로 국제 금 시세는 약세를 나타냈다. 반면 국내 금 가격은 원·달러 환율 상승 영향이 반영되며 3일 연속 상승세를 이어가는 대조적인 흐름을 보였다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -1879,5 +1984,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-17T08:33:01+09:00"
+  "news_synced_at": "2026-12-17T09:05:59+09:00"
 }

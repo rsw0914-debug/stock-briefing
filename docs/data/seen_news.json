@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:00:42+09:00",
+  "updated_at": "2026-12-17T09:05:59+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -3452,6 +3452,34 @@
     "url:5e3e0fcecf74b79e15b4": {
       "seen_at": "2026-12-17T09:00:42+09:00",
       "stage": "pre_market"
+    },
+    "url:45993ea45d16e75ed73f": {
+      "seen_at": "2026-12-17T09:05:59+09:00",
+      "stage": "news_sync"
+    },
+    "url:8cd0ce99a6c1d66423e8": {
+      "seen_at": "2026-12-17T09:05:59+09:00",
+      "stage": "news_sync"
+    },
+    "url:1aced712ef529da16345": {
+      "seen_at": "2026-12-17T09:05:59+09:00",
+      "stage": "news_sync"
+    },
+    "url:cecee973d812b5693fe8": {
+      "seen_at": "2026-12-17T09:05:59+09:00",
+      "stage": "news_sync"
+    },
+    "url:fb617d837697ad5f5a47": {
+      "seen_at": "2026-12-17T09:05:59+09:00",
+      "stage": "news_sync"
+    },
+    "url:539e5473dddc5b0b0b6e": {
+      "seen_at": "2026-12-17T09:05:59+09:00",
+      "stage": "news_sync"
+    },
+    "url:84b275a5b0bbc43c180c": {
+      "seen_at": "2026-12-17T09:05:59+09:00",
+      "stage": "news_sync"
     }
   }
 }
