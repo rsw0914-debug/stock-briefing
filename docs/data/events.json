@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T09:00:51+09:00",
-  "count": 91,
+  "updated_at": "2026-12-17T21:35:17+09:00",
+  "count": 92,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -476,7 +476,7 @@
       "title": "마이크론 실적 발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "AI 투자 지속성과 반도체 업황 가늠할 마이크론 실적 발표",
+      "description": "마이크론 테크놀로지의 실적 발표로 AI 및 반도체 업황 방향성 확인",
       "url": "https://n.news.naver.com/mnews/article/018/0006425352?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-17-ee1bef218126"
@@ -513,6 +513,16 @@
       "description": "임시주주총회 (인적분할 의안) 카카오 인적분할 승인을 위한 임시주주총회 개최",
       "url": "https://www.ant.wiki/schedule/event/schedevt_0aadca082be7918de1bc9a8d?d=2026-12-17&t=035720",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "일본은행(BOJ) 통화정책 결정회의",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "일본은행의 통화정책 및 금리 방향성 결정을 위한 회의 개최",
+      "url": "https://www.g-enews.com/view.php?ud=202612171901445791e7e8286d56_1",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-18-7ec82538163f"
     },
     {
       "id": "earnings-2026-12-18-4225b016f929",
@@ -895,7 +905,7 @@
       "title": "메타(META) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: META · EPS 컨센서스: $8.72 · 매출 컨센서스: $75.18B",
+      "description": "티커: META · EPS 컨센서스: $8.72 · 매출 컨센서스: $75.17B",
       "url": "https://finance.yahoo.com/quote/META",
       "origin": "yfinance_earnings"
     },
