@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T19:31:16+09:00",
+  "updated_at": "2026-12-17T20:43:36+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3738,19 +3738,19 @@
   },
   "key_news": [
     {
-      "headline": "코스피, 美 반도체 훈풍·기관 매수에 5150선 회복",
-      "summary": "미국발 AI 및 반도체 훈풍과 기관의 대규모 순매수에 힘입어 코스피가 전 거래일 대비 2.26% 오른 5,153.66에 마감하며 3거래일 만에 5,100선을 탈환했습니다. 외국인의 10거래일 연속 순매도세에도 불구하고 대형 반도체주가 강세를 보이며 지수 상승을 견인했습니다.",
-      "impact_tag": "반도체",
-      "source_title": "[ 마감시황 ] 코스피 , 3거래일 만에 5,100대 회복…2.26% 오른 5,153.66 마감",
-      "url": "https://www.namdonews.com/news/articleView.html?idxno=932654",
-      "press": "namdonews.com",
-      "published_at": "2026-12-17T17:10:00+09:00",
-      "session": "본장"
+      "headline": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus - Livemint",
+      "summary": "인공지능(AI) 랠리가 시장의 투자 심리를 끌어올리면서 미국 나스닥 선물 지수가 2% 급등했습니다. 대표 AI 반도체 종목인 엔비디아가 5% 상승하며 강세를 보였습니다. 투자자들의 관심은 향후 공개될 마이크론의 실적 발표 결과에 집중되고 있습니다.",
+      "impact_tag": "시장주요",
+      "source_title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPczZLWlNoZTV3S2JKdDRpbFBEOVpMX3FNbFFtWmJmSTl4UWpmM1o4QS11dFBqSDRQbldzeDdrUmNFNGY1b1hrbWVFOEVwRVVidjMxa0ZUcnMtVW9kaE9JUnNRMVNRWWZqd3FrTmJfVjBPTWlKVVFTbUtXc0plZE5MLVpKZXBrSU1xUzNtZ1pHRnU1c2p3Ul9OMV9LQzdkak1BdFlKcVhkVlpBUlFmMmVaSEJBVmZWamg5Qy05Zmt4VUJDYTRxNkxMeGkzUFVwYnB1NklaZm9XOFhhbUF1S2syQjlpa00tZTRCeDhiSGlYc1NIU1pNXzAwUk93RGhmWWtQUXhmU0Q0Y2dNWWdh0gGSAkFVX3lxTE5LTHkxWkE5eGZLakR6V3hmb2h0WWRHRFplWmc2UmpLM1N1WVZYZUd3eFZuQkhxeUUtRTFCMmlscTV3Nkh6dTdhZmg2QjMzc2ZZRGg0b0w2RF8tSllpVld5OWxDRGprWHBNelg3RVZteHFsLVN1aHc1WVJzbFRtOFRYVDM5cGFGVXNvVlBwUnpkRGQyeExhMFJueWt2WEpld2lDbUtlQmlUUUNHbl9MYzJBWDM5eDJaQnhoMnl2ZjlIdWNYV1NhZUQ0eDcyYTY0YzF1VE9RMnpNYk9vTzNDVW9Gbm5JeUxjejlBelFkRlR6TWdHcDZpS1FKT3RfNHdJeFRZdVE1WFdFTHctNkNGMHhpaEE?oc=5",
+      "press": "Livemint",
+      "published_at": "2026-12-17T19:34:12+09:00",
+      "session": "장후"
     },
     {
-      "headline": "트럼프 AI 협약 확대 및 미국 증시 선물 상승",
-      "summary": "트럼프 행정부의 AI 협약 확대 소식이 전해진 가운데 다우 존스와 S&P 500 선물 지수가 상승세를 기록하고 있습니다. 마이크론과 레나 등 주요 기업들의 주가 흐름이 주목받으며 기술주 및 관련 산업 전반에 긍정적인 투자 심리를 제공하고 있습니다.",
-      "impact_tag": "미국증시",
+      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Expands White House AI Accord — MU, LEN, NKE - Benzinga",
+      "summary": "트럼프 행정부의 AI 협약 확대 소식에 힘입어 다우 존스와 S&P 500 선물 지수가 상승세를 보이고 있습니다. 시장은 마이크론(MU), 레나(LEN), 나이키(NKE) 등 주요 기업들의 주가 흐름에 주목하고 있습니다. AI 정책 변화가 기술주 및 관련 산업 전반에 미칠 영향이 투자 심리를 견인하는 핵심 요인으로 작용 중입니다.",
+      "impact_tag": "시장주요",
       "source_title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Expands White House AI Accord — MU, LEN, NKE - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGFsOE5RMTdvLWFVbWwxVG5LUEpCa25sMkFQMVJnT0loMG1zX3BNNzQwd3NjcTktdzBTT2VDZC1vV1ExYTctb3NDVHBEY0tKOUlOSF9FckFlOTh6SFJpT3o4NFhGTVM3eHdvNlFVeWdjRjViOEc5eEp2N3ZkVHhsZlQzOGJ5a0pRRzFGNlB3TGtOSTY1anVCQkt4dF90RnNZTVh6XzZIQVFDQTVWSlhGbDVody0wX2RkWldnWm9NYTMxRk9ra1Y5YTNiR0I0RlFYUVlFdXBSZExfZWpUQVh2OHpETFNHVVhBS2h0SkU1TkpFWkZVcU9wMVRsc2U?oc=5",
       "press": "Benzinga",
@@ -3758,33 +3758,33 @@
       "session": "장후"
     },
     {
-      "headline": "해약환급금준비금 완화 기대감에 보험주 동반 급등",
-      "summary": "당국의 해약환급금준비금 적립 부담 완화 개편 기대감이 부각되면서 삼성화재와 현대해상 등 주요 손해보험 및 보험 관련주들이 일제히 강세를 보였습니다. 기관과 외국인의 매수세가 집중되며 보험 섹터의 주가 상승을 주도했습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ET 특징주 ] 해약환급금준비금 적립 부담 완화 개편에 수혜 기대감… 보...",
-      "url": "https://n.news.naver.com/mnews/article/030/0003497966?sid=101",
-      "press": "etnews.com",
-      "published_at": "2026-12-17T11:15:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "AI발 해킹 공포 확산에 정보 보안주 무더기 급등",
-      "summary": "AI발 해킹 공포와 보안 취약성 우려가 커지면서 엔키화이트햇, 안랩, 벨로크 등 주요 정보 보안 관련주들이 폭발적인 반등세를 기록했습니다. AI 인프라주와 차별화된 흐름 속에서 보안 테마 전반으로 매수세가 유입되었습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 벨로크, 해킹 우려 속 정보 보안주 급등에 11%대 상승",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306570",
-      "press": "widedaily.com",
-      "published_at": "2026-12-17T13:34:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "휴머노이드 로봇 공급망 기대감에 관련주 상한가",
-      "summary": "글로벌 로봇기업으로부터 휴머노이드 상체 프레임 추가 수주 소식이 전해진 삼기를 비롯해 자화전자 등 로봇 공급망 관련주들이 상한가를 기록하며 강세를 보였습니다. 로봇 산업 성장에 대한 시장의 기대감이 관련 종목들의 급등을 이끌었습니다.",
-      "impact_tag": "특징주",
+      "headline": "[ 오늘 의 특징주 ] 삼기·자화전자 상한가 …휴머노이드 로봇 공급망 기대...",
+      "summary": "17일 국내 증시에서 삼기, 자화전자, 대호특수강 등이 상한가를 기록했다. 특히 삼기는 글로벌 로봇기업으로부터 휴머노이드 상체 프레임 추가 수주 소식이 전해지며 강세를 보였다. 로봇 공급망에 대한 시장의 기대감이 주가 급등을 이끌었다.",
+      "impact_tag": "시장주요",
       "source_title": "[ 오늘 의 특징주 ] 삼기·자화전자 상한가 …휴머노이드 로봇 공급망 기대...",
       "url": "https://www.ppss.kr/news/articleView.html?idxno=327193",
       "press": "ppss.kr",
       "published_at": "2026-12-17T17:46:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "[ 마감시황 ] 코스피 , 3거래일 만에 5,100대 회복…2.26% 오른 5,153.66 마감",
+      "summary": "코스피 지수가 전 거래일 대비 113.97포인트(2.26%) 오른 5,153.66에 마감하며 3거래일 만에 5,100대를 회복했다. 삼성전자와 SK하이닉스가 나란히 상승세를 보였으며, 코스닥 지수도 1%대 오르며 이틀 연속 반등 흐름을 이어갔다.",
+      "impact_tag": "시장주요",
+      "source_title": "[ 마감시황 ] 코스피 , 3거래일 만에 5,100대 회복…2.26% 오른 5,153.66 마감",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=932654",
+      "press": "namdonews.com",
+      "published_at": "2026-12-17T17:10:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "코스피, 美반도체 훈풍에 2.26%↑…3거래일 만에 5100선 회복",
+      "summary": "미국 반도체 업종의 투자심리 회복에 힘입어 코스피가 2.26% 상승하며 3거래일 만에 5,100선을 회복했다. 다만 외국인 수급은 종목별로 엇갈려, 삼성전자는 4,235억 원을 순매도한 반면 SK하이닉스 등에는 다른 수급 양상을 나타냈다.",
+      "impact_tag": "시장주요",
+      "source_title": "코스피, 美반도체 훈풍에 2.26%↑…3거래일 만에 5100선 회복",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103427",
+      "press": "newsian.co.kr",
+      "published_at": "2026-12-17T17:10:00+09:00",
       "session": "본장"
     }
   ],
@@ -6272,7 +6272,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Livemint",
+        "title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus - Livemint",
+        "description": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus Livemint",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPczZLWlNoZTV3S2JKdDRpbFBEOVpMX3FNbFFtWmJmSTl4UWpmM1o4QS11dFBqSDRQbldzeDdrUmNFNGY1b1hrbWVFOEVwRVVidjMxa0ZUcnMtVW9kaE9JUnNRMVNRWWZqd3FrTmJfVjBPTWlKVVFTbUtXc0plZE5MLVpKZXBrSU1xUzNtZ1pHRnU1c2p3Ul9OMV9LQzdkak1BdFlKcVhkVlpBUlFmMmVaSEJBVmZWamg5Qy05Zmt4VUJDYTRxNkxMeGkzUFVwYnB1NklaZm9XOFhhbUF1S2syQjlpa00tZTRCeDhiSGlYc1NIU1pNXzAwUk93RGhmWWtQUXhmU0Q0Y2dNWWdh0gGSAkFVX3lxTE5LTHkxWkE5eGZLakR6V3hmb2h0WWRHRFplWmc2UmpLM1N1WVZYZUd3eFZuQkhxeUUtRTFCMmlscTV3Nkh6dTdhZmg2QjMzc2ZZRGg0b0w2RF8tSllpVld5OWxDRGprWHBNelg3RVZteHFsLVN1aHc1WVJzbFRtOFRYVDM5cGFGVXNvVlBwUnpkRGQyeExhMFJueWt2WEpld2lDbUtlQmlUUUNHbl9MYzJBWDM5eDJaQnhoMnl2ZjlIdWNYV1NhZUQ0eDcyYTY0YzF1VE9RMnpNYk9vTzNDVW9Gbm5JeUxjejlBelFkRlR6TWdHcDZpS1FKT3RfNHdJeFRZdVE1WFdFTHctNkNGMHhpaEE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPczZLWlNoZTV3S2JKdDRpbFBEOVpMX3FNbFFtWmJmSTl4UWpmM1o4QS11dFBqSDRQbldzeDdrUmNFNGY1b1hrbWVFOEVwRVVidjMxa0ZUcnMtVW9kaE9JUnNRMVNRWWZqd3FrTmJfVjBPTWlKVVFTbUtXc0plZE5MLVpKZXBrSU1xUzNtZ1pHRnU1c2p3Ul9OMV9LQzdkak1BdFlKcVhkVlpBUlFmMmVaSEJBVmZWamg5Qy05Zmt4VUJDYTRxNkxMeGkzUFVwYnB1NklaZm9XOFhhbUF1S2syQjlpa00tZTRCeDhiSGlYc1NIU1pNXzAwUk93RGhmWWtQUXhmU0Q0Y2dNWWdh0gGSAkFVX3lxTE5LTHkxWkE5eGZLakR6V3hmb2h0WWRHRFplWmc2UmpLM1N1WVZYZUd3eFZuQkhxeUUtRTFCMmlscTV3Nkh6dTdhZmg2QjMzc2ZZRGg0b0w2RF8tSllpVld5OWxDRGprWHBNelg3RVZteHFsLVN1aHc1WVJzbFRtOFRYVDM5cGFGVXNvVlBwUnpkRGQyeExhMFJueWt2WEpld2lDbUtlQmlUUUNHbl9MYzJBWDM5eDJaQnhoMnl2ZjlIdWNYV1NhZUQ0eDcyYTY0YzF1VE9RMnpNYk9vTzNDVW9Gbm5JeUxjejlBelFkRlR6TWdHcDZpS1FKT3RfNHdJeFRZdVE1WFdFTHctNkNGMHhpaEE?oc=5",
+        "published_at": "2026-12-17T19:34:12+09:00",
+        "id": "url:1d28e8d2154ea1a87230",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "인공지능(AI) 랠리가 시장의 투자 심리를 끌어올리면서 미국 나스닥 선물 지수가 2% 급등했습니다. 대표 AI 반도체 종목인 엔비디아가 5% 상승하며 강세를 보였습니다. 투자자들의 관심은 향후 공개될 마이크론의 실적 발표 결과에 집중되고 있습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "sources": {
     "pre_market": [
@@ -6335,5 +6351,5 @@
     ],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-17T18:45:33+09:00"
+  "news_synced_at": "2026-12-17T20:43:36+09:00"
 }
