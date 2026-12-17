@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T14:41:19+09:00",
+  "updated_at": "2026-12-17T15:58:04+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3090,8 +3090,8 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시 반도체 훈풍…필라델피아 6% 급등",
-      "summary": "애플과 마이크론의 85억 달러 규모 계약 및 대중국 반도체 수출 확대 기대감에 힘입어 뉴욕증시 3대 지수와 필라델피아 반도체지수가 일제히 급등 마감했다. AI 투자 위축 우려가 완화되면서 기술주 중심의 강세가 국내 증시에도 강한 상승 압력과 반등 기대감을 불어넣고 있다.",
+      "headline": "뉴욕증시, 애플·마이크론 호재로 반등…반도체 훈풍",
+      "summary": "간밤 뉴욕증시에서 애플과 마이크론의 85억 달러 규모 계약 및 대중국 반도체 수출 확대 기대감으로 필라델피아 반도체지수가 5.99% 급등했다. 이 영향으로 국내 증시에서도 삼성전자와 SK하이닉스 등 대형 반도체주가 강세를 보이며 지수 반등을 이끌었다.",
       "impact_tag": "미국증시",
       "source_title": "뉴욕 증시 반등…필라델피아 반도체지수 5.99% 급등",
       "url": "http://www.kjdaily.com/article.php?aid=1797465026695688276",
@@ -3100,18 +3100,18 @@
       "session": "장전"
     },
     {
-      "headline": "미국 반도체 급등 훈풍에 코스피 5100선 회복",
-      "summary": "뉴욕증시 반도체주 폭등의 영향으로 코스피가 5100선을 회복하며 강세를 보였다. 기관이 지수 상승을 주도한 반면, 외국인은 10거래일 연속 순매도세를 이어가며 수급 공방과 함께 단기 변동성 요인으로 작용하고 있다.",
+      "headline": "코스피 5,150선 회복…기관 매수세에 2%대 급등",
+      "summary": "미국발 반도체 훈풍에 힘입어 코스피가 113.97포인트 급등한 5,153.66으로 마감하며 5,150선을 회복했다. 외국인 투자자가 연이은 순매도를 지속했으나, 기관의 대규모 매수세가 지수를 강하게 떠받치며 국내 증시 상승을 주도했다.",
       "impact_tag": "반도체",
-      "source_title": "美 반도체 6% 급등…코스피 반등에도 외인 '팔자'",
-      "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200823",
-      "press": "mstoday.co.kr",
-      "published_at": "2026-12-17T14:20:00+09:00",
-      "session": "장중"
+      "source_title": "코스피 5,150선 회복…113.97포인트 급등하며 5,153.66 마감",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=852504",
+      "press": "jemin.com",
+      "published_at": "2026-12-17T15:46:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "해킹 공포 확산에 정보보안 관련주 무더기 급등",
-      "summary": "AI발 해킹 공포와 보안 취약성 우려가 확산되면서 안랩과 엔키화이트햇 등 정보보안 관련주들이 두 자릿수 급등세를 기록했다. 증권가는 AI 인프라주와 차별화된 보안 테마 중심의 접근이 유효하다고 진단했다.",
+      "headline": "해킹 공포 확산 속 안랩 등 정보보안주 급등세",
+      "summary": "AI발 해킹 공포와 보안 취약성 우려가 커지면서 안랩과 엔키화이트햇 등 주요 정보보안 관련주로 매수세가 집중됐다. AI 인프라주와 차별화된 흐름 속에서 보안 테마가 강한 상승세를 기록하며 투자자들의 주목을 받았다.",
       "impact_tag": "강세섹터",
       "source_title": "\"해킹 공포에 보안주 들썩\"…안랩 19%·엔키화이트햇 11%↑[ 특징주 ]",
       "url": "https://n.news.naver.com/mnews/article/119/0003167522?sid=101",
@@ -3120,9 +3120,9 @@
       "session": "장중"
     },
     {
-      "headline": "해약환급금준비금 부담 완화에 보험주 일제히 강세",
-      "summary": "당국의 해약환급금준비금 적립 부담 완화 개편 기대감이 부각되면서 현대해상, 한화손해보험, 삼성화재 등 주요 보험주가 일제히 급등세를 나타냈다. 규제 완화 수혜가 투자심리를 크게 자극하며 보험 섹터 강세를 주도했다.",
-      "impact_tag": "정책",
+      "headline": "손해보험주, 해약환급금준비금 완화 기대감에 강세",
+      "summary": "당국의 해약환급금준비금 적립 부담 완화 개편 기대감이 유입되면서 현대해상과 삼성화재 등 주요 손해보험사 주가가 일제히 급등했다. 규제 완화 수혜가 실적 개선으로 이어질 것이라는 전망이 투자심리를 자극했다.",
+      "impact_tag": "강세섹터",
       "source_title": "[ET 특징주 ] 해약환급금준비금 적립 부담 완화 개편에 수혜 기대감… 보...",
       "url": "https://n.news.naver.com/mnews/article/030/0003497966?sid=101",
       "press": "etnews.com",
@@ -3130,8 +3130,8 @@
       "session": "장중"
     },
     {
-      "headline": "자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대",
-      "summary": "자화전자가 글로벌 휴머노이드 로봇 3사의 공급망 진입 기대감에 힘입어 장중 상한가를 기록했다. 증권가 리포트 발간과 함께 로봇 부품 테마 전반으로 매수세가 유입되며 투자심리가 크게 개선되는 양상을 보였다.",
+      "headline": "자화전자, 글로벌 로봇 공급망 진입 기대감 상한가",
+      "summary": "자화전자가 글로벌 휴머노이드 로봇 3사의 공급망 진입 기대감에 힘입어 장중 상한가를 기록했다. 증권가 보고서 발간과 함께 휴머노이드 부품주 전반의 투자심리가 동반 개선되는 특징주 장세가 연출됐다.",
       "impact_tag": "특징주",
       "source_title": "[ 특징주 ] 자화전자, 글로벌 휴머노이드 3사 공급망 진입 기대감에 상한...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306562",
@@ -4960,7 +4960,188 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "코스피 5,150선 회복…113.97포인트 급등하며 5,153.66 마감",
+        "description": "수급 측면에서는 기관 투자자의 매수세가 두드러졌다. 유가증권시장에서 기관 은 8,367억원어치를... 향후 국내 증시 의 상승 지속 여부는 반도체 기업들의 주가 흐름과 외국인 자금의 유입 전환, 기관 투자자의...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=852504",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=852504",
+        "published_at": "2026-12-17T15:46:00+09:00",
+        "id": "url:5d2d9fdb8d15350cc1af",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피가 기관 투자자의 대규모 매수세에 힘입어 113.97포인트 급등한 5,153.66으로 마감하며 5,150선을 회복했다. 향후 증시의 추가 상승 여부는 반도체 주가 흐름과 외국인 자금의 유입 전환 여부가 주요 변수로 작용할 전망이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fieldnews.kr",
+        "title": "[ 마감 시황 ] 코스피 , 상승 마감 …반도체 강세",
+        "description": "코스피 와 코스닥 이 동반 상승 마감 했다. 17일 코스피 는 전 거래일보다 113.97포인트(2.26%) 오른 5153.66으로 마감 했다. 코스닥 은 전 거래일보다 10.94포인트(1.49%) 오른 743.46으로 장을 마쳤다. 지난 16일...",
+        "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34011",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=34011",
+        "published_at": "2026-12-17T15:42:00+09:00",
+        "id": "url:fd108eea0df048b6a58f",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국발 반도체 강세의 영향으로 코스피와 코스닥 지수가 동반 상승 마감했다. 코스피는 전 거래일 대비 2.26% 오른 5,153.66을 기록했고, 코스닥은 1.49% 상승한 743.46으로 장을 마쳤다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "미국발 AI·반도체 훈풍…코스피 5100선 상승",
+        "description": "외국인 매도세는 지속됐지만, 기관 이 매수하면서 지수를 떠받쳤습니다. 최윤하 기자, 국내 증시 마감... 원인으로는 수급 부족이 꼽힙니다. 외국인 투자자는 이달 들어 국내 증시 에서 9천200억원을 순매도했습니다....",
+        "url": "https://n.news.naver.com/mnews/article/374/0000549987?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000353468?division=NAVER",
+        "published_at": "2026-12-17T15:42:00+09:00",
+        "id": "url:93715ec35d2265b77fa8",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국발 AI 및 반도체 훈풍에 힘입어 코스피가 5100선을 회복하며 상승 마감했다. 외국인 투자자가 이달 들어 9,200억 원 규모의 순매도를 지속했으나, 기관이 매수세를 주도하며 지수를 강하게 떠받쳤다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "joseilbo.com",
+        "title": "코스피, '미국발 반도체주 훈풍' 2.26% 오른 5153.66 마감...코스닥도 상...",
+        "description": "미국발 반도체 랠리에 국내 증시 가 동반 상승했다. 외국인 이 10거래일 연속 매도 우위를 보였으나 기관 의... 개선됐지만 외국인 의 연이은 자금 이탈은 여전히 부담이다. 반도체주 강세의 지속 여부와 외국인 수급 ...",
+        "url": "https://n.news.naver.com/mnews/article/123/0002396416?sid=101",
+        "original_url": "http://www.joseilbo.com/news/news_read.php?uid=582071&class=53&grp=",
+        "published_at": "2026-12-17T15:42:00+09:00",
+        "id": "url:1ed10d0c9e5dd9e6284f",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국발 반도체 랠리에 힘입어 코스피가 2.26% 오른 5,153.66으로 마감하고 코스닥도 동반 상승했다. 외국인이 10거래일 연속 매도 우위를 보이며 자금 이탈 우려가 상존하는 가운데, 향후 반도체주 강세와 수급 개선 여부가 주목된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wikitree.co.kr",
+        "title": "코스피 5153.66 마감…삼성전자와 SK하이닉스 더 많이 오른 종목은?",
+        "description": "12월 17일 국내 증시 는 기관 의 대규모 매수세에 힘입어 코스피와 코스닥 지수가 동반 상승 마감했다.... 개인은 3756억 원, 외국인 은 4827억 원을 각각 순매도했다. 프로그램 매매(미리 설정한 조건에 따라...",
+        "url": "https://www.wikitree.co.kr/articles/1184146",
+        "original_url": "https://www.wikitree.co.kr/articles/1184146",
+        "published_at": "2026-12-17T15:38:00+09:00",
+        "id": "url:3ff7a57ef17aad4c26ed",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "기관의 대규모 매수세가 유입된 가운데 코스피와 코스닥 지수가 동반 상승하며 코스피는 5,153.66으로 마감했다. 반면 개인과 외국인은 각각 3,756억 원, 4,827억 원을 순매도하며 대조적인 수급 양상을 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "재경일보",
+        "title": "외국인 기관 수급 확인법 HTS MTS 실시간 매매동향 분석 - 재경일보",
+        "description": "외국인 기관 수급 확인법 HTS MTS 실시간 매매동향 분석 재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55MUNvYmgtYVN3OVBYcTFhVGlSTEFfYmRlUUVhMVV1MkthWHhkQlF6R3piSTJKTVcxWjZPNDNwb01QZVBXQUxCVjQ0NA?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55MUNvYmgtYVN3OVBYcTFhVGlSTEFfYmRlUUVhMVV1MkthWHhkQlF6R3piSTJKTVcxWjZPNDNwb01QZVBXQUxCVjQ0NA?oc=5",
+        "published_at": "2026-12-17T15:16:42+09:00",
+        "id": "url:fb3f1327e21ab8c385f2",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인과 기관의 수급 상황을 파악하기 위한 HTS 및 MTS 실시간 매매동향 분석 방법을 다룬 금융 정보 콘텐츠이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "뉴스티앤티",
+        "title": "[특징주] 외국인, 삼성전자·아주IB투자 매수…기관도 삼성전자 선호 - 뉴스티앤티",
+        "description": "[특징주] 외국인, 삼성전자·아주IB투자 매수…기관도 삼성전자 선호 뉴스티앤티",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdDVnUGRwVWlfNWY0M3BFRDRSdHlzUVFvRWJLUmVadlY5TXI0ZUpXaDRNdDk4UFU0UThDMFRZYXI3SjQyMlMyMDZINk92Y2F1MFBqSmtTSUxyMHUxVjJvaVBMdmdsWlVkVlE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdDVnUGRwVWlfNWY0M3BFRDRSdHlzUVFvRWJLUmVadlY5TXI0ZUpXaDRNdDk4UFU0UThDMFRZYXI3SjQyMlMyMDZINk92Y2F1MFBqSmtTSUxyMHUxVjJvaVBMdmdsWlVkVlE?oc=5",
+        "published_at": "2026-12-17T14:39:40+09:00",
+        "id": "url:a0ab04690d60cc16da08",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인 투자자가 삼성전자와 아주IB투자를 매수하고 기관 투자자 역시 삼성전자를 선호하는 종목 장세가 나타났다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "미국발 AI 훈풍에 코스피 반등…반도체·AI 관련주 강세 [이 시각 시황 ]",
+        "description": "■ 머니쇼 '이 시각 시황 ' - 김유민 양 시장 활기차게 출발하고 있습니다. 모처럼 간밤 미 증시가 AI주... 코스닥 은 0.84% 오름세로 738선 지나가고 있습니다. 이어서 코스피 수급 상황 체크해 보겠습니다. 유가증권 시장 수급...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000549896?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000353343?division=NAVER",
+        "published_at": "2026-12-17T09:50:00+09:00",
+        "id": "url:5e42508e784761d0555a",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "간밤 뉴욕증시의 AI주 강세에 힘입어 국내 양 시장이 활기찬 출발을 보였다. 코스피와 코스닥 모두 반도체 및 AI 관련주를 중심으로 오름세를 나타내며 투자 심리가 개선됐다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mt.co.kr",
+        "title": "미국서 온 좋은 소식에 \"삼전닉스 좋겠네\"… 코스피 5100선 회복",
+        "description": "코스피 지수가 반도체와 IT(정보통신) 등 AI(인공지능)주 강세에 힘입어 5100선을 회복했다. 간밤 미국의 대... 코스닥 은 전 거래일 대비 5.97포인트(0.81%) 오른 738.49를 나타내고 있다. 코스닥 시장에서 외국인과 기관이...",
+        "url": "https://n.news.naver.com/mnews/article/008/0005456551?sid=101",
+        "original_url": "https://www.mt.co.kr/stock/2026/12/17/2026121708552163949",
+        "published_at": "2026-12-17T09:33:00+09:00",
+        "id": "url:2479199206d11f92d7e3",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국 증시의 호조와 반도체·IT 등 AI 관련주 강세에 힘입어 코스피가 5100선을 회복했다. 코스닥 역시 외국인과 기관의 매수세 속 소폭 상승하며 738선을 기록했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ekn.kr",
+        "title": "美 반도체주 일제히 급등… 코스피 · 코스닥 동반 상승 출발 [개장 시황 ]",
+        "description": "17일 한국거래소에 따르면 이날 코스피 는 전 거래일 대비 3.03% 오른 5192.30에 개장했다. 코스닥 은 1.28... 간밤 뉴욕증시 3대 지수는 일제히 상승 마감 했다. 다우존스30산업평균지수는 0.43%, 스탠더드앤드푸어스...",
+        "url": "https://www.ekn.kr/web/view.php?key=20261217023084498",
+        "original_url": "https://www.ekn.kr/web/view.php?key=20261217023084498",
+        "published_at": "2026-12-17T09:26:00+09:00",
+        "id": "url:2366bbeb4a80e4d89477",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "간밤 뉴욕증시 3대 지수가 일제히 상승 마감한 가운데, 미국 반도체주 급등의 영향으로 국내 코스피와 코스닥 지수도 동반 상승 출발했다. 코스피는 전일 대비 3.03% 오른 5,192.30으로 장을 시작했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "lcnews.co.kr",
+        "title": "[개장 시황 ] 코스피 , 152.61포인트(+3.03%) 오른 5192.30 출발",
+        "description": "오전 9시 10분 현재, 코스피 는 5137.03, 코스닥 은 743.57, 원·달러 환율은 1350.2원을 기록 중이다.... 42(+0.43%), S&P500 6974.08(+1.17%), 나스닥 종합 2만3448.5(+1.48%) 등 일제히 상승 마감 했다.",
+        "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213230",
+        "original_url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213230",
+        "published_at": "2026-12-17T09:12:00+09:00",
+        "id": "url:2fec4801ad5bbed2861b",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "뉴욕증시의 일제히 상승 마감한 호조에 힘입어 코스피가 152.61포인트 급등한 5,192.30으로 출발했다. 장초반 코스피와 코스닥이 동반 강세를 보인 가운데 원·달러 환율은 1350.2원을 기록했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "KB Think",
+        "title": "전약후강 코스피 반등, 코스닥↓ - KB Think",
+        "description": "전약후강 코스피 반등, 코스닥↓ KB Think",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YNHZGZDZxY1ZRQWhiRkpReHQ1bmdOUlNHRlN4TktQUlBpdFFleW1sZlNzWWJnUmNzakFqLUhadVduVG9zNW9UVVNURGV5bDZKNWFaaGVvX2ZUSXRrWmxKZUFTWkl3VXVIeVFwbw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YNHZGZDZxY1ZRQWhiRkpReHQ1bmdOUlNHRlN4TktQUlBpdFFleW1sZlNzWWJnUmNzakFqLUhadVduVG9zNW9UVVNURGV5bDZKNWFaaGVvX2ZUSXRrWmxKZUFTWkl3VXVIeVFwbw?oc=5",
+        "published_at": "2026-12-16T16:08:27+09:00",
+        "id": "url:ae66a34bb224993de353",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "전약후강의 흐름을 보이며 코스피가 반등에 성공한 반면, 코스닥은 하락 마감한 증시 동향을 다룬 금융 분석 리포트이다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
@@ -4989,5 +5170,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-17T14:41:19+09:00"
+  "news_synced_at": "2026-12-17T15:58:04+09:00"
 }
