@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T13:44:35+09:00",
+  "updated_at": "2026-12-18T14:40:02+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3087,8 +3087,8 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, AI 반도체주 급등 랠리…나스닥 4.14% 폭등",
-      "summary": "간밤 뉴욕증시는 대규모 투자 소식과 AI 반도체주 강세에 힘입어 3대 지수가 일제히 급등했다. 특히 엔비디아와 AMD 등이 폭등하며 나스닥 지수는 4.14% 상승한 2만4420.18을 기록해 글로벌 위험자산 선호 심리를 견인했다.",
+      "headline": "뉴욕증시, AI 반도체 랠리에 3대 지수 급등",
+      "summary": "간밤 뉴욕증시는 AI 관련 반도체주의 대규모 투자 및 공급 계약 호재에 힘입어 3대 지수 모두 급등하며 산타랠리 기대감을 높였습니다. 특히 나스닥 지수가 4.1% 넘게 오르는 등 기술주 중심의 강세가 글로벌 위험자산 선호 심리를 크게 회복시켰습니다.",
       "impact_tag": "미국증시",
       "source_title": "코스피, 미 AI 반도체주 급등에 상승세",
       "url": "https://www.cstimes.com/news/articleView.html?idxno=732518",
@@ -3097,44 +3097,44 @@
       "session": "장전"
     },
     {
-      "headline": "코스피, 미 반도체 훈풍에 5,200선 회복…외국인 수급 공방",
-      "summary": "미국 반도체주 랠리의 영향으로 코스피는 장중 5,200선을 회복하며 상승세를 나타냈다. 다만 외국인의 11거래일 연속 순매도 행진과 내국인 매수세 위축 속에서 기관의 매수세가 맞부딪히며 지수 등락이 이어졌다.",
+      "headline": "미국발 반도체 훈풍 속 코스피 5,200선 회복 시도",
+      "summary": "뉴욕증시의 엔비디아와 마이크론 등 반도체주 폭등 훈풍에 힘입어 코스피는 장중 5,200선을 회복하며 반등을 시도했습니다. 다만 마이크론의 시간외 약세 및 외국인의 지속적인 순매도세가 맞물리며 지수 상방은 제한되는 혼조세를 보였습니다.",
+      "impact_tag": "반도체",
+      "source_title": "'삼전닉스' 반등에 코스피 5,200선 회복… 기관 순매수 전환",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450278",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-18T10:10:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "외국인 장기간 순매도 및 내국인 매수세 위축 수급 공백",
+      "summary": "외국인 투자자가 지난달 20조 원에 육박하는 금액을 순매도한 데 이어 11거래일 연속 매도 공세를 지속하며 국내 증시의 발목을 잡고 있습니다. 여기에 내국인 매수세마저 급감하면서 수급 불균형과 증시 상승 동력 약화 우려가 커지고 있습니다.",
       "impact_tag": "수급",
-      "source_title": "[개장 시황] '삼전닉스' 반등에 코스피 5,200선 회복 시도… 외국인 매도...",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284116",
-      "press": "businesskorea.co.kr",
-      "published_at": "2026-12-18T10:56:00+09:00",
+      "source_title": "국내 증시 떠나는 외국인 …지난달 20조 가까이 팔았다",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550161?sid=101",
+      "press": "biz.sbs.co.kr",
+      "published_at": "2026-12-18T11:39:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "원자력 해체 및 신약개발 테마 강세…관련주 일제히 급등",
-      "summary": "오르비텍이 노후 원전 해체 시장 개막 기대감 속에 급등세를 보였고, 넥스아이와 앱클론 등도 국가신약개발 과제 선정 및 영업망 호재로 강세를 기록했다. 제약바이오 및 원전 테마 전반으로 매수세가 강하게 유입되는 모습이다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 오르비텍, 원전주 매수세 유입에 급등…방사선관리·원전 해체 ...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306677",
-      "press": "widedaily.com",
-      "published_at": "2026-12-18T11:38:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "위험자산 선호 회복 속 원·달러 환율 1330원대 하락 마감",
-      "summary": "미국 증시의 기술주 랠리와 글로벌 위험자산 투자심리 개선에 힘입어 원·달러 환율은 전일 대비 하락한 1339.3원을 기록했다. 반도체주 급등이 외환시장에서 원화 강세를 이끄는 주요 원동력으로 작용했다.",
+      "headline": "나스닥 100 지수 정기 변경 리밸런싱 수급 주의",
+      "summary": "나스닥 100 지수의 정기 변경이 오는 21일 미국 증시 개장을 앞두고 단행될 예정이며, 관련 리밸런싱 수급은 한국시간 19일 새벽 장 마감 동시호가에 집중될 전망입니다. 편출입 종목에 따라 단기 변동성이 확대될 수 있어 투자자들의 주의가 요구됩니다.",
       "impact_tag": "거시경제",
-      "source_title": "원·달러 환율, 美 반도체 주 급등에 1339.3원 5.5원↓",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=157505",
-      "press": "ziksir.com",
-      "published_at": "2026-12-18T09:46:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "나스닥 100 리밸런싱 앞두고 수급 변동성 주의",
-      "summary": "오는 21일 미국 증시 개장을 앞두고 나스닥 100 지수 정기 변경이 예정된 가운데 관련 수급이 집중될 전망이다. 지수 편출입에 따른 동시호가 변동성 확대 가능성이 제기되면서 투자자들의 주의가 요구된다.",
-      "impact_tag": "미국증시",
       "source_title": "[김대호 진단] 기술주의 대변신 \" 나스닥 100\"",
       "url": "https://www.g-enews.com/view.php?ud=202612180846227856906806b77b_1",
       "press": "g-enews.com",
       "published_at": "2026-12-18T08:52:00+09:00",
       "session": "장전"
+    },
+    {
+      "headline": "완성차 보안 프로젝트 및 신약 과제 부각 테마 강세",
+      "summary": "페스카로가 완성차 사이버보안 프로젝트 논의 소식으로 급등세를 보였고, 넥스아이와 앱클론 등 면역항암제 테마도 국가신약개발 우수과제 선정 등에 힘입어 강세를 나타냈습니다. 이와 함께 원전 해체 및 조선 등 주요 강세 섹터로 매수세가 유입되었습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 페스카로, 완성차 사이버보안 프로젝트 논의·보안주 강세에 ...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306684",
+      "press": "widedaily.com",
+      "published_at": "2026-12-18T14:22:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -4775,6 +4775,81 @@
         "stage_badge": "장중",
         "ai_summary": "미국 증시가 반도체주 훈풍에 힘입어 3대 지수 모두 상승했음에도 국내 증시는 하락 출발해 5,100대에서 등락을 거듭했다. 외국인이 11거래일 연속 순매도에 나선 가운데 기관이 순매수에 나섰으나 지수 상승을 견인하기에는 역부족이었다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ytn.co.kr",
+        "title": "미 증시 호조에도 코스피 혼조...5,100대에서 등락",
+        "description": "수급 을 보면 기관 이 매수 우위를 보이고 있고, 개인과 외국인 이 순매도하고 있습니다. 앞서 미국 증시 는... 이에 따라 미국장에서 AI와 반도체주의 동반 랠리, 코스피200 야간선물 3.8%대 급등에 힘입어 오늘 국내 증시 도...",
+        "url": "https://n.news.naver.com/mnews/article/052/0002448724?sid=101",
+        "original_url": "https://www.ytn.co.kr/_ln/0102_202612181436012906",
+        "published_at": "2026-12-18T14:36:00+09:00",
+        "id": "url:491638f8dae6ca1ea2d5",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미 증시 호조와 AI 및 반도체주 랠리에 힘입어 코스피200 야간선물이 급등했으나, 국내 증시는 혼조세를 보이며 5,100대에서 등락하고 있습니다. 수급 측면에서는 기관이 매수 우위를 보이는 반면 개인과 외국인은 순매도세를 기록 중입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 페스카로, 완성차 사이버보안 프로젝트 논의·보안주 강세에 ...",
+        "description": "주가가 장중 급등 하고 있다. 18일 오후 2시 12분 기준 코스닥 시장에서 페스카로는 전 거래일 대비 25.12... 나오며 장중 상한가 부근까지 치솟았고, 이에 따라 보안주 전반으로 매수세가 확산하는 흐름을 보였다. 보안...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306684",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306684",
+        "published_at": "2026-12-18T14:22:00+09:00",
+        "id": "url:9e72c9031ac86e1f04de",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "페스카로가 완성차 사이버보안 프로젝트 논의 소식에 힘입어 코스닥 시장에서 장중 25% 이상 급등하며 상한가 부근까지 치솟았습니다. 이러한 개별 호재가 보안주 전반으로 매수세를 확산시키는 흐름을 나타냈습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "\"오전엔 5200 넘겼는데\"... 기관 순매수에도 코스피 횡보세 [fn오후시황]",
+        "description": "기관 의 대규모 순매수가 외국인 매도세와 맞서는 수급 공방이 오후장에서도 이어지고 있다.... 한 연구원은 이어 \"최근 국내 증시 의 반등이 외국인 수급 개선으로 이어질 수 있을지가 관건\"이며 수급 변화의...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005621410?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612181347179968",
+        "published_at": "2026-12-18T14:07:00+09:00",
+        "id": "url:fccefda3ac551b7d2a96",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "오전 한때 5,200선을 상회했던 코스피는 오후 들어 기관의 대규모 순매수와 외국인의 매도세가 맞서며 횡보세를 지속하고 있습니다. 전문가들은 최근의 국내 증시 반등이 향후 외국인 수급 개선으로 이어질 수 있을지를 주요 관건으로 지목하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstnt.com",
+        "title": "[특징주] 외국인 삼성중공업· 기관 한화생명 순매수…다비오·한국전력...",
+        "description": "18일 오전 국내 증시 에서 키움증권 창구를 통한 장중 수급 을 집계한 결과, 외국인 은 삼성중공업과 한온시스템을 중심으로 순매수 상위권을 형성한 반면 삼성전자와 삼성전자우를 순매도 상위권에 올렸다. 기관 은...",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=734901",
+        "original_url": "https://www.newstnt.com/news/articleView.html?idxno=734901",
+        "published_at": "2026-12-18T13:56:00+09:00",
+        "id": "url:d236fbbbfa8011e1aa0c",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시의 장중 수급 집계 결과, 외국인은 삼성중공업과 한온시스템을 순매수한 반면 삼성전자와 삼성전자우는 순매도 상위권에 올렸습니다. 기관은 한화생명 등을 중심으로 순매수세를 형성하며 종목별 차별화된 수급 양상을 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "g-enews.com",
+        "title": "증안펀드에 미래기금까지… 외국인 ' 수급 공백' 메울까",
+        "description": "외국인 매도세와 국내 수급 불안이 겹친 증시 에 '공공 수급 ' 지원군이 연이어 등판한다. 증권시장안정펀드... 여유자금은 연기금투자풀에 한시 예탁한 뒤 내년 하반기 전담운용 기관 (OCIO)을 선정해 전문 위탁 운용한다....",
+        "url": "https://www.g-enews.com/view.php?ud=202612181330409209923c501012_1",
+        "original_url": "https://www.g-enews.com/view.php?ud=202612181330409209923c501012_1",
+        "published_at": "2026-12-18T13:54:00+09:00",
+        "id": "url:838ecb87baf96885dbc1",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인의 지속적인 매도세와 국내 수급 불안을 완화하기 위해 증권시장안정펀드 등 공공 수급 지원군이 연이어 등판하고 있습니다. 관련 여유자금은 연기금투자풀에 한시 예탁된 후 내년 하반기 전담운용 기관을 선정해 전문적으로 위탁 운용될 예정입니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -4806,5 +4881,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-18T13:44:35+09:00"
+  "news_synced_at": "2026-12-18T14:40:02+09:00"
 }
