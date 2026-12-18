@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T10:52:23+09:00",
+  "updated_at": "2026-12-18T11:43:36+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -476,28 +476,28 @@
   },
   "key_news": [
     {
-      "headline": "미국 AI 반도체 랠리 지속…나스닥 4.14% 급등",
-      "summary": "미국 증시가 AI 반도체 기업들의 대규모 투자와 공급 계약 호재에 힘입어 2거래일 연속 급등했습니다. 특히 나스닥 지수는 4.14%, 필라델피아 반도체 지수는 8.65% 상승하며 기술주 중심의 강력한 투자심리 회복을 견인했습니다.",
-      "impact_tag": "미국증시|반도체",
-      "source_title": "코스피, 미 AI 반도체주 급등에 상승세",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=732518",
-      "press": "cstimes.com",
-      "published_at": "2026-12-18T09:56:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "코스피 5,200선 회복…기관 순매수 전환",
-      "summary": "미국발 반도체 훈풍에 힘입어 코스피가 5,200선을 회복했습니다. 장 초반 외국인의 순매도세가 이어졌으나, 기관이 대규모 순매수로 전환하며 지수 하락을 방어하고 상승세를 이끄는 핵심 수급 주체로 부상했습니다.",
-      "impact_tag": "수급|특징주",
-      "source_title": "'삼전닉스' 반등에 코스피 5,200선 회복… 기관 순매수 전환",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450278",
-      "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-18T10:10:00+09:00",
+      "headline": "미국발 AI 반도체 랠리 속 코스피 5,200선 회복",
+      "summary": "엔비디아와 마이크론 등 미국 기술주의 급등세에 힘입어 코스피가 5,200선을 회복했습니다. 외국인의 지속적인 매도세에도 불구하고 기관의 대규모 순매수가 유입되며 지수 하단을 지지하고 있습니다.",
+      "impact_tag": "반도체|미국증시|수급",
+      "source_title": "[오늘 증시 ] 엔비디아 뛰고 마이크론 웃고…반도체 훈풍에 코스피 5200선",
+      "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822361",
+      "press": "startuptoday.co.kr",
+      "published_at": "2026-12-18T10:18:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "마이크론 실적 변수…국내 반도체주 상승 제한",
-      "summary": "미국 반도체주 급등에도 불구하고 마이크론이 시간외 거래에서 약세를 보이면서 삼성전자와 SK하이닉스 등 국내 반도체 대형주의 상승 탄력이 제한되고 있습니다. 시장은 마이크론의 실적 전망과 향후 주가 향방을 예의주시하고 있습니다.",
+      "headline": "외국인 수급 이탈 심화…국내 증시 상승 발목",
+      "summary": "외국인 투자자가 지난달 20조 원 규모를 순매도한 데 이어, 최근 11일 연속 순매도를 기록하며 국내 증시의 상승 동력을 약화시키고 있습니다. 내국인 매수세까지 급감하며 수급 공백에 대한 우려가 커지고 있습니다.",
+      "impact_tag": "수급|거시경제",
+      "source_title": "국내 증시 떠나는 외국인 …지난달 20조 가까이 팔았다",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550161?sid=101",
+      "press": "biz.sbs.co.kr",
+      "published_at": "2026-12-18T11:39:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "마이크론 실적 변수…반도체 투톱 주가 흐름 주춤",
+      "summary": "미국 반도체주 급등에도 불구하고 마이크론의 시간외 주가 하락과 실적 우려가 국내 반도체 대형주인 삼성전자와 SK하이닉스의 상승세를 제약하고 있습니다. 글로벌 호재와 개별 기업 이슈가 충돌하며 방향성 탐색이 이어지고 있습니다.",
       "impact_tag": "반도체|특징주",
       "source_title": "'마이크론 장벽'에 막힌 삼전닉스 … \"산타가 밤새 왔다 선물 없이 돌아...",
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850064.html",
@@ -506,24 +506,24 @@
       "session": "장전"
     },
     {
-      "headline": "위험자산 선호 회복에 원·달러 환율 하락",
-      "summary": "뉴욕 증시의 기술주 랠리로 글로벌 위험자산 선호 심리가 강화되면서 원·달러 환율이 하락세를 보이고 있습니다. 환율 안정은 외국인 수급 개선에 긍정적인 요인으로 작용할 수 있어 향후 시장 방향성에 중요한 변수가 될 전망입니다.",
-      "impact_tag": "거시경제|수급",
-      "source_title": "원·달러 환율, 美 반도체 주 급등에 1339.3원 5.5원↓",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=157505",
-      "press": "ziksir.com",
-      "published_at": "2026-12-18T09:46:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "나스닥 100 리밸런싱 앞두고 수급 변동성 주의",
-      "summary": "오는 12월 21일 미국 증시 개장 전 나스닥 100 지수 정기 변경이 예정되어 있습니다. 이에 따른 패시브 자금의 리밸런싱 수급이 19일 새벽 장 마감 동시호가에 집중될 것으로 보여, 투자자들은 지수 편출입에 따른 변동성 확대에 대비해야 합니다.",
+      "headline": "나스닥 100 지수 리밸런싱 앞두고 변동성 주의",
+      "summary": "오는 12월 21일 미국 증시 개장 전 나스닥 100 지수 정기 변경이 예정되어 있습니다. 이에 따른 수급 변화가 19일 새벽 장 마감 동시호가에 집중될 것으로 보여 투자자들의 주의가 요구됩니다.",
       "impact_tag": "미국증시|수급",
       "source_title": "[김대호 진단] 기술주의 대변신 \" 나스닥 100\"",
       "url": "https://www.g-enews.com/view.php?ud=202612180846227856906806b77b_1",
       "press": "g-enews.com",
       "published_at": "2026-12-18T08:52:00+09:00",
       "session": "장전"
+    },
+    {
+      "headline": "대호특수강, 액면병합 거래 재개 후 강세 지속",
+      "summary": "대호특수강이 액면병합 후 거래 재개 이틀째 13%대 강세를 보이며 활발한 손바뀜이 나타나고 있습니다. 시가총액 대비 높은 거래대금이 집중되며 단기 매수세가 강하게 유입되는 모습입니다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] 대호특수강, 액면병합 거래 재개 이틀째 13%대 강세…2500원선...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306672",
+      "press": "widedaily.com",
+      "published_at": "2026-12-18T11:32:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -1984,6 +1984,81 @@
         "stage_badge": "장중",
         "ai_summary": "반도체주 강세에 힘입어 코스피가 5,100선을 회복했습니다. 특히 외국인과 기관이 동반 매수세를 보이며 지수 상승을 견인하는 긍정적인 수급 흐름이 나타나고 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "국내 증시 떠나는 외국인 …지난달 20조 가까이 팔았다",
+        "description": "계속되는 외국인 들의 순매도세에 반등이 절실한 우리 증시 의 발목이 잡히는 모양새입니다. 취재기자... 위해서는 외국인 수급 개선이 절실한데, 이같은 양상이 계속되면 상승 동력이 떨어질 수 있다는 우려도...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000550161?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000353687?division=NAVER",
+        "published_at": "2026-12-18T11:39:00+09:00",
+        "id": "url:fc907305a4a3ad9b03b4",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인 투자자가 지난달 국내 증시에서 20조 원에 육박하는 금액을 순매도하며 증시 반등의 발목을 잡고 있다. 지속되는 외국인 수급 이탈은 국내 증시의 상승 동력을 약화시키는 주요 원인으로 작용하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 대호특수강, 액면병합 거래 재개 이틀째 13%대 강세…2500원선...",
+        "description": "장중 시가총액의 29%에 육박하는 거래대금이 집중되며 활발한 손바뀜이 이뤄지고 있다. 이날 개장 이후 별도의 신규 공시나 단독 보도는 확인되지 않았으나, 전일 상한가 마감 이후 단기 매수세가 이어지면서...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306672",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306672",
+        "published_at": "2026-12-18T11:32:00+09:00",
+        "id": "url:4fb4bc01dd2cee65824e",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "대호특수강이 액면병합 거래 재개 이틀째 13%대 강세를 보이며 2500원선을 기록했다. 장중 시가총액의 29%에 달하는 막대한 거래대금이 집중되며 활발한 손바뀜과 함께 단기 매수세가 이어지고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "외국인 팔자 vs 기관 사자...코스피 '상승 vs 하락' 힘겨루기 [fn오전시황...",
+        "description": "장중 수급 도 시간대별로 빠르게 뒤바뀌고 있다. 순매도하던 기관 은 코스피에서 현재 2230억원 순매수로 돌아섰다. 반면 외국인 과 개인 투자자는 각각 1974억원, 513억원을 팔아치우고 있다. 장 초반 약세를...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005621344?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612181105489828",
+        "published_at": "2026-12-18T11:16:00+09:00",
+        "id": "url:6584e316223b1f8e69e4",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피 시장에서 외국인의 매도세와 기관의 매수세가 맞부딪히며 장중 힘겨루기가 이어지고 있다. 기관은 2230억 원을 순매수하며 지지력을 확보하려 애쓰는 반면, 외국인과 개인은 각각 1974억 원과 513억 원을 순매도하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fntimes.com",
+        "title": "외국인 보다 무서운 건 '살 사람 없는' 증시 …내국인 매수세 75% 급감",
+        "description": "매입이 수급 의 버팀목 역할을 했지만 재원 소진으로 단기적인 매수 공백이 발생할 수 있다는 우려가 나온다. 결국 국내 증시 의 반등을 위해선 외국인 의 매도세 둔화만으로는 부족하다는 지적이다. 개인과 기관 을...",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026121810491840952a735e27af_18",
+        "original_url": "https://www.fntimes.com/html/view.php?ud=2026121810491840952a735e27af_18",
+        "published_at": "2026-12-18T10:58:00+09:00",
+        "id": "url:471f625d7ef4f240b751",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시에서 외국인 이탈뿐만 아니라 내국인 매수세도 75% 급감하며 심각한 수급 공백 우려가 제기되고 있다. 증시 반등을 위해서는 외국인 매도 둔화뿐만 아니라 개인과 기관을 포함한 전반적인 매수 여력 회복이 절실하다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "businesskorea.co.kr",
+        "title": "[개장 시황] '삼전닉스' 반등에 코스피 5,200선 회복 시도… 외국인 매도...",
+        "description": "12월 18일 오전 10시 30분 기준 국내 증시 는 개장 직후 마이크론 시간외 약세 여파로 흔들렸으나, 반도체... 오전 10시 전후 수급 동향: 외국인 '팔자' vs 기관 순매수 전환·개인 유입 장중 수급 은 시간대별로 빠르게...",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284116",
+        "original_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284116",
+        "published_at": "2026-12-18T10:56:00+09:00",
+        "id": "url:a6166452f12b425fb4df",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "마이크론의 시간외 약세 여파로 장초반 흔들렸던 코스피는 삼성전자와 SK하이닉스 등 대형 반도체주의 반등에 힘입어 5200선 회복을 시도했다. 장중 외국인 매도세 속에서 기관의 순매수 전환과 개인 유입이 맞물려 수급 공방이 펼쳐지고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -2015,5 +2090,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-18T10:52:23+09:00"
+  "news_synced_at": "2026-12-18T11:43:36+09:00"
 }
