@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T08:58:05+09:00",
-  "count": 109,
+  "updated_at": "2026-12-18T21:36:50+09:00",
+  "count": 112,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -579,6 +579,27 @@
       "origin": "forexfactory"
     },
     {
+      "date": "2026-12-21",
+      "title": "중국 12월 대출우대금리(LPR) 발표",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "중국 중앙은행인 인민은행이 12월 대출우대금리(LPR)를 발표할 예정이다.",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276739?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-21-302b0832ad09"
+    },
+    {
+      "id": "ant-2026-12-21-866d0c61f142",
+      "date": "2026-12-21",
+      "time": "",
+      "title": "중국, 12월 대출우대금리 발표",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "중국, 12월 대출우대금리 발표 시장 전체 출처: siglab 중국이 12월 21일 12월 대출우대금리를 발표한다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_44560c60a917ae5db1e6716d?d=2026-12-21",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-21-7921dc110949",
       "date": "2026-12-21",
       "time": "",
@@ -915,7 +936,7 @@
       "title": "TSMC(TSM) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSM · EPS 컨센서스: $5.16 · 매출 컨센서스: $1711.76B",
+      "description": "티커: TSM · EPS 컨센서스: $5.16 · 매출 컨센서스: $1711.87B",
       "url": "https://finance.yahoo.com/quote/TSM",
       "origin": "yfinance_earnings"
     },
@@ -1181,6 +1202,17 @@
       "importance": "high",
       "description": "티커: AVGO · EPS 컨센서스: $3.83 · 매출 컨센서스: $38.80B",
       "url": "https://finance.yahoo.com/quote/AVGO",
+      "origin": "yfinance_earnings"
+    },
+    {
+      "id": "earnings-2027-03-24-4f4764b42a0d",
+      "date": "2027-03-24",
+      "time": "미국 현지 기준",
+      "title": "마이크론(MU) 실적발표",
+      "category": "실적발표",
+      "importance": "high",
+      "description": "티커: MU · EPS 컨센서스: $43.50 · 매출 컨센서스: $68.06B",
+      "url": "https://finance.yahoo.com/quote/MU",
       "origin": "yfinance_earnings"
     }
   ]
