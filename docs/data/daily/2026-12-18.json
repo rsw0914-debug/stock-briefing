@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T08:55:33+09:00",
+  "updated_at": "2026-12-18T09:01:47+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -476,38 +476,18 @@
   },
   "key_news": [
     {
-      "headline": "미 뉴욕증시, AI 반도체 랠리 힘입어 나스닥 4.14% 급등",
-      "summary": "반도체 업계의 대규모 투자 호재와 AI 관련주 강세로 뉴욕증시 3대 지수가 이틀 연속 급등했다. 기술주 중심의 나스닥 종합지수는 4.14% 오른 2만4420.18을 기록하며 시장 전체의 상승세를 강력하게 견인했다.",
+      "headline": "AI 우려 완화에 뉴욕증시 급등…엔비디아 11.7%·나스닥 4.14%↑",
+      "summary": "AI 인프라 투자 지속 가능성에 대한 의구심이 해소되며 뉴욕증시 3대 지수가 이틀째 급등했습니다. 엔비디아와 AMD가 11% 넘게 폭등했고 필라델피아 반도체 지수도 크게 오르는 등 AI 핵심 기술주를 중심으로 강한 매수세가 유입되었습니다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , AI 반도체주 급등에 상승",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=732496",
-      "press": "cstimes.com",
-      "published_at": "2026-12-18T08:42:00+09:00",
+      "source_title": "뉴욕 증시 , AI 반도체주 급등… 나스닥 4.14%↑",
+      "url": "https://n.news.naver.com/mnews/article/629/0000562999?sid=101",
+      "press": "news.tf.co.kr",
+      "published_at": "2026-12-18T07:11:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "엔비디아 12% 폭등 및 시총 3위 복귀... AI 낙관론 재개",
-      "summary": "미 의회의 대중국 밀수 청문회 우려에도 불구하고 AI 인프라 수요 기대감과 러트닉 미 상무장관의 옹호 발언에 힘입어 엔비디아가 12% 가까이 폭등했다. 엔비디아의 급등은 마이크로소프트를 제치고 시가총액 3위 복귀로 이어지며 기술주 매수세를 이끌었다.",
-      "impact_tag": "반도체",
-      "source_title": "악재 딛고 엔비디아 12% 급등… 한 달 만에 최대 상승폭",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003683",
-      "press": "it.chosun.com",
-      "published_at": "2026-12-18T08:52:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "나스닥 100 지수 정기 변경 리밸런싱에 따른 수급 변동성 주의",
-      "summary": "나스닥 100 지수의 정기 변경이 오는 21일 미국 증시 개장 전에 적용될 예정인 가운데, 지수 리밸런싱에 따른 수급이 동시호가에 집중될 전망이다. 투자자들은 편출입에 따른 단기 수급 변동성 확대 가능성에 주의를 기울여야 한다.",
-      "impact_tag": "수급",
-      "source_title": "[김대호 진단] 기술주의 대변신 \" 나스닥 100\"",
-      "url": "https://www.g-enews.com/view.php?ud=202612180846227856906806b77b_1",
-      "press": "g-enews.com",
-      "published_at": "2026-12-18T08:52:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "연준 12대 0 만장일치 기준금리 0.25%p 인하 단행",
-      "summary": "미 연방준비제도(Fed)가 FOMC에서 위원 만장일치로 기준금리를 4.00~4.25%로 0.25%p 인하했다. 금리 인하와 함께 AI 투자심리 회복이 맞물리면서 위험자산 선호 심리가 한층 강화된 모습을 보였다.",
+      "headline": "美 연준 FOMC 만장일치 금리 인하…국내 증시 수급 주목",
+      "summary": "미국 연준이 12월 FOMC 회의에서 기준금리를 4.00~4.25%로 0.25%포인트 인하하기로 만장일치 결정했습니다. 미 증시 급등과 MSCI 한국 ETF 상승에 힘입어 국내 코스피도 상승 시도가 기대되나 외국인 수급과 환율 동향이 변수로 꼽힙니다.",
       "impact_tag": "거시경제",
       "source_title": "뉴욕증시, AI·반도체 강세에 이틀째 급반등…나스닥 4.14%·필라델피아...",
       "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065563720485688",
@@ -516,13 +496,33 @@
       "session": "장전"
     },
     {
-      "headline": "미국 증시 반도체 훈풍에 코스피 5,100선 회복 시도 전망",
-      "summary": "뉴욕증시에서 AI 관련 반도체주가 폭등하고 나스닥과 필라델피아 반도체 지수가 급등함에 따라 국내 증시도 긍정적인 영향을 받을 전망이다. 18일 국내 코스피 지수는 미 증시 훈풍을 업고 상승 출발하며 5,100선 회복을 시도할 것으로 예상된다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 증시 전망대] 美 AI 랠리에 코스피 5,100선 회복…\"상승 출발하되 탄력은...",
-      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69791",
-      "press": "newsroad.co.kr",
-      "published_at": "2026-12-18T08:22:00+09:00",
+      "headline": "나스닥 100 지수 리밸런싱 적용…동시호가 수급 변동성 주의",
+      "summary": "나스닥 100 지수의 정기 변경이 적용될 예정임에 따라 지수 리밸런싱 수급이 장 마감 동시호가 시점에 집중될 것으로 전망됩니다. 지수 편출입에 따른 수급 착시 효과와 급격한 시장 변동성 확대 가능성이 있어 투자자들의 주의가 필요합니다.",
+      "impact_tag": "수급",
+      "source_title": "[김대호 진단] 기술주의 대변신 \" 나스닥 100\"",
+      "url": "https://www.g-enews.com/view.php?ud=202612180846227856906806b77b_1",
+      "press": "g-enews.com",
+      "published_at": "2026-12-18T08:52:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "마이크론 호실적에도 시간외 4% 하락…AI주 차별화 장세",
+      "summary": "마이크론이 사상 최대 분기 실적 기록 등 견조한 흐름을 보였음에도 장 마감 후 시간외 거래에서 4%대 하락세를 나타냈습니다. 뉴욕증시 AI 반도체 랠리 속에서도 개별 종목별 수급과 실적 기대치에 따라 주가 향방이 갈리는 차별화 양상이 관측됩니다.",
+      "impact_tag": "특징주",
+      "source_title": "[뉴욕증시] AI 반도체 랠리, 나스닥 4% 급등···호실적에도 마이크론 시간외 4%↓ - 서울파이낸스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPdzBheE5KOUpIMzRKWkJ1QWdYdU83X0IxdFUtM2tYU1MxQ3FfT1VjNjJKdjQ4bVFQNGVnWDRYMFBmY211Q3ZuTk5IS3UwQXJjYjNhMlpjUXJ0UkdqUEhmM2RkLUNuVDRxRlE?oc=5",
+      "press": "서울파이낸스",
+      "published_at": "2026-12-18T08:02:03+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "美 AI 반도체주 폭등에도 비트코인 6100만 원선 디커플링 약세",
+      "summary": "미국 뉴욕증시의 AI 반도체 종목 및 가상자산 관련 상장사들이 급등했음에도 불구하고 비트코인은 4만2450달러까지 떨어지는 등 디커플링을 보였습니다. 증시 내 위험자산 선호 심리 회복과 달리 가상자산 자체 시세는 6,100만 원선에서 약세 등락을 나타냈습니다.",
+      "impact_tag": "특징주",
+      "source_title": "비트코인, 美 반도체 주 강세에도 약세…6100만원선 등락",
+      "url": "https://n.news.naver.com/mnews/article/003/0014391686?sid=101",
+      "press": "newsis.com",
+      "published_at": "2026-12-18T08:44:00+09:00",
       "session": "장전"
     }
   ],
@@ -1502,6 +1502,51 @@
         "stage_badge": "장전",
         "ai_summary": "AI 트레이딩의 부활에 힘입어 S&P 500 지수가 3% 이상 솟구치고 나스닥 지수는 4% 넘게 급등했다. 뉴욕증시 전반에 인공지능 관련 매수세가 재차 강하게 유입되며 대형 지수들의 대폭 상승을 이끌었다. 투자자들의 거센 AI 테마 선호가 시장의 가파른 랠리를 주도하고 있다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "straightnews.co.kr",
+        "title": "코스피, 美 반도체 급등에 상승 기대",
+        "description": "하락하면서 반도체 업종의 추가 상승폭을 제한할 변수로 떠올랐다. 17일(현지시각 기준) 뉴욕증시 는... 대형 공급 계약과 투자 소식이 AI 수요에 대한 기대를 되살렸다. 애플과 마이크론의 85억달러 규모 메모리 공급...",
+        "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317986",
+        "original_url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317986",
+        "published_at": "2026-12-18T08:56:00+09:00",
+        "id": "url:f1fd68f2d4dce8429c76",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "17일 뉴욕증시에서 대형 공급 계약과 투자 소식으로 AI 수요 기대감이 되살아나며 반도체 주가가 급등해 코스피 상승 기대감을 높였다. 특히 애플과 마이크론 간 85억 달러 규모의 메모리 공급 계약 등이 주요 호재로 작용했다. 다만 일부 하락 요소가 존재해 반도체 업종의 추가 상승폭을 제한할 변수로 떠올랐다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hansbiz.co.kr",
+        "title": "뉴욕증시 , AI 반도체 주 급등에 이틀째 랠리...국제유가, 4% 급등",
+        "description": "연합뉴스 | 서울=한스경제 김지호 기자 | 인공지능( AI ) 관련 반도체 주가 이틀째 급등세를 이어가면서 뉴욕증시 3대 지수가 일제히 큰 폭으로 상승했다. 17일(현지시간) 뉴욕 증권거래소(NYSE)에서 다우존스30...",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895843",
+        "original_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895843",
+        "published_at": "2026-12-18T08:56:00+09:00",
+        "id": "url:6bd81c77df906668dcad",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "17일 뉴욕증시에서 인공지능(AI) 관련 반도체 종목들이 이틀 연속 급등세를 이어가며 3대 지수가 일제히 큰 폭으로 상승했다. AI 반도체 주식의 랠리가 지속되는 가운데 국제유가도 4% 급등하며 시장 전반에 강한 상승 동력을 제공했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "초이스경제",
+        "title": "미국증시 마감 60분 前...4대지수·엔비디아·마이크론·모더나 '껑충' - 초이스경제",
+        "description": "미국증시 마감 60분 前...4대지수·엔비디아·마이크론·모더나 '껑충' 초이스경제",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jNGpIOEZobE42bGVRZGkxUzNtdWFPaG80aWI4SDE0LW5mS1FrSlB1OHowYmdQZkFxbFJBLWVsdGhKOFlOTkdWU2Uwbm1WZ1VpVkZnRzVQQ0RUSTNsdU8xdWQ3QkNHOHFndjJIMlNBTUnSAXNBVV95cUxQQUFfczFWMmFJY29BclNVeUtBRFJVUmFDREd1UnFnQVlmYV9jS3Q3NHEweUpKSmtNSzN3OC1fUnAtdXNMX25qUlJqdnFpMXlpLTRwYnk0ZTRPLUY2RGhGUkZLTkdsU2hMRVM3b0lTQ3BxTDlZ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jNGpIOEZobE42bGVRZGkxUzNtdWFPaG80aWI4SDE0LW5mS1FrSlB1OHowYmdQZkFxbFJBLWVsdGhKOFlOTkdWU2Uwbm1WZ1VpVkZnRzVQQ0RUSTNsdU8xdWQ3QkNHOHFndjJIMlNBTUnSAXNBVV95cUxQQUFfczFWMmFJY29BclNVeUtBRFJVUmFDREd1UnFnQVlmYV9jS3Q3NHEweUpKSmtNSzN3OC1fUnAtdXNMX25qUlJqdnFpMXlpLTRwYnk0ZTRPLUY2RGhGUkZLTkdsU2hMRVM3b0lTQ3BxTDlZ?oc=5",
+        "published_at": "2026-12-18T05:37:29+09:00",
+        "id": "url:1c84d7fa36447cdbd325",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시 마감 60분을 앞두고 4대 주요 지수가 일제히 껑충 뛰어올랐다. 대표 기술주 및 제약주인 엔비디아, 마이크론, 모더나 등의 주가가 큰 폭으로 상승하며 장 마감 전 강세를 끌어올렸다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -1534,5 +1579,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-18T08:32:05+09:00"
+  "news_synced_at": "2026-12-18T09:01:47+09:00"
 }

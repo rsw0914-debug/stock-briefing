@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:55:33+09:00",
+  "updated_at": "2026-12-18T09:01:47+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -4040,6 +4040,18 @@
     "yt:V8wwqSMnFe8": {
       "seen_at": "2026-12-18T08:55:33+09:00",
       "stage": "pre_market"
+    },
+    "url:f1fd68f2d4dce8429c76": {
+      "seen_at": "2026-12-18T09:01:47+09:00",
+      "stage": "news_sync"
+    },
+    "url:6bd81c77df906668dcad": {
+      "seen_at": "2026-12-18T09:01:47+09:00",
+      "stage": "news_sync"
+    },
+    "url:1c84d7fa36447cdbd325": {
+      "seen_at": "2026-12-18T09:01:47+09:00",
+      "stage": "news_sync"
     }
   }
 }
