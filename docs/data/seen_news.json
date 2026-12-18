@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:56:18+09:00",
+  "updated_at": "2026-12-18T16:47:37+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -4276,6 +4276,94 @@
     "url:7c647c3f317680579099": {
       "seen_at": "2026-12-18T15:56:18+09:00",
       "stage": "news_sync"
+    },
+    "url:82b923905451ee7254b9": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:33bf23712b264c9f5946": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:80f1f8df2a7395cbbd99": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:2b845be62991a94a99ff": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:6a1891629ba235044298": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:70cbda3efd18bf5f61a2": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:61476d451a2ffaacb465": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:ed027afa4b9b3ed87e56": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:7a555eed7bd91e621a80": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:9f11b4dd430c520255be": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:23d9aac453999db6e2b8": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:153d81d62229ef19b7d7": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:2fd6a6371ba3f99c2485": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:ee0d8fe60f86bf58e37f": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:29e9b66e7e7fdaed6898": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:d6af59a5a981a5d3674a": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:5855deddc9e5798cd480": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:82b2bb4301479829dff1": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:8d708994f357fb6b3443": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:c5c8e9376c0bc52b10c0": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:6682c0c18961e4144965": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
+    },
+    "url:babf8e34503991b5e340": {
+      "seen_at": "2026-12-18T16:47:37+09:00",
+      "stage": "regular_close"
     }
   }
 }
