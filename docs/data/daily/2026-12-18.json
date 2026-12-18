@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T14:40:02+09:00",
+  "updated_at": "2026-12-18T15:56:18+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3087,53 +3087,53 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, AI 반도체 랠리에 3대 지수 급등",
-      "summary": "간밤 뉴욕증시는 AI 관련 반도체주의 대규모 투자 및 공급 계약 호재에 힘입어 3대 지수 모두 급등하며 산타랠리 기대감을 높였습니다. 특히 나스닥 지수가 4.1% 넘게 오르는 등 기술주 중심의 강세가 글로벌 위험자산 선호 심리를 크게 회복시켰습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "코스피, 미 AI 반도체주 급등에 상승세",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=732518",
-      "press": "cstimes.com",
-      "published_at": "2026-12-18T09:56:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "미국발 반도체 훈풍 속 코스피 5,200선 회복 시도",
-      "summary": "뉴욕증시의 엔비디아와 마이크론 등 반도체주 폭등 훈풍에 힘입어 코스피는 장중 5,200선을 회복하며 반등을 시도했습니다. 다만 마이크론의 시간외 약세 및 외국인의 지속적인 순매도세가 맞물리며 지수 상방은 제한되는 혼조세를 보였습니다.",
+      "headline": "미 반도체 랠리에도 코스피 약보합…외인 매도에 5150선 마감",
+      "summary": "간밤 엔비디아와 마이크론 등 뉴욕증시 기술주가 급등했으나, 국내 증시는 외국인의 순매도세가 지속되며 코스피가 0.06% 내린 5150.48로 약보합 마감했습니다. 삼성전자 등 대표 반도체주의 상방이 제한된 가운데 조선과 자동차 업종이 하락폭을 방어했습니다.",
       "impact_tag": "반도체",
-      "source_title": "'삼전닉스' 반등에 코스피 5,200선 회복… 기관 순매수 전환",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450278",
-      "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-18T10:10:00+09:00",
-      "session": "장중"
+      "source_title": "미 반도체 급등에도 코스피 0.06%↓...조선·자동차는 강세 [ 마감시황 ]",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032938",
+      "press": "m-i.kr",
+      "published_at": "2026-12-18T15:48:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "외국인 장기간 순매도 및 내국인 매수세 위축 수급 공백",
-      "summary": "외국인 투자자가 지난달 20조 원에 육박하는 금액을 순매도한 데 이어 11거래일 연속 매도 공세를 지속하며 국내 증시의 발목을 잡고 있습니다. 여기에 내국인 매수세마저 급감하면서 수급 불균형과 증시 상승 동력 약화 우려가 커지고 있습니다.",
+      "headline": "외국인 11거래일 연속 賣…증안펀드·미래기금 등 수급 지원군 등판",
+      "summary": "외국인 투자자의 지속적인 순매도로 국내 증시의 수급 공백 우려가 커지자 증권시장안정펀드 등 공공 지원 자금이 투입됩니다. 관련 여유자금은 연기금투자풀에 예탁 후 내년 하반기 전담운용 기관을 선정해 외국인 이탈에 따른 시장 변동성을 완화할 계획입니다.",
       "impact_tag": "수급",
-      "source_title": "국내 증시 떠나는 외국인 …지난달 20조 가까이 팔았다",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550161?sid=101",
-      "press": "biz.sbs.co.kr",
-      "published_at": "2026-12-18T11:39:00+09:00",
+      "source_title": "증안펀드에 미래기금까지… 외국인 ' 수급 공백' 메울까",
+      "url": "https://www.g-enews.com/view.php?ud=202612181330409209923c501012_1",
+      "press": "g-enews.com",
+      "published_at": "2026-12-18T13:54:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "나스닥 100 지수 정기 변경 리밸런싱 수급 주의",
-      "summary": "나스닥 100 지수의 정기 변경이 오는 21일 미국 증시 개장을 앞두고 단행될 예정이며, 관련 리밸런싱 수급은 한국시간 19일 새벽 장 마감 동시호가에 집중될 전망입니다. 편출입 종목에 따라 단기 변동성이 확대될 수 있어 투자자들의 주의가 요구됩니다.",
+      "headline": "BOJ 31년 만에 최고 금리 결정…연말 증시 변동성 및 거시 변수 부각",
+      "summary": "18일 국내 증시가 약보합권에서 마감한 가운데 일본은행(BOJ)이 31년 만의 최고 금리를 결정하는 거시경제적 변화가 발생했습니다. 연말 증시를 앞두고 글로벌 금리 향방과 물가지표, 외국인 수급이 향후 국내 증시의 향방을 가를 핵심 변수로 떠올랐습니다.",
       "impact_tag": "거시경제",
-      "source_title": "[김대호 진단] 기술주의 대변신 \" 나스닥 100\"",
-      "url": "https://www.g-enews.com/view.php?ud=202612180846227856906806b77b_1",
-      "press": "g-enews.com",
-      "published_at": "2026-12-18T08:52:00+09:00",
-      "session": "장전"
+      "source_title": "[시황발자국] 12월 18일(금) 마감시황 : 코스피 5,150(-0.06%) 보합·코스닥 746(+0.47%) 상승! BOJ 31년만 최고금리 & 다음 주 전략 - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDFZb3BIMERIeXF4ZkR6bXZaMzdvNW5IMnhiZEtQVFZsQll5bVNVbkllY0lRUW9iVWFORGJYR2JTUkhUR1ZMd19WUVI5YTA2U2JJT1FwRndmRk9fMi1oRTVHeUphOXhqdjBHVTZSWWVUclk2T1FOZ0R5ekw3bmtacTRtdDc3MFgz?oc=5",
+      "press": "네이버 프리미엄콘텐츠",
+      "published_at": "2026-12-18T15:39:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "완성차 보안 프로젝트 및 신약 과제 부각 테마 강세",
-      "summary": "페스카로가 완성차 사이버보안 프로젝트 논의 소식으로 급등세를 보였고, 넥스아이와 앱클론 등 면역항암제 테마도 국가신약개발 우수과제 선정 등에 힘입어 강세를 나타냈습니다. 이와 함께 원전 해체 및 조선 등 주요 강세 섹터로 매수세가 유입되었습니다.",
+      "headline": "노후 원전 해체 개막 기대감…오르비텍 급등 속 관련주 테마 강세",
+      "summary": "노후 원자력발전소 해체 시장 개막 기대감과 방사선 관리 기술 부각에 힘입어 오르비텍이 장중 급등세를 기록했습니다. 원자력발전소 해체 테마가 당일 증시 테마 상위권의 상승률을 나타내며 관련 주요 종목 전반으로 매수세가 강하게 유입되었습니다.",
       "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 페스카로, 완성차 사이버보안 프로젝트 논의·보안주 강세에 ...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306684",
+      "source_title": "[ 특징주 ] 오르비텍, 원전주 매수세 유입에 급등…방사선관리·원전 해체 ...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306677",
       "press": "widedaily.com",
-      "published_at": "2026-12-18T14:22:00+09:00",
+      "published_at": "2026-12-18T11:38:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "넥스아이·앱클론 신약 호재…면역항암제 테마 매수세 몰리며 강세",
+      "summary": "넥스아이의 국가신약개발 우수과제 선정과 앱클론 파트너사의 미국 영업망 구축 등 개별 호재가 겹치며 면역항암제 섹터 전반이 강세를 보였습니다. 주요 블록버스터 항암제의 미국 특허 만료를 앞두고 기술력과 파이프라인을 보유한 제약바이오 종목들이 주목받았습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 넥스아이, 면역항암제 테마 강세·국가신약개발 우수과제 부각...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306681",
+      "press": "widedaily.com",
+      "published_at": "2026-12-18T13:16:00+09:00",
       "session": "장중"
     }
   ],
@@ -4852,7 +4852,158 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "m-i.kr",
+        "title": "미 반도체 급등에도 코스피 0.06%↓...조선·자동차는 강세 [ 마감시황 ]",
+        "description": "매일일보 = 정수연 기자 | 코스피 가 미국 반도체주 급등에도 약보합으로 마감 했다. 마이크론 실적 발표... 코스닥 지수는 전 거래일보다 3.46p(0.47%) 오른 746.92에 마감 했다. 서울 외환시장에서 원/달러 환율은 전...",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2032938",
+        "original_url": "https://www.m-i.kr/news/articleView.html?idxno=2032938",
+        "published_at": "2026-12-18T15:48:00+09:00",
+        "id": "url:ad86541e41015210112b",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국 반도체주 급등 및 마이크론 실적 호조에도 불구하고 코스피 지수는 0.06% 하락하며 약보합으로 마감했다. 종목별로는 조선과 자동차 업종이 강세를 보이며 지수를 지지했다. 반면 코스닥 지수는 전 거래일 대비 3.46포인트(0.47%) 상승한 746.92에 장을 마쳤다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "startuptoday.co.kr",
+        "title": "[주간 증시 ] 크리스마스 앞둔 연말 증시 …국장에도 '산타'가 찾아올까",
+        "description": "물가지표, 외국인 수급 이 반등의 지속성을 가를 전망이다. 18일 금융투자업계에 따르면 이번 주 국내 증시 ... 외국인 은 10거래일 연속 순매도하며 주간 약 5조 2000억 원을 팔아치웠으나 기관 매수와 기업의 자사주...",
+        "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822454",
+        "original_url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822454",
+        "published_at": "2026-12-18T15:48:00+09:00",
+        "id": "url:412183147a9aba5d21d8",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "연말 증시를 앞두고 물가지표와 외국인 수급이 반등 지속성을 가를 주요 변수로 부각되고 있다. 외국인은 10거래일 연속 순매도하며 주간 약 5조 2000억 원을 팔아치웠다. 그러나 기관의 매수세와 기업들의 자사주 매입 정책이 지수 하락을 방어하는 요소로 작용하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ajunews.com",
+        "title": "[ 마감시황 ] 코스피 , 외국인 팔자세에 약보합…5150선 턱걸이",
+        "description": "아주경제=양보연 기자 byeony@ajunews.com 코스피 가 외국인의 대규모 순매도와 반도체주 약세에 약보합으로... 코스닥 지수는 전 거래일보다 3.46포인트(0.47%) 오른 746.92에 마감 했다. 코스닥 시장에서는 외국인과 기관이...",
+        "url": "https://www.ajunews.com/view/20261218153832275",
+        "original_url": "https://www.ajunews.com/view/20261218153832275",
+        "published_at": "2026-12-18T15:44:00+09:00",
+        "id": "url:d58092a69d8f89f00880",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피 지수가 외국인의 대규모 순매도와 반도체주 약세 여파로 약보합세를 보이며 5150선에 턱걸이 마감했다. 반면 코스닥 지수는 외국인과 기관의 동반 순매수세에 힘입어 전 거래일보다 3.46포인트(0.47%) 오른 746.92로 장을 마치며 상반된 흐름을 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fieldnews.kr",
+        "title": "[ 마감 시황 ] 코스피 , 하락 마감 … 코스닥 은 상승",
+        "description": "코스피 는 기관이 홀로 순매수에 나섰지만 하락 마감 했고, 코스닥 은 외국인과 기관의 순매수로 상승 마감 했다. 18일 코스피 는 전 거래일보다 3.18포인트(0.06%) 내린 5150.48로 마감 했다. 코스닥 은 전...",
+        "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34053",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=34053",
+        "published_at": "2026-12-18T15:42:00+09:00",
+        "id": "url:9ea563f5d59c485169ad",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "18일 코스피 지수는 전 거래일 대비 3.18포인트(0.06%) 내린 5150.48로 하락 마감했다. 기관이 홀로 순매수에 나섰으나 지수 하락을 막기에는 역부족이었다. 반면 코스닥 시장은 외국인과 기관의 매수세가 유입되면서 상승세로 장을 마감했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "viva100.com",
+        "title": "[ 마감시황 ] 코스피 , 외국인 매도에 5150선 약보합 마감 … 코스닥 은 상승",
+        "description": "18일 한국거래소에 따르면 이날 코스피 는 전 거래일 대비 3.18포인트(0.06%) 내린 5150.48에 마감 했다.... 코스닥 지수는 전 거래일보다 3.46포인트(0.47%) 오른 746.92에 거래를 마쳤다. 지수는 전장 대비 4.10포인트(0.55...",
+        "url": "https://www.viva100.com/article/20261218500688",
+        "original_url": "https://www.viva100.com/article/20261218500688",
+        "published_at": "2026-12-18T15:40:00+09:00",
+        "id": "url:0cd54cef8af82a4e3c8e",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "18일 한국거래소에 따르면 코스피 지수는 외국인 매도세의 영향으로 전 거래일 대비 3.18포인트(0.06%) 내린 5150.48에 약보합으로 마감했다. 반면 코스닥 지수는 전장 대비 3.46포인트(0.47%) 오른 746.92를 기록하며 상승 마감했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "네이버 프리미엄콘텐츠",
+        "title": "[시황발자국] 12월 18일(금) 마감시황 : 코스피 5,150(-0.06%) 보합·코스닥 746(+0.47%) 상승! BOJ 31년만 최고금리 & 다음 주 전략 - 네이버 프리미엄콘텐츠",
+        "description": "[시황발자국] 12월 18일(금) 마감시황 : 코스피 5,150(-0.06%) 보합·코스닥 746(+0.47%) 상승! BOJ 31년만 최고금리 & 다음 주 전략 네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDFZb3BIMERIeXF4ZkR6bXZaMzdvNW5IMnhiZEtQVFZsQll5bVNVbkllY0lRUW9iVWFORGJYR2JTUkhUR1ZMd19WUVI5YTA2U2JJT1FwRndmRk9fMi1oRTVHeUphOXhqdjBHVTZSWWVUclk2T1FOZ0R5ekw3bmtacTRtdDc3MFgz?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDFZb3BIMERIeXF4ZkR6bXZaMzdvNW5IMnhiZEtQVFZsQll5bVNVbkllY0lRUW9iVWFORGJYR2JTUkhUR1ZMd19WUVI5YTA2U2JJT1FwRndmRk9fMi1oRTVHeUphOXhqdjBHVTZSWWVUclk2T1FOZ0R5ekw3bmtacTRtdDc3MFgz?oc=5",
+        "published_at": "2026-12-18T15:39:00+09:00",
+        "id": "url:34bb2d1774caa70f8ed9",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "12월 18일 국내 증시에서 코스피 지수는 5,150선(-0.06%)으로 보합 마감했으며 코스닥 지수는 746선(+0.47%)으로 상승했다. 시장에서는 일본은행(BOJ)의 31년 만의 최고 금리 결정 소식이 전해졌다. 이러한 거시경제 변화 속에서 다음 주 투자 전략 수립이 필요한 시점이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "블록미디어",
+        "title": "[마감시황] 코스피, 장중 5200선 넘었지만…외인 매도에 약보합 마감 - 블록미디어",
+        "description": "[마감시황] 코스피, 장중 5200선 넘었지만…외인 매도에 약보합 마감 블록미디어",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55R2NIbG1EQnJjRW80aTRlNzYyemVUWnFrT3AyS2NHRHVwRzdDNlRWandkVmlhUDdwaXNTWVNwY2FKM21Lc0VNOVNYTlBNRWh5M3IzQmFYMUw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55R2NIbG1EQnJjRW80aTRlNzYyemVUWnFrT3AyS2NHRHVwRzdDNlRWandkVmlhUDdwaXNTWVNwY2FKM21Lc0VNOVNYTlBNRWh5M3IzQmFYMUw?oc=5",
+        "published_at": "2026-12-18T15:36:54+09:00",
+        "id": "url:3bd4ce208dcd4bfacb42",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "국내 증시에서 코스피 지수가 장중 5200선을 돌파하는 상승 흐름을 나타냈으나 동력을 이어가지 못했다. 외국인의 순매도 물량이 지속적으로 쏟아지면서 상승폭을 반납하고 결국 약보합세로 장을 마쳤다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "junggi.co.kr",
+        "title": "[오전 시황 ] 코스피 0.31% 상승…외국인 11거래일째 순매도",
+        "description": "한샘은 지난 17일 장 마감 뒤 삼성증권과 300억원 규모 자기주식 취득 신탁계약을 맺기로 했다고 공시했다. 계약 기간은 18일부터 내년 6월 16일까지다. 이날 코스닥 에 새로 상장한 다비오는 공모가 1만원보다...",
+        "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38960",
+        "original_url": "https://www.junggi.co.kr/news/articleView.html?idxno=38960",
+        "published_at": "2026-12-18T12:04:00+09:00",
+        "id": "url:a26bc869a2e8502e4bc3",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "오전 증시에서 코스피가 0.31% 상승한 반면 외국인은 11거래일 연속 순매도를 이어갔다. 한샘은 300억 원 규모의 자사주 취득 신탁계약 체결을 공시하며 시장의 관심을 모았다. 한편 코스닥에 신규 상장한 다비오는 공모가 1만 원을 상회하며 거래되었다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "안랩, 보안 수요 확대 기대에 급등 [애프터마켓 리뷰]",
+        "description": "먼저 첫 번째 특징주 , 안랩입니다. 어제 저녁에도 상한가 로 장을 마쳤습니다. 국내 기업들의 해킹 피해가... 마이크론 실적 이슈를 어떻게 받아들이는지, 오늘 (18일)장 출발 흐름 프리마켓 통해서 미리 살펴보시죠....",
+        "url": "https://n.news.naver.com/mnews/article/374/0000550102?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000353600?division=NAVER",
+        "published_at": "2026-12-18T07:50:00+09:00",
+        "id": "url:29643b69acdfa3c4f265",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "국내 기업들의 해킹 피해 우려로 보안 수요 확대 기대감이 커지면서 안랩이 상한가를 기록하는 등 급등세를 보였다. 애프터마켓 리뷰에서는 마이크론 실적 이슈에 대한 시장의 반응과 프리마켓 장 출발 흐름을 주요 관전 포인트로 제시했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "https://www.ppss.kr/",
+        "title": "[오늘의 특징주] 삼기·자화전자 상한가…휴머노이드 로봇 공급망 기대에 급등 - https://www.ppss.kr/",
+        "description": "[오늘의 특징주] 삼기·자화전자 상한가…휴머노이드 로봇 공급망 기대에 급등 https://www.ppss.kr/",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14NXRCNTBGZzJIN0RGTEhHQ0FNeFBkTG13VUtTUmo4RW9tbjZhRzdtbi1GQ2pUNWs0NFpTVjRuRTdhX2MzXzQzY0tuSDBJTWY0Vm5PcHFxY3ZQQmxiUXoxdE9mSU4?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14NXRCNTBGZzJIN0RGTEhHQ0FNeFBkTG13VUtTUmo4RW9tbjZhRzdtbi1GQ2pUNWs0NFpTVjRuRTdhX2MzXzQzY0tuSDBJTWY0Vm5PcHFxY3ZQQmxiUXoxdE9mSU4?oc=5",
+        "published_at": "2026-12-17T17:46:59+09:00",
+        "id": "url:7c647c3f317680579099",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "휴머노이드 로봇 공급망 진입에 대한 시장의 기대감이 커지면서 관련 주가들이 크게 급등했다. 특히 삼기와 자화전자가 강력한 수급에 힘입어 상한가를 기록하며 오늘의 주요 특징주로 부각되었다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
@@ -4881,5 +5032,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-18T14:40:02+09:00"
+  "news_synced_at": "2026-12-18T15:56:18+09:00"
 }
