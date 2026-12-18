@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T16:58:24+09:00",
+  "updated_at": "2026-12-18T17:58:41+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3161,8 +3161,8 @@
   },
   "key_news": [
     {
-      "headline": "외국인 11거래일 연속 순매도에 코스피 약보합 마감",
-      "summary": "코스피 지수가 외국인의 11거래일 연속 순매도세와 반도체 대형주 혼조세에 밀려 3거래일 만에 하락하며 5150선으로 마감했다. 장중 5200선을 회복하기도 했으나 외국인 이탈로 상승폭을 반납했으며, 코스닥은 외국인과 기관의 매수세에 힘입어 상승했다.",
+      "headline": "외국인 11일 연속 순매도에 코스피 5150선 약보합…코스닥은 상승",
+      "summary": "외국인 투자자의 11거래일 연속 순매도 여파로 코스피 지수가 0.06% 하락한 5150.48로 약보합 마감했다. 미국 반도체주 훈풍에도 지수 상방이 제한되었으나, 기관의 순매수가 하단을 지지하는 가운데 코스닥 지수는 0.47% 오르는 등 양 시장 간 차별화 장세가 나타났다.",
       "impact_tag": "수급",
       "source_title": "[KDF 시황 ] 코스피 , 3거래일 만에 하락 마감 … 외국인 11거래일 순매도에...",
       "url": "http://www.kdfnews.com/news/articleView.html?idxno=192499",
@@ -3171,8 +3171,8 @@
       "session": "본장"
     },
     {
-      "headline": "양자 보안 사업 협력 및 정책 기대감에 관련주 급등",
-      "summary": "정부의 양자내성암호 전환 촉진과 양자 보안 사업 협력 보도가 맞물리면서 관련 테마에 강한 매수세가 유입되었다. 다우데이타가 상한가를 기록하고 한국첨단소재 등이 급등세를 보이며 양자암호 및 보안 섹터가 시장의 주도 테마로 부각되었다.",
+      "headline": "정부 양자내성암호 전환 촉진 소식에 양자암호·보안 테마주 강세",
+      "summary": "정부의 국가 핵심 인프라 양자내성암호 전환 추진 소식과 기업 간 사업 협력 호재가 이어지며 양자암호 및 광통신 섹터에 매수세가 쏠렸다. 다우데이타와 페스카로 등 주요 보안 관련주가 상한가 및 장중 급등을 기록하며 시장 내 강세 테마를 형성했다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 다우데이타, 양자 보안 사업 협력 보도에 상한가",
       "url": "https://www.ajunews.com/view/20261218132247789",
@@ -3181,33 +3181,33 @@
       "session": "본장"
     },
     {
-      "headline": "면역항암제 및 정밀의료 테마 강세…신약 개발 호재",
-      "summary": "국가신약개발 우수과제 선정과 글로벌 파트너사의 영업망 구축 호재 등에 힘입어 면역항암제와 정밀의료 테마주가 동반 강세를 나타냈다. 넥스아이와 지니너스 등이 급등하며 바이오 섹터 전반으로 매수세가 확산되는 흐름을 보였다.",
+      "headline": "오가노이드·정밀의료 바이오 섹터 및 개별 특징주 강하게 급등",
+      "summary": "암 오가노이드 기술 성과 및 정밀의료 테마 유입으로 엠비디, 아이엠비디엑스, 지니너스 등 바이오·헬스케어 관련 종목들이 일제히 강세를 보였다. 자율주행 테슬라 EU 승인 기대감으로 스마트레이더시스템이 상한가를 치는 등 개별 호재 보유주로 자금이 쏠렸다.",
       "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 넥스아이, 면역항암제 테마 강세·국가신약개발 우수과제 부각...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306681",
-      "press": "widedaily.com",
-      "published_at": "2026-12-18T13:16:00+09:00",
-      "session": "장중"
+      "source_title": "[ 오늘 의 특징주 ] 스마트레이더시스템 상한가 …테슬라 EU 승인 기대에 자...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327492",
+      "press": "ppss.kr",
+      "published_at": "2026-12-18T17:37:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "HD현대중공업 페루 잠수함 수주 기대감에 6%대 급등",
-      "summary": "HD현대중공업이 페루 잠수함 수주 및 마스가 기대감에 힘입어 주가가 6%대 급등세를 기록했다. 이날 증시에서는 기관과 외국인의 매수세가 유입되며 조선 및 자동차 등 실적 개선 기대 업종이 지수 하단을 지지하는 역할을 했다.",
+      "headline": "JP모건 연말 자금 매수 전망 및 증안펀드 등판 기대에 수급 개선 관측",
+      "summary": "JP모건이 연말 글로벌 증시에 1400억 달러 규모의 매수 수요를 전망하면서 최근 12조 원 이상을 매도한 외국인의 수급 전환 기대감이 높아졌다. 여기에 증권시장안정펀드 등 공공 수급 지원군 등판 소식이 더해져 연말 국내 증시의 수급 불확실성을 완화할지 주목된다.",
+      "impact_tag": "수급",
+      "source_title": "JP모건 \"연말 주식 1400억달러 매수 수요\"...12조 팔아치운 외국인 돌아...",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131806",
+      "press": "ntoday.co.kr",
+      "published_at": "2026-12-18T16:12:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "HD현대중공업 페루 잠수함 수주 기대감에 급등…조선·자동차 업종 지지",
+      "summary": "페루 잠수함 수주 기대감과 해외 프로젝트 모멘텀에 힘입어 HD현대중공업 주가가 6%대 급등했다. 반도체 대형주가 숨고르기에 들어간 상황에서 조선과 자동차 업종 전반으로 외국인 및 기관의 순매수가 유입되며 지수 하단을 지지하는 버팀목 역할을 했다.",
       "impact_tag": "특징주",
       "source_title": "[오늘의 주목주] '페루 잠수함·마스가 기대' HD현대중공업 주가 6%대 올...",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454869",
       "press": "businesspost.co.kr",
       "published_at": "2026-12-18T16:50:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "일본 BOJ 31년만 최고 금리 단행 등 매크로 변동성",
-      "summary": "일본은행(BOJ)이 31년 만에 최고 금리를 결정하는 등 거시경제 환경의 변화가 국내 증시에 부담과 혼조세를 더했다. 전문가들은 향후 국내 수출 호조와 미국 물가 지표, 외국인 수급 개선 여부가 연말 증시의 방향성을 가를 핵심 변수라고 진단했다.",
-      "impact_tag": "거시경제",
-      "source_title": "[시황발자국] 12월 18일(금) 마감시황 : 코스피 5,150(-0.06%) 보합·코스닥 746(+0.47%) 상승! BOJ 31년만 최고금리 & 다음 주 전략 - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDFZb3BIMERIeXF4ZkR6bXZaMzdvNW5IMnhiZEtQVFZsQll5bVNVbkllY0lRUW9iVWFORGJYR2JTUkhUR1ZMd19WUVI5YTA2U2JJT1FwRndmRk9fMi1oRTVHeUphOXhqdjBHVTZSWWVUclk2T1FOZ0R5ekw3bmtacTRtdDc3MFgz?oc=5",
-      "press": "네이버 프리미엄콘텐츠",
-      "published_at": "2026-12-18T15:39:00+09:00",
       "session": "본장"
     }
   ],
@@ -5496,6 +5496,96 @@
         "stage_badge": "본장",
         "ai_summary": "코스피가 전 거래일 대비 3.18포인트(-0.06%) 하락한 5150.48에 장을 마감했다. 외국인 매도세 지속과 수급 불확실성 속에서 지수는 강보합과 약보합 공방 끝에 소폭 하락세로 거래를 마쳤다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ppss.kr",
+        "title": "[ 오늘 의 특징주 ] 스마트레이더시스템 상한가 …테슬라 EU 승인 기대에 자...",
+        "description": "소식에 상한가 를 기록했다. 아이엠비디엑스는 혈액 기반 폐암 위험도 예측 기술의 연구 성과 발표에 급등 했으며, 한샘은 300억원 규모의 자사주 매입 결정에 매수세가 유입됐다. 이날 오후 3시 9분 제공된 주가 화면...",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=327492",
+        "original_url": "https://www.ppss.kr/news/articleView.html?idxno=327492",
+        "published_at": "2026-12-18T17:37:00+09:00",
+        "id": "url:adbce4db06dea7c36491",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "스마트레이더시스템이 테슬라의 EU 승인 기대감에 상한가를 기록했다. 아이엠비디엑스는 혈액 기반 폐암 위험도 예측 기술의 연구 성과 발표 소식에 급등했으며, 한샘은 300억 원 규모의 자사주 매입 결정으로 매수세가 유입되었다. 각 종목별 개별 호재가 주가 움직임을 갈랐다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "polinews.co.kr",
+        "title": "[ 마감시황 ] 코스피 0.06% 소폭 하락, 5150.48 마감 ···3거래일 만에 상...",
+        "description": "77%)까지 저점을 낮췄으나, 마감 직전 낙폭을 대부분 만회했다. 코스피 는 지난 16일(0.59%)과 전날(2.26%)의... 코스닥 지수는 전 거래일보다 3.46포인트(0.47%) 오른 746.92에 장을 마쳤다. 지수는 전장보다 4.10포인트(0.55...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751171",
+        "original_url": "https://www.polinews.co.kr/news/articleView.html?idxno=751171",
+        "published_at": "2026-12-18T17:27:00+09:00",
+        "id": "url:34026832b308eec6ae2e",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피 지수가 장중 저점에서 마감 직전 낙폭을 대부분 만회하며 0.06% 소폭 하락한 5150.48로 장을 마쳤다. 반면 코스닥 지수는 전 거래일 대비 3.46포인트(0.47%) 상승한 746.92를 기록했다. 코스피가 지난 상승세 이후 숨고르기에 들어간 반면 코스닥은 강세를 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "polinews.co.kr",
+        "title": "[포커스] 외국인 , 한국을 판 게 아니라 칩을 팔았다.",
+        "description": "외국인 투자자들이 국내 증시 에서 매도를 이어가고 있다. 18일 오후 1시32분 기준 코스피 유가증권시장에서... NH투자증권이 집계한 12월10일~16일 주간 수급 을 보면, 외국인 은 코스피에서 7.9조원을 순매도했는데 이 중...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751158",
+        "original_url": "https://www.polinews.co.kr/news/articleView.html?idxno=751158",
+        "published_at": "2026-12-18T17:27:00+09:00",
+        "id": "url:f1453556bbdbae9d75d1",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인 투자자들이 국내 증시에서 매도세를 지속하는 가운데, 시장 전체보다 반도체(칩) 종목 중심의 매도가 집중된 것으로 나타났다. NH투자증권에 따르면 12월 10일부터 16일까지 외국인은 코스피에서 7.9조 원을 순매도했다. 한국 시장 이탈보다는 업종별 비중 조절 성격이 강하다는 분석이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thebigdata.co.kr",
+        "title": "[주간 증권가] 코스피 한 주간 1.7% 오른 5150선...코스닥은 5.5% 급등",
+        "description": "■ 수급 투자자별로는(18일은 장 마감 직후 잠정치 기준) 코스피에서 외국인 이 한 주간 5조3828억원어치를 순매도했다. 15일 하루에만 2조8082억원어치를 팔았다. 같은 기간 기관 은 2조1892억원, 개인은...",
+        "url": "https://www.thebigdata.co.kr/view.php?ud=202612181710307472d0a8833aad_23",
+        "original_url": "https://www.thebigdata.co.kr/view.php?ud=202612181710307472d0a8833aad_23",
+        "published_at": "2026-12-18T17:26:00+09:00",
+        "id": "url:a78b7c6a2f6526cf75ed",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "한 주간 코스피는 1.7% 상승한 5150선, 코스닥은 5.5% 급등하며 장을 마쳤다. 수급 측면에서는 외국인이 코스피에서 한 주간 5조 3828억 원을 순매도했으며, 특히 15일에만 2조 8082억 원을 매도했다. 반면 같은 기간 기관은 2조 1892억 원을 순매수하며 매도 물량을 받았을 것으로 보인다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hankookilbo.com",
+        "title": "코스피 등진 외국인 , 11거래일 '팔자'… 하이닉스 자사주 매입도 종료",
+        "description": "외국인 투자자들의 국내 증시 이탈이 길어지고 있다. 그간 외국인 매도 물량을 상당 부분 흡수해 온... 짙어지면서 증시 수급 불안에 대한 우려가 고조되고 있다. 18일 한국거래소에 따르면, 코스피는 전 거래일보다...",
+        "url": "https://n.news.naver.com/mnews/article/469/0000972325?sid=101",
+        "original_url": "https://www.hankookilbo.com/news/article/A2026121816200000843?did=NA",
+        "published_at": "2026-12-18T16:59:00+09:00",
+        "id": "url:0bdcebe7a7a5216f3fda",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인 투자자가 코스피 시장에서 11거래일 연속 매도 우위를 보이며 증시 이탈을 이어가고 있다. 그간 매도세를 일부 흡수해주던 SK하이닉스의 자사주 매입마저 종료되면서 수급 불안 우려가 커지는 상황이다. 외국인 매도세 지속으로 인해 증시 변동성 확대가 경계된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "투데이신문",
+        "title": "JP모건 “연말 주식 1400억달러 매수 수요”...12조 팔아치운 외국인 돌아올까 - 투데이신문",
+        "description": "JP모건 “연말 주식 1400억달러 매수 수요”...12조 팔아치운 외국인 돌아올까 투데이신문",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53Z19xNmkycmU4LTRUYWZDTGpXTzc4LWN4VzJZMVlyWGhwV2d6YWpoQXN0OEp1dGNIRmZCNm5NMm5xUXBXNmJNOTBiVmZtZ3ZPb2FXcFBjMk9RdjNZX3JqaUxKejhHVV9nOU9V0gFvQVVfeXFMT2JDcjJWR0hkX000UVZCUFI2Q0VkdzJNV1N5OEtNQzktcERZTUtla0NwNUh1dWZHRlR1TGxNb2pCRmxudGJ6Ynl0YnhQS21aV2NrVXJjZjMzdDNTOXhjY2VkMk5QYVczSExVczY2YlJJ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53Z19xNmkycmU4LTRUYWZDTGpXTzc4LWN4VzJZMVlyWGhwV2d6YWpoQXN0OEp1dGNIRmZCNm5NMm5xUXBXNmJNOTBiVmZtZ3ZPb2FXcFBjMk9RdjNZX3JqaUxKejhHVV9nOU9V0gFvQVVfeXFMT2JDcjJWR0hkX000UVZCUFI2Q0VkdzJNV1N5OEtNQzktcERZTUtla0NwNUh1dWZHRlR1TGxNb2pCRmxudGJ6Ynl0YnhQS21aV2NrVXJjZjMzdDNTOXhjY2VkMk5QYVczSExVczY2YlJJ?oc=5",
+        "published_at": "2026-12-18T16:09:29+09:00",
+        "id": "url:fc5721ff6092296bc279",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "JP모건이 연말 주식 시장에 1400억 달러 규모의 매수 수요가 있다고 전망했다. 최근 국내 증시에서 약 12조 원을 순매도한 외국인 투자자들이 돌아올지 귀추가 주목된다. 연말 글로벌 자금 재배치에 따른 국내 수급 개선 기대감이 형성되고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -5522,9 +5612,27 @@
       }
     ],
     "midday": [],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "주덕의 실전투자",
+        "title": "종가매수와 눌림목 매수 잘하는 차트보는 법｜차트스터디",
+        "description": "✅ 주덕의 27년 실전매매 마스터 패키지 신청하기 : https://us-insight.com/products/group/248 영상으로는 다 말씀드리지 못한 이야기를 2027년에는 직접 만나서, 매주 실제 매매로 풀어보려고 합니다. 본업이 있어도 가능한 눌림목 · 종가매수 · 스윙 · 일정매매 위주로 어떻게 대응하는지 쉽게 준비했습니다. 한 방 투자로 자극적인 매매가 아니라 꾸준하고 단단하게 우상향하는 매매법과 리스크 관리를 함께 배웁니다. ▶ 월말 오프라인 강의에서 노하우와 질의응답을 ▶ 눌림목의 정석으로 초보도 차트를 읽는 눈을 12/31(목)까지 12월 특별 혜택가 추가로 '눌림목 패턴의 정석 VOD'를 선물로 드립니다. ※ 교육 목적의 안내이며, 특정 종목의 매수·매도 권유가 아닙니다. ✅ 타임라인",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=p4m9pnc-J2w",
+        "published_at": "2026-12-18T17:15:23+09:00",
+        "id": "yt:p4m9pnc-J2w",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "본 영상은 초보 투자자도 실전에서 활용할 수 있는 종가매수와 눌림목 매수 전략을 차트 관점에서 설명합니다. SK하이닉스, 피에스케이홀딩스, 삼성SDS 등 실제 종목 사례를 통해 평소와 다른 차트 흐름 포착법과 세력의 매물 소화 과정을 다룹니다. 지수가 지루하더라도 개별주에서 눌림목 기회를 잡는 대응 노하우를 제시합니다.",
+        "overview_summary": "본 영상은 초보 투자자도 실전에서 활용할 수 있는 종가매수와 눌림목 매수 전략을 차트 관점에서 설명합니다. SK하이닉스, 피에스케이홀딩스, 삼성SDS 등 실제 종목 사례를 통해 평소와 다른 차트 흐름 포착법과 세력의 매물 소화 과정을 다룹니다. 지수가 지루하더라도 개별주에서 눌림목 기회를 잡는 대응 노하우를 제시합니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- **눌림목 및 종가매수 차트 분석법**: 마이크론 실적 발표 전후 대응 자리 사전 설정 및 평소와 다른 차트 흐름(갭 상승 후 하락 저지, 종가 관리 등) 포착법 설명.\n- **시장 및 섹터 대비 강한 종목 포착**: 반도체 섹터 전반이 하락하거나 지수가 지루할 때 독자적으로 버티는 종목을 찾아내는 관찰력 강조.\n- **매물 소화 및 차트 경험**: 전고점 부근에서 밀리지 않는 종목의 매물 소화 과정과 10일선 눌림, 박스권 매매 관점 제시.\n\n### 언급 종목 · 섹터\n- **SK하이닉스 / 반도체**: 갭이 상승한 후에도 빠지지 않고 종가가 유지되는 흐름 관찰.\n- **삼성전기**: 돌파 매수 후 물렸던 매매 복기 및 아쉬운 점 분석.\n- **피에스케이홀딩스**: 반도체 업종 전반이 하락하는 상황에서도 하방을 버텨낸 강한 종목으로 언급.\n- **삼성SDS**: 10일선 눌림목과 박스권 하단 관점 적용 사례.\n- **LG씨엔에스**: 갭하락에도 불구하고 전고점 부근에서 매물을 소화하는 형태 관찰.\n\n### 주요 근거 · 수치\n- **3일선 및 10일선**: 마이크론 실적 여파 속 3일선 반등 및 삼성SDS의 10일선 눌림목 지지 관점 활용.\n- **대응 자리 프리셋**: 실적 악화나 갭하락 발생 시에도 멘탈을 흔들리지 않게 만드는 사전 대응 자리 설정 강조.\n\n### 결론 및 대응 전략\n- **차트 관찰력과 기억력 활용**: 제시 리버모어의 지혜처럼 평소와 다른 종가 관리 흔적이나 섹터 대비 강한 종목을 지속적으로 관찰하고 기록할 것.\n- **원칙 기반 대응**: 종목 선택 시 전고점 매물 소화 여부를 확인하고, 지수 흐름이 답답하더라도 개별주 눌림목 및 종가매수 기회를 노리는 전략 유효.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-18T16:58:24+09:00"
+  "news_synced_at": "2026-12-18T17:58:41+09:00"
 }
