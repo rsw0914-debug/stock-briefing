@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T12:43:32+09:00",
+  "updated_at": "2026-12-18T13:44:35+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3087,8 +3087,8 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, AI 반도체주 랠리…나스닥 4%대 급등",
-      "summary": "미국 증시는 AI 반도체 업계의 대규모 투자 및 공급 계약 호재에 힘입어 나스닥이 4.14% 급등하는 등 이틀 연속 랠리를 기록했다. 엔비디아와 AMD 등 주요 기술주의 폭등세가 글로벌 위험자산 선호 심리를 크게 개선시키며 국내 증시에도 강한 상승 훈풍을 제공했다.",
+      "headline": "뉴욕증시, AI 반도체주 급등 랠리…나스닥 4.14% 폭등",
+      "summary": "간밤 뉴욕증시는 대규모 투자 소식과 AI 반도체주 강세에 힘입어 3대 지수가 일제히 급등했다. 특히 엔비디아와 AMD 등이 폭등하며 나스닥 지수는 4.14% 상승한 2만4420.18을 기록해 글로벌 위험자산 선호 심리를 견인했다.",
       "impact_tag": "미국증시",
       "source_title": "코스피, 미 AI 반도체주 급등에 상승세",
       "url": "https://www.cstimes.com/news/articleView.html?idxno=732518",
@@ -3097,44 +3097,44 @@
       "session": "장전"
     },
     {
-      "headline": "코스피, 기관 매수세 속 5,200선 회복 시도",
-      "summary": "미국발 반도체 랠리에 힘입어 코스피가 장중 5,200선을 회복하며 반등 흐름을 나타내고 있다. 외국인의 지속적인 순매도와 수급 공방이 이어지고 있으나, 기관의 적극적인 순매수 유입이 지수의 하방 경직성을 확보하며 지수 상승을 견인하는 모습이다.",
-      "impact_tag": "거시경제",
-      "source_title": "코스피, 장중 5,200 회복...상승 폭은 오르락내리락",
-      "url": "https://n.news.naver.com/mnews/article/052/0002448629?sid=101",
-      "press": "ytn.co.kr",
-      "published_at": "2026-12-18T11:47:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "국내 증시 외국인 이탈 장기화…수급 공백 우려",
-      "summary": "외국인 투자자가 지난달 국내 증시에서 대규모 순매도를 기록한 데 이어 최근까지도 매도세를 지속하면서 증시 상방을 제약하고 있다. 내국인 매수세마저 급감함에 따라 수급 공백 우려가 커지며 국내 증시의 본격적인 반등 발목을 잡는 주요 원인으로 작용하고 있다.",
+      "headline": "코스피, 미 반도체 훈풍에 5,200선 회복…외국인 수급 공방",
+      "summary": "미국 반도체주 랠리의 영향으로 코스피는 장중 5,200선을 회복하며 상승세를 나타냈다. 다만 외국인의 11거래일 연속 순매도 행진과 내국인 매수세 위축 속에서 기관의 매수세가 맞부딪히며 지수 등락이 이어졌다.",
       "impact_tag": "수급",
-      "source_title": "국내 증시 떠나는 외국인 …지난달 20조 가까이 팔았다",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550161?sid=101",
-      "press": "biz.sbs.co.kr",
-      "published_at": "2026-12-18T11:39:00+09:00",
+      "source_title": "[개장 시황] '삼전닉스' 반등에 코스피 5,200선 회복 시도… 외국인 매도...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284116",
+      "press": "businesskorea.co.kr",
+      "published_at": "2026-12-18T10:56:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "한국첨단소재, 양자보안 기대감에 장중 19% 급등",
-      "summary": "한국첨단소재가 양자보안 서비스 고도화 및 3분기 유의미한 매출 전망에 힘입어 장중 19% 이상 급등세를 기록했다. 광통신 및 양자보안 테마 전반으로 매수세가 유입되며 관련 종목들이 강한 주가 흐름을 나타내고 있다.",
-      "impact_tag": "강세섹터",
-      "source_title": "한국첨단소재 주가 19% 급등 …양자보안 확대, 3분기까지 유의미한 매출...",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303927",
-      "press": "topstarnews.net",
-      "published_at": "2026-12-18T12:04:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "오르비텍 등 원전 해체 테마주 일제히 강세",
-      "summary": "노후 원전 해체 시장 개막 기대감과 방사선 관리 부각에 힘입어 오르비텍 등 원전 해체 관련주에 강한 매수세가 유입됐다. 해당 테마는 이날 국내 증시에서 상위권의 등락률을 기록하며 투자자들의 주목을 받고 있다.",
+      "headline": "원자력 해체 및 신약개발 테마 강세…관련주 일제히 급등",
+      "summary": "오르비텍이 노후 원전 해체 시장 개막 기대감 속에 급등세를 보였고, 넥스아이와 앱클론 등도 국가신약개발 과제 선정 및 영업망 호재로 강세를 기록했다. 제약바이오 및 원전 테마 전반으로 매수세가 강하게 유입되는 모습이다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 오르비텍, 원전주 매수세 유입에 급등…방사선관리·원전 해체 ...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306677",
       "press": "widedaily.com",
       "published_at": "2026-12-18T11:38:00+09:00",
       "session": "장중"
+    },
+    {
+      "headline": "위험자산 선호 회복 속 원·달러 환율 1330원대 하락 마감",
+      "summary": "미국 증시의 기술주 랠리와 글로벌 위험자산 투자심리 개선에 힘입어 원·달러 환율은 전일 대비 하락한 1339.3원을 기록했다. 반도체주 급등이 외환시장에서 원화 강세를 이끄는 주요 원동력으로 작용했다.",
+      "impact_tag": "거시경제",
+      "source_title": "원·달러 환율, 美 반도체 주 급등에 1339.3원 5.5원↓",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=157505",
+      "press": "ziksir.com",
+      "published_at": "2026-12-18T09:46:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "나스닥 100 리밸런싱 앞두고 수급 변동성 주의",
+      "summary": "오는 21일 미국 증시 개장을 앞두고 나스닥 100 지수 정기 변경이 예정된 가운데 관련 수급이 집중될 전망이다. 지수 편출입에 따른 동시호가 변동성 확대 가능성이 제기되면서 투자자들의 주의가 요구된다.",
+      "impact_tag": "미국증시",
+      "source_title": "[김대호 진단] 기술주의 대변신 \" 나스닥 100\"",
+      "url": "https://www.g-enews.com/view.php?ud=202612180846227856906806b77b_1",
+      "press": "g-enews.com",
+      "published_at": "2026-12-18T08:52:00+09:00",
+      "session": "장전"
     }
   ],
   "news": {
@@ -4730,6 +4730,51 @@
         "stage_badge": "장중",
         "ai_summary": "앱클론이 중국 파트너사인 헨리우스의 미국 항암제 영업망 구축 소식에 힘입어 강세를 보였다. 제약바이오 테마 전반에 매수 온기가 퍼진 가운데 유전자 분석 및 비만치료제 관련 종목들도 함께 주목받았다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 지니너스, 정밀의료·유전체 매수세 유입에 강세…싱글셀·액...",
+        "description": "주가가 장중 급등 하고 있다. 18일 오후 1시 3분 기준 코스닥 시장에서 지니너스는 전 거래일 대비 13.77... 테마 내에서는 아이엠비디엑스가 29.86% 급등 하며 상한가 에 바짝 다가섰고, 앱클론(+10.79%), 쓰리빌리언(+8.68...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306682",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306682",
+        "published_at": "2026-12-18T13:16:00+09:00",
+        "id": "url:d091663ccc4fbe80d79f",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "정밀의료 및 유전체 테마에 매수세가 유입되면서 지니너스 주가가 장중 13.77% 급등하는 강세를 보였다. 동일 테마 내 아이엠비디엑스와 앱클론, 쓰리빌리언 등 관련 종목들도 동반 상승세를 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 넥스아이, 면역항암제 테마 강세·국가신약개발 우수과제 부각...",
+        "description": "비롯한 면역항암제 관련주 전반으로 매수 흐름이 번지는 양상이다. 여기에 허혜민 키움증권 연구원이 최근 보고서를 통해 2028년 키트루다와 옵디보 등 주요 블록버스터 면역항암제 의 미국 특허 만료를 앞두고...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306681",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306681",
+        "published_at": "2026-12-18T13:16:00+09:00",
+        "id": "url:faf9c907d45333b7c15f",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "면역항암제 테마의 강세와 국가신약개발 우수과제 선정 부각으로 넥스아이 등 관련주로 매수세가 유입되고 있다. 키움증권 보고서에 따르면 2028년 주요 블록버스터 면역항암제의 미국 특허 만료를 앞두고 기대감이 작용하는 양상이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yonhapnewstv.co.kr",
+        "title": "미국 증시 강세에도 하락 출발…5,100대서 등락",
+        "description": "수급 별로 보면 외국인 은 11거래일째 순매도에 나섰고, 기관 이 순매수에 나섰지만, 지수를 크게 끌어올리지는 못하고 있습니다. 전거래일에 이어 미국발 반도체주 훈풍이 이어지면서 뉴욕 증시 3대 지수는 일제히 상승...",
+        "url": "https://n.news.naver.com/mnews/article/422/0000937624?sid=101",
+        "original_url": "http://www.yonhapnewstv.co.kr/news/MYH202612181303156yT",
+        "published_at": "2026-12-18T13:04:00+09:00",
+        "id": "url:d1d69a973fc3f0b6e8e9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 증시가 반도체주 훈풍에 힘입어 3대 지수 모두 상승했음에도 국내 증시는 하락 출발해 5,100대에서 등락을 거듭했다. 외국인이 11거래일 연속 순매도에 나선 가운데 기관이 순매수에 나섰으나 지수 상승을 견인하기에는 역부족이었다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -4761,5 +4806,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-18T11:43:36+09:00"
+  "news_synced_at": "2026-12-18T13:44:35+09:00"
 }
