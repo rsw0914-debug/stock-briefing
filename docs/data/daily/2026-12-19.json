@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19T09:58:02+09:00",
+  "updated_at": "2026-12-19T10:51:47+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,8 +54,8 @@
   },
   "key_news": [
     {
-      "headline": "AI 낙관론 부활에 뉴욕증시 3일 연속 상승…나스닥 주간 5.5%↑",
-      "summary": "미중 반도체 갈등 완화 기대와 AI 투자 불안 해소에 힘입어 뉴욕증시 3대 지수가 사흘 연속 상승했습니다. 나스닥 지수는 주간 5.5% 뛰어오르며 강한 반등세를 보였고 S&P500 지수도 7,300선을 회복하는 등 위험자산 선호 심리가 급격히 회복되고 있습니다.",
+      "headline": "뉴욕증시 3일 연속 상승…AI 불안 완화에 나스닥 주간 5.5% 급등",
+      "summary": "미·중 반도체 갈등 완화 기대와 AI 투자 불안 해소에 힘입어 뉴욕증시 3대 지수가 사흘 연속 반등했습니다. 기술주 중심의 강력한 매수세가 유입되면서 나스닥 지수는 주간 5.5% 상승해 3주 만에 주간 기준 반등에 성공하며 산타랠리 기대감을 높였습니다.",
       "impact_tag": "미국증시",
       "source_title": "앤트로픽 시총 2조달러… AI 낙관 부활에 나스닥 주간 5.5%↑",
       "url": "https://n.news.naver.com/mnews/article/001/0016508839?sid=101",
@@ -64,8 +64,8 @@
       "session": "장전"
     },
     {
-      "headline": "앤트로픽, 상장 한 달 만에 시총 2조달러 돌파…나스닥100 편입 호재",
-      "summary": "AI 모델 '클로드' 개발사 앤트로픽이 뉴욕증시 상장 한 달 만에 시가총액 2조 달러를 돌파하며 메타와 TSMC를 제쳤습니다. 오는 21일 나스닥100 지수 편입을 앞두고 당일 주가가 12% 급등했으며, 엔비디아 반도체 구매를 위해 170억 달러 자금 조달을 추진 중입니다.",
+      "headline": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…나스닥100 편입",
+      "summary": "AI 모델 '클로드' 개발사 앤트로픽이 뉴욕증시 상장 한 달 만에 시가총액 2조 달러를 돌파하며 메타와 TSMC를 제쳤습니다. 오는 21일 나스닥100 지수 편입을 앞두고 자금 유입 기대감이 반영된 가운데, 엔비디아 반도체 구매를 위해 170억 달러 규모 자금 조달도 추진 중입니다.",
       "impact_tag": "특징주",
       "source_title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…메타·TSMC 제쳤다",
       "url": "https://www.slist.kr/news/articleView.html?idxno=791016",
@@ -74,8 +74,8 @@
       "session": "장전"
     },
     {
-      "headline": "마이크론, 호실적에도 메모리 수요 둔화 우려에 6.2% 급락",
-      "summary": "마이크론이 사상 최대 분기 실적을 발표했음에도 메모리 반도체 수요 둔화 우려와 대중국 수출 규제 여파로 주가가 6.2% 급락했습니다. 증시 전반의 상승 랠리 속에서도 반도체 업종 내 종목별 뚜렷한 온도차와 차별화 장세가 펼쳐졌습니다.",
+      "headline": "마이크론, 호실적에도 6.2% 급락…메모리 수요 둔화 우려 부각",
+      "summary": "마이크론이 분기 호실적을 발표했음에도 불구하고 주가가 6% 넘게 급락했습니다. 중국 시장의 수요 둔화 우려와 미국의 대중국 수출 규제 불확실성이 투자 심리에 악영향을 미쳤으며, 이에 따라 미국 반도체 섹터 내 종목별 차별화 양상이 뚜렷하게 나타났습니다.",
       "impact_tag": "반도체",
       "source_title": "마이크론, 호실적에도 주가 6.2% 급락…중국 반도체 수요·수출 규제 우...",
       "url": "https://www.jemin.com/news/articleView.html?idxno=853112",
@@ -84,23 +84,23 @@
       "session": "장전"
     },
     {
-      "headline": "삼성전자 미 반도체 투자 1330억 달러 확대…환율 1343원선 상승",
-      "summary": "삼성전자가 미국 내 반도체 투자 규모를 기존 37억 달러에서 1,330억 달러로 대폭 확대한다고 밝혔습니다. 뉴욕증시 3대 지수가 사흘 연속 오름세를 보인 가운데 강달러 여파로 NDF 달러-원 환율은 전일 대비 6.15원 오른 1,343.00원에 마감했습니다.",
+      "headline": "외국인, 삼전·SK하이닉스 3.4조 순매도…국내 증시 수급 불안",
+      "summary": "나스닥 지수가 일주일간 5.5% 급등하며 미 증시가 온기를 찾았음에도 국내 증시에서는 외국인 순매도가 이어지고 있습니다. 외국인은 이번 주에만 삼성전자와 SK하이닉스를 3.4조 원 넘게 매도하며 국내 증시의 수급 공백과 지수 반등 제한 요인으로 작용하고 있습니다.",
+      "impact_tag": "수급",
+      "source_title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358010",
+      "press": "greened.kr",
+      "published_at": "2026-12-19T10:46:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "삼성전자, 美 반도체 투자 1330억 달러 확대…환율 1343원대",
+      "summary": "삼성전자가 미국 내 반도체 투자 규모를 기존 37억 달러에서 1,330억 달러로 대폭 확대한다고 밝혔습니다. 한편 뉴욕증시 상승세 속에서도 달러 강세 흐름이 유지되며 역외 NDF 환율은 6.15원 오른 1,343원대를 기록했습니다.",
       "impact_tag": "거시경제",
       "source_title": "NDF, 1,343.00/ 1,343.40원…6.15원↑",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450452",
       "press": "news.einfomax.co.kr",
       "published_at": "2026-12-19T09:42:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "미 행정부, 엔비디아 칩 중국 우회 공급 의혹 메가스피드 제재 확대",
-      "summary": "트럼프 행정부가 엔비디아 AI 반도체의 중국 우회 공급 의혹을 받는 메가스피드에 대한 제재를 확대했습니다. 미중 양국의 반도체 현안 회담으로 갈등 완화 기대감이 형성되는 한편, 개별 기업에 대한 규제 조치는 이어지면서 시장 불확실성이 교차하고 있습니다.",
-      "impact_tag": "정책",
-      "source_title": "12월 18일 이브닝 뉴스 헤드라인",
-      "url": "https://www.radiokorea.com/news/article.php?uid=513144",
-      "press": "radiokorea.com",
-      "published_at": "2026-12-19T09:50:00+09:00",
       "session": "장전"
     }
   ],
@@ -977,7 +977,143 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "midday": [],
+    "midday": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "greened.kr",
+        "title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아...",
+        "description": "반면 국내 증시 에서는 외국인 투자자들의 매도세가 이어지고 있다. 외국인 은 이번 주에만 삼성전자와... 기관 역시 이날 SK하이닉스를 1369억6000만원 순매수하면서 삼성전자 주식 621억1000만원어치를 순매도했다....",
+        "url": "https://www.greened.kr/news/articleView.html?idxno=358010",
+        "original_url": "https://www.greened.kr/news/articleView.html?idxno=358010",
+        "published_at": "2026-12-19T10:46:00+09:00",
+        "id": "url:822a7a6d77a93d7164ba",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "나스닥이 일주일간 5.5% 급등했음에도 국내 증시에서는 외국인의 매도세가 지속되고 있습니다. 특히 외국인은 삼성전자와 SK하이닉스를 중심으로 이번 주에만 3.4조 원 규모를 순매도하며 수급 불안을 야기하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thescoop.co.kr",
+        "title": "마이크론 호재에도 싸늘한 '삼전닉스'… SK하닉 자사주 매입마저 끝났다...",
+        "description": "국내 증시 를 짓누르고 있는 외국인 투자자의 매도세가 수그러들지 않고 있어서다. # 새로운 고민거리도 생겼다. 시장을 떠받치던 SK하이닉스의 자사주 매입이 마무리됐기 때문이다. 국내 증시 의 수급 공백 우려가...",
+        "url": "https://n.news.naver.com/mnews/article/665/0000008799?sid=101",
+        "original_url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312700",
+        "published_at": "2026-12-19T10:14:00+09:00",
+        "id": "url:9955231f01b320c3907b",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "마이크론 등 반도체 업계의 호재에도 불구하고 국내 반도체 대장주인 삼성전자와 SK하이닉스는 외국인 매도세로 인해 약세를 면치 못하고 있습니다. 특히 SK하이닉스의 자사주 매입이 종료되면서 시장의 수급 공백 우려가 커지고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "daily.hankooki.com",
+        "title": "여전한 외국인 순매도...美연준 추가긴축 우려 덜고 투심 반전될까",
+        "description": "매도했으나 기관 과 자사주 매입 등이 하단을 지지했다\"고 말했다. 외국인 의 계속된 순매도는 미국... 단기 수급 불확실성 완화 후 국내 수출 호조와 미국 물가 둔화가 확인된다면 연말 증시 의 반등 탄력이 강화될 전망...",
+        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437111",
+        "original_url": "https://daily.hankooki.com/news/articleView.html?idxno=1437111",
+        "published_at": "2026-12-19T09:00:00+09:00",
+        "id": "url:c876607afcc3acd39ff9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인의 지속적인 순매도가 국내 증시의 발목을 잡고 있습니다. 다만 미국 연준의 긴축 우려 완화와 국내 수출 호조가 확인될 경우, 연말 증시의 반등 탄력이 강화될 가능성이 제기됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sisajournal-e.com",
+        "title": "산타 랠리 불투명···K 증시 수급 회복 관건 '금리·환원·제도'",
+        "description": "국내 증시 의 수급 이 추세적으로 회복되기 위해선 대외 금리 환경 안정과 상장사들의 주주환원 확대, 새로운... 기관 이나 외국인 의 매도 물량을 소화하던 개인이 국내 증시 의 조정 국면에서 투자 여력을 잃은 결과 증시 ...",
+        "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425885",
+        "original_url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425885",
+        "published_at": "2026-12-19T07:10:00+09:00",
+        "id": "url:8710484b0daa3df712ce",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시의 산타 랠리 여부가 불투명한 가운데, 수급 회복을 위해서는 대외 금리 환경 안정과 상장사의 주주환원 확대가 필수적입니다. 개인 투자자의 투자 여력 감소 또한 증시 조정의 주요 원인으로 지목됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "[이번주 증시 는?]바닥 찍고 반등했지만… 외국인 11조 매도 여전",
+        "description": "다만 반등 과정에서도 외국인 은 연일 매도 우위를 이어갔다. 기관 이 매수세로 지수 하단을 지지하는... 다음 주 국내 증시 의 관전 포인트는 반도체주 반등의 지속 여부와 외국인 수급 개선 여부다. AI 투자...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005621617?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612182035207389",
+        "published_at": "2026-12-19T06:01:00+09:00",
+        "id": "url:c106af4ecab895174d70",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시가 바닥을 찍고 반등했으나 외국인은 여전히 11조 원 규모의 매도 우위를 보이고 있습니다. 향후 증시의 관전 포인트는 AI 반도체주 중심의 반등 지속 여부와 외국인 수급의 개선 여부입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news2day.co.kr",
+        "title": "외국인 , 반도체 투톱 5.3조 팔았다…개인· 기관 은 삼성전자 매수",
+        "description": "9조 순매도…반도체 집중 - 개인· 기관 삼성전자 2.8조 순매수 - SK하이닉스 자사주 매입 종료… 수급 변수... 구체화하기까지 외국인 매도 강도와 개인· 기관 의 순매수 전환 여부가 SK하이닉스는 물론 국내 증시 의...",
+        "url": "https://www.news2day.co.kr/article/20261218500219",
+        "original_url": "https://www.news2day.co.kr/article/20261218500219",
+        "published_at": "2026-12-19T04:10:00+09:00",
+        "id": "url:542b6ad555dc9dac2b12",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인이 반도체 투톱 종목을 5.3조 원 규모로 매도하며 수급 이탈이 심화되고 있습니다. 반면 개인과 기관은 삼성전자를 중심으로 2.8조 원을 순매수하며 하단을 지지하고 있으나, SK하이닉스의 자사주 매입 종료가 변수로 작용할 전망입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "뉴스투데이",
+        "title": "외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수 - 뉴스투데이",
+        "description": "외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수 뉴스투데이",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTaWp1eHhweWgzbWxHWTE5UHlMMlRfdGN1bG9ORExQVjYxcmN3VlptYnpLQ1diaVp0ODNLekR0OVZJdC16NDIyejB1NkhfM2RpTU1kc2JKQm95ZVEzUkE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTaWp1eHhweWgzbWxHWTE5UHlMMlRfdGN1bG9ORExQVjYxcmN3VlptYnpLQ1diaVp0ODNLekR0OVZJdC16NDIyejB1NkhfM2RpTU1kc2JKQm95ZVEzUkE?oc=5",
+        "published_at": "2026-12-19T04:09:49+09:00",
+        "id": "url:f925e3af91b862f5edf6",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인 투자자가 삼성전자와 SK하이닉스 등 반도체 대형주를 중심으로 5.3조 원 규모의 매도세를 보였습니다. 이에 대응해 개인과 기관 투자자들은 삼성전자를 집중 매수하며 수급 균형을 맞추려는 움직임을 보이고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yonhapnewstv.co.kr",
+        "title": "반도체 훈풍에도 코스피 흔들…3거래일 만에 하락",
+        "description": "수급 별로는 외국인 은 3,000억 원, 개인이 2,000억 원 가까이 순매도했습니다. 반면 기관 은 4,000억 원 넘게 순매수하며 추가 하락을 막았습니다. 간밤 미국 뉴욕 증시 에서 AI 반도체주가 강세를 보이며 국내 증시 에도 훈풍이...",
+        "url": "https://n.news.naver.com/mnews/article/422/0000937781?sid=101",
+        "original_url": "http://www.yonhapnewstv.co.kr/news/MYH20261218211454nAd",
+        "published_at": "2026-12-18T21:15:00+09:00",
+        "id": "url:dbc9233f0ddb8a38103c",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 AI 반도체주의 강세에도 불구하고 국내 증시는 외국인과 개인의 동반 매도세로 인해 하락세를 보였습니다. 기관 투자자가 4,000억 원 이상을 순매수하며 지수의 추가 하락을 방어하는 양상입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "moneystorm.kr",
+        "title": "[ 특징주 ] 비만치료제 기술수출 기대감 확산…펩트론·지투지바이오 동반...",
+        "description": "장 초반 3.95% 상승한 8만1500원으로 출발한 뒤 매수세가 유입되면서 장중 상승률이 16.33%까지 확대되기도... 정밀의료 기업 아이엠비디엑스는 장 초반 상한가 에 진입했다. 면역항암제 개발 기업 넥스아이는 16.74...",
+        "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9790",
+        "original_url": "https://www.moneystorm.kr/news/articleView.html?idxno=9790",
+        "published_at": "2026-12-18T17:04:00+09:00",
+        "id": "url:998841d3653769e6273d",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "비만치료제 기술수출 기대감이 확산하며 펩트론과 지투지바이오 등 관련주가 동반 강세를 보였습니다. 아이엠비디엑스가 장중 상한가를 기록하고 넥스아이가 급등하는 등 바이오 섹터로 투자 심리가 집중되고 있습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "regular_close": [],
     "after_market_diff": [],
     "final_diff": []
@@ -1007,5 +1143,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-19T09:58:02+09:00"
+  "news_synced_at": "2026-12-19T10:51:47+09:00"
 }
