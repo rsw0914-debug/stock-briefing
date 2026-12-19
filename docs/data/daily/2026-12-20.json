@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T08:02:07+09:00",
+  "updated_at": "2026-12-20T08:31:10+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,8 +54,18 @@
   },
   "key_news": [
     {
-      "headline": "산타랠리 기대 되살아난 뉴욕증시…미국 PCE 물가지표에 주목",
-      "summary": "뉴욕증시 3대 지수가 사흘 연속 상승하며 나스닥이 주간 5.5% 급등하는 등 연말 산타랠리 기대감이 고조되었습니다. 시장 참가자들은 오는 23일 발표되는 미국의 PCE 인플레이션 지표와 통화정책 향방이 연말 증시의 추가 상승 여력을 결정할 핵심 분수령이 될 것으로 주목하고 있습니다.",
+      "headline": "앤트로픽 시총 2조 달러 돌파… 나스닥 100 편입에 기술주 강세",
+      "summary": "앤트로픽이 기업가치 2조 달러를 돌파하며 나스닥 100 지수에 신규 편입된다는 소식에 AI 관련 기술주 전반에 저가 매수세가 강하게 유입되었습니다. 이에 힘입어 나스닥 지수가 주간 5.5% 상승하며 미 증시의 연말 반등세를 주도했습니다.",
+      "impact_tag": "특징주",
+      "source_title": "앤트로픽 시총 2조달러… AI 낙관 부활에 나스닥 주간 5.5%↑",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209889",
+      "press": "tfmedia.co.kr",
+      "published_at": "2026-12-20T02:56:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "美 증시 주간 5.5% 급등… 연말 산타랠리 향방 PCE 지표에 달렸다",
+      "summary": "뉴욕증시 주요 지수가 AI 주 중심의 반등세에 힘입어 사흘 연속 상승 마감했습니다. 연말 산타랠리 기대감이 되살아난 가운데, 시장은 향후 지수 추가 상승 여력을 결정할 23일 미국의 PCE 인플레이션 지표에 집중하고 있습니다.",
       "impact_tag": "미국증시",
       "source_title": "[ 뉴욕증시 -주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450479",
@@ -64,28 +74,8 @@
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 시가총액 2조 달러 돌파…나스닥100 지수 편입 대기",
-      "summary": "AI 기술주 앤트로픽이 주가 급등에 힘입어 상장 한 달 만에 시가총액 2조 달러를 돌파하며 글로벌 시총 7위에 올랐습니다. 앤트로픽의 나스닥 100 지수 정식 편입을 앞두고 기술주 전반에 대한 투자심리가 빠르게 회복되며 증시 반등 흐름을 주도하고 있습니다.",
-      "impact_tag": "특징주",
-      "source_title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787163",
-      "press": "gukjenews.com",
-      "published_at": "2026-12-19T15:44:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "연준 기준금리 인상과 환율 상승…외국인 순매도에 코스피 부담",
-      "summary": "미 연준이 FOMC에서 기준금리를 연 4~4.25%로 인상하고 긴축 기조를 시사함에 따라 원·달러 환율이 상승하고 외국인 순매도가 이어졌습니다. 미국 증시의 반등세에도 불구하고 국내 증시는 환율 불안과 외국인 자금 유출 여파로 상방이 제약되는 차별화 장세를 보이고 있습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "연말 산타랠리 끝내 안 오나…증권가 \"산타는 저점에서 출발\"",
-      "url": "https://www.theguru.co.kr/news/article.html?no=111141",
-      "press": "theguru.co.kr",
-      "published_at": "2026-12-20T00:02:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "마이크론 실적 발표 후 급등락…AI 반도체 업황 불확실성 지속",
-      "summary": "마이크론이 매출 폭증에도 불구하고 주가 변동성을 보인 가운데, 엔비디아의 2027년 AI 데이터센터 투자 축소 가능성 등 업황 우려가 제기됐습니다. 필라델피아 반도체 지수의 변동성과 SK하이닉스 ADR 하락 등 반도체주를 둘러싼 불확실성이 국내외 증시에 부담을 주고 있습니다.",
+      "headline": "마이크론 실적 발표 후 주가 급등락… 국내 반도체주 투심 불안",
+      "summary": "마이크론이 매출 폭증에도 불구하고 주가가 장중 급등락하는 등 변동성을 보이면서 메모리 업황에 대한 투자자 우려가 지속되고 있습니다. 이에 따라 삼성전자와 SK하이닉스 등 국내 반도체 대형주의 단기 주가 흐름에도 부담이 작용하는 모습입니다.",
       "impact_tag": "반도체",
       "source_title": "\"매출 366% 폭증했는데 장중 11% 폭락\"… 삼전·하이닉스 개미들에 날아...",
       "url": "https://n.news.naver.com/mnews/article/014/0005621700?sid=101",
@@ -94,13 +84,23 @@
       "session": "장전"
     },
     {
-      "headline": "국제 금값 3,657달러 기록…연준 금리 인상에 금시세 변동성 확대",
-      "summary": "미 연준의 기준금리 인상(4.00~4.25%) 속에서 국제 현물 금 가격이 3,657.75달러를 나타내며 국내 순금 가격이 70만 원 선을 터치한 후 하락했습니다. 환율 변동과 미 연준의 통화정책 향방이 향후 원자재 및 귀금속 시장의 변동성을 키우는 핵심 요인으로 작용하고 있습니다.",
-      "impact_tag": "원자재",
-      "source_title": "[오늘의금시세] 금값시세 주간 결산…순금 70만원 찍고 하락, 국제금값...",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304692",
-      "press": "topstarnews.net",
-      "published_at": "2026-12-19T10:38:00+09:00",
+      "headline": "외국인 12조 원 매도세에 코스피 주춤… 美 증시와 차별화 장세",
+      "summary": "미국 증시의 사흘 연속 상승세에도 불구하고 국내 증시는 외국인 투자자의 대규모 매도세 여파로 상승폭이 제한되는 차별화 흐름을 보였습니다. 고환율 및 통화정책 부담이 상존하는 가운데 연말 5,000선 수성 여부가 주요 분수령이 될 전망입니다.",
+      "impact_tag": "수급",
+      "source_title": "외국인 12조원 매도…코스피 산타랠리 분수령",
+      "url": "https://www.kbmaeil.com/article/20261220500005",
+      "press": "kbmaeil.com",
+      "published_at": "2026-12-20T06:18:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "美 반도체 정책 변화 속 AI 인프라 관심 고조… 엔비디아 시선 집중",
+      "summary": "미국 정부의 반도체 정책 축이 AI 인프라 지원으로 이동하면서 핵심 수혜주인 엔비디아에 시장의 시선이 집중되고 있습니다. AI 데이터센터 투자 지속성과 정책 수혜 여부가 향후 반도체 섹터 전반의 장기 모멘텀을 결정할 핵심 변수로 꼽힙니다.",
+      "impact_tag": "정책",
+      "source_title": "Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmd5VEZCVnpRbnRKb2JQOGRsYl9FeUhYTmFQUzRqbkktS1JGRjNhYTM4RUZKczBOM1AzNF9NTDdJZEVOQ0pscloxTVJHM1VnbVRmandNV2RXN2luMkRuQkdJbUlpa0lIc0tTcXYxWjczRnJOOFcyUFlHNnozRldyeXRFQTczeXlka3FxNDVWWTEwNmlJWUJhdDc1bmwtQ1hjWm43VFJ6MFhNeHk1SFNZdHMxZms3TmtKM0ZPOW1tR0g5eTd5bVQ3alZlR0ZLLTY0ZWQ3Z3QtSzZpcTTSAeABQVVfeXFMTkJpTUJNZ21zSnI3Q2tVazdqbTBPd2k5RjBGWmlLYVM3eXZXUEpYNnJUTU9oYjFjZksxRVNmQUlRdmhlNDY3UTRiMEE3TGROZnhnOFIwWGd6RllCT2M0YzFMYkc5RE52eldlZHZmVXJINUxsX2hBcFVMaVpUdHFqTGZjMG5FU0dXUTRpV29qRnRZNTZrNHpxZDFPQjRVQm5LX3lMT3gyc0I0MVRIdlFRQWdieDNaY2ZES1V2WlBZM2lKZVV3aVljaVUta1ZlTWZjMmVtWGQ3RzhrSUJJOHB0S0I?oc=5",
+      "press": "Simply Wall St",
+      "published_at": "2026-12-20T04:12:59+09:00",
       "session": "장전"
     }
   ],
@@ -660,6 +660,21 @@
         "stage_badge": "장전",
         "ai_summary": "2027년을 대비해 투자자가 주목해야 할 3대 인공지능(AI) 반도체 핵심 유망 종목을 제시합니다. 글로벌 AI 인프라 확산과 반도체 수요 급증 흐름 속에서 장기적 관점으로 수혜가 예상되는 대표 기술주들에 대한 선별적 접근을 강조합니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Simply Wall St",
+        "title": "Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure - Simply Wall St",
+        "description": "Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmd5VEZCVnpRbnRKb2JQOGRsYl9FeUhYTmFQUzRqbkktS1JGRjNhYTM4RUZKczBOM1AzNF9NTDdJZEVOQ0pscloxTVJHM1VnbVRmandNV2RXN2luMkRuQkdJbUlpa0lIc0tTcXYxWjczRnJOOFcyUFlHNnozRldyeXRFQTczeXlka3FxNDVWWTEwNmlJWUJhdDc1bmwtQ1hjWm43VFJ6MFhNeHk1SFNZdHMxZms3TmtKM0ZPOW1tR0g5eTd5bVQ3alZlR0ZLLTY0ZWQ3Z3QtSzZpcTTSAeABQVVfeXFMTkJpTUJNZ21zSnI3Q2tVazdqbTBPd2k5RjBGWmlLYVM3eXZXUEpYNnJUTU9oYjFjZksxRVNmQUlRdmhlNDY3UTRiMEE3TGROZnhnOFIwWGd6RllCT2M0YzFMYkc5RE52eldlZHZmVXJINUxsX2hBcFVMaVpUdHFqTGZjMG5FU0dXUTRpV29qRnRZNTZrNHpxZDFPQjRVQm5LX3lMT3gyc0I0MVRIdlFRQWdieDNaY2ZES1V2WlBZM2lKZVV3aVljaVUta1ZlTWZjMmVtWGQ3RzhrSUJJOHB0S0I?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmd5VEZCVnpRbnRKb2JQOGRsYl9FeUhYTmFQUzRqbkktS1JGRjNhYTM4RUZKczBOM1AzNF9NTDdJZEVOQ0pscloxTVJHM1VnbVRmandNV2RXN2luMkRuQkdJbUlpa0lIc0tTcXYxWjczRnJOOFcyUFlHNnozRldyeXRFQTczeXlka3FxNDVWWTEwNmlJWUJhdDc1bmwtQ1hjWm43VFJ6MFhNeHk1SFNZdHMxZms3TmtKM0ZPOW1tR0g5eTd5bVQ3alZlR0ZLLTY0ZWQ3Z3QtSzZpcTTSAeABQVVfeXFMTkJpTUJNZ21zSnI3Q2tVazdqbTBPd2k5RjBGWmlLYVM3eXZXUEpYNnJUTU9oYjFjZksxRVNmQUlRdmhlNDY3UTRiMEE3TGROZnhnOFIwWGd6RllCT2M0YzFMYkc5RE52eldlZHZmVXJINUxsX2hBcFVMaVpUdHFqTGZjMG5FU0dXUTRpV29qRnRZNTZrNHpxZDFPQjRVQm5LX3lMT3gyc0I0MVRIdlFRQWdieDNaY2ZES1V2WlBZM2lKZVV3aVljaVUta1ZlTWZjMmVtWGQ3RzhrSUJJOHB0S0I?oc=5",
+        "published_at": "2026-12-20T04:12:59+09:00",
+        "id": "url:a128aced843c4f125ef6",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 반도체 정책 변화로 인해 AI 인프라 분야에 대한 관심이 높아지면서 엔비디아(Nvidia) 주식 검색량이 급증했습니다. 정책적 관심이 AI 인프라로 이동함에 따라 대표 핵심 종목인 엔비디아에 시장의 시선이 다시 집중되는 모습입니다. 투자자들은 향후 미국 반도체 정책 향방이 엔비디아를 비롯한 인프라 기업들에 미칠 영향에 주목할 필요가 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -674,5 +689,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-20T08:02:07+09:00"
+  "news_synced_at": "2026-12-20T08:31:10+09:00"
 }
