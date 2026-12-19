@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19T11:41:26+09:00",
+  "updated_at": "2026-12-19T13:37:25+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,29 +54,19 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시 3일 연속 상승…AI 불안 완화에 나스닥 주간 5.5% 급등",
-      "summary": "미·중 반도체 갈등 완화 기대와 AI 투자 불안 해소에 힘입어 뉴욕증시 3대 지수가 사흘 연속 반등했습니다. 기술주 중심의 강력한 매수세가 유입되면서 나스닥 지수는 주간 5.5% 상승해 3주 만에 주간 기준 반등에 성공하며 산타랠리 기대감을 높였습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "앤트로픽 시총 2조달러… AI 낙관 부활에 나스닥 주간 5.5%↑",
-      "url": "https://n.news.naver.com/mnews/article/001/0016508839?sid=101",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-19T09:43:00+09:00",
+      "headline": "뉴욕증시, AI 불안 완화 및 기술주 반등에 3일 연속 상승",
+      "summary": "미·중 반도체 갈등 완화 기대감과 AI 투자 심리 회복에 힘입어 뉴욕증시 3대 지수가 3거래일 연속 상승했습니다. 나스닥 지수는 1.9% 오르며 기술주 중심의 강력한 반등세를 보였고, S&P500은 7,300선을 회복하며 산타랠리에 대한 기대감을 높였습니다.",
+      "impact_tag": "미국증시|반도체",
+      "source_title": "뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑(종합) - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MQkxpQ0d2cTAyNC02al9PS2tMcnZma0t0TXd4Rzc5ZU5VNG1ia01uOXByeTZFMlB1c3FSUVlFcXE3c1dnM0RnaWNrWFduc3F0S2tRX1VZMTVyaDTSAWBBVV95cUxOV2d0MFBXbHFXU0t3Z2NfUnpMRnhkTUo2aEpWSHhDRXp1bGNsMFZjei1wYWFVY2gtdUU3WE4ySDBuRVREbEF5X3J0SGhLOGFpVmlMejdnVVljSGRUMTdwLXo?oc=5",
+      "press": "연합뉴스",
+      "published_at": "2026-12-19T07:25:09+09:00",
       "session": "장전"
     },
     {
-      "headline": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…나스닥100 편입",
-      "summary": "AI 모델 '클로드' 개발사 앤트로픽이 뉴욕증시 상장 한 달 만에 시가총액 2조 달러를 돌파하며 메타와 TSMC를 제쳤습니다. 오는 21일 나스닥100 지수 편입을 앞두고 자금 유입 기대감이 반영된 가운데, 엔비디아 반도체 구매를 위해 170억 달러 규모 자금 조달도 추진 중입니다.",
-      "impact_tag": "특징주",
-      "source_title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…메타·TSMC 제쳤다",
-      "url": "https://www.slist.kr/news/articleView.html?idxno=791016",
-      "press": "slist.kr",
-      "published_at": "2026-12-19T09:50:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "마이크론, 호실적에도 6.2% 급락…메모리 수요 둔화 우려 부각",
-      "summary": "마이크론이 분기 호실적을 발표했음에도 불구하고 주가가 6% 넘게 급락했습니다. 중국 시장의 수요 둔화 우려와 미국의 대중국 수출 규제 불확실성이 투자 심리에 악영향을 미쳤으며, 이에 따라 미국 반도체 섹터 내 종목별 차별화 양상이 뚜렷하게 나타났습니다.",
-      "impact_tag": "반도체",
+      "headline": "마이크론, 호실적에도 6%대 급락…반도체 섹터 차별화 심화",
+      "summary": "마이크론이 사상 최대 분기 실적을 발표했음에도 중국 시장 수요 둔화와 대중국 수출 규제 우려로 주가가 6% 넘게 급락했습니다. 이는 AI 반도체 전반의 낙관론 속에서도 종목별 실적 전망에 따른 차별화 장세가 뚜렷해지고 있음을 시사합니다.",
+      "impact_tag": "반도체|특징주",
       "source_title": "마이크론, 호실적에도 주가 6.2% 급락…중국 반도체 수요·수출 규제 우...",
       "url": "https://www.jemin.com/news/articleView.html?idxno=853112",
       "press": "jemin.com",
@@ -84,9 +74,19 @@
       "session": "장전"
     },
     {
-      "headline": "외국인, 삼전·SK하이닉스 3.4조 순매도…국내 증시 수급 불안",
-      "summary": "나스닥 지수가 일주일간 5.5% 급등하며 미 증시가 온기를 찾았음에도 국내 증시에서는 외국인 순매도가 이어지고 있습니다. 외국인은 이번 주에만 삼성전자와 SK하이닉스를 3.4조 원 넘게 매도하며 국내 증시의 수급 공백과 지수 반등 제한 요인으로 작용하고 있습니다.",
-      "impact_tag": "수급",
+      "headline": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파",
+      "summary": "AI 모델 '클로드' 개발사인 앤트로픽이 상장 한 달 만에 시가총액 2조 달러를 돌파하며 메타와 TSMC를 넘어섰습니다. 오는 21일 나스닥100 지수 편입을 앞두고 지수 추종 자금 유입 기대감이 커지며 AI 관련주 전반의 투자 심리를 견인하고 있습니다.",
+      "impact_tag": "강세섹터|수급",
+      "source_title": "앤트로픽 시총 2조달러… AI 낙관 부활에 나스닥 주간 5.5%↑",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508839?sid=101",
+      "press": "yna.co.kr",
+      "published_at": "2026-12-19T09:43:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "국내 반도체 대장주, 외국인 매도세 지속에 수급 불안",
+      "summary": "나스닥의 급등세와 달리 국내 증시에서는 외국인이 삼성전자와 SK하이닉스를 중심으로 이번 주에만 3.4조 원을 순매도하며 수급 불안이 가중되고 있습니다. 특히 SK하이닉스의 자사주 매입 종료와 맞물려 국내 반도체주에 대한 투자 심리가 위축된 상황입니다.",
+      "impact_tag": "반도체|수급",
       "source_title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아...",
       "url": "https://www.greened.kr/news/articleView.html?idxno=358010",
       "press": "greened.kr",
@@ -94,13 +94,13 @@
       "session": "장중"
     },
     {
-      "headline": "삼성전자, 美 반도체 투자 1330억 달러 확대…환율 1343원대",
-      "summary": "삼성전자가 미국 내 반도체 투자 규모를 기존 37억 달러에서 1,330억 달러로 대폭 확대한다고 밝혔습니다. 한편 뉴욕증시 상승세 속에서도 달러 강세 흐름이 유지되며 역외 NDF 환율은 6.15원 오른 1,343원대를 기록했습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "NDF, 1,343.00/ 1,343.40원…6.15원↑",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450452",
+      "headline": "환율 1,340원 중반대 상승…강달러 기조 지속",
+      "summary": "뉴욕증시의 상승세에도 불구하고 외환시장에서 달러 강세가 이어지며 원/달러 환율이 2주 연속 상승해 1,340원 중반대를 기록했습니다. 대외 금리 환경과 환율 변동성이 국내 증시의 연말 수급 회복을 저해하는 주요 요인으로 작용하고 있습니다.",
+      "impact_tag": "거시경제|수급",
+      "source_title": "[외환] 강달러에 2주 연속 상승…1,340원 중반대",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450451",
       "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-19T09:42:00+09:00",
+      "published_at": "2026-12-19T09:38:00+09:00",
       "session": "장전"
     }
   ],
@@ -1112,6 +1112,21 @@
         "stage_badge": "장중",
         "ai_summary": "비만치료제 기술수출 기대감이 확산하며 펩트론과 지투지바이오 등 관련주가 동반 강세를 보였습니다. 아이엠비디엑스가 장중 상한가를 기록하고 넥스아이가 급등하는 등 바이오 섹터로 투자 심리가 집중되고 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kjdaily.com",
+        "title": "SK하이닉스 거래대금 53%↑…삼성전자와 합산 8조원",
+        "description": "미국의 선물·옵션 동시 만기일을 앞둔 경계감도 국내 증시 에 영향을 미쳤다. 18일 코스피는 전... 기관 과 외국인 의 삼성전자와 SK하이닉스에 대한 수급 은 엇갈렸다. 기관 합계는 SK하이닉스를 약 1천416억원...",
+        "url": "http://www.kjdaily.com/article.php?aid=1797651695695820276",
+        "original_url": "http://www.kjdaily.com/article.php?aid=1797651695695820276",
+        "published_at": "2026-12-19T12:42:00+09:00",
+        "id": "url:c495b41ec1965c0ac69a",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 선물·옵션 동시 만기일을 앞둔 경계감 속에서 국내 증시 내 반도체 대장주의 거래대금이 급증했습니다. SK하이닉스의 거래대금은 53% 증가했으며, 삼성전자와의 합산 거래대금은 8조 원에 달했습니다. 한편, 기관과 외국인은 삼성전자와 SK하이닉스를 두고 엇갈린 수급 양상을 보였습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -1161,5 +1176,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-19T11:41:26+09:00"
+  "news_synced_at": "2026-12-19T13:37:25+09:00"
 }
