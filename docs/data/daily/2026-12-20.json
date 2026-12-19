@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T07:31:36+09:00",
+  "updated_at": "2026-12-20T08:02:07+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,18 +54,18 @@
   },
   "key_news": [
     {
-      "headline": "AI 기술주 반등 속 미 증시 사흘 연속 상승…나스닥 주간 5.5%↑",
-      "summary": "뉴욕증시 3대 지수가 AI 반도체주의 저가 매수세에 힘입어 사흘 연속 상승 마감하며 연말 산타랠리 기대를 높였습니다. 엔비디아(10.7%)와 AMD(9.2%) 등 주도주의 가파른 회복세가 나스닥 지수의 주간 5.5% 상승을 이끌었습니다.",
+      "headline": "산타랠리 기대 되살아난 뉴욕증시…미국 PCE 물가지표에 주목",
+      "summary": "뉴욕증시 3대 지수가 사흘 연속 상승하며 나스닥이 주간 5.5% 급등하는 등 연말 산타랠리 기대감이 고조되었습니다. 시장 참가자들은 오는 23일 발표되는 미국의 PCE 인플레이션 지표와 통화정책 향방이 연말 증시의 추가 상승 여력을 결정할 핵심 분수령이 될 것으로 주목하고 있습니다.",
       "impact_tag": "미국증시",
-      "source_title": "[ 뉴욕증시 주간결산] AI 주 사흘 반등에 나스닥 5.5%↑…엔비디아 10.7%·오...",
-      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98230",
-      "press": "thefairnews.co.kr",
-      "published_at": "2026-12-20T00:02:00+09:00",
+      "source_title": "[ 뉴욕증시 -주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450479",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-20T07:02:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 주가 12.7% 급등…상장 한 달 만에 시총 2조달러 돌파",
-      "summary": "앤트로픽 주가가 12.78% 급등한 155.07달러로 마감하며 상장 한 달 만에 시가총액 2조 달러를 돌파했습니다. 글로벌 시가총액 7위에 올라선 앤트로픽은 나스닥100 지수 신규 편입을 앞두고 기술주 전반의 AI 낙관론을 자극하고 있습니다.",
+      "headline": "앤트로픽 시가총액 2조 달러 돌파…나스닥100 지수 편입 대기",
+      "summary": "AI 기술주 앤트로픽이 주가 급등에 힘입어 상장 한 달 만에 시가총액 2조 달러를 돌파하며 글로벌 시총 7위에 올랐습니다. 앤트로픽의 나스닥 100 지수 정식 편입을 앞두고 기술주 전반에 대한 투자심리가 빠르게 회복되며 증시 반등 흐름을 주도하고 있습니다.",
       "impact_tag": "특징주",
       "source_title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파",
       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787163",
@@ -74,33 +74,33 @@
       "session": "장전"
     },
     {
-      "headline": "연말 증시 산타랠리 분수령…23일 발표 미 PCE 물가지표에 촉각",
-      "summary": "미 연준의 기준금리 인상(4~4.25%) 이후 시장의 시선이 오는 23일 발표될 미국의 PCE 인플레이션 지표에 집중되고 있습니다. 크리스마스 휴장과 기관의 북클로징이 맞물린 상황에서 이번 물가지수 결과가 연말 증시의 향방을 갈라놓을 전망입니다.",
+      "headline": "연준 기준금리 인상과 환율 상승…외국인 순매도에 코스피 부담",
+      "summary": "미 연준이 FOMC에서 기준금리를 연 4~4.25%로 인상하고 긴축 기조를 시사함에 따라 원·달러 환율이 상승하고 외국인 순매도가 이어졌습니다. 미국 증시의 반등세에도 불구하고 국내 증시는 환율 불안과 외국인 자금 유출 여파로 상방이 제약되는 차별화 장세를 보이고 있습니다.",
       "impact_tag": "거시경제",
-      "source_title": "[ 증시 전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065308?sid=101",
-      "press": "dt.co.kr",
-      "published_at": "2026-12-20T07:07:00+09:00",
+      "source_title": "연말 산타랠리 끝내 안 오나…증권가 \"산타는 저점에서 출발\"",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111141",
+      "press": "theguru.co.kr",
+      "published_at": "2026-12-20T00:02:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "AI 반도체 단기 변동성 확대에도 2028년 장기 성장 전망 유효",
-      "summary": "마이크론 실적 발표 후 주가 변동성 확대와 SK하이닉스 ADR 하락 등 불확실성이 제기됐으나 증권가는 2028년까지의 장기 업황에 주목했습니다. 필라델피아 반도체 지수의 강세 속에서 AI 인프라 확장에 따른 반도체 기업들의 성장 기조는 유효한 것으로 분석됩니다.",
+      "headline": "마이크론 실적 발표 후 급등락…AI 반도체 업황 불확실성 지속",
+      "summary": "마이크론이 매출 폭증에도 불구하고 주가 변동성을 보인 가운데, 엔비디아의 2027년 AI 데이터센터 투자 축소 가능성 등 업황 우려가 제기됐습니다. 필라델피아 반도체 지수의 변동성과 SK하이닉스 ADR 하락 등 반도체주를 둘러싼 불확실성이 국내외 증시에 부담을 주고 있습니다.",
       "impact_tag": "반도체",
-      "source_title": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367645?sid=101",
-      "press": "hankyung.com",
-      "published_at": "2026-12-19T20:54:00+09:00",
+      "source_title": "\"매출 366% 폭증했는데 장중 11% 폭락\"… 삼전·하이닉스 개미들에 날아...",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621700?sid=101",
+      "press": "fnnews.com",
+      "published_at": "2026-12-19T17:32:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "외국인 12조원 매도에 코스피 롤러코스터…미 증시와 차별화 지속",
-      "summary": "뉴욕증시의 강세와 달리 코스피는 외국인 투자자의 12조 원 규모 매도 폭탄으로 인해 글로벌 증시와 차별화된 롤러코스터 흐름을 나타냈습니다. AI 투자 수익성과 메모리 반도체 업황 불확실성이 여전히 국내 증시 반등에 부담 요소로 작동하는 모습입니다.",
-      "impact_tag": "수급",
-      "source_title": "외국인 12조원 매도…코스피 산타랠리 분수령",
-      "url": "https://www.kbmaeil.com/article/20261220500005",
-      "press": "kbmaeil.com",
-      "published_at": "2026-12-20T06:18:00+09:00",
+      "headline": "국제 금값 3,657달러 기록…연준 금리 인상에 금시세 변동성 확대",
+      "summary": "미 연준의 기준금리 인상(4.00~4.25%) 속에서 국제 현물 금 가격이 3,657.75달러를 나타내며 국내 순금 가격이 70만 원 선을 터치한 후 하락했습니다. 환율 변동과 미 연준의 통화정책 향방이 향후 원자재 및 귀금속 시장의 변동성을 키우는 핵심 요인으로 작용하고 있습니다.",
+      "impact_tag": "원자재",
+      "source_title": "[오늘의금시세] 금값시세 주간 결산…순금 70만원 찍고 하락, 국제금값...",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304692",
+      "press": "topstarnews.net",
+      "published_at": "2026-12-19T10:38:00+09:00",
       "session": "장전"
     }
   ],
@@ -615,6 +615,51 @@
         "stage_badge": "장전",
         "ai_summary": "뉴욕증시가 사흘 연속 상승 마감에 성공하며 나스닥 지수가 주간 기준 5.5% 상승을 기록했다. AI 및 반도체 관련 기술주를 중심으로 저가 매수세가 강하게 유입되면서 시장 전반의 투자심리가 빠르게 개선되는 모습이다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "g-enews.com",
+        "title": "코스피 5000선 위협, ‘마이크론 쇼크’보다 먼저 왔다… 진짜 방아쇠는...",
+        "description": "미국 소비자물가지수(CPI) 발표를 거친 뒤 연방준비제도(Fed)가 12월 9일 연방공개시장위원회( FOMC )에서... 통화정책 시계는 환율 과 금리 뉴스에 반응하며 짧은 주기로 급등락을 연출하는 반면, 반도체 시계는 공정 기술...",
+        "url": "https://www.g-enews.com/view.php?ud=202612200658238114fbbec65dfb_1",
+        "original_url": "https://www.g-enews.com/view.php?ud=202612200658238114fbbec65dfb_1",
+        "published_at": "2026-12-20T07:42:00+09:00",
+        "id": "url:01b555000ac43a832c89",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 소비자물가지수(CPI) 발표와 12월 연준의 연방공개시장위원회(FOMC) 회의를 앞두고 증시의 변동성이 확대되고 있습니다. 환율과 금리 등 통화정책 요인에 시장이 민감하게 반응하며 단기 급등락을 연출하는 가운데, 반도체 업공정 기술 및 수급 이슈가 코스피 향방의 주요 변수로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "월가, 2027년 미국 증시 대반등 기대…S&P500 평균 목표치 8,500 제시",
+        "description": "대규모 데이터센터 건설과 반도체 구매에 투입된 자금이 장기적인 수익 창출로 이어져야 기술기업의 높은... 2027년 뉴욕증시 는 인공지능 산업의 투자 성과와 기업들의 이익 창출 능력, 연방준비제도의 정책 방향에...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853424",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=853424",
+        "published_at": "2026-12-20T07:32:00+09:00",
+        "id": "url:b064403d6aefb3637075",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "월가 주요 기관들이 데이터센터 및 반도체 투자 성과에 힘입어 2027년 S&P500 지수가 8,500선까지 상승할 것으로 전망했습니다. 인공지능(AI) 산업에 투입된 대규모 자금의 수익화 여부와 빅테크 기업들의 실적 개선, 연준의 통화정책 방향이 향후 뉴욕증시 상승세를 이끌 핵심 요인으로 평가됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "The Motley Fool",
+        "title": "My 3 Favorite AI Semiconductor Stocks for 2027 - The Motley Fool",
+        "description": "My 3 Favorite AI Semiconductor Stocks for 2027 The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0hJTGtuTGE2VUh5aWozTkR1S1pFQzlCMld1ZnlENm5jNVVUamJveHRRSEMwVlM0Z0hBVnRzdmItQWR5bEJRdWVoWTFybm10XzBzZVBwa0I5TUs0dmE5em9oQ3BXRGVVZkU1VDB4V25McG93akhiOXBtcWtvXy1PdGRac0U4OXc1QVpCV0VwSktnQ00?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0hJTGtuTGE2VUh5aWozTkR1S1pFQzlCMld1ZnlENm5jNVVUamJveHRRSEMwVlM0Z0hBVnRzdmItQWR5bEJRdWVoWTFybm10XzBzZVBwa0I5TUs0dmE5em9oQ3BXRGVVZkU1VDB4V25McG93akhiOXBtcWtvXy1PdGRac0U4OXc1QVpCV0VwSktnQ00?oc=5",
+        "published_at": "2026-12-19T18:06:02+09:00",
+        "id": "url:669d1b7bf0fc1f422545",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "2027년을 대비해 투자자가 주목해야 할 3대 인공지능(AI) 반도체 핵심 유망 종목을 제시합니다. 글로벌 AI 인프라 확산과 반도체 수요 급증 흐름 속에서 장기적 관점으로 수혜가 예상되는 대표 기술주들에 대한 선별적 접근을 강조합니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -629,5 +674,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-20T07:31:36+09:00"
+  "news_synced_at": "2026-12-20T08:02:07+09:00"
 }
