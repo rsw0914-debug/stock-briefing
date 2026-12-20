@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:00:41+09:00",
+  "updated_at": "2026-12-20T09:57:34+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -4903,6 +4903,22 @@
     },
     "url:d1985665d51c92a71a56": {
       "seen_at": "2026-12-20T09:00:41+09:00",
+      "stage": "news_sync"
+    },
+    "url:fc99ae2a7c7d7ce53df7": {
+      "seen_at": "2026-12-20T09:57:34+09:00",
+      "stage": "news_sync"
+    },
+    "url:4f4dba8085dbf6b08eed": {
+      "seen_at": "2026-12-20T09:57:34+09:00",
+      "stage": "news_sync"
+    },
+    "url:dec41a669f8c1405c1e6": {
+      "seen_at": "2026-12-20T09:57:34+09:00",
+      "stage": "news_sync"
+    },
+    "url:1601141cbd31dd41f3f3": {
+      "seen_at": "2026-12-20T09:57:34+09:00",
       "stage": "news_sync"
     }
   }

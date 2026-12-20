@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T09:00:41+09:00",
+  "updated_at": "2026-12-20T09:57:34+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,9 +54,19 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시 사흘 연속 상승…AI·기술주 반등에 나스닥 주간 5.5%↑",
-      "summary": "뉴욕증시 3대 지수가 AI 및 반도체 관련주의 강력한 회복세에 힘입어 사흘 연속 상승 마감했다. 주간 기준 나스닥 지수가 5.5% 뛰고 엔비디아가 10.7% 급등하는 등 저가 매수세 유입으로 연말 산타랠리 기대감이 다시 고조되고 있다.",
-      "impact_tag": "미국증시",
+      "headline": "美 증시 산타랠리 기대감 속 23일 PCE 인플레이션 지표 주목",
+      "summary": "뉴욕증시가 AI 및 반도체주 저가 매수세에 힘입어 주간 반등에 성공하며 연말 산타랠리 기대감을 키우고 있습니다. 시장 참가자들은 오는 23일 발표되는 미국 PCE 인플레이션 지표 결과가 향후 연준의 통화정책 행보와 증시의 추가 상승 여력을 결정할 핵심 분수령이 될 것으로 보고 집중하고 있습니다.",
+      "impact_tag": "거시경제",
+      "source_title": "[ 뉴욕증시 -주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450479",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-20T07:02:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "AI 반도체주 사흘 연속 급반등…나스닥 주간 5.5% 상승",
+      "summary": "뉴욕증시 3대 지수가 AI 반도체주 주도의 강력한 반등세를 나타내며 주간 상승 전환에 성공했습니다. 엔비디아와 AMD 등 주요 기술주가 급등하며 필라델피아 반도체지수의 강세를 이끌었고, AI 인프라 확산에 대한 장기 낙관론이 다시 증시 전반의 상승 동력으로 작동하고 있습니다.",
+      "impact_tag": "반도체",
       "source_title": "[ 뉴욕증시 주간결산] AI 주 사흘 반등에 나스닥 5.5%↑…엔비디아 10.7%·오...",
       "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98230",
       "press": "thefairnews.co.kr",
@@ -64,8 +74,8 @@
       "session": "장전"
     },
     {
-      "headline": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…나스닥100 편입",
-      "summary": "AI 스타트업 앤트로픽 주가가 12.78% 급등하며 상장 한 달 만에 시가총액 2조 달러를 돌파해 글로벌 시총 7위에 올랐다. 앤트로픽의 나스닥 100 지수 신규 편입 소식과 맞물려 AI 산업에 대한 시장의 낙관론이 더욱 힘을 받고 있다.",
+      "headline": "앤트로픽 시총 2조 달러 돌파…나스닥100 지수 공식 편입 예정",
+      "summary": "AI 기업 앤트로픽이 주가 급등에 힘입어 시가총액 2조 달러를 돌파하며 글로벌 시총 상위권에 안착했습니다. 오는 21일 나스닥 100 지수에 정식 편입될 예정임에 따라 QQQ 등 주요 ETF 자금 유입 및 시장 변동성에 대한 증권가의 관심이 높아지고 있습니다.",
       "impact_tag": "특징주",
       "source_title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파",
       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787163",
@@ -74,33 +84,23 @@
       "session": "장전"
     },
     {
-      "headline": "마이크론 매출 폭증에도 장중 폭락…국내외 반도체주 변동성 심화",
-      "summary": "뉴욕증시 강세 속에서도 마이크론 주가가 매출 폭증 발표 후 장중 11% 넘게 폭락하며 반도체 업황에 대한 투자심리가 흔들렸다. 이에 따라 삼성전자, SK하이닉스 등 국내 반도체 대형주와 서학개미들의 단기 수급 부담 및 가격 변동성이 확대되고 있다.",
+      "headline": "외국인 12조원 순매도 속 코스피 연말 산타랠리 갈림길",
+      "summary": "외국인 투자자의 12조 원 규모 매도세가 이어지는 가운데 국내 증시가 미 증시 상승 흐름과 차별화된 모습을 보이고 있습니다. 연준의 금리 인상 및 추가 긴축 경계감과 환율 불안이 지수 상방을 제약하고 있어, 연말 산타랠리 전개 여부를 둘러싼 관망세가 짙어지는 국면입니다.",
+      "impact_tag": "수급",
+      "source_title": "외국인 12조원 매도…코스피 산타랠리 분수령",
+      "url": "https://www.kbmaeil.com/article/20261220500005",
+      "press": "kbmaeil.com",
+      "published_at": "2026-12-20T06:18:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "마이크론 실적 발표 후 주가 변동성 확대…국내 반도체주 영향 촉각",
+      "summary": "마이크론이 매출 폭증에도 불구하고 주가가 장중 11% 폭락하는 등 실적 발표 이후 주가 변동성이 확대되었습니다. 이에 따라 삼성전자와 SK하이닉스 등 국내 메모리 반도체 대형주에 대한 투자심리 위축 및 단기 주가 향방에 시장의 시선이 쏠리고 있습니다.",
       "impact_tag": "반도체",
       "source_title": "\"매출 366% 폭증했는데 장중 11% 폭락\"… 삼전·하이닉스 개미들에 날아...",
       "url": "https://n.news.naver.com/mnews/article/014/0005621700?sid=101",
       "press": "fnnews.com",
       "published_at": "2026-12-19T17:32:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "코스피 연말 산타랠리 분수령…미국 23일 PCE 물가지표에 촉각",
-      "summary": "코스피가 5000선을 지켜낸 가운데 시장 참여자들의 시선은 오는 23일 발표될 미국의 PCE 인플레이션 지표에 집중되고 있다. 해외 기관의 북클로징과 통화정책 향방이 맞물린 상황에서 이번 물가지표 결과가 연말 반등 여부를 결정할 분수령이 될 전망이다.",
-      "impact_tag": "거시경제",
-      "source_title": "[ 증시 전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065308?sid=101",
-      "press": "dt.co.kr",
-      "published_at": "2026-12-20T07:07:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "연준 금리 인상에 추가 긴축 우려…환율 상승과 외국인 매도세 부담",
-      "summary": "미 연준이 기준금리를 연 4~4.25%로 0.25%포인트 인상하고 추가 긴축 가능성을 내비치면서 금융시장 변동성이 확대됐다. 원·달러 환율 상승과 함께 외국인의 대규모 매도세가 이어지며 국내 증시 상방을 제약하는 주요 부담 요소로 작용하고 있다.",
-      "impact_tag": "정책",
-      "source_title": "연말 산타랠리 끝내 안 오나…증권가 \"산타는 저점에서 출발\"",
-      "url": "https://www.theguru.co.kr/news/article.html?no=111141",
-      "press": "theguru.co.kr",
-      "published_at": "2026-12-20T00:02:00+09:00",
       "session": "장전"
     }
   ],
@@ -735,6 +735,66 @@
         "stage_badge": "장전",
         "ai_summary": "지난주 뉴욕증시는 AI 관련주 급락 후 저가 매수세가 유입되며 주 후반 반등에 성공했다. S&P 500지수는 반도체주 상승에 힘입어 17일 3.19% 급등한 데 이어 18일에도 1.46% 올랐다. 시장은 추가 긴축 경계감이 남아있는 가운데 24일부터 시작되는 산타 랠리와 PCE 물가지표 결과에 시선을 집중하고 있다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "economist.co.kr",
+        "title": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
+        "description": "같은 기간 뉴욕증시 에서 S&P500(3.33%), 나스닥(5.51%), 필라델피아 반도체 지수(11.20%)가 일제히 뛴 것과... 지표에서 반도체 중심의 수출 호조세가 유지되는지 확인해야 한다. 같은 날 AI 기업 앤트로픽(ANT)이 나스닥100...",
+        "url": "https://n.news.naver.com/mnews/article/243/0000107389?sid=101",
+        "original_url": "https://economist.co.kr/article/view/ecn202612200003",
+        "published_at": "2026-12-20T09:40:00+09:00",
+        "id": "url:fc99ae2a7c7d7ce53df7",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "코스피의 산타 랠리 여부를 결정지을 23일 미국 PCE 발표를 앞두고 뉴욕증시에서 S&P500(3.33%), 나스닥(5.51%), 필라델피아 반도체 지수(11.20%)가 일제히 급등했습니다. 국내 증시는 반도체 중심의 수출 호조세가 지속되는지 확인이 필요합니다. 한편 같은 날 AI 기업 앤트로픽(ANT)의 나스닥100 지수 편입 관련 이슈도 시장의 관심을 모으고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "topstarnews.net",
+        "title": "[국내 증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉...",
+        "description": "○ 삼성전자·SK하이닉스 주가, 미국 반도체 훈풍 이어질까 지난 18일 미국증시 에서 나스닥 지수는 1.92% 오른 24888.18, S&P500지수는 1.46% 상승한 7301.33, 다우존스지수는 1.23% 오른 49574.63에 마감 했다. 국내 반도체 대형주...",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305140",
+        "original_url": "https://www.topstarnews.net/news/articleView.html?idxno=16305140",
+        "published_at": "2026-12-20T09:38:00+09:00",
+        "id": "url:4f4dba8085dbf6b08eed",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "외국인의 12조 원 매도에도 코스피가 반등한 가운데 삼성전자와 SK하이닉스 등 국내 반도체 대형주에 미국발 훈풍이 이어질지 주목됩니다. 지난 18일 미국 증시에서는 나스닥(1.92%), S&P500(1.46%), 다우존스(1.23%) 지수가 모두 오름세로 마감했습니다. 미 증시 반도체 강세에 힘입어 국내 주식 시장의 추가 상승 동력이 확보될지 기대됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[서학개미 레이더] 앤트로픽 시총 2조 달러, 엔비디아는 선행 PER 7배",
+        "description": "글로벌 금융 분석 매체 집계에 따르면 18일 마감 기준 시총은 앤트로픽(ANT)이 2조 700억 달러, 엔비디아... 앤트로픽은 21일 미국 증시 개장 전부터 나스닥 100 지수에 공식 편입된다. 정기 리밸런싱이 적용되면 QQQ...",
+        "url": "http://coinreaders.com/280048",
+        "original_url": "http://coinreaders.com/280048",
+        "published_at": "2026-12-20T09:34:00+09:00",
+        "id": "url:dec41a669f8c1405c1e6",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "18일 마감 기준 AI 기업 앤트로픽(ANT)의 시가총액이 2조 700억 달러를 기록한 가운데 엔비디아의 선행 PER은 7배 수준을 보였습니다. 앤트로픽은 21일 미국 증시 개장 전 나스닥 100 지수에 공식 편입될 예정입니다. 이번 정기 리밸런싱을 통해 QQQ 등 주요 ETF의 자금 유입 및 시장 변동성에 대한 관심이 높아지고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "bntnews.co.kr",
+        "title": "금시세·금값 20일",
+        "description": "달러화 강세와 약세, 글로벌 중앙은행의 금 매입, 제롬 파월 연준 의장의 발언과 FOMC 회의 내용, 전쟁... 경고하며 환율 변동이 향후 금리 결정에 매우 중요하다고 밝혔다. 일본 경제에 대해서는 고용과 임금, 소득...",
+        "url": "https://www.bntnews.co.kr/article/view/bnt202612200006",
+        "original_url": "https://www.bntnews.co.kr/article/view/bnt202612200006",
+        "published_at": "2026-12-20T09:08:00+09:00",
+        "id": "url:1601141cbd31dd41f3f3",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "금 시세는 달러화 향방과 글로벌 중앙은행의 금 매입, 제롬 파월 연준 의장의 발언 등 주요 거시경제 변수에 영향을 받고 있습니다. 당국은 환율 변동이 향후 금리 결정에 매우 중요한 요인이라고 강조했습니다. 이와 함께 일본 경제의 고용·임금·소득 동향과 FOMC 회의 내용이 통화정책 향방의 핵심 변수로 꼽힙니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -749,5 +809,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-20T09:00:41+09:00"
+  "news_synced_at": "2026-12-20T09:57:34+09:00"
 }
