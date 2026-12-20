@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T16:58:22+09:00",
+  "updated_at": "2026-12-20T17:41:55+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,53 +54,53 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시 나스닥 주간 5.5% 반등…산타랠리 운명 23일 美 PCE에 달려",
-      "summary": "AI 주 조정을 딛고 나스닥과 반도체주 중심의 저가 매수세가 유입되며 미 증시가 사흘 연속 급반등했다. 연말 산타랠리 기대감이 부각되는 가운데 오는 23일 발표되는 미국 PCE 물가지수가 향후 증시의 방향성을 결정짓는 최대 분수령이 될 전망이다.",
+      "headline": "뉴욕증시, AI 반도체주 급반등에 상승",
+      "summary": "뉴욕증시 3대 지수가 AI 반도체주의 사흘 연속 반등에 힘입어 주간 상승 전환에 성공했습니다. 나스닥 지수가 5.5% 상승하고 엔비디아와 AMD, 마이크론 등 주요 기술주가 강세를 보이며 글로벌 증시 투자 심리를 개선시켰습니다.",
       "impact_tag": "미국증시",
-      "source_title": "[ 뉴욕증시 -주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450479",
-      "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-20T07:02:00+09:00",
+      "source_title": "[ 뉴욕증시 주간결산] AI 주 사흘 반등에 나스닥 5.5%↑…엔비디아 10.7%·오...",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98230",
+      "press": "thefairnews.co.kr",
+      "published_at": "2026-12-20T00:02:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "외국인 대규모 매도 속 자사주 90조 순매수…기타법인 코스피 방어 버팀목",
-      "summary": "올해 외국인이 국내 증시에서 230조 원 규모를 순매도하며 하방 압력을 가했으나, 삼성전자와 SK하이닉스 등의 자사주 매입에 힘입어 기타법인이 90조 원가량을 순매수했다. 외국인의 거센 매도 공세 속에서도 자사주 매수가 지수 하단을 받치며 수급 방어 역할을 해냈다.",
+      "headline": "외국인 12조 순매도… 韓 증시 향방",
+      "summary": "외국인 투자자가 12조 원 규모의 대규모 순매도를 지속하며 국내 증시 반등의 주요 걸림돌로 작용하고 있습니다. 증권가는 뚜렷한 악재가 부재한 상황에서 외국인의 매수 전환 여부가 향후 지수 향방을 결정할 핵심 변수라고 진단했습니다.",
       "impact_tag": "수급",
-      "source_title": "삼전·하닉 자사주 매입에 코스피 큰손 된 기타법인…올해 89조 순매수",
-      "url": "https://n.news.naver.com/mnews/article/003/0014395044?sid=101",
-      "press": "newsis.com",
-      "published_at": "2026-12-20T16:25:00+09:00",
+      "source_title": "외국인 , 12월에만 12조 팔았다…韓 증시 컴백은 언제쯤?",
+      "url": "https://www.ajunews.com/view/20261220141542171",
+      "press": "ajunews.com",
+      "published_at": "2026-12-20T17:18:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "앤트로픽 나스닥100 신규 편입…시총 2조 달러 돌파 속 QQQ 자금 유입 기대",
-      "summary": "AI 기업 앤트로픽이 시가총액 2조 700억 달러를 기록하며 나스닥 100 지수에 정식 편입된다. 이번 리밸런싱으로 QQQ 등 주요 지수 추종 ETF의 자금 유입이 기대되는 가운데, 기술주 전반의 인공지능 투자심리 회복에 긍정적 모멘텀을 제공하고 있다.",
-      "impact_tag": "특징주",
-      "source_title": "[서학개미 레이더] 앤트로픽 시총 2조 달러, 엔비디아는 선행 PER 7배",
-      "url": "http://coinreaders.com/280048",
-      "press": "coinreaders.com",
-      "published_at": "2026-12-20T09:34:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "엔비디아 2027년 AI 데이터센터 투자 감축 우려…수익성·지속성 검증 분수령",
-      "summary": "엔비디아 주가가 반등세를 보였으나 2027년 AI 데이터센터 투자 전망이 40% 급감할 수 있다는 경계감이 부각됐다. 단순 반도체 주문량 증가를 넘어 빅테크 등 주요 고객사들의 실제 AI 투자 수익성과 자금 집행 지속 여부가 향후 반도체 업황의 핵심 변수가 될 전망이다.",
-      "impact_tag": "반도체",
-      "source_title": "엔비디아, 2027년 성장 제동 걸리나… AI 데이터센터 투자 전망 40% 급감",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=853418",
-      "press": "jemin.com",
-      "published_at": "2026-12-20T07:08:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "연준 기준금리 4.0~4.25% 인상…긴축 경계감·환율 상승에 증시 변동성 지속",
-      "summary": "연준이 FOMC 회의에서 기준금리를 연 4.0~4.25%로 0.25%포인트 인상하고 추가 긴축 가능성을 시사해 시장 부담이 이어지고 있다. 원·달러 환율이 1,344원까지 올라선 가운데, 통화정책 긴축 경계와 환율 불안이 연말 국내 증시의 상단을 제약하는 요소로 작용하고 있다.",
+      "headline": "이번 주 산타랠리… 美 PCE 물가 촉각",
+      "summary": "국내외 증시가 연말 산타랠리의 마지막 관문에 진입한 가운데 오는 23일 발표될 미국 개인소비지출(PCE) 물가지수에 시장의 이목이 집중되고 있습니다. 거시 경제 지표 결과에 따라 추가 긴축 경계감과 연말 추가 반등 여부가 판가름 날 전망입니다.",
       "impact_tag": "거시경제",
-      "source_title": "연말 산타랠리 끝내 안 오나…증권가 \"산타는 저점에서 출발\"",
-      "url": "https://www.theguru.co.kr/news/article.html?no=111141",
-      "press": "theguru.co.kr",
-      "published_at": "2026-12-20T00:02:00+09:00",
+      "source_title": "[이번주 증시 ] 산타랠리 마지막 관문…수출·美PCE에 쏠린 눈",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103530",
+      "press": "newsian.co.kr",
+      "published_at": "2026-12-20T17:14:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "외국인 매도 버팀목 된 '기타법인' 90조",
+      "summary": "올해 외국인이 코스닥·코스피에서 막대한 매도 공세를 펼치는 동안 기타법인이 약 90조 원을 순매수하며 새로운 수급 주체로 부상했습니다. 특히 삼성전자 등 대기업의 자사주 매입이 집중되며 국내 증시의 하단을 든든하게 받쳐주는 역할을 수행했습니다.",
+      "impact_tag": "수급",
+      "source_title": "외국인 230조 팔 때 기타법인 90조 샀다…삼성전자 추가 자사주 매입 주...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212826?sid=101",
+      "press": "biz.chosun.com",
+      "published_at": "2026-12-20T13:51:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "앤트로픽 나스닥 100 지수 신규 편입",
+      "summary": "AI 기업 앤트로픽이 시총 2조 달러 규모를 기록하며 나스닥 100 지수에 공식 편입될 예정입니다. 이번 정기 리밸런싱은 주요 기술주 및 AI 인프라 관련 종목으로의 자금 유입과 단기 시장 변동성에 큰 영향을 미칠 것으로 예상됩니다.",
+      "impact_tag": "미국증시",
+      "source_title": "'코스피' 산타 랠리 오나…23일 美 PCE가 운명 가른다",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107389?sid=101",
+      "press": "economist.co.kr",
+      "published_at": "2026-12-20T09:40:00+09:00",
       "session": "장전"
     }
   ],
@@ -979,6 +979,36 @@
         "stage_badge": "본장",
         "ai_summary": "외국인 매도세로 코스피가 5,100선까지 눌렸으나 증권가는 반도체 이익 하향 우려가 주가에 상당 부분 선반영됐다고 보고 있다. 뉴욕증시가 3거래일간 큰 폭으로 상승한 점을 바탕으로 국내 증시의 5,000선 수성 및 산타랠리 가능성이 제기된다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ajunews.com",
+        "title": "외국인 , 12월에만 12조 팔았다…韓 증시 컴백은 언제쯤?",
+        "description": "이상현 메리츠증권 연구원은 \" 외국인 은 기관 과 함께 국내 증시 의 양대 수급 주체\"라며 \"결국 외국인 의 매수 전환이 선행돼야 증시 가 반등할 수 있다\"고 말했다. 별다른 악재가 없음에도 외국인 이 국내 증시 에...",
+        "url": "https://www.ajunews.com/view/20261220141542171",
+        "original_url": "https://www.ajunews.com/view/20261220141542171",
+        "published_at": "2026-12-20T17:18:00+09:00",
+        "id": "url:26257eeccad501f91362",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인 투자자가 12월에만 국내 증시에서 12조 원 규모를 순매도하며 증시 반등의 걸림돌이 되고 있습니다. 메리츠증권 이상현 연구원은 외국인이 기관과 함께 핵심 수급 주체인 만큼 외국인의 매수 전환이 선행되어야 증시 반등이 가능하다고 진단했습니다. 뚜렷한 악재가 없는 상황에서도 지속되는 외국인 순매도세의 전환 여부가 향후 증시 향방을 결정할 주요 변수입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsian.co.kr",
+        "title": "[이번주 증시 ] 산타랠리 마지막 관문…수출·美PCE에 쏠린 눈",
+        "description": "［뉴시안= 조은주 기자］이번 주 국내 증시 는 한국 수출과 미국 개인소비지출(PCE) 물가를 확인하며 연말... SK하이닉스 자사주 매입 종료와 외국인 수급 불확실성은 상승 속도를 제한할 요인으로 제시했다. 이경민...",
+        "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103530",
+        "original_url": "https://www.newsian.co.kr/news/articleView.html?idxno=103530",
+        "published_at": "2026-12-20T17:14:00+09:00",
+        "id": "url:4ef2523b9e3a515fae4e",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "이번 주 국내 증시는 한국 수출 지표와 미국 개인소비지출(PCE) 물가지수 발표를 앞두고 연말 산타랠리의 마지막 관문 진입을 시도하고 있습니다. 다만 SK하이닉스의 자사주 매입 종료와 외국인 수급 불확실성은 증시의 상승 속도를 제한하는 주요 요인으로 지목되었습니다. 투자자들은 거시 경제 지표 발표 결과에 주목할 필요가 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -991,5 +1021,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-20T16:58:22+09:00"
+  "news_synced_at": "2026-12-20T17:41:55+09:00"
 }
