@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T08:31:10+09:00",
+  "updated_at": "2026-12-20T09:00:41+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,28 +54,28 @@
   },
   "key_news": [
     {
-      "headline": "앤트로픽 시총 2조 달러 돌파… 나스닥 100 편입에 기술주 강세",
-      "summary": "앤트로픽이 기업가치 2조 달러를 돌파하며 나스닥 100 지수에 신규 편입된다는 소식에 AI 관련 기술주 전반에 저가 매수세가 강하게 유입되었습니다. 이에 힘입어 나스닥 지수가 주간 5.5% 상승하며 미 증시의 연말 반등세를 주도했습니다.",
-      "impact_tag": "특징주",
-      "source_title": "앤트로픽 시총 2조달러… AI 낙관 부활에 나스닥 주간 5.5%↑",
-      "url": "https://www.tfmedia.co.kr/news/article.html?no=209889",
-      "press": "tfmedia.co.kr",
-      "published_at": "2026-12-20T02:56:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "美 증시 주간 5.5% 급등… 연말 산타랠리 향방 PCE 지표에 달렸다",
-      "summary": "뉴욕증시 주요 지수가 AI 주 중심의 반등세에 힘입어 사흘 연속 상승 마감했습니다. 연말 산타랠리 기대감이 되살아난 가운데, 시장은 향후 지수 추가 상승 여력을 결정할 23일 미국의 PCE 인플레이션 지표에 집중하고 있습니다.",
+      "headline": "뉴욕증시 사흘 연속 상승…AI·기술주 반등에 나스닥 주간 5.5%↑",
+      "summary": "뉴욕증시 3대 지수가 AI 및 반도체 관련주의 강력한 회복세에 힘입어 사흘 연속 상승 마감했다. 주간 기준 나스닥 지수가 5.5% 뛰고 엔비디아가 10.7% 급등하는 등 저가 매수세 유입으로 연말 산타랠리 기대감이 다시 고조되고 있다.",
       "impact_tag": "미국증시",
-      "source_title": "[ 뉴욕증시 -주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450479",
-      "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-20T07:02:00+09:00",
+      "source_title": "[ 뉴욕증시 주간결산] AI 주 사흘 반등에 나스닥 5.5%↑…엔비디아 10.7%·오...",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98230",
+      "press": "thefairnews.co.kr",
+      "published_at": "2026-12-20T00:02:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "마이크론 실적 발표 후 주가 급등락… 국내 반도체주 투심 불안",
-      "summary": "마이크론이 매출 폭증에도 불구하고 주가가 장중 급등락하는 등 변동성을 보이면서 메모리 업황에 대한 투자자 우려가 지속되고 있습니다. 이에 따라 삼성전자와 SK하이닉스 등 국내 반도체 대형주의 단기 주가 흐름에도 부담이 작용하는 모습입니다.",
+      "headline": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파…나스닥100 편입",
+      "summary": "AI 스타트업 앤트로픽 주가가 12.78% 급등하며 상장 한 달 만에 시가총액 2조 달러를 돌파해 글로벌 시총 7위에 올랐다. 앤트로픽의 나스닥 100 지수 신규 편입 소식과 맞물려 AI 산업에 대한 시장의 낙관론이 더욱 힘을 받고 있다.",
+      "impact_tag": "특징주",
+      "source_title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787163",
+      "press": "gukjenews.com",
+      "published_at": "2026-12-19T15:44:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "마이크론 매출 폭증에도 장중 폭락…국내외 반도체주 변동성 심화",
+      "summary": "뉴욕증시 강세 속에서도 마이크론 주가가 매출 폭증 발표 후 장중 11% 넘게 폭락하며 반도체 업황에 대한 투자심리가 흔들렸다. 이에 따라 삼성전자, SK하이닉스 등 국내 반도체 대형주와 서학개미들의 단기 수급 부담 및 가격 변동성이 확대되고 있다.",
       "impact_tag": "반도체",
       "source_title": "\"매출 366% 폭증했는데 장중 11% 폭락\"… 삼전·하이닉스 개미들에 날아...",
       "url": "https://n.news.naver.com/mnews/article/014/0005621700?sid=101",
@@ -84,23 +84,23 @@
       "session": "장전"
     },
     {
-      "headline": "외국인 12조 원 매도세에 코스피 주춤… 美 증시와 차별화 장세",
-      "summary": "미국 증시의 사흘 연속 상승세에도 불구하고 국내 증시는 외국인 투자자의 대규모 매도세 여파로 상승폭이 제한되는 차별화 흐름을 보였습니다. 고환율 및 통화정책 부담이 상존하는 가운데 연말 5,000선 수성 여부가 주요 분수령이 될 전망입니다.",
-      "impact_tag": "수급",
-      "source_title": "외국인 12조원 매도…코스피 산타랠리 분수령",
-      "url": "https://www.kbmaeil.com/article/20261220500005",
-      "press": "kbmaeil.com",
-      "published_at": "2026-12-20T06:18:00+09:00",
+      "headline": "코스피 연말 산타랠리 분수령…미국 23일 PCE 물가지표에 촉각",
+      "summary": "코스피가 5000선을 지켜낸 가운데 시장 참여자들의 시선은 오는 23일 발표될 미국의 PCE 인플레이션 지표에 집중되고 있다. 해외 기관의 북클로징과 통화정책 향방이 맞물린 상황에서 이번 물가지표 결과가 연말 반등 여부를 결정할 분수령이 될 전망이다.",
+      "impact_tag": "거시경제",
+      "source_title": "[ 증시 전망대] ‘산타랠리’ 분수령 맞은 코스피…23일 美 PCE ‘촉각’",
+      "url": "https://n.news.naver.com/mnews/article/029/0003065308?sid=101",
+      "press": "dt.co.kr",
+      "published_at": "2026-12-20T07:07:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "美 반도체 정책 변화 속 AI 인프라 관심 고조… 엔비디아 시선 집중",
-      "summary": "미국 정부의 반도체 정책 축이 AI 인프라 지원으로 이동하면서 핵심 수혜주인 엔비디아에 시장의 시선이 집중되고 있습니다. AI 데이터센터 투자 지속성과 정책 수혜 여부가 향후 반도체 섹터 전반의 장기 모멘텀을 결정할 핵심 변수로 꼽힙니다.",
+      "headline": "연준 금리 인상에 추가 긴축 우려…환율 상승과 외국인 매도세 부담",
+      "summary": "미 연준이 기준금리를 연 4~4.25%로 0.25%포인트 인상하고 추가 긴축 가능성을 내비치면서 금융시장 변동성이 확대됐다. 원·달러 환율 상승과 함께 외국인의 대규모 매도세가 이어지며 국내 증시 상방을 제약하는 주요 부담 요소로 작용하고 있다.",
       "impact_tag": "정책",
-      "source_title": "Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmd5VEZCVnpRbnRKb2JQOGRsYl9FeUhYTmFQUzRqbkktS1JGRjNhYTM4RUZKczBOM1AzNF9NTDdJZEVOQ0pscloxTVJHM1VnbVRmandNV2RXN2luMkRuQkdJbUlpa0lIc0tTcXYxWjczRnJOOFcyUFlHNnozRldyeXRFQTczeXlka3FxNDVWWTEwNmlJWUJhdDc1bmwtQ1hjWm43VFJ6MFhNeHk1SFNZdHMxZms3TmtKM0ZPOW1tR0g5eTd5bVQ3alZlR0ZLLTY0ZWQ3Z3QtSzZpcTTSAeABQVVfeXFMTkJpTUJNZ21zSnI3Q2tVazdqbTBPd2k5RjBGWmlLYVM3eXZXUEpYNnJUTU9oYjFjZksxRVNmQUlRdmhlNDY3UTRiMEE3TGROZnhnOFIwWGd6RllCT2M0YzFMYkc5RE52eldlZHZmVXJINUxsX2hBcFVMaVpUdHFqTGZjMG5FU0dXUTRpV29qRnRZNTZrNHpxZDFPQjRVQm5LX3lMT3gyc0I0MVRIdlFRQWdieDNaY2ZES1V2WlBZM2lKZVV3aVljaVUta1ZlTWZjMmVtWGQ3RzhrSUJJOHB0S0I?oc=5",
-      "press": "Simply Wall St",
-      "published_at": "2026-12-20T04:12:59+09:00",
+      "source_title": "연말 산타랠리 끝내 안 오나…증권가 \"산타는 저점에서 출발\"",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111141",
+      "press": "theguru.co.kr",
+      "published_at": "2026-12-20T00:02:00+09:00",
       "session": "장전"
     }
   ],
@@ -675,6 +675,66 @@
         "stage_badge": "장전",
         "ai_summary": "미국의 반도체 정책 변화로 인해 AI 인프라 분야에 대한 관심이 높아지면서 엔비디아(Nvidia) 주식 검색량이 급증했습니다. 정책적 관심이 AI 인프라로 이동함에 따라 대표 핵심 종목인 엔비디아에 시장의 시선이 다시 집중되는 모습입니다. 투자자들은 향후 미국 반도체 정책 향방이 엔비디아를 비롯한 인프라 기업들에 미칠 영향에 주목할 필요가 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "digitaltoday.co.kr",
+        "title": "[ 증시 전망] 5000선 지켜낸 코스피...뒤늦은 '산타랠리' 찾아올까",
+        "description": "[사진: 연합뉴스] 이번주 국내 증시 는 인공지능( AI ) 투자 불확실성과 추가 금리 인상 우려를 완화하며 연말 '산타랠리'가 펼쳐질지 주목된다. 지난 18일(현지시간) 뉴욕증시 에서 다우존스지수는 전 거래일보다 1.23...",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723979",
+        "original_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723979",
+        "published_at": "2026-12-20T08:54:00+09:00",
+        "id": "url:7c4474903bcf31daa3f7",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "이번 주 국내 증시는 AI 투자 불확실성과 추가 금리 인상 우려 완화 속에 연말 '산타랠리' 전개 여부에 주목하고 있다. 지난 18일 뉴욕증시 다우존스지수가 전 거래일 대비 1.23% 상승하는 등 글로벌 시장 심리가 일부 개선됐다. 투자자들은 지수 지지력 확보를 바탕으로 한 연말 추가 반등 가능성에 기대를 걸고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "세레브라스, 한 달 새 주가 51% 반등…2027년 매출 29억 8,000만 달러 전...",
+        "description": "사진=세레브라스 CI 미국 인공지능( AI ) 반도체 기업 세레브라스가 최근 한 달 동안 50% 이상의 주가 상승률을... 세레브라스는 지난 18일 뉴욕증시 에서 전 거래일보다 0.72% 오른 142.52달러에 거래를 마쳤다. 최근 한 달간...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853449",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=853449",
+        "published_at": "2026-12-20T08:46:00+09:00",
+        "id": "url:cc04d2f794c402374df8",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 AI 반도체 기업 세레브라스가 최근 한 달 동안 50%가 넘는 강한 주가 상승세를 나타냈다. 지난 18일 뉴욕증시에서 세레브라스는 전 거래일 대비 0.72% 오른 142.52달러에 마감했다. 오는 2027년 29억 8,000만 달러 상당의 매출 달성 전망 등이 호재로 작용하며 가파른 주가 반등을 이끌었다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kjdaily.com",
+        "title": "[이번주 증시 전망]산타랠리 기대…美 PCE 주목",
+        "description": "SK하이닉스 미국 주식예탁증서(ADR)도 3.33% 내린 132.26달러에 마감 했다. 필라델피아 반도체지수는 장중 3.3%까지 하락했다가 낙폭을 만회하며 0.14% 상승했다. 국내 증시 관련 지표도 엇갈렸다....",
+        "url": "http://www.kjdaily.com/article.php?aid=1797723361695837276",
+        "original_url": "http://www.kjdaily.com/article.php?aid=1797723361695837276",
+        "published_at": "2026-12-20T08:42:00+09:00",
+        "id": "url:febe04d84ebc86ad5546",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "이번 주 증시는 연말 산타랠리 기대감과 함께 미국 PCE 물가지표 향방에 촉각을 세우고 있다. 주요 종목 중 SK하이닉스 ADR은 3.33% 하락한 132.26달러로 마감했으나, 필라델피아 반도체지수는 장중 3.3% 하락을 딛고 0.14% 상승 마감했다. 관련 지표들이 엇갈린 신호를 보내면서 업종별 혼조세가 나타나고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "gokorea.kr",
+        "title": "산타 랠리 기대 속 PCE 물가지표 주목…추가 긴축 경계도 여전",
+        "description": "지난주 뉴욕증시 는 주 초반 AI 관련주 급락 뒤 주 후반 반등했다. S&P 500지수는 17일 반도체 주 저가 매수세에 3.19% 급등한 데 이어 18일에도 1.46% 상승했다. 시장의 관심은 24일부터 시작되는 산타 랠리다. 1950년 이후...",
+        "url": "https://www.gokorea.kr/news/articleView.html?idxno=889870",
+        "original_url": "https://www.gokorea.kr/news/articleView.html?idxno=889870",
+        "published_at": "2026-12-20T08:32:00+09:00",
+        "id": "url:d1985665d51c92a71a56",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "지난주 뉴욕증시는 AI 관련주 급락 후 저가 매수세가 유입되며 주 후반 반등에 성공했다. S&P 500지수는 반도체주 상승에 힘입어 17일 3.19% 급등한 데 이어 18일에도 1.46% 올랐다. 시장은 추가 긴축 경계감이 남아있는 가운데 24일부터 시작되는 산타 랠리와 PCE 물가지표 결과에 시선을 집중하고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -689,5 +749,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-20T08:31:10+09:00"
+  "news_synced_at": "2026-12-20T09:00:41+09:00"
 }
