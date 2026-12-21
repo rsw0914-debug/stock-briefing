@@ -116,19 +116,9 @@ jobs:
           fi
 
           if [ "${MODE}" = "auto" ]; then
-            KST_HHMM=$(TZ=Asia/Seoul date +%H:%M)
-            KST_INT=$((10#$(TZ=Asia/Seoul date +%H%M)))
-            if [ "${KST_INT}" -lt 1115 ]; then
-              MODE="pre_market"
-            elif [ "${KST_INT}" -lt 1500 ]; then
-              MODE="midday"
-            elif [ "${KST_INT}" -lt 1830 ]; then
-              MODE="regular_close"
-            elif [ "${KST_INT}" -lt 2030 ]; then
-              MODE="after_market"
-            else
-              MODE="final_close"
-            fi
+            KST_INFO=$(python -c "from scripts.run_pipeline import infer_mode_for_kst; from scripts.utils import now_kst; t = now_kst().strftime('%H:%M'); print(f'{t} {infer_mode_for_kst(t)}')")
+            KST_HHMM="${KST_INFO%% *}"
+            MODE="${KST_INFO##* }"
             echo "Auto-resolved KST (${KST_HHMM}) -> ${MODE}"
           fi
 
