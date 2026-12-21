@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T08:32:19+09:00",
-  "count": 128,
+  "updated_at": "2026-12-22T08:55:44+09:00",
+  "count": 130,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -661,6 +661,16 @@
       "id": "ai-2026-12-21-d9d2b1ef7b0a"
     },
     {
+      "date": "2026-12-22",
+      "title": "미국 12월 소비자신뢰지수 발표",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "미국의 12월 소비자신뢰지수 발표",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550704?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-22-a430069bfec8"
+    },
+    {
       "id": "ant-2026-12-22-a52cb36e9ccd",
       "date": "2026-12-22",
       "time": "",
@@ -813,6 +823,16 @@
       "id": "ai-2026-12-24-dde462c11a00"
     },
     {
+      "date": "2026-12-24",
+      "title": "미국 증시 크리스마스이브 조기 폐장",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "크리스마스이브를 맞아 미국 증시 오후 1시 조기 폐장",
+      "url": "https://www.etoday.co.kr/news/view/2663206",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-24-57b74c7aef2b"
+    },
+    {
       "id": "ant-2026-12-24-c0d108e485f4",
       "date": "2026-12-24",
       "time": "",
@@ -838,8 +858,8 @@
       "date": "2026-12-25",
       "title": "크리스마스 휴장",
       "category": "주요 이벤트",
-      "importance": "medium",
-      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장합니다.",
+      "importance": "high",
+      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시 휴장",
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-25-ddcd8d028f31"
