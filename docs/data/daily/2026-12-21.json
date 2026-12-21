@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T17:12:47+09:00",
+  "updated_at": "2026-12-21T17:41:14+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3450,18 +3450,18 @@
   },
   "key_news": [
     {
-      "headline": "기관 1.3조 매수에 코스피 2.72% 급등",
-      "summary": "반도체 수출 호조와 자동차주 급등에 힘입어 코스피가 2.72% 급등하며 5,290선으로 마감했다. 기관이 1조 원대 이상의 대규모 순매수세를 보이며 지수 상승을 이끌었으나, 외국인의 매도세가 이어져 향후 수급 전환 여부가 주목된다.",
+      "headline": "기관 1.3조 순매수와 수출 호조에 코스피 2.72% 급등",
+      "summary": "미국 증시 훈풍과 수출 호조에 힘입어 코스피가 2.72% 상승하며 5290선을 회복했습니다. 외국인의 12거래일 연속 매도세에도 불구하고 기관이 1조 3000억 원 규모의 대규모 순매수를 기록하며 지수 상승을 강력하게 견인했습니다.",
       "impact_tag": "거시경제",
-      "source_title": "[ 증시 마감] 코스피 2.72% 급등… 기관 1.3조원 매수에 반도체·자동차주 ...",
-      "url": "https://www.ppss.kr/news/articleView.html?idxno=327897",
-      "press": "ppss.kr",
-      "published_at": "2026-12-21T17:02:00+09:00",
+      "source_title": "[ 마감시황 ] 코스피 , 기관 매수에 2.72% 상승...5290선 회복",
+      "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
+      "press": "hanyangeconomy.com",
+      "published_at": "2026-12-21T17:32:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "로봇 기대감에 현대차 주가 15%대 급등",
-      "summary": "현대차가 로봇 사업에 대한 기대감과 'CES 2027' 관련 모멘텀에 힘입어 15%대 급등세를 기록했다. 자동차 대표주와 그룹주 전반이 동반 강세를 보이며 국내 증시의 상승 랠리를 강력하게 견인했다.",
+      "headline": "현대차, 로봇 사업 기대감에 15%대 급등…자동차주 강세",
+      "summary": "내년 CES를 앞둔 피지컬 AI 기대감과 휴머노이드 로봇 모멘텀이 부각되며 현대차 주가가 15% 이상 급등했습니다. 자동차 대표주 전반으로 매수세가 유입되면서 국내 증시의 상승세를 주도했습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[오늘의 주목주] '로봇 기대' 현대차 주가 15%대 올라, 코스피 ' 기관 매...",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454985",
@@ -3470,8 +3470,8 @@
       "session": "본장"
     },
     {
-      "headline": "반도체 수출 호조에 삼성전자·하이닉스 동반 강세",
-      "summary": "12월 반도체 수출이 급증세를 보인 가운데 삼성전자가 4%대 오르며 18만전자를 회복했고 SK하이닉스도 상승했다. 외국인의 차익실현 매물에도 불구하고 기관의 공격적인 순매수가 반도체 대형주의 반등을 뒷받침했다.",
+      "headline": "수출 호조 속 삼성전자 4.2%·하이닉스 1.8% 상승",
+      "summary": "반도체 수출 호조 성적표와 미국 증시 강세에 힘입어 삼성전자가 4.21% 올라 18만전자를 회복했고 SK하이닉스도 동반 상승했습니다. 외국인의 매도 행진 속에서도 기관의 매수세가 반도체 대형주 반등을 이끌었습니다.",
       "impact_tag": "반도체",
       "source_title": "수출 237% 급증에 악재 뚫었다…삼성전자 4.2%·SK하이닉스 1.8%↑",
       "url": "https://www.globalepic.co.kr/view.php?ud=2026122116080832597cc35ccc5c_29",
@@ -3480,8 +3480,8 @@
       "session": "본장"
     },
     {
-      "headline": "비대면 진료 정식 제도권 진입에 관련주 급등",
-      "summary": "비대면 진료가 6년여간의 시범사업 끝에 정식 제도권으로 진입한다는 소식이 전해졌다. 이로 인해 제도적 불확실성이 해소되면서 마크로젠 등 헬스케어 및 원격 의료 관련주가 일제히 급등세를 연출했다.",
+      "headline": "비대면 진료 정식 제도화 소식에 마크로젠 등 헬스케어 급등",
+      "summary": "비대면 진료가 6년 만에 정식 제도권으로 진입한다는 소식이 전해지며 제도적 불확실성이 해소되었습니다. 이로 인해 마크로젠을 비롯한 원격진료 및 의료AI 등 관련 헬스케어 종목들이 일제히 강세를 보였습니다.",
       "impact_tag": "정책",
       "source_title": "[ 특징주 ] 비대면 진료 6년 만에 제도권 진입…마크로젠 상한가· 관련주 ...",
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9870",
@@ -3490,13 +3490,13 @@
       "session": "본장"
     },
     {
-      "headline": "외국인 연내 순매도 230조 역대 최대 기록",
-      "summary": "올해 외국인의 국내 증시 순매도 규모가 229조 원을 넘어서며 역대 최대치를 기록했다. 매도 물량의 85%가 삼성전자와 SK하이닉스에 집중되어 연말까지 이어질 수급 부담이 주요 리스크로 지목된다.",
-      "impact_tag": "수급",
-      "source_title": "외국인 은 던지고, 개미는 등 돌리고 … 230조 '매물 폭탄' 85%가 삼전닉스",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150334.html",
-      "press": "biz.newdaily.co.kr",
-      "published_at": "2026-12-21T15:52:00+09:00",
+      "headline": "원·달러 환율 3거래일 연속 하락…외환시장 안정세",
+      "summary": "서울 외환시장에서 원·달러 환율이 5.7원 하락한 1332.4원에 거래를마치며 3거래일 연속 하락세를 기록했습니다. 환율 안정세가 국내 증시의 외국인 수급 부담을 일부 완화하며 투자 심리 개선에 힘을 보탰습니다.",
+      "impact_tag": "거시경제",
+      "source_title": "증시 마감 시황",
+      "url": "https://n.news.naver.com/mnews/article/003/0014397318?sid=101",
+      "press": "newsis.com",
+      "published_at": "2026-12-21T15:45:00+09:00",
       "session": "본장"
     }
   ],
@@ -5440,6 +5440,51 @@
         "stage_badge": "본장",
         "ai_summary": "코스피가 오후 들어 상승 폭을 키우며 전 거래일보다 139.86포인트(2.72%) 오른 5,290.34에 장을 마감했다. 코스닥 지수도 전 거래일 대비 12.27포인트(1.64%) 상승한 759.19로 거래를 마쳤다. 삼성전자 등 주요 시가총액 상위 종목들이 오름세를 나타내며 증시 전반의 상승을 견인했다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hanyangeconomy.com",
+        "title": "[ 마감시황 ] 코스피 , 기관 매수에 2.72% 상승...5290선 회복",
+        "description": "외국인의 매도 우위가 이어졌지만 기관의 매수세가 이를 상쇄하며 코스피 는 5200선에 안착했다. 시가총액 상위 종목은 대부분 강세를 보였다. 삼성전자는 전 거래일보다 4.21% 오른 18만5600원에 마감 했으며 SK...",
+        "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
+        "original_url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
+        "published_at": "2026-12-21T17:32:00+09:00",
+        "id": "url:bc6e3b1dc1078132e4f2",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피가 외국인의 매도세에도 불구하고 기관의 순매수에 힘입어 2.72% 상승하며 5290선을 회복했다. 시가총액 상위 종목 대부분이 강세를 보인 가운데 삼성전자는 4.21% 오른 18만5,600원에 마감했다. 기관의 매수세가 외국인의 매도 물량을 성공적으로 상쇄하며 상승을 견인했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "futurechosun.com",
+        "title": "코스피, 뉴욕 증시 훈풍·수출 호조에 5290 마감…현대차 15% 급등",
+        "description": "미국 뉴욕 증시 의 훈풍과 국내 수출 지표 호조에 힘입어 코스피가 2% 이상 급등하며 5300선 돌파를 목전에 뒀다. 외국인 과 개인이 동반 차익 실현에 나섰지만, 기관 이 1조3000억 원에 달하는 대규모 물량을...",
+        "url": "https://futurechosun.com/?p=170370",
+        "original_url": "https://futurechosun.com/?p=170370",
+        "published_at": "2026-12-21T17:30:00+09:00",
+        "id": "url:0b4cf5e078f980bf9e3e",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국 증시 훈풍과 국내 수출 호조에 힘입어 코스피가 2% 이상 급등한 5290선으로 마감하며 5300선 돌파를 앞두고 있다. 외국인과 개인이 동반 차익 실현에 나섰으나 기관이 1조 3,000억 원 규모의 대규모 순매수를 기록했다. 종목별로는 현대차가 15% 급등하며 강한 상승세를 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "businesskorea.co.kr",
+        "title": "[ 마감 시황 ] 기관 1.3조 '사자'에 코스피 5,290선 탈환… 코스닥 도 3거래...",
+        "description": "21일 한국거래소에 따르면 이날 코스피 지수는 전 거래일(5,150.48)보다 139.86포인트(2.72%) 오른 5,290.34에... 19로 장을 마감 하며 3거래일 연속 상승세를 이어갔다. 이날 코스닥 은 756.89(+1.33%)로 출발해 장중 2% 가까이...",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284296",
+        "original_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284296",
+        "published_at": "2026-12-21T17:14:00+09:00",
+        "id": "url:e3bca6499bd77b8a8cc7",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "기관의 1조 3,000억 원 순매수에 힘입어 코스피 지수가 전 거래일 대비 139.86포인트(2.72%) 오른 5,290.34로 탈환 마감했다. 코스닥 역시 756.89(+1.33%)로 출발한 후 장중 2% 가까이 오르며 3거래일 연속 상승 흐름을 이어갔다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -5448,9 +5493,27 @@
   "sources": {
     "pre_market": [],
     "midday": [],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "주덕의 실전투자",
+        "title": "[🔴LIVE] 12/21 (월) 산타랠리 갑니다..! 그러나 '이 때' 조심하세요",
+        "description": "",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=i97Y_uykEaA",
+        "published_at": "2026-12-21T17:20:46+09:00",
+        "id": "yt:i97Y_uykEaA",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "본 방송은 연말 증시의 산타랠리 가능성과 함께 향후 특정 시점에 발생할 수 있는 리스크를 조심해야 한다는 주제를 다룹니다. 산타랠리에 대한 기대감 속에서 경계해야 할 유의 사항과 리스크 관리의 필요성을 전반적으로 다루고 있습니다.",
+        "overview_summary": "본 방송은 연말 증시의 산타랠리 가능성과 함께 향후 특정 시점에 발생할 수 있는 리스크를 조심해야 한다는 주제를 다룹니다. 산타랠리에 대한 기대감 속에서 경계해야 할 유의 사항과 리스크 관리의 필요성을 전반적으로 다루고 있습니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 연말 증시의 산타랠리 가능성 점검\n- 일정 시점에 대비한 시장 리스크 및 주의사항 논의\n\n### 언급 종목 · 섹터\n- 원문에 언급된 구체적인 종목 및 섹터 없음\n\n### 주요 근거 · 수치\n- 원문에 언급된 구체적인 수치 및 지표 없음\n\n### 결론 및 대응 전략\n- 산타랠리 기대감이 유효하나 특정 위험 시점에 대한 사전 리스크 관리 전략 필요",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-21T16:23:23+09:00"
+  "news_synced_at": "2026-12-21T17:41:14+09:00"
 }
