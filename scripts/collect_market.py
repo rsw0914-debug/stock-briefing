@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import re
 import sys
@@ -37,6 +38,11 @@ logger = get_logger("collect_market")
 
 VALID_MODES = ("pre_market", "midday", "regular_close", "after_market", "final_close", "all")
 STAGES_ORDER = ("pre_market", "midday", "regular_close", "after_market", "final_close")
+
+# Sector filtering & scoring constants (tuning parameters)
+SECTOR_MIN_STOCK_TRADING_VALUE_MIDDAY_EOK = 100
+SECTOR_MIN_STOCK_TRADING_VALUE_EOK = 300
+SECTOR_SCORE_LOG_EXPONENT = 1.0
 
 
 def parse_float(value: Any, default: float = 0.0) -> float:
@@ -348,89 +354,207 @@ def check_kr_market_status(session, target_date: str) -> dict[str, Any]:
     }
 
 
-def fetch_kr_sectors(session, config: dict[str, Any]) -> dict[str, Any]:
-    """Collect top rising sectors/themes and constituent stock metrics from Naver Pay Securities."""
+def fetch_kr_sectors(session, config: dict[str, Any], mode: str = "regular_close") -> dict[str, Any]:
+    """Collect strong sectors/themes filtered by stage trading value and ranked by composite score."""
     filters = config.get("kr_filters", {})
     top_count = int(filters.get("top_sectors_count", 10))
-    stocks_limit = int(filters.get("sector_stocks_limit", 12))
+    keep_sectors_count = max(top_count * 2, 20)
+    stocks_keep_limit = max(int(filters.get("sector_stocks_limit", 10)), 30)
     exclude_keywords = filters.get("exclude_keywords", [])
+    min_val_eok = (
+        SECTOR_MIN_STOCK_TRADING_VALUE_MIDDAY_EOK
+        if mode == "midday"
+        else SECTOR_MIN_STOCK_TRADING_VALUE_EOK
+    )
 
     captured_at = now_kst().isoformat(timespec="seconds")
-    sectors: list[dict[str, Any]] = []
+    candidates: list[dict[str, Any]] = []
 
     try:
-        resp = session.get(
-            "https://m.stock.naver.com/api/stocks/theme",
-            params={"page": 1, "pageSize": max(top_count + 5, 15)},
-            timeout=10,
-        )
-        if resp.status_code != 200:
-            logger.warning("Naver theme list returned status %s", resp.status_code)
-            return {"captured_at": captured_at, "items": []}
+        groups: list[dict[str, Any]] = []
+        seen_theme_nos: set[Any] = set()
+        for pg, pg_size in ((1, 50), (2, 20)):
+            resp = session.get(
+                "https://m.stock.naver.com/api/stocks/theme",
+                params={"page": pg, "pageSize": pg_size},
+                timeout=10,
+            )
+            if resp.status_code != 200:
+                logger.warning("Naver theme list page %d returned status %s", pg, resp.status_code)
+                if pg == 1:
+                    return {
+                        "captured_at": captured_at,
+                        "min_trading_value_eok": min_val_eok,
+                        "score_log_exponent": SECTOR_SCORE_LOG_EXPONENT,
+                        "items": [],
+                    }
+                break
+            page_groups = resp.json().get("groups", [])
+            if not page_groups:
+                break
+            for g in page_groups:
+                tno = g.get("no")
+                if tno in seen_theme_nos:
+                    continue
+                seen_theme_nos.add(tno)
+                groups.append(g)
 
-        groups = resp.json().get("groups", [])[:top_count]
-        for rank, grp in enumerate(groups, start=1):
+        for grp in groups:
             theme_no = grp.get("no")
             theme_name = grp.get("name", "")
-            stocks: list[dict[str, Any]] = []
+            raw_stocks: list[dict[str, Any]] = []
             try:
-                s_resp = session.get(
-                    f"https://m.stock.naver.com/api/stocks/theme/{theme_no}",
-                    params={"page": 1, "pageSize": max(stocks_limit + 10, 25)},
-                    timeout=10,
-                )
-                if s_resp.status_code == 200:
-                    for raw in s_resp.json().get("stocks", []):
-                        code = str(raw.get("itemCode", "")).strip()
-                        name = str(raw.get("stockName", "")).strip()
-                        end_type = str(raw.get("stockEndType", "")).lower()
-                        if end_type and end_type != "stock":
-                            continue
-                        if is_excluded_kr_security(code, name, exclude_keywords=exclude_keywords):
-                            continue
-
-                        exch_info = raw.get("stockExchangeType") or {}
-                        market = exch_info.get("name") or ("KOSPI" if raw.get("sosok") == "0" else "KOSDAQ")
-                        # In theme/{no}: accumulatedTradingValue is in million KRW (백만원), marketValue is in 100M KRW (억원)
-                        trading_val_eok = round(parse_float(raw.get("accumulatedTradingValue")) / 100.0, 1)
-                        market_cap_eok = round(parse_float(raw.get("marketValue")), 1)
-
-                        stocks.append(
-                            {
-                                "code": code,
-                                "name": name,
-                                "market": market,
-                                "price": parse_int(raw.get("closePrice")),
-                                "change_pct": round(parse_float(raw.get("fluctuationsRatio")), 2),
-                                "trading_value_eok": trading_val_eok,
-                                "market_cap_eok": market_cap_eok,
-                                "url": f"https://stock.naver.com/domestic/stock/{code}/total",
-                            }
-                        )
-                        if len(stocks) >= stocks_limit:
-                            break
+                theme_pg = 1
+                total_in_theme: int | None = None
+                while theme_pg <= 3:
+                    s_resp = session.get(
+                        f"https://m.stock.naver.com/api/stocks/theme/{theme_no}",
+                        params={"page": theme_pg, "pageSize": 100},
+                        timeout=10,
+                    )
+                    if s_resp.status_code != 200:
+                        break
+                    s_payload = s_resp.json()
+                    if total_in_theme is None:
+                        total_in_theme = parse_int(s_payload.get("totalCount"), 0)
+                    batch_raw = s_payload.get("stocks", [])
+                    if not batch_raw:
+                        break
+                    raw_stocks.extend(batch_raw)
+                    if len(batch_raw) < 100 or (total_in_theme > 0 and len(raw_stocks) >= total_in_theme):
+                        break
+                    theme_pg += 1
             except Exception as exc:
                 logger.warning("Theme %s (%s) stock fetch failed: %s", theme_no, theme_name, exc)
+                continue
 
-            sectors.append(
+            passed_stocks: list[dict[str, Any]] = []
+            seen_codes: set[str] = set()
+            for raw in raw_stocks:
+                code = str(raw.get("itemCode", "")).strip()
+                name = str(raw.get("stockName", "")).strip()
+                if not code or code in seen_codes:
+                    continue
+                end_type = str(raw.get("stockEndType", "")).lower()
+                if end_type and end_type != "stock":
+                    continue
+                if is_excluded_kr_security(code, name, exclude_keywords=exclude_keywords):
+                    continue
+
+                # In theme/{no}: accumulatedTradingValue is in million KRW (백만원), marketValue is in 100M KRW (억원)
+                trading_val_eok = round(parse_float(raw.get("accumulatedTradingValue")) / 100.0, 1)
+                if trading_val_eok <= min_val_eok:
+                    continue
+
+                seen_codes.add(code)
+                exch_info = raw.get("stockExchangeType") or {}
+                market = exch_info.get("name") or ("KOSPI" if raw.get("sosok") == "0" else "KOSDAQ")
+                market_cap_eok = round(parse_float(raw.get("marketValue")), 1)
+                passed_stocks.append(
+                    {
+                        "code": code,
+                        "name": name,
+                        "market": market,
+                        "price": parse_int(raw.get("closePrice")),
+                        "change_pct": round(parse_float(raw.get("fluctuationsRatio")), 2),
+                        "trading_value_eok": trading_val_eok,
+                        "market_cap_eok": market_cap_eok,
+                        "url": f"https://stock.naver.com/domestic/stock/{code}/total",
+                    }
+                )
+
+            if not passed_stocks:
+                continue
+
+            filtered_count = len(passed_stocks)
+            filtered_avg_chg = round(sum(s["change_pct"] for s in passed_stocks) / filtered_count, 2)
+            if filtered_avg_chg <= 0:
+                continue
+
+            filtered_trading_val = round(sum(s["trading_value_eok"] for s in passed_stocks), 1)
+            composite_score = round(
+                filtered_avg_chg * (math.log10(max(filtered_trading_val, 1.0)) ** SECTOR_SCORE_LOG_EXPONENT),
+                3,
+            )
+
+            rise_count = sum(1 for s in passed_stocks if s["change_pct"] > 0)
+            fall_count = sum(1 for s in passed_stocks if s["change_pct"] < 0)
+            steady_count = filtered_count - rise_count - fall_count
+
+            # Preserve passing stocks across all 3 UI sort axes without dropping mega-caps or top gainers
+            by_chg = sorted(passed_stocks, key=lambda x: x["change_pct"], reverse=True)
+            if len(by_chg) > stocks_keep_limit:
+                by_val = sorted(passed_stocks, key=lambda x: x["trading_value_eok"], reverse=True)
+                by_cap = sorted(passed_stocks, key=lambda x: x["market_cap_eok"], reverse=True)
+                keep_codes: set[str] = set()
+                for lst in (by_chg[:12], by_val[:12], by_cap[:12]):
+                    for item in lst:
+                        keep_codes.add(item["code"])
+                preserved_stocks = [s for s in by_chg if s["code"] in keep_codes][:stocks_keep_limit]
+            else:
+                preserved_stocks = by_chg
+
+            candidates.append(
                 {
-                    "rank": rank,
+                    "rank": 0,
                     "theme_no": theme_no,
                     "name": theme_name,
-                    "change_pct": round(parse_float(grp.get("changeRate")), 2),
-                    "total_count": int(grp.get("totalCount") or 0),
-                    "rise_count": int(grp.get("riseCount") or 0),
-                    "fall_count": int(grp.get("fallCount") or 0),
-                    "steady_count": int(grp.get("steadyCount") or 0),
+                    "change_pct": filtered_avg_chg,
+                    "raw_change_pct": round(parse_float(grp.get("changeRate")), 2),
+                    "filtered_avg_change_pct": filtered_avg_chg,
+                    "filtered_trading_value": filtered_trading_val,
+                    "composite_score": composite_score,
+                    "min_trading_value_eok": min_val_eok,
+                    "filtered_stock_count": filtered_count,
+                    "total_count": filtered_count,
+                    "raw_total_count": int(grp.get("totalCount") or 0),
+                    "rise_count": rise_count,
+                    "fall_count": fall_count,
+                    "steady_count": steady_count,
                     "url": f"https://stock.naver.com/market/stock/kr/theme/{theme_no}",
                     "ai_summary": "",
-                    "stocks": stocks,
+                    "stocks": preserved_stocks,
                 }
             )
     except Exception as exc:
         logger.warning("Naver theme collection failed: %s", exc)
 
-    return {"captured_at": captured_at, "items": sectors}
+    # Preserve top sectors across composite_score, trading_value, and avg_change_pct so frontend switches avoid omissions
+    by_score = sorted(
+        candidates,
+        key=lambda x: (x["composite_score"], x["filtered_trading_value"], x["filtered_avg_change_pct"]),
+        reverse=True,
+    )
+    by_tv = sorted(candidates, key=lambda x: x["filtered_trading_value"], reverse=True)
+    by_avg = sorted(candidates, key=lambda x: x["filtered_avg_change_pct"], reverse=True)
+
+    kept_by_no: dict[Any, dict[str, Any]] = {}
+    for sec in by_score[:15]:
+        kept_by_no[sec["theme_no"]] = sec
+    for sec in by_tv[:10]:
+        if len(kept_by_no) >= keep_sectors_count:
+            break
+        kept_by_no.setdefault(sec["theme_no"], sec)
+    for sec in by_avg[:10]:
+        if len(kept_by_no) >= keep_sectors_count:
+            break
+        kept_by_no.setdefault(sec["theme_no"], sec)
+
+    sectors = sorted(
+        kept_by_no.values(),
+        key=lambda x: (x["composite_score"], x["filtered_trading_value"], x["filtered_avg_change_pct"]),
+        reverse=True,
+    )[:keep_sectors_count]
+
+    for rank_idx, sec in enumerate(sectors, start=1):
+        sec["rank"] = rank_idx
+
+    return {
+        "captured_at": captured_at,
+        "min_trading_value_eok": min_val_eok,
+        "score_log_exponent": SECTOR_SCORE_LOG_EXPONENT,
+        "items": sectors,
+    }
 
 
 def _try_pykrx_regular_stocks(target_date_compact: str, config: dict[str, Any]) -> tuple[list[dict], list[dict]] | None:
@@ -973,7 +1097,7 @@ def collect_market(
         if market_status["kr_open"]:
             use_nxt_final = mode == "final_close"
             # Sectors (always overwrite with latest data; preserve summaries only on same-stage re-runs)
-            sectors_data = fetch_kr_sectors(session, config)
+            sectors_data = fetch_kr_sectors(session, config, mode=mode)
             sectors_data["captured_stage"] = mode
             old_sectors = daily.get("sectors", {})
             old_sector_items = old_sectors.get("items", [])

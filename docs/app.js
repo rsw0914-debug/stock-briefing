@@ -109,6 +109,7 @@
 
     // Tab 1 controls
     usGroup: "all",
+    sectorRankBy: "composite",
     sectorSort: "change_pct",
     minChg: 10,
     minVal: 1000,
@@ -907,10 +908,94 @@
       .join("");
   }
 
+  function getSectorMetrics(sec, containerMinVal = null) {
+    const stocks = Array.isArray(sec && sec.stocks) ? sec.stocks : [];
+    const hasAvg = sec && Number.isFinite(Number(sec.filtered_avg_change_pct));
+    const hasTv = sec && Number.isFinite(Number(sec.filtered_trading_value));
+    const hasScore = sec && Number.isFinite(Number(sec.composite_score));
+
+    const tradingValueEok = hasTv
+      ? Number(sec.filtered_trading_value)
+      : stocks.reduce((acc, s) => acc + Math.max(0, Number(s && s.trading_value_eok ? s.trading_value_eok : 0)), 0);
+
+    const avgChangePct = hasAvg
+      ? Number(sec.filtered_avg_change_pct)
+      : stocks.length
+      ? stocks.reduce((acc, s) => acc + Number(s && s.change_pct !== undefined ? s.change_pct : 0), 0) / stocks.length
+      : Number((sec && sec.change_pct) ?? 0);
+
+    const compositeScore = hasScore
+      ? Number(sec.composite_score)
+      : avgChangePct * Math.log10(Math.max(tradingValueEok, 1));
+
+    const minValRaw =
+      sec && sec.min_trading_value_eok !== undefined && sec.min_trading_value_eok !== null
+        ? sec.min_trading_value_eok
+        : containerMinVal;
+    const minTradingValueEok =
+      minValRaw !== undefined && minValRaw !== null && Number.isFinite(Number(minValRaw))
+        ? Number(minValRaw)
+        : null;
+
+    const stockCount =
+      sec && Number.isFinite(Number(sec.filtered_stock_count)) ? Number(sec.filtered_stock_count) : stocks.length;
+
+    const riseCount =
+      sec && hasAvg && Number.isFinite(Number(sec.rise_count))
+        ? Number(sec.rise_count)
+        : hasAvg && stocks.length
+        ? stocks.filter((s) => Number(s.change_pct ?? 0) > 0).length
+        : Number((sec && sec.rise_count) ?? 0);
+    const steadyCount =
+      sec && hasAvg && Number.isFinite(Number(sec.steady_count))
+        ? Number(sec.steady_count)
+        : hasAvg && stocks.length
+        ? stocks.filter((s) => Number(s.change_pct ?? 0) === 0).length
+        : Number((sec && sec.steady_count) ?? 0);
+    const fallCount =
+      sec && hasAvg && Number.isFinite(Number(sec.fall_count))
+        ? Number(sec.fall_count)
+        : hasAvg && stocks.length
+        ? stocks.filter((s) => Number(s.change_pct ?? 0) < 0).length
+        : Number((sec && sec.fall_count) ?? 0);
+
+    return {
+      avgChangePct,
+      tradingValueEok,
+      compositeScore,
+      minTradingValueEok,
+      stockCount,
+      riseCount,
+      steadyCount,
+      fallCount,
+    };
+  }
+
   function renderSectors() {
     const container = $("sectors-container");
+    const filterMetaEl = $("sector-filter-meta");
     const daily = state.dailyData;
-    const items = (daily && daily.sectors && daily.sectors.items) || [];
+    const sectorsObj = (daily && daily.sectors) || {};
+    const items = Array.isArray(sectorsObj.items) ? sectorsObj.items : [];
+    const containerMinVal =
+      sectorsObj.min_trading_value_eok !== undefined && sectorsObj.min_trading_value_eok !== null
+        ? Number(sectorsObj.min_trading_value_eok)
+        : items.length && items[0].min_trading_value_eok !== undefined
+        ? Number(items[0].min_trading_value_eok)
+        : null;
+
+    if (filterMetaEl) {
+      if (Number.isFinite(containerMinVal) && containerMinVal > 0) {
+        filterMetaEl.textContent = `${formatNumber(containerMinVal)}억 초과 종목 기준`;
+        filterMetaEl.classList.remove("hidden");
+      } else if (items.length) {
+        filterMetaEl.textContent = "기존 전체 기준";
+        filterMetaEl.classList.remove("hidden");
+      } else {
+        filterMetaEl.textContent = "";
+        filterMetaEl.classList.add("hidden");
+      }
+    }
 
     if (!items.length) {
       const msg =
@@ -921,10 +1006,38 @@
       return;
     }
 
+    const enriched = items.map((sec) => ({
+      sec,
+      metrics: getSectorMetrics(sec, containerMinVal),
+    }));
+
+    const rankBy = state.sectorRankBy || "composite";
+    enriched.sort((a, b) => {
+      if (rankBy === "trading_value") {
+        return (
+          b.metrics.tradingValueEok - a.metrics.tradingValueEok ||
+          b.metrics.compositeScore - a.metrics.compositeScore ||
+          b.metrics.avgChangePct - a.metrics.avgChangePct
+        );
+      }
+      if (rankBy === "change_pct") {
+        return (
+          b.metrics.avgChangePct - a.metrics.avgChangePct ||
+          b.metrics.compositeScore - a.metrics.compositeScore ||
+          b.metrics.tradingValueEok - a.metrics.tradingValueEok
+        );
+      }
+      return (
+        b.metrics.compositeScore - a.metrics.compositeScore ||
+        b.metrics.tradingValueEok - a.metrics.tradingValueEok ||
+        b.metrics.avgChangePct - a.metrics.avgChangePct
+      );
+    });
+
     const sortKey = state.sectorSort;
-    container.innerHTML = items
-      .map((sec) => {
-        const cls = trendClass(sec.change_pct);
+    container.innerHTML = enriched
+      .map(({ sec, metrics }, idx) => {
+        const cls = trendClass(metrics.avgChangePct);
         const sortedStocks = [...(sec.stocks || [])]
           .sort((a, b) => Number(b[sortKey] ?? 0) - Number(a[sortKey] ?? 0))
           .slice(0, 6);
@@ -979,12 +1092,19 @@
             `
             : "";
 
+        const countsLabel =
+          metrics.tradingValueEok > 0
+            ? `${metrics.stockCount}종목 (상승 ${metrics.riseCount} · 보합 ${metrics.steadyCount} · 하락 ${metrics.fallCount}) · 대금 ${formatEok(
+                metrics.tradingValueEok
+              )} · 점수 ${metrics.compositeScore.toFixed(1)}`
+            : `상승 ${metrics.riseCount} · 보합 ${metrics.steadyCount} · 하락 ${metrics.fallCount}`;
+
         return `
           <article class="sector-item">
             <div class="sector-head">
               <div>
                 <div class="sector-name">
-                  <span class="sector-rank num">${escapeHtml(sec.rank)}</span>
+                  <span class="sector-rank num">${idx + 1}</span>
                   ${
                     secUrl
                       ? `<a href="${escapeHtml(secUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(
@@ -993,9 +1113,9 @@
                       : escapeHtml(sec.name)
                   }
                 </div>
-                <div class="sector-counts num">상승 ${sec.rise_count} · 보합 ${sec.steady_count} · 하락 ${sec.fall_count}</div>
+                <div class="sector-counts num">${escapeHtml(countsLabel)}</div>
               </div>
-              <div class="sector-pct num ${cls}">${formatSigned(sec.change_pct, 2, "%")}</div>
+              <div class="sector-pct num ${cls}">${formatSigned(metrics.avgChangePct, 2, "%")}</div>
             </div>
             ${sec.ai_summary ? `<div class="sector-ai-bg">${escapeHtml(sec.ai_summary)}</div>` : ""}
             ${relatedNewsHtml}
@@ -2794,6 +2914,14 @@
         state.usGroup = btn.getAttribute("data-us-group");
         document.querySelectorAll("#us-group-filters .pill").forEach((b) => b.classList.toggle("active", b === btn));
         renderUsStocks();
+      });
+    });
+
+    document.querySelectorAll("#sector-rank-controls .pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.sectorRankBy = btn.getAttribute("data-sector-rank");
+        document.querySelectorAll("#sector-rank-controls .pill").forEach((b) => b.classList.toggle("active", b === btn));
+        renderSectors();
       });
     });
 

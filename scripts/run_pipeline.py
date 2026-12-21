@@ -12,7 +12,14 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.collect_events import collect_and_merge_events
-from scripts.collect_market import VALID_MODES, default_daily_skeleton, collect_market, rebuild_data_index
+from scripts.collect_market import (
+    SECTOR_MIN_STOCK_TRADING_VALUE_EOK,
+    SECTOR_MIN_STOCK_TRADING_VALUE_MIDDAY_EOK,
+    VALID_MODES,
+    collect_market,
+    default_daily_skeleton,
+    rebuild_data_index,
+)
 from scripts.collect_news_sources import (
     canonicalize_url,
     collect_news_and_sources,
@@ -355,11 +362,21 @@ def run_pipeline(
     if mode in ("pre_market", "final_close", "all"):
         collect_and_merge_events(target_date=date_str, skip_ai=skip_ai, events_path=events_path)
 
+    sector_min_eok = daily.get("sectors", {}).get("min_trading_value_eok")
+    if sector_min_eok is None and mode in ("midday", "regular_close", "after_market", "final_close", "all"):
+        sector_min_eok = (
+            SECTOR_MIN_STOCK_TRADING_VALUE_MIDDAY_EOK
+            if mode == "midday"
+            else SECTOR_MIN_STOCK_TRADING_VALUE_EOK
+        )
+
     logger.info(
-        "=== Finished pipeline: mode=%s | added_news=%d | added_sources=%d ===",
+        "=== Finished pipeline: mode=%s | added_news=%d | added_sources=%d | sectors=%d (min>%s억) ===",
         mode,
         len(new_news),
         len(new_sources),
+        len(daily.get("sectors", {}).get("items", [])),
+        sector_min_eok if sector_min_eok is not None else "-",
     )
     return daily
 

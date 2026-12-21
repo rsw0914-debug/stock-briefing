@@ -823,6 +823,44 @@ body.has-modal .tv-wrap {
   color: var(--text-muted);
 }
 
+.meta-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.sector-section-header {
+  align-items: flex-start;
+}
+
+.sector-controls-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.control-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.control-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
 /* ---------- Pills, Buttons, Inputs ---------- */
 .pill-group {
   display: inline-flex;
@@ -2307,6 +2345,16 @@ body.has-modal .tv-wrap {
 
   .modal-card {
     padding: 16px;
+  }
+
+  .sector-controls-wrap {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .control-group {
+    width: 100%;
+    justify-content: space-between;
   }
 
   .detail-title {

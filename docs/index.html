@@ -13,7 +13,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=4" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
-  <link rel="stylesheet" href="./style.css?v=6" />
+  <link rel="stylesheet" href="./style.css?v=7" />
   <script>
     (function () {
       try {
@@ -145,12 +145,28 @@
 
       <!-- 2. Strong Sectors / Themes -->
       <section class="surface section-block">
-        <div class="section-header">
-          <h2 class="section-title">강세 섹터 / 테마</h2>
-          <div class="pill-group" id="sector-sort-controls" aria-label="섹터 내 종목 정렬">
-            <button type="button" class="pill active" data-sector-sort="change_pct">상승률순</button>
-            <button type="button" class="pill" data-sector-sort="trading_value_eok">거래대금순</button>
-            <button type="button" class="pill" data-sector-sort="market_cap_eok">시총순</button>
+        <div class="section-header sector-section-header">
+          <div class="title-with-meta">
+            <h2 class="section-title">강세 섹터 / 테마</h2>
+            <span class="meta-badge hidden" id="sector-filter-meta"></span>
+          </div>
+          <div class="sector-controls-wrap">
+            <div class="control-group">
+              <span class="control-label">섹터 정렬</span>
+              <div class="pill-group" id="sector-rank-controls" aria-label="섹터 정렬">
+                <button type="button" class="pill active" data-sector-rank="composite">종합순</button>
+                <button type="button" class="pill" data-sector-rank="trading_value">거래대금순</button>
+                <button type="button" class="pill" data-sector-rank="change_pct">상승률순</button>
+              </div>
+            </div>
+            <div class="control-group">
+              <span class="control-label">종목 정렬</span>
+              <div class="pill-group" id="sector-sort-controls" aria-label="섹터 내 종목 정렬">
+                <button type="button" class="pill active" data-sector-sort="change_pct">상승률순</button>
+                <button type="button" class="pill" data-sector-sort="trading_value_eok">거래대금순</button>
+                <button type="button" class="pill" data-sector-sort="market_cap_eok">시총순</button>
+              </div>
+            </div>
           </div>
         </div>
         <div id="sectors-container" class="sectors-grid"></div>
@@ -502,6 +518,6 @@
     <p>Personal Stock Briefing &amp; Trading Journal</p>
   </footer>
 
-  <script src="./app.js?v=6"></script>
+  <script src="./app.js?v=7"></script>
 </body>
 </html>
