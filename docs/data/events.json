@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T09:06:11+09:00",
-  "count": 121,
+  "updated_at": "2026-12-21T21:03:10+09:00",
+  "count": 126,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -593,7 +593,7 @@
       "title": "중국 인민은행 대출우대금리(LPR) 발표",
       "category": "거시지표",
       "importance": "medium",
-      "description": "중국 인민은행의 사실상 기준금리인 대출우대금리 결정 및 발표",
+      "description": "중국 인민은행의 대출우대금리(LPR)가 발표됨.",
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-21-6c37d2c9ee8d"
@@ -608,6 +608,16 @@
       "description": "중국, 12월 대출우대금리 발표 시장 전체 출처: siglab 중국이 12월 21일 12월 대출우대금리를 발표한다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_44560c60a917ae5db1e6716d?d=2026-12-21",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "한국 12월 1~20일 수출입 데이터 발표",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "한국의 12월 1일~20일 수출입 실적이 발표됨.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-21-9c3df4ab8c8c"
     },
     {
       "date": "2026-12-21",
@@ -631,6 +641,16 @@
       "origin": "antwiki"
     },
     {
+      "date": "2026-12-21",
+      "title": "앤트로픽 나스닥100 지수 편입",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "앤트로픽이 나스닥100 지수에 신규 편입됨.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-21-d9d2b1ef7b0a"
+    },
+    {
       "id": "ant-2026-12-22-a52cb36e9ccd",
       "date": "2026-12-22",
       "time": "",
@@ -639,6 +659,17 @@
       "importance": "medium",
       "description": "MLYS, 로룬드로스타트 FDA 심사 목표일 시장 전체 출처: Trillion_labs 미국 FDA가 심사 중인 로룬드로스타트의 PDUFA 목표일은 2026년 12월 22일이다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_dcc6a0646cb15647845701cb?d=2026-12-22",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-22-863e206a833f",
+      "date": "2026-12-22",
+      "time": "",
+      "title": "삼성액티브자산운용, KoAct 미국S&P500액티브 ETF 상장",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "삼성액티브자산운용, KoAct 미국S&P500액티브 ETF 상장 시장 전체 출처: hankyung_fin 삼성액티브자산운용의 KoAct 미국S&P500액티브 ETF가 2026년 12월 22일 상장한다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_a6ecc9ab7e59e13f5e1d31be?d=2026-12-22",
       "origin": "antwiki"
     },
     {
@@ -752,6 +783,16 @@
       "origin": "antwiki"
     },
     {
+      "date": "2026-12-24",
+      "title": "미국 뉴욕증시 크리스마스이브 조기 폐장",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "크리스마스이브를 맞아 뉴욕증시가 오후 1시에 조기 폐장함.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550598?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-24-dde462c11a00"
+    },
+    {
       "id": "ant-2026-12-24-c0d108e485f4",
       "date": "2026-12-24",
       "time": "",
@@ -772,6 +813,16 @@
       "description": "국내 증시 휴장 · 성탄절 시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 다음 거래일은 2026년 12월 28일(월)입니다.",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2026-12-25?d=2026-12-25",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "크리스마스 휴장",
+      "category": "주요 이벤트",
+      "importance": "high",
+      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장함.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-25-ddcd8d028f31"
     },
     {
       "id": "ant-2026-12-27-d03f28e86d5d",
