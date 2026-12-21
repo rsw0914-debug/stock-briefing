@@ -42,7 +42,7 @@ STAGES_ORDER = ("pre_market", "midday", "regular_close", "after_market", "final_
 # Sector filtering & scoring constants (tuning parameters)
 SECTOR_MIN_STOCK_TRADING_VALUE_MIDDAY_EOK = 100
 SECTOR_MIN_STOCK_TRADING_VALUE_EOK = 300
-SECTOR_SCORE_LOG_EXPONENT = 1.0
+SECTOR_SCORE_LOG_EXPONENT = 2.0
 
 
 def parse_float(value: Any, default: float = 0.0) -> float:
@@ -1101,7 +1101,11 @@ def collect_market(
             sectors_data["captured_stage"] = mode
             old_sectors = daily.get("sectors", {})
             old_sector_items = old_sectors.get("items", [])
-            if old_sectors.get("captured_stage") == mode:
+            if (
+                old_sectors.get("captured_stage") == mode
+                and old_sectors.get("min_trading_value_eok") == sectors_data.get("min_trading_value_eok")
+                and old_sectors.get("score_log_exponent") == sectors_data.get("score_log_exponent")
+            ):
                 sectors_data["items"] = _preserve_sector_summaries(sectors_data["items"], old_sector_items)
             if sectors_data["items"] or not old_sector_items:
                 daily["sectors"] = sectors_data

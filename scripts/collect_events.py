@@ -352,9 +352,13 @@ def collect_and_merge_events(
         "events": final_events,
     }
     write_json(out_path, payload)
+    try:
+        logged_path = out_path.relative_to(PROJECT_ROOT)
+    except ValueError:
+        logged_path = out_path
     logger.info(
         "Saved %s (total=%d | ant=%d | macro=%d | earnings=%d | ai=%d | custom=%d)",
-        out_path.relative_to(PROJECT_ROOT),
+        logged_path,
         len(final_events),
         len(ant_events),
         len(macro_events),

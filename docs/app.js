@@ -926,7 +926,7 @@
 
     const compositeScore = hasScore
       ? Number(sec.composite_score)
-      : avgChangePct * Math.log10(Math.max(tradingValueEok, 1));
+      : avgChangePct * Math.pow(Math.log10(Math.max(tradingValueEok, 1)), 2);
 
     const minValRaw =
       sec && sec.min_trading_value_eok !== undefined && sec.min_trading_value_eok !== null
