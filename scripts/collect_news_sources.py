@@ -646,7 +646,7 @@ def infer_stage_for_kst(hhmm: str | None = None) -> str:
     t = hhmm or now_kst().strftime("%H:%M")
     if t < "11:15":
         return "pre_market"
-    if t < "15:00":
+    if t < "15:55":
         return "midday"
     if t < "18:30":
         return "regular_close"

@@ -53,11 +53,11 @@ def resolve_session_alias(name: str | None) -> str:
 
 
 def infer_mode_for_kst(hhmm: str | None = None) -> str:
-    """Resolve current KST HH:MM to scheduled briefing mode (08:23/11:22/15:37/18:57/20:57)."""
+    """Resolve current KST HH:MM to scheduled briefing mode (08:23/11:22/15:57/18:57/20:57)."""
     t = hhmm or now_kst().strftime("%H:%M")
     if t < "11:15":
         return "pre_market"
-    if t < "15:00":
+    if t < "15:55":
         return "midday"
     if t < "18:30":
         return "regular_close"

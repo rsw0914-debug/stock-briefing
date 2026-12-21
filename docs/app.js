@@ -27,7 +27,7 @@
   const STAGE_RULES = {
     pre_market: { label: "장전 브리핑(08:23)", short: "장전", cutoff: "08:15", sched: "08:23" },
     midday: { label: "장중 브리핑(11:22)", short: "장중", cutoff: "11:15", sched: "11:22" },
-    regular_close: { label: "본장 브리핑(15:37)", short: "본장", cutoff: "15:00", sched: "15:37" },
+    regular_close: { label: "본장 브리핑(16:00)", short: "본장", cutoff: "15:55", sched: "16:00" },
     after_market: { label: "장후 브리핑(18:57)", short: "장후", cutoff: "18:30", sched: "18:57" },
     final_close: { label: "장 마감 브리핑(20:57)", short: "마감", cutoff: "20:30", sched: "20:57" },
   };
