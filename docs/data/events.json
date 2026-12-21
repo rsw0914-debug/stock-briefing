@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T21:37:12+09:00",
-  "count": 127,
+  "updated_at": "2026-12-22T08:32:19+09:00",
+  "count": 128,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -794,6 +794,16 @@
     },
     {
       "date": "2026-12-24",
+      "title": "뉴욕증시 크리스마스 이브 조기 폐장",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "미국 뉴욕증시가 크리스마스 이브를 맞아 오후 1시에 조기 폐장합니다.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550598?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-24-db5e1f5d9ac8"
+    },
+    {
+      "date": "2026-12-24",
       "title": "미국 뉴욕증시 크리스마스이브 조기 폐장",
       "category": "주요 이벤트",
       "importance": "medium",
@@ -828,8 +838,8 @@
       "date": "2026-12-25",
       "title": "크리스마스 휴장",
       "category": "주요 이벤트",
-      "importance": "high",
-      "description": "크리스마스(성탄절)를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장함.",
+      "importance": "medium",
+      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장합니다.",
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-25-ddcd8d028f31"
@@ -1171,7 +1181,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.09B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.11B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },
