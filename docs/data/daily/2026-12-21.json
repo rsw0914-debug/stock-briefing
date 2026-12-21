@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T10:17:49+09:00",
+  "updated_at": "2026-12-21T11:33:12+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -471,28 +471,18 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 기술주 강세 속 3거래일 연속 상승",
-      "summary": "뉴욕증시는 AI 관련주 저가 매수세 유입과 기술주 강세에 힘입어 3거래일 연속 상승 마감했습니다. 나스닥지수는 1.92% 급등하며 투자심리를 개선시켰고, 국내 증시에도 긍정적인 훈풍을 유입시켰습니다.",
+      "headline": "뉴욕증시 3거래일 연속 상승, 코스피 5200선 회복",
+      "summary": "뉴욕증시 주요 지수가 AI 투자 심리 회복과 저가 매수세 유입에 힘입어 3거래일 연속 상승 마감했습니다. 이 영향으로 코스피는 장 초반 1% 이상 오르며 5200선을 회복했으나, 외국인의 연속 순매도세가 이어지며 수급 공방이 펼쳐지고 있습니다.",
       "impact_tag": "미국증시",
-      "source_title": "[ 뉴욕 브리핑] 기술주 강세에 사흘째 랠리…나스닥 2% 상승",
-      "url": "https://news.dealsitetv.com/articles/180303",
-      "press": "news.dealsitetv.com",
-      "published_at": "2026-12-21T09:52:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "코스피, 美 기술주 훈풍 타고 5200선 회복",
-      "summary": "미국 증시의 사흘 연속 상승 훈풍에 힘입어 코스피가 1% 넘게 오르며 5,200선을 회복했습니다. 외국인 순매도세가 지속되는 가운데서도 기관과 개인의 저가 매수세가 유입되며 지수 상승을 이끌었습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "코스피, 1% 넘게 올라 5200선…코스닥도 장 초반 2%대 상승",
-      "url": "https://n.news.naver.com/mnews/article/009/0005780493?sid=101",
-      "press": "mk.co.kr",
+      "source_title": "코스피, 미국 증시 훈풍에 5200선 회복",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1324877&inflow=N",
+      "press": "newstomato.com",
       "published_at": "2026-12-21T09:46:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "美 상원, 대중 반도체 수출통제 법안 만장일치 통과",
-      "summary": "미국 상원이 중국의 첨단 AI 반도체 확보를 차단하는 수출통제 법안을 만장일치로 통과시켰습니다. 하원 표결을 앞둔 가운데 향후 글로벌 반도체 공급망 및 관련 업종의 변동성을 키우는 주요 변수로 작용하고 있습니다.",
+      "headline": "미 상원 대중 반도체 수출통제 법안 통과, 하원 표결 주시",
+      "summary": "미국 상원이 중국을 겨냥한 첨단 AI 반도체 수출통제 법안을 만장일치로 통과시킨 가운데 하원 표결을 앞두고 있습니다. 해당 규제 강화 움직임은 국내 반도체 업종과 관련 공급망의 증시 변동성을 키우는 주요 불확실성 요인으로 작용하고 있습니다.",
       "impact_tag": "정책",
       "source_title": "[잠든 사이 월가] 美 상원, '칩 수출통제' 만장일치…21일 하원 표결",
       "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38982",
@@ -501,24 +491,34 @@
       "session": "장전"
     },
     {
-      "headline": "美 11월 PCE 물가지표 발표 및 연준 통화정책 주목",
-      "summary": "미국 11월 개인소비지출(PCE) 물가지수 상승 둔화가 전망되는 가운데 연준의 통화정책 방향에 관심이 집중되고 있습니다. 금리 인상 경계감과 주요 경제지표 결과에 따라 글로벌 증시와 원달러 환율의 향방이 결정될 전망입니다.",
-      "impact_tag": "거시경제",
-      "source_title": "[국제금융 브리핑] 미국 11월 PCE 상승 둔화 전망...연준 2027년 두 차례...",
-      "url": "https://www.tokenpost.kr/news/economy/457857",
-      "press": "tokenpost.kr",
-      "published_at": "2026-12-21T08:02:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "앤트로픽 나스닥100 신규 편입 등 AI 수급 변동",
-      "summary": "AI 기업 앤트로픽이 나스닥100 지수에 신규 편입되고 일부 종목이 제외되는 등 지수 리밸런싱이 진행되었습니다. 서학개미들의 투자 비중도 레버리지 ETF에서 엔비디아 등 핵심 종목으로 이동하며 관련 수급 변화가 주목받고 있습니다.",
-      "impact_tag": "반도체",
+      "headline": "나스닥100 지수 리밸런싱 발효, 앤트로픽 신규 편입",
+      "summary": "뉴욕증시에서 나스닥100 지수 정기 리밸런싱이 발효되며 AI 기업 앤트로픽이 신규 편입되고 일부 종목이 제외되었습니다. 이 과정에서 서학개미들의 레버리지 ETF 이탈과 개별 빅테크 중심의 수급 재편이 나타나며 관련 종목 주가의 변동성이 확대되었습니다.",
+      "impact_tag": "미국증시",
       "source_title": "[서학개미 생존공식] 엔비디아 1위 탈환…SOXL 순매수 20분의 1 토막",
       "url": "http://coinreaders.com/280139",
       "press": "coinreaders.com",
       "published_at": "2026-12-21T08:34:00+09:00",
       "session": "장전"
+    },
+    {
+      "headline": "지니너스, AI 신약 개발·기술이전 기대감에 30% 상한가",
+      "summary": "유전체 분석 기업 지니너스가 AI 신약 개발 및 기술이전에 대한 시장의 강한 기대감에 힘입어 장 초반 가격제한폭까지 치솟았습니다. 최근 연이은 급등세를 기록하며 제약·바이오 및 AI 관련 특징주 가운데 가장 높은 주목을 받고 있습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] 지니너스, AI 신약 개발·기술이전 기대감에 30%↑",
+      "url": "https://www.newspim.com/news/view/20261221000272",
+      "press": "newspim.com",
+      "published_at": "2026-12-21T10:16:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "외국인 12거래일 연속 매도 속 현대차그룹주 등 대형주 강세",
+      "summary": "코스피 시장에서 외국인이 12거래일 연속 순매도를 이어가는 가운데 개인과 기관의 매수세가 지수를 방어하고 있습니다. 특히 반도체 업종이 주춤한 사이 현대차그룹주가 급등세를 연출하며 유가증권시장의 지수 방어와 종목 장세를 이끌고 있습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "코스피, 외국인 12거래일 연속 매도에도 5,200선 등락...현대차그룹주 급...",
+      "url": "https://www.m-economynews.com/news/article.html?no=74652",
+      "press": "m-economynews.com",
+      "published_at": "2026-12-21T10:28:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -1439,7 +1439,143 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "midday": [],
+    "midday": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "businesskorea.co.kr",
+        "title": "[개장 시황] 코스피, 5,212선 강세 출발 후 5,180선 안착 시도…코스닥 ...",
+        "description": "연말 '산타 랠리'에 대한 기대감과 외국인 매도 공세가 맞붙은 21일 국내 증시 가 장 초반 5,200선을 회복한... 코스피 시장: '외인 매도 확대' vs ' 기관 ·개인 방어,' 코스닥은 정반대 수급 오전 장 수급 구도는...",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284255",
+        "original_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284255",
+        "published_at": "2026-12-21T10:58:00+09:00",
+        "id": "url:154407a701f78eaf5fbf",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "21일 코스피는 연말 산타 랠리 기대감 속 5,212선 강세로 출발한 뒤 5,180선 안착을 시도하고 있다. 외국인의 매도세가 확대되는 가운데 기관과 개인의 순매수가 지수를 방어하며 수급 공방이 펼쳐지고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "job-post.co.kr",
+        "title": "[오늘의 증시 ] 코스피 5170선 상승…코스닥 1.32% 오르며 강세",
+        "description": "향후 국내 증시 는 외국인 과 기관 의 수급 변화, 원·달러 환율 움직임, 반도체 등 시가총액 상위 종목의 주가 흐름에 따라 방향성이 결정될 것으로 보인다. 한편 이날 지수와 투자자별 매매 동향은 오전 장중 집계...",
+        "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246627",
+        "original_url": "https://www.job-post.co.kr/news/articleView.html?idxno=246627",
+        "published_at": "2026-12-21T10:48:00+09:00",
+        "id": "url:38736d1ca82d5d8e10cf",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 5,170선으로 상승하고 코스닥 지수가 1.32% 오르는 등 국내 증시가 강세를 나타냈다. 향후 증시 방향성은 외국인과 기관의 수급 변화, 원·달러 환율, 반도체 등 시가총액 상위 종목의 주가 흐름에 따라 결정될 것으로 예상된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "startuptoday.co.kr",
+        "title": "[오늘 증시 ] 반도체 주춤할 때 현대차 '질주'…코스피 5200선 공방",
+        "description": "유가증권시장에서 개인과 기관 이 각각 1159억 원, 3197억 원을 순매수하고 있다. 외국인 은 4356억 원을... 회복과 외국인 수급 개선 여부가 국내 증시 의 반등을 좌우할 것으로 내다봤다. 김대준 한국투자증권...",
+        "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822531",
+        "original_url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822531",
+        "published_at": "2026-12-21T10:46:00+09:00",
+        "id": "url:da5aa7374decb680403b",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "반도체 주가가 주춤한 사이 현대차가 강세를 보이며 코스피 5,200선 공방이 이어졌다. 유가증권시장에서 개인과 기관이 각각 1,159억 원, 3,197억 원을 순매수한 반면 외국인은 4,356억 원을 순매도했다. 증시 전문가들은 반도체 업황 회복과 외국인 수급 개선 여부가 반등의 핵심 요인이라고 분석했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mstoday.co.kr",
+        "title": "美 증시 사흘째 랠리…코스피 5180선 반등",
+        "description": "회복했으나 외국인 의 매도세에 상승폭을 일부 반납했다. 유가증권시장에서 개인과 기관 이 각각... 가운데 국내 증시 가 상승 흐름을 이어가기 위해서는 반도체 업황에 대한 신뢰 회복과 외국인 수급 개선이...",
+        "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200851",
+        "original_url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200851",
+        "published_at": "2026-12-21T10:42:00+09:00",
+        "id": "url:e268f63d15005353fbb8",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 증시의 사흘 연속 랠리 영향으로 코스피가 5,180선으로 반등했으나 외국인의 매도세로 상승폭을 일부 반납했다. 개인과 기관의 순매수가 이어지는 가운데 국내 증시 상승세를 위해서는 반도체 업황에 대한 신뢰 회복과 외국인 수급 개선이 필요한 상황이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "SK하이닉스, 코스피 반도체 주도권 이어갈까…주간 상승률 5.15%",
+        "description": "자사주 매입 종료에 따른 수급 변화도 관심사다. SK하이닉스가 지난 10월 발표한 20조원 규모의 자사주 취득... 연말 거래일 감소를 앞둔 국내 증시 에서는 기관 의 포트폴리오 재편과 외국인 매매 방향, 미국 기술주의...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853865",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=853865",
+        "published_at": "2026-12-21T10:40:00+09:00",
+        "id": "url:ce0f691e630f9d2cbde9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "SK하이닉스가 주간 상승률 5.15%를 기록한 가운데 20조 원 규모의 자사주 취득 종료에 따른 수급 변화가 주목받고 있다. 연말 거래일 감소를 앞두고 기관의 포트폴리오 재편, 외국인 매매 방향, 미국 기술주 흐름이 증시의 주요 변수로 꼽힌다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thefairnews.co.kr",
+        "title": "[ 증시 오늘(21일) 주요 특징주] 반도체·2차전지·AI 바이오주 장 초반 ...",
+        "description": "국내 증시 가 21일 오전 10시 30분 현재 연말 산타 랠리 기대감 속에 양대 시장 모두 상승 흐름을 타며 기분... 기업들은 외국인 투자자들의 연속적인 순매수 유입에 힘입어 견조한 상승 흐름을 유지하는 중이다. 아울러 최근...",
+        "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98334",
+        "original_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98334",
+        "published_at": "2026-12-21T10:30:00+09:00",
+        "id": "url:9c4bf8d528d79ede0421",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "21일 국내 증시는 연말 산타 랠리 기대감 속에 반도체·2차전지·AI 바이오 등 주요 특징주를 중심으로 상승 흐름을 타고 있다. 해당 기업들은 외국인 투자자들의 연속적인 순매수 유입에 힘입어 견조한 상승세를 유지하는 모습이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "m-economynews.com",
+        "title": "코스피, 외국인 12거래일 연속 매도에도 5,200선 등락...현대차그룹주 급...",
+        "description": "주가지수와 개별 주식의 선물·옵션 만기일이 겹치는 이른바 ‘네 마녀의 날’이 지나면서 대형 수급 ... 국내 증시 는 미국 증시 상승과 기관 매수세에 힘입어 강세를 보이고 있지만, 외국인 의 지속적인 현물...",
+        "url": "https://www.m-economynews.com/news/article.html?no=74652",
+        "original_url": "https://www.m-economynews.com/news/article.html?no=74652",
+        "published_at": "2026-12-21T10:28:00+09:00",
+        "id": "url:53a706d7aadb3b3ea55b",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 외국인의 12거래일 연속 매도세에도 불구하고 미국 증시 상승과 기관 매수세에 힘입어 5,200선에서 등락을 이어가고 있다. 선물·옵션 만기일이 지난 후 대형 수급 변화 속에 현대차그룹주가 급등하며 시장의 관심을 모았다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "코스피 5,200 돌파하며 상승 출발…삼성전자 강세, 반도체 수출 주목",
+        "description": "사진=코스피 CI 국내 주식시장이 21일 상승 흐름으로 한 주를 시작했다. 코스피는 개인투자자와 기관 의... 반도체 업종의 주가 방향과 외국인 수급 변화, 연말 배당 관련 자금 이동이 국내 증시 의 주요 관전 요소다.",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853858",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=853858",
+        "published_at": "2026-12-21T10:26:00+09:00",
+        "id": "url:eab76c805f266715bf9e",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "21일 코스피가 삼성전자의 강세와 개인·기관의 순매수에 힘입어 5,200선을 돌파하며 상승 출발했다. 향후 반도체 업종의 주가 방향과 외국인 수급 변화, 연말 배당 관련 자금 이동이 국내 증시의 핵심 관전 포인트다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newspim.com",
+        "title": "[ 특징주 ] 지니너스, AI 신약 개발·기술이전 기대감에 30%↑",
+        "description": "21일 유전체 분석 전문기업 지니너스가 장 초반 상한가 를 기록했다. 최근 유전체 분석 관련주에 매수세가... 지니너스는 지난 18일에도 16.19% 상승한 데 이어 이날 가격제한폭까지 오르며 2거래일 만에 50.89% 급등 했다....",
+        "url": "https://www.newspim.com/news/view/20261221000272",
+        "original_url": "https://www.newspim.com/news/view/20261221000272",
+        "published_at": "2026-12-21T10:16:00+09:00",
+        "id": "url:b8701335bcd9e6f6ffa7",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "유전체 분석 전문기업 지니너스가 AI 신약 개발 및 기술이전에 대한 기대감으로 장 초반 상한가(30%)를 기록했다. 지난 18일 16.19% 상승한 데 이어 이날 가격제한폭까지 터치하며 2거래일 만에 50.89% 급등했다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "regular_close": [],
     "after_market_diff": [],
     "final_diff": []
@@ -1451,5 +1587,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-21T10:17:49+09:00"
+  "news_synced_at": "2026-12-21T11:33:12+09:00"
 }
