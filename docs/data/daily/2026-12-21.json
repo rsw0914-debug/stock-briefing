@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T13:26:44+09:00",
+  "updated_at": "2026-12-21T14:58:31+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3084,28 +3084,28 @@
   },
   "key_news": [
     {
-      "headline": "미국 증시 3거래일 연속 강세 훈풍…코스피 5200선 회복",
-      "summary": "뉴욕증시 주요 지수가 기술주 저가 매수세 유입에 힘입어 3거래일 연속 일제히 상승 마감했습니다. 이 영향으로 코스피는 5,200선을 회복하며 강세를 보였으며, 국내 증시 전반에 투자심리 개선 효과를 불어넣었습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "코스피, 미국 증시 훈풍에 5200선 회복",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1324877&inflow=N",
-      "press": "newstomato.com",
-      "published_at": "2026-12-21T09:46:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "외국인 매도세 속 현대차그룹주 질주…코스피 5200선 공방",
-      "summary": "유가증권시장에서 외국인의 순매도세가 지속되는 가운데 반도체가 주춤한 틈을 타 현대차가 강세를 보였습니다. 기관과 개인의 순매수가 지수를 방어하며 코스피 5,200선을 두고 치열한 공방이 전개되었습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[오늘 증시 ] 반도체 주춤할 때 현대차 '질주'…코스피 5200선 공방",
-      "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822531",
-      "press": "startuptoday.co.kr",
-      "published_at": "2026-12-21T10:46:00+09:00",
+      "headline": "삼성·SK 美 수출통제 예외에 반도체 대형주 호재…코스피 5,290선 돌파",
+      "summary": "삼성전자와 SK하이닉스가 미국의 대중 반도체 수출통제를 피하면서 국내 메모리 대형주에 대한 투자심리가 크게 개선되었습니다. 이에 힘입어 코스피는 외국인 매도세 완화와 기관·개인 동반 매수 속에 5,290선을 돌파했습니다.",
+      "impact_tag": "반도체",
+      "source_title": "반도체 수출통제 피한 삼성·SK…\"메모리 대형주엔 호재\" [딥시그널]",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276949?sid=101",
+      "press": "wowtv.co.kr",
+      "published_at": "2026-12-21T14:20:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "비대면 진료 정식 시행 앞두고 의료AI·원격진료주 급등",
-      "summary": "오는 24일 비대면 진료 제도의 정식 시행을 앞두고 관련 시장 확대 수혜 기대감이 유입되었습니다. 제약·바이오 업종의 온기 확산과 맞물려 원격 의료 및 의료AI 관련 종목들이 강한 상승세를 기록했습니다.",
+      "headline": "뉴욕증시 3거래일 연속 상승…기술주 반등에 나스닥 1.9% 랠리",
+      "summary": "미국 뉴욕증시 3대 지수가 AI 관련주에 대한 저가 매수세 유입과 반도체 갈등 완화 기대감으로 사흘 연속 상승 마감했습니다. 나스닥 지수가 1.9% 급등하고 필라델피아 반도체 지수도 반등하며 연말 산타 랠리 기대감을 높였습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "[ 뉴욕 브리핑] 기술주 강세에 사흘째 랠리…나스닥 2% 상승",
+      "url": "https://news.dealsitetv.com/articles/180303",
+      "press": "news.dealsitetv.com",
+      "published_at": "2026-12-21T09:52:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "24일 비대면 진료 정식 시행 소식에 원격 의료·유전자 분석주 급등",
+      "summary": "오는 24일부터 비대면 진료 제도가 정식 시행된다는 소식에 디지털 헬스케어 및 원격 의료 관련 종목들이 강세를 보였습니다. 시장 확대 기대감에 마크로젠이 30% 급등하는 등 관련 테마 전반으로 매수세가 확산되었습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 비대면 진료 제도화 앞두고 원격 의료株 강세…마크로젠 30%↑",
       "url": "https://www.newspim.com/news/view/20261221000255",
@@ -3114,8 +3114,8 @@
       "session": "장중"
     },
     {
-      "headline": "지니너스·마크로젠 등 유전자 분석·AI 신약개발주 동반 상한가",
-      "summary": "AI 신약 개발과 기술이전 기대감이 집중되면서 지니너스와 마크로젠 등 유전체 분석 관련주가 급등했습니다. 암 조기진단과 정밀의료 테마로 매수세가 확산되며 생명과학 업종 전반이 큰 폭으로 올랐습니다.",
+      "headline": "지니너스, AI 신약 개발 및 기술이전 기대감에 상한가 직행",
+      "summary": "유전체 분석 전문 기업 지니너스가 AI 신약 개발과 기술이전에 대한 시장의 기대감으로 상한가(30%)를 기록했습니다. 의료 AI 및 유전자 분석 테마에 전반적인 온기가 유입되며 2거래일 만에 50% 이상 급등세를 연출했습니다.",
       "impact_tag": "특징주",
       "source_title": "[ 특징주 ] 지니너스, AI 신약 개발·기술이전 기대감에 30%↑",
       "url": "https://www.newspim.com/news/view/20261221000272",
@@ -3124,14 +3124,14 @@
       "session": "장중"
     },
     {
-      "headline": "미국의 대중국 반도체 수출통제 법안 통과…연말 랠리 변수 부상",
-      "summary": "미 상원이 중국의 첨단 AI 반도체 확보를 차단하는 수출통제 법안을 통과시키며 공급망 불확실성이 커졌습니다. 이는 연말 산타랠리를 앞둔 국내 증시와 반도체 업종의 단기 변동성을 확대하는 핵심 요인으로 작용하고 있습니다.",
-      "impact_tag": "반도체",
-      "source_title": "美 반도체 수출통제 강화…코스피 연말 랠리 변수",
-      "url": "https://www.kbmaeil.com/article/20261221500042",
-      "press": "kbmaeil.com",
-      "published_at": "2026-12-21T08:56:00+09:00",
-      "session": "장전"
+      "headline": "美 PCE 물가 발표 및 양도세 물량에 연말 증시 변동성 확대",
+      "summary": "미국 PCE 물가지수 발표와 연말 대주주 양도소득세 회피 물량, 크리스마스 휴장 전후의 수급 공백이 맞물려 연말 코스피 변동성이 커지고 있습니다. 기관 투자자의 장부 마감과 거래량 감소 속에 향후 경제지표 결과가 핵심 변수로 꼽힙니다.",
+      "impact_tag": "거시경제",
+      "source_title": "美 PCE 물가·양도세 회피·크리스마스 수급 공백 … 연말 코스피 널뛰기...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150084.html",
+      "press": "biz.newdaily.co.kr",
+      "published_at": "2026-12-21T12:02:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -4247,6 +4247,81 @@
         "stage_badge": "장중",
         "ai_summary": "미 증시에서는 카니발의 예약 호조에 힘입어 크루즈주가 상승했으며, 은행주와 원전주도 동반 강세를 나타냈다. 반면 대마초 관련주는 규제 완화 기대감 약화로 큰 폭의 하락세를 기록했다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstnt.com",
+        "title": "[특징주] 외국인 '우리로·한온시스템', 기관 '한국전력·아이씨티케이...",
+        "description": "21일 국내 증시 에서 키움증권 창구를 통한 장중 수급 을 집계한 결과, 외국인 은 오전 KBI동양철관과 우리로를 거쳐 오후 들어 삼성전자를 순매수 최상위에 올렸다. 기관 은 삼성전자와 엑스게이트를 순매수 1·2위에...",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=735168",
+        "original_url": "https://www.newstnt.com/news/articleView.html?idxno=735168",
+        "published_at": "2026-12-21T14:56:00+09:00",
+        "id": "url:008a1fa51d37a371c361",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "21일 국내 증시 장중 수급 집계 결과 외국인과 기관의 매수세가 삼성전자로 집중되었다. 외국인은 오전 KBI동양철관과 우리로를 순매수한 데 이어 오후에는 삼성전자를 순매수 최상위에 올려놓았고, 기관 역시 삼성전자와 엑스게이트를 순매수 상위에 올려놓으며 장을 이끌었다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "magazine.hankyung.com",
+        "title": "“개미마저 매도” 삼전닉스가 지킨 코스피",
+        "description": "다만 외국인 매도세가 이어지고 있는 데다 인공지능(AI) 산업의 투자 불확실성과 미국 금리 정책도 변수다. 글로벌 기관 투자가들의 주식 비중 확대가 국내 증시 의 외국인 수급 개선으로 이어질지 주목된다.",
+        "url": "https://n.news.naver.com/mnews/article/050/0000114756?sid=101",
+        "original_url": "https://magazine.hankyung.com/business/article/202612212900b",
+        "published_at": "2026-12-21T14:24:00+09:00",
+        "id": "url:ce2b1d05a080b1e4e93e",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "개인 투자자들의 매도세 속에서도 삼성전자와 SK하이닉스가 코스피 증시를 방어하고 있다. 다만 외국인 매도세 지속, AI 투자 불확실성, 미국 금리 정책이 주요 변수로 작용하는 가운데, 글로벌 기관 투자가들의 주식 비중 확대가 국내 증시 수급 개선으로 이어질지가 핵심 관전 포인트다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wowtv.co.kr",
+        "title": "반도체 수출통제 피한 삼성·SK…\"메모리 대형주엔 호재\" [딥시그널]",
+        "description": "국내 수급 부터 보면 코스피가 5,200선 안착을 재시도하는 가운데 매도 압력은 정점을 지났다는 평가가 나옵니다. BNK투자증권은 연말 북클로징을 앞둔 외국인 의 추가 매도 여력이 크지 않다고 분석하며 수급 부담이 완화될...",
+        "url": "https://n.news.naver.com/mnews/article/215/0001276949?sid=101",
+        "original_url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210102&t=NNv",
+        "published_at": "2026-12-21T14:20:00+09:00",
+        "id": "url:2afa91c23bd7276fb222",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "삼성전자와 SK하이닉스가 미국의 반도체 수출통제를 피하면서 메모리 대형주에 호재로 작용하고 있다. 코스피가 5,200선 안착을 재시도하는 상황에서, BNK투자증권은 연말 북클로징을 앞둔 외국인의 추가 매도 여력이 제한적이어서 수급 부담이 완화될 것으로 전망했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "moneystorm.kr",
+        "title": "[ 증시 프리즘] 코스피, 5,290선 돌파… 외국인 매도에도 반등세 확대",
+        "description": "21일 국내 증시 가 장 초반의 숨 고르기를 벗어나 오후 들어 상승 폭을 크게 키웠다. 코스피는 5... 수급 별로는 개인이 1,235, 기관 이 3,178을 기록한 반면 외국인 은 -4,413으로 매도 우위를 이어갔으며, 상승...",
+        "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9855",
+        "original_url": "https://www.moneystorm.kr/news/articleView.html?idxno=9855",
+        "published_at": "2026-12-21T14:19:00+09:00",
+        "id": "url:d4cf87c2840229800cb3",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "21일 코스피가 외국인의 4,413 매도 우위에도 불구하고 개인(1,235)과 기관(3,178)의 동반 매수세에 힘입어 5,290선을 돌파했다. 증시는 장 초반의 숨 고르기 양상을 벗어나 오후 들어 상승 폭을 크게 확대하는 반등세를 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Yahoo Finance",
+        "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus - Yahoo Finance",
+        "description": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5",
+        "published_at": "2026-12-21T13:01:00+09:00",
+        "id": "url:288593d764279326b5be",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "월가의 상승 주간 이후 진행된 야간 선물 거래에서 다우 선물은 하락한 반면 S&P 500과 나스닥 선물은 상승세를 나타냈다. 시장에서는 알파벳(ANT), 메타(META), 구글(GOOGL), 아마존(AMZN) 등 주요 빅테크 종목들의 움직임에 관심이 집중되고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -4260,5 +4335,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-21T11:33:12+09:00"
+  "news_synced_at": "2026-12-21T14:58:31+09:00"
 }
