@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T21:03:01+09:00",
+  "updated_at": "2026-12-21T21:36:43+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -20,7 +20,7 @@
     },
     "final_close": {
       "completed": true,
-      "updated_at": "2026-12-21T21:01:04+09:00"
+      "updated_at": "2026-12-21T21:36:00+09:00"
     }
   },
   "market_status": {
@@ -49,9 +49,9 @@
         "symbol": "NQ=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 28302.0,
-        "change": 931.32,
-        "change_pct": 3.4,
+        "close": 28230.75,
+        "change": 860.07,
+        "change_pct": 3.14,
         "trade_date": "2026-12-21"
       },
       {
@@ -60,9 +60,9 @@
         "symbol": "ES=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 7411.75,
-        "change": 196.69,
-        "change_pct": 2.73,
+        "close": 7409.5,
+        "change": 194.44,
+        "change_pct": 2.69,
         "trade_date": "2026-12-21"
       },
       {
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1332.64,
-        "change": -6.16,
-        "change_pct": -0.46,
+        "close": 1333.49,
+        "change": -5.31,
+        "change_pct": -0.4,
         "trade_date": "2026-12-21"
       },
       {
@@ -148,9 +148,9 @@
         "symbol": "DX-Y.NYB",
         "market": "FX",
         "unit": "pt",
-        "close": 106.18,
-        "change": -0.11,
-        "change_pct": -0.1,
+        "close": 106.13,
+        "change": -0.16,
+        "change_pct": -0.15,
         "trade_date": "2026-12-21"
       },
       {
@@ -159,9 +159,9 @@
         "symbol": "CL=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 80.9,
-        "change": -0.35,
-        "change_pct": -0.43,
+        "close": 81.14,
+        "change": -0.11,
+        "change_pct": -0.14,
         "trade_date": "2026-12-21"
       },
       {
@@ -170,13 +170,13 @@
         "symbol": "GC=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 3658.2,
-        "change": -19.7,
-        "change_pct": -0.54,
+        "close": 3656.9,
+        "change": -21.0,
+        "change_pct": -0.57,
         "trade_date": "2026-12-21"
       }
     ],
-    "updated_at": "2026-12-21T21:01:07+09:00"
+    "updated_at": "2026-12-21T21:36:03+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-21T09:02:07+09:00",
@@ -457,7 +457,7 @@
     ]
   },
   "sectors": {
-    "captured_at": "2026-12-21T21:01:07+09:00",
+    "captured_at": "2026-12-21T21:36:03+09:00",
     "min_trading_value_eok": 300,
     "score_log_exponent": 2.0,
     "items": [
@@ -2178,8 +2178,8 @@
   "kr_stocks": {
     "midday_captured_at": "2026-12-21T13:24:35+09:00",
     "regular_captured_at": "2026-12-21T17:11:47+09:00",
-    "after_market_captured_at": "2026-12-21T21:01:04+09:00",
-    "final_captured_at": "2026-12-21T21:01:04+09:00",
+    "after_market_captured_at": "2026-12-21T21:36:00+09:00",
+    "final_captured_at": "2026-12-21T21:36:00+09:00",
     "strong_pool": [
       {
         "code": "480200",
@@ -4611,9 +4611,9 @@
   },
   "key_news": [
     {
-      "headline": "기관 1.3조 순매수 및 반도체 수출 호조에 코스피 5290선 회복",
-      "summary": "기관의 1조 3000억 원 규모 대규모 순매수와 반도체 수출 호조에 힘입어 코스피가 2.72% 급등하며 5290선을 회복했습니다. 외국인의 장기 매도 공방 속에서도 삼성전자와 SK하이닉스 등 대형주가 반등하며 산타랠리 기대감을 높였습니다.",
-      "impact_tag": "지수",
+      "headline": "기관 1.3조 매수세에 코스피 2.72% 급등…5290선 회복",
+      "summary": "기관 투자자가 1조 3,000억 원 규모의 대규모 순매수를 기록하며 코스피 지수를 2.72% 끌어올려 5290선을 회복했습니다. 외국인의 12거래일 연속 매도세에도 불구하고 반도체 수출 호조와 미국 증시 훈풍이 더해지며 연말 산타랠리에 대한 기대감이 고조되고 있습니다.",
+      "impact_tag": "수급|미국증시|특징주",
       "source_title": "[ 마감시황 ] 코스피 , 기관 매수에 2.72% 상승...5290선 회복",
       "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80266",
       "press": "hanyangeconomy.com",
@@ -4621,9 +4621,9 @@
       "session": "본장"
     },
     {
-      "headline": "현대차, 로봇 사업 및 CES 기대감에 15%대 급등",
-      "summary": "현대차 주가가 휴머노이드 로봇 사업에 대한 기대감과 다가오는 CES 2027 모멘텀에 힘입어 15%대 급등세를 기록했습니다. 이로 인해 자동차 대표주 및 자율주행 관련 섹터 전반으로 매수세가 유입되며 지수 상승을 강하게 견인했습니다.",
-      "impact_tag": "강세섹터",
+      "headline": "현대차, CES 2027 및 로봇 사업 기대감에 15% 급등",
+      "summary": "현대차가 다가오는 CES 2027에서의 피지컬 AI 및 로봇 사업 공개 기대감에 힘입어 15%대 급등세를 기록했습니다. 자동차 대표주 전반의 강세와 함께 지수 상승을 견인하며 시장 내 핵심 주도주로 부각되었습니다.",
+      "impact_tag": "강세섹터|특징주",
       "source_title": "[오늘의 주목주] '로봇 기대' 현대차 주가 15%대 올라, 코스피 ' 기관 매...",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454985",
       "press": "businesspost.co.kr",
@@ -4631,9 +4631,19 @@
       "session": "본장"
     },
     {
-      "headline": "비대면 진료 제도권 진입에 원격의료 및 헬스케어주 급등",
-      "summary": "비대면 진료가 6년 만에 정식 제도권으로 진입한다는 소식이 전해지며 제도적 불확실성이 해소되었습니다. 마크로젠 등 헬스케어 및 원격 의료 관련 종목들이 상한가를 기록하는 등 테마 전반이 큰 폭의 강세를 보였습니다.",
-      "impact_tag": "특징주",
+      "headline": "반도체 수출 호조에 삼성전자 4.2%·SK하이닉스 1.8% 반등",
+      "summary": "반도체 수출이 237% 급증하는 호재에 힘입어 삼성전자와 SK하이닉스가 강세를 보이며 지수 상승을 뒷받침했습니다. 외국인의 매도세가 지속되는 상황에서도 기관의 공격적인 매수세가 유입되며 반도체 대형주의 반등을 이끌었습니다.",
+      "impact_tag": "반도체|수급",
+      "source_title": "수출 237% 급증에 악재 뚫었다…삼성전자 4.2%·SK하이닉스 1.8%↑",
+      "url": "https://www.globalepic.co.kr/view.php?ud=2026122116080832597cc35ccc5c_29",
+      "press": "globalepic.co.kr",
+      "published_at": "2026-12-21T16:14:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "비대면 진료 제도권 진입 소식에 헬스케어 관련주 급등",
+      "summary": "비대면 진료가 6년여간의 시범사업을 마치고 정식 제도권으로 진입한다는 소식이 전해지며 마크로젠 등 관련 종목들이 상한가를 기록했습니다. 제도적 불확실성 해소에 따른 시장 확대 기대감이 매수세를 자극했습니다.",
+      "impact_tag": "정책|강세섹터",
       "source_title": "[ 특징주 ] 비대면 진료 6년 만에 제도권 진입…마크로젠 상한가· 관련주 ...",
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9870",
       "press": "moneystorm.kr",
@@ -4641,24 +4651,14 @@
       "session": "본장"
     },
     {
-      "headline": "트럼프 Fed 3%포인트 금리 인하 요구에 미 증시 선물 상승",
-      "summary": "트럼프 전 대통령이 연방준비제도에 3%포인트 대폭의 금리 인하를 공개 요구하면서 향후 통화정책 완화 기대감이 커졌습니다. 이 영향으로 다우존스와 S&P 500 지수 선물 가격이 상승세를 보이며 엔비디아 등 글로벌 기술주에 긍정적으로 작용했습니다.",
-      "impact_tag": "미국증시",
+      "headline": "트럼프, 연준에 3%p 금리 인하 요구…미 증시 선물 상승",
+      "summary": "트럼프 전 대통령이 연방준비제도(Fed)에 3%포인트 금리 인하를 요구하면서 향후 통화정책 완화 기대감이 확산하고 있습니다. 이에 따라 다우존스와 S&P 500 지수 선물이 상승하며 글로벌 증시 전반에 긍정적인 영향을 미치고 있습니다.",
+      "impact_tag": "거시경제|미국증시",
       "source_title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5",
       "press": "Benzinga",
       "published_at": "2026-12-21T19:02:54+09:00",
       "session": "장후"
-    },
-    {
-      "headline": "원·달러 환율 3거래일 연속 하락 등 대외 환율 안정세",
-      "summary": "서울 외환시장에서 원·달러 환율이 하락세를 이어가며 3거래일 연속 안정세를 기록했습니다. 환율 하락과 대외 불확실성 완화가 국내 증시의 수급 부담을 덜어주며 외국인 이탈 속에서도 지수 하단을 지지하는 요인으로 작용했습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "코스피, 2.72% 상승한 5,290.34 마감…원·달러 환율, 3거래일 연속 하락",
-      "url": "https://www.youthdaily.co.kr/news/article.html?no=231489",
-      "press": "youthdaily.co.kr",
-      "published_at": "2026-12-21T16:52:00+09:00",
-      "session": "본장"
     }
   ],
   "news": {
@@ -6723,7 +6723,25 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "[생방송] 미 상원, 대중 AI 반도체 수출 강화 법안 통과 ｜오픈AI, 실험용 AI 모델 가동 중단 ｜앤트로픽, 나스닥100 편입 완료 ｜ - 오선의 미국 증시 라이브",
+        "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=YQgmh03fCeE",
+        "published_at": "2026-12-21T20:59:01+09:00",
+        "id": "yt:YQgmh03fCeE",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미 상원의 대중 AI 반도체 수출 강화 법안 통과 소식과 오픈AI의 실험용 AI 모델 가동 중단, 앤트로픽의 나스닥100 편입 완료 등 주요 미국 증시 뉴스를 다룹니다. AI 산업을 둘러싼 규제 강화와 주요 기업들의 동향을 전반적으로 짚어봅니다.",
+        "overview_summary": "미 상원의 대중 AI 반도체 수출 강화 법안 통과 소식과 오픈AI의 실험용 AI 모델 가동 중단, 앤트로픽의 나스닥100 편입 완료 등 주요 미국 증시 뉴스를 다룹니다. AI 산업을 둘러싼 규제 강화와 주요 기업들의 동향을 전반적으로 짚어봅니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 미 상원의 대중 AI 반도체 수출 강화 법안 통과로 인한 AI 반도체 규제 심화\n- 오픈AI의 실험용 AI 모델 가동 중단 및 앤트로픽의 나스닥100 지수 편입 완료 등 주요 AI 기업 동향\n\n### 언급 종목 · 섹터\n- 오픈AI: 실험용 AI 모델 가동 중단\n- 앤트로픽: 나스닥100 편입 완료\n- AI 반도체 관련 섹터: 대중 수출 강화 법안 통과 영향\n\n### 주요 근거 · 수치\n- 원문에 구체적인 거시경제 수치나 목표가는 제시되지 않음\n\n### 결론 및 대응 전략\n- 미국 상원의 대중국 AI 반도체 규제 움직임과 주요 AI 기업들의 지수 편입 및 모델 운영 변화에 주목할 필요가 있음",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "news_synced_at": "2026-12-21T19:50:39+09:00"
 }

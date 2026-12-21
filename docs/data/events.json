@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T21:03:10+09:00",
-  "count": 126,
+  "updated_at": "2026-12-21T21:37:12+09:00",
+  "count": 127,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -593,7 +593,7 @@
       "title": "중국 인민은행 대출우대금리(LPR) 발표",
       "category": "거시지표",
       "importance": "medium",
-      "description": "중국 인민은행의 대출우대금리(LPR)가 발표됨.",
+      "description": "중국 인민은행의 12월 대출우대금리(LPR)가 발표됨.",
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-21-6c37d2c9ee8d"
@@ -628,6 +628,16 @@
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-21-dbf4409d069b"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "한국 12월 1~20일 수출입 실적 발표",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "한국의 12월 1~20일 기간 수출입 동향 데이터가 발표됨.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-21-9f1eb2d18867"
     },
     {
       "id": "ant-2026-12-21-7921dc110949",
@@ -787,8 +797,8 @@
       "title": "미국 뉴욕증시 크리스마스이브 조기 폐장",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "크리스마스이브를 맞아 뉴욕증시가 오후 1시에 조기 폐장함.",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550598?sid=101",
+      "description": "크리스마스이브를 맞아 뉴욕 증시가 오후 1시에 조기 폐장함.",
+      "url": "https://www.etoday.co.kr/news/view/2663206",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-24-dde462c11a00"
     },
@@ -819,7 +829,7 @@
       "title": "크리스마스 휴장",
       "category": "주요 이벤트",
       "importance": "high",
-      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장함.",
+      "description": "크리스마스(성탄절)를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장함.",
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-25-ddcd8d028f31"
