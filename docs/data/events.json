@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T21:36:50+09:00",
-  "count": 112,
+  "updated_at": "2026-12-21T09:06:11+09:00",
+  "count": 121,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -589,6 +589,16 @@
       "id": "ai-2026-12-21-302b0832ad09"
     },
     {
+      "date": "2026-12-21",
+      "title": "중국 인민은행 대출우대금리(LPR) 발표",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "중국 인민은행의 사실상 기준금리인 대출우대금리 결정 및 발표",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-21-6c37d2c9ee8d"
+    },
+    {
       "id": "ant-2026-12-21-866d0c61f142",
       "date": "2026-12-21",
       "time": "",
@@ -598,6 +608,16 @@
       "description": "중국, 12월 대출우대금리 발표 시장 전체 출처: siglab 중국이 12월 21일 12월 대출우대금리를 발표한다.",
       "url": "https://www.ant.wiki/schedule/event/schedevt_44560c60a917ae5db1e6716d?d=2026-12-21",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "한국 12월 1~20일 수출입 동향 발표",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "12월 초·중순 국내 수출입 실적 및무역수지 지표 발표",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-21-dbf4409d069b"
     },
     {
       "id": "ant-2026-12-21-7921dc110949",
@@ -642,6 +662,50 @@
       "description": "pce 시장 전체",
       "url": "https://www.ant.wiki/schedule/event/user_539e5e18eb5645f5?d=2026-12-23",
       "origin": "antwiki"
+    },
+    {
+      "id": "macro-2026-12-23-ada378cc026f",
+      "date": "2026-12-23",
+      "time": "00:00 KST",
+      "title": "미국 CB Consumer Confidence",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "발표시각: 00:00 KST · 예상: 101.6 · 이전: 103.3",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "id": "macro-2026-12-23-3981178ff675",
+      "date": "2026-12-23",
+      "time": "22:30 KST",
+      "title": "미국 Final GDP Price Index q/q",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "발표시각: 22:30 KST · 예상: 1.9% · 이전: 1.9%",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "id": "macro-2026-12-23-cd1b747c572f",
+      "date": "2026-12-23",
+      "time": "22:30 KST",
+      "title": "미국 GDP 성장률 확정치",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "발표시각: 22:30 KST · 예상: 4.3% · 이전: 4.3%",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
+      "id": "macro-2026-12-23-afd1af444dfc",
+      "date": "2026-12-23",
+      "time": "22:30 KST",
+      "title": "미국 근원 PCE 물가지수(MoM)",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "발표시각: 22:30 KST · 예상: 0.2% · 이전: 0.3%",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
     },
     {
       "id": "ant-2026-12-23-ea69407191d0",
@@ -919,6 +983,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2027-01-04-c3bdb402ffbc",
+      "date": "2027-01-04",
+      "time": "",
+      "title": "제이앤티지 기관 수요예측",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "기관 수요예측 출처: 공식 IPO 공시 기관 수요예측 2027-01-04~2027-01-08 예정. 희망 공모가 21,000~26,000원.",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Aipo_demand_450550?d=2027-01-04&t=450550",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2027-01-06-e85585200719",
       "date": "2027-01-06",
       "time": "",
@@ -927,6 +1002,28 @@
       "importance": "medium",
       "description": "락업해제 해제 296,514주 · 지분 2.20% · 보유 6개월",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_84e4df583116fd9ebca73d16ce86fa14811fd080eae69211bc1d80793d7249fd?d=2027-01-06&t=365660",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-11-a0bdecb4201f",
+      "date": "2027-01-11",
+      "time": "",
+      "title": "JYP Ent., 신인 보이그룹 데뷔",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "JYP Ent. 신인 보이그룹 데뷔 신인 보이그룹 데뷔 출처: bornlupin JYP Ent.의 신인 보이그룹이 2027년 1월 11일 데뷔할 예정이다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_1716a4c921352b8ca88d9870?d=2027-01-11&t=035900",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-11-2b5a9ad4659e",
+      "date": "2027-01-11",
+      "time": "",
+      "title": "엔키화이트햇 락업해제",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "락업해제 해제 1,027,267주 · 지분 9.69% · 보유 1개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_6c7de4be7f3ff91256573d3e0c638eb769642b174247d89a4ceef74061f60765?d=2027-01-11&t=0091L0",
       "origin": "antwiki"
     },
     {
@@ -991,7 +1088,7 @@
       "title": "마이크로소프트(MSFT) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: MSFT · EPS 컨센서스: $4.85 · 매출 컨센서스: $96.69B",
+      "description": "티커: MSFT · EPS 컨센서스: $4.85 · 매출 컨센서스: $96.67B",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "origin": "yfinance_earnings"
     },
@@ -1013,7 +1110,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.51 · 매출 컨센서스: $29.05B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.09B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },
@@ -1134,7 +1231,7 @@
       "title": "아마존(AMZN) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: AMZN · EPS 컨센서스: $2.49 · 매출 컨센서스: $244.96B",
+      "description": "티커: AMZN · EPS 컨센서스: $2.49 · 매출 컨센서스: $245.00B",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "origin": "yfinance_earnings"
     },
@@ -1211,7 +1308,7 @@
       "title": "마이크론(MU) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: MU · EPS 컨센서스: $43.50 · 매출 컨센서스: $68.06B",
+      "description": "티커: MU · EPS 컨센서스: $43.59 · 매출 컨센서스: $68.55B",
       "url": "https://finance.yahoo.com/quote/MU",
       "origin": "yfinance_earnings"
     }
