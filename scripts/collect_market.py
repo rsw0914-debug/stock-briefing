@@ -659,7 +659,7 @@ def fetch_kr_stocks_naver(
     except Exception as exc:
         logger.warning("Naver top_value_pool fetch failed: %s", exc)
 
-    # 3. During 20:05 final_close, also scan NXT gainers in case NXT pushed a stock >= min_chg
+    # 3. During final_close (after-hours), also scan NXT gainers in case NXT pushed a stock >= min_chg
     if use_nxt_final:
         try:
             resp = session.get(
@@ -968,18 +968,21 @@ def collect_market(
     for st in STAGES_ORDER:
         daily["stages"].setdefault(st, {"completed": False, "updated_at": None})
 
-    # 2. KR Regular / Midday Market Sectors & Featured Stocks
-    if mode in ("midday", "regular_close", "final_close", "all"):
+    # 2. KR Intraday / Regular / After / Final Market Sectors & Featured Stocks
+    if mode in ("midday", "regular_close", "after_market", "final_close", "all"):
         if market_status["kr_open"]:
             use_nxt_final = mode == "final_close"
-            # Sectors
+            # Sectors (always overwrite with latest data; preserve summaries only on same-stage re-runs)
             sectors_data = fetch_kr_sectors(session, config)
-            old_sector_items = daily.get("sectors", {}).get("items", [])
-            sectors_data["items"] = _preserve_sector_summaries(sectors_data["items"], old_sector_items)
+            sectors_data["captured_stage"] = mode
+            old_sectors = daily.get("sectors", {})
+            old_sector_items = old_sectors.get("items", [])
+            if old_sectors.get("captured_stage") == mode:
+                sectors_data["items"] = _preserve_sector_summaries(sectors_data["items"], old_sector_items)
             if sectors_data["items"] or not old_sector_items:
                 daily["sectors"] = sectors_data
 
-            # Midday / Regular / Final Featured Stocks (pykrx only post-close; Naver live intraday for midday)
+            # Featured Stocks (pykrx only post-regular-close; Naver live intraday for midday & combined NXT for final)
             compact_date = date_str.replace("-", "")
             pykrx_res = None if (use_nxt_final or mode == "midday") else _try_pykrx_regular_stocks(compact_date, config)
             if pykrx_res is not None:
@@ -988,15 +991,21 @@ def collect_market(
                 strong_pool, top_value_pool = fetch_kr_stocks_naver(session, config, use_nxt_final=use_nxt_final)
 
             old_kr = daily.get("kr_stocks", {})
-            strong_pool = _preserve_stock_annotations(strong_pool, old_kr.get("strong_pool", []))
-            top_value_pool = _preserve_stock_annotations(top_value_pool, old_kr.get("top_value_pool", []))
+            if old_kr.get("captured_stage") == mode:
+                strong_pool = _preserve_stock_annotations(strong_pool, old_kr.get("strong_pool", []))
+                top_value_pool = _preserve_stock_annotations(top_value_pool, old_kr.get("top_value_pool", []))
 
-            daily["kr_stocks"]["strong_pool"] = strong_pool
-            daily["kr_stocks"]["top_value_pool"] = top_value_pool
+            if strong_pool or not old_kr.get("strong_pool"):
+                daily["kr_stocks"]["strong_pool"] = strong_pool
+            if top_value_pool or not old_kr.get("top_value_pool"):
+                daily["kr_stocks"]["top_value_pool"] = top_value_pool
+            daily["kr_stocks"]["captured_stage"] = mode
             if mode == "midday":
                 daily["kr_stocks"]["midday_captured_at"] = timestamp
             elif use_nxt_final:
                 daily["kr_stocks"]["final_captured_at"] = timestamp
+            elif mode == "after_market":
+                daily["kr_stocks"]["after_market_kr_captured_at"] = timestamp
             else:
                 daily["kr_stocks"]["regular_captured_at"] = timestamp
         else:

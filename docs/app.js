@@ -25,11 +25,11 @@
   }
 
   const STAGE_RULES = {
-    pre_market: { label: "장전 브리핑(08:30)", short: "장전", cutoff: "08:25", sched: "08:30" },
-    midday: { label: "장중 브리핑(12:00)", short: "장중", cutoff: "11:55", sched: "12:00" },
-    regular_close: { label: "본장 브리핑(15:40)", short: "본장", cutoff: "15:35", sched: "15:40" },
-    after_market: { label: "장후 브리핑(19:00)", short: "장후", cutoff: "18:55", sched: "19:00" },
-    final_close: { label: "장 마감 브리핑(21:00)", short: "마감", cutoff: "20:55", sched: "21:00" },
+    pre_market: { label: "장전 브리핑(08:23)", short: "장전", cutoff: "08:15", sched: "08:23" },
+    midday: { label: "장중 브리핑(11:22)", short: "장중", cutoff: "11:15", sched: "11:22" },
+    regular_close: { label: "본장 브리핑(15:37)", short: "본장", cutoff: "15:00", sched: "15:37" },
+    after_market: { label: "장후 브리핑(18:57)", short: "장후", cutoff: "18:30", sched: "18:57" },
+    final_close: { label: "장 마감 브리핑(20:57)", short: "마감", cutoff: "20:30", sched: "20:57" },
   };
 
   const INDEX_GROUPS = [
@@ -916,7 +916,7 @@
       const msg =
         daily && daily.market_status && daily.market_status.kr_open === false
           ? "한국 증시 휴장일에는 강세 섹터 데이터를 수집하지 않습니다."
-          : "본장 브리핑(15:40) 이후 강세 섹터/테마가 표시됩니다.";
+          : "장중 브리핑(11:30~12:00) 이후 강세 섹터/테마가 표시됩니다.";
       container.innerHTML = `<div class="empty-state" style="grid-column:1/-1">${msg}</div>`;
       return;
     }
@@ -1100,7 +1100,7 @@
       daily && daily.market_status && daily.market_status.kr_open === false
         ? "한국 증시 휴장일입니다."
         : pool.length === 0
-        ? "본장 브리핑(15:40) 이후 강세 특징주가 표시됩니다."
+        ? "장중 브리핑(11:30~12:00) 이후 강세 특징주가 표시됩니다."
         : `상승률 ${state.minChg}% 이상 & 거래대금 ${state.minVal}억 이상 종목이 없습니다.`;
 
     $("kr-strong-container").innerHTML = renderKrStockTable(filtered, msg, false);
@@ -1116,7 +1116,7 @@
     const msg =
       daily && daily.market_status && daily.market_status.kr_open === false
         ? "한국 증시 휴장일입니다."
-        : "본장 브리핑(15:40) 이후 거래대금 상위 종목이 표시됩니다.";
+        : "장중 브리핑(11:30~12:00) 이후 거래대금 상위 종목이 표시됩니다.";
 
     $("kr-topval-container").innerHTML = renderKrStockTable(sliced, msg, false);
   }

@@ -644,9 +644,9 @@ def _build_news_queries(mode: str, daily_data: dict[str, Any] | None) -> tuple[l
 def infer_stage_for_kst(hhmm: str | None = None) -> str:
     """Map current KST HH:MM to the active briefing bucket stage for news_sync."""
     t = hhmm or now_kst().strftime("%H:%M")
-    if t < "10:30":
+    if t < "11:15":
         return "pre_market"
-    if t < "15:25":
+    if t < "15:00":
         return "midday"
     if t < "18:30":
         return "regular_close"
@@ -887,7 +887,7 @@ def match_stock_news(
     # 2. Match KR featured stocks (strong_pool, top_value_pool, nxt_after_market)
     kr_stocks = daily_data.get("kr_stocks", {})
     target_lists: list[list[dict[str, Any]]] = []
-    if mode in ("midday", "regular_close", "final_close", "all"):
+    if mode in ("midday", "regular_close", "after_market", "final_close", "all"):
         target_lists.extend([kr_stocks.get("strong_pool", [])[:25], kr_stocks.get("top_value_pool", [])[:25]])
     if mode in ("after_market", "final_close", "all"):
         target_lists.append(kr_stocks.get("nxt_after_market", [])[:20])

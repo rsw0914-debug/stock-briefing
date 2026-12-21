@@ -35,13 +35,29 @@ logger = get_logger("run_pipeline")
 
 PIPELINE_MODES = (*VALID_MODES, "news_sync", "auto")
 
+SESSION_ALIASES = {
+    "premarket": "pre_market",
+    "regular": "regular_close",
+    "after": "after_market",
+    "closing": "final_close",
+    "final": "final_close",
+}
+
+
+def resolve_session_alias(name: str | None) -> str:
+    """Normalize external trigger session aliases (e.g. premarket/regular/after/closing) to pipeline modes."""
+    cleaned = (name or "").strip().lower()
+    if not cleaned:
+        return "auto"
+    return SESSION_ALIASES.get(cleaned, cleaned)
+
 
 def infer_mode_for_kst(hhmm: str | None = None) -> str:
-    """Resolve current KST HH:MM to scheduled briefing mode (08:30/12:00/15:40/19:00/21:00)."""
+    """Resolve current KST HH:MM to scheduled briefing mode (08:23/11:22/15:37/18:57/20:57)."""
     t = hhmm or now_kst().strftime("%H:%M")
-    if t < "10:30":
+    if t < "11:15":
         return "pre_market"
-    if t < "15:25":
+    if t < "15:00":
         return "midday"
     if t < "18:30":
         return "regular_close"
@@ -242,6 +258,7 @@ def run_pipeline(
     output_dir: Path | None = None,
 ) -> dict[str, Any]:
     """Execute market collection, diff news/sources, batch AI summarization, and event sync."""
+    mode = resolve_session_alias(mode)
     if mode not in PIPELINE_MODES:
         raise ValueError(f"Invalid mode '{mode}'. Must be one of {PIPELINE_MODES}.")
     if mode == "auto":
@@ -293,8 +310,8 @@ def run_pipeline(
     seen_keys = diff.get("seen_keys", [])
 
     # 3. Batch AI Summarization
-    # Note: In final_close (21:00), existing 15:40 + 19:00 news/sources/sectors already have summaries,
-    # so only newly discovered final_diff items (and any unsummarized sectors) trigger Gemini.
+    # Note: In final_close, existing regular_close + after_market news/sources already have summaries,
+    # so only newly discovered final_diff items trigger item AI calls, while sectors refresh with final close.
     if new_news or new_sources:
         combined_pending = new_news + new_sources
         summarize_items_batch(combined_pending, config=config, skip_ai=skip_ai)
@@ -303,7 +320,7 @@ def run_pipeline(
     else:
         logger.info("No new news/source items for mode=%s; skipping item AI calls.", mode)
 
-    if mode in ("midday", "regular_close", "final_close", "all") and daily.get("sectors", {}).get("items"):
+    if mode in ("midday", "regular_close", "after_market", "final_close", "all") and daily.get("sectors", {}).get("items"):
         daily["sectors"]["items"] = summarize_sectors_batch(
             daily["sectors"]["items"],
             sector_news_hints=sector_hints,
@@ -351,9 +368,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Run the stock-briefing daily update pipeline.")
     parser.add_argument(
         "--mode",
+        type=resolve_session_alias,
         choices=PIPELINE_MODES,
-        default="all",
-        help="Execution stage mode (default: all)",
+        default="auto",
+        help="Execution stage mode or session alias (default: auto)",
     )
     parser.add_argument(
         "--date",

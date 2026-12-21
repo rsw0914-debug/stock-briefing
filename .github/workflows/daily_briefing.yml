@@ -2,25 +2,31 @@ name: Daily Stock Briefing
 
 on:
   schedule:
-    # KST 08:30 (Mon-Fri) -> UTC 23:30 (Sun-Thu)
-    - cron: "30 23 * * 0-4"
-    # KST 12:00 (Mon-Fri) -> UTC 03:00 (Mon-Fri)
-    - cron: "0 3 * * 1-5"
-    # KST 15:40 (Mon-Fri) -> UTC 06:40 (Mon-Fri)
-    - cron: "40 6 * * 1-5"
-    # KST 19:00 (Mon-Fri) -> UTC 10:00 (Mon-Fri)
-    - cron: "0 10 * * 1-5"
-    # KST 21:00 (Mon-Fri) -> UTC 12:00 (Mon-Fri)
-    - cron: "0 12 * * 1-5"
+    # KST 08:23 (Mon-Fri) -> UTC 23:23 (Sun-Thu)
+    - cron: "23 23 * * 0-4"
+    # KST 11:22 (Mon-Fri) -> UTC 02:22 (Mon-Fri)
+    - cron: "22 2 * * 1-5"
+    # KST 15:37 (Mon-Fri) -> UTC 06:37 (Mon-Fri)
+    - cron: "37 6 * * 1-5"
+    # KST 18:57 (Mon-Fri) -> UTC 09:57 (Mon-Fri)
+    - cron: "57 9 * * 1-5"
+    # KST 20:57 (Mon-Fri) -> UTC 11:57 (Mon-Fri)
+    - cron: "57 11 * * 1-5"
 
   workflow_dispatch:
     inputs:
+      session:
+        description: "실행 회차 (pre_market, midday, regular_close, after_market, final_close; 비우면 KST 시각 자동 판별)"
+        required: false
+        default: ""
+        type: string
       mode:
-        description: "실행 모드 선택"
-        required: true
-        default: "all"
+        description: "실행 모드 선택 (session 미입력 시 적용, auto=KST 시각 자동 판별)"
+        required: false
+        default: "auto"
         type: choice
         options:
+          - auto
           - pre_market
           - midday
           - regular_close
@@ -73,18 +79,59 @@ jobs:
         id: resolve-mode
         shell: bash
         run: |
+          normalize_session() {
+            case "$1" in
+              premarket|pre_market)      echo "pre_market" ;;
+              midday)                    echo "midday" ;;
+              regular|regular_close)     echo "regular_close" ;;
+              after|after_market)        echo "after_market" ;;
+              closing|final|final_close) echo "final_close" ;;
+              all|auto)                  echo "$1" ;;
+              "")                        echo "" ;;
+              *)                         echo "$1" ;;
+            esac
+          }
+
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            MODE="${{ inputs.mode }}"
+            RAW_SESSION=$(printf '%s' "${{ inputs.session }}" | tr '[:upper:]' '[:lower:]' | xargs)
+            RAW_MODE=$(printf '%s' "${{ inputs.mode }}" | tr '[:upper:]' '[:lower:]' | xargs)
+            NORM_SESSION=$(normalize_session "${RAW_SESSION}")
+            NORM_MODE=$(normalize_session "${RAW_MODE}")
+            if [ -n "${NORM_SESSION}" ] && [ "${NORM_SESSION}" != "auto" ]; then
+              MODE="${NORM_SESSION}"
+            elif [ -n "${NORM_MODE}" ] && [ "${NORM_MODE}" != "auto" ]; then
+              MODE="${NORM_MODE}"
+            else
+              MODE="auto"
+            fi
           else
             case "${{ github.event.schedule }}" in
-              "30 23 * * 0-4") MODE="pre_market" ;;
-              "0 3 * * 1-5")   MODE="midday" ;;
-              "40 6 * * 1-5")  MODE="regular_close" ;;
-              "0 10 * * 1-5")  MODE="after_market" ;;
-              "0 12 * * 1-5")  MODE="final_close" ;;
-              *)               MODE="all" ;;
+              "23 23 * * 0-4") MODE="pre_market" ;;
+              "22 2 * * 1-5")  MODE="midday" ;;
+              "37 6 * * 1-5")  MODE="regular_close" ;;
+              "57 9 * * 1-5")  MODE="after_market" ;;
+              "57 11 * * 1-5") MODE="final_close" ;;
+              *)               MODE="auto" ;;
             esac
           fi
+
+          if [ "${MODE}" = "auto" ]; then
+            KST_HHMM=$(TZ=Asia/Seoul date +%H:%M)
+            KST_INT=$((10#$(TZ=Asia/Seoul date +%H%M)))
+            if [ "${KST_INT}" -lt 1115 ]; then
+              MODE="pre_market"
+            elif [ "${KST_INT}" -lt 1500 ]; then
+              MODE="midday"
+            elif [ "${KST_INT}" -lt 1830 ]; then
+              MODE="regular_close"
+            elif [ "${KST_INT}" -lt 2030 ]; then
+              MODE="after_market"
+            else
+              MODE="final_close"
+            fi
+            echo "Auto-resolved KST (${KST_HHMM}) -> ${MODE}"
+          fi
+
           echo "mode=${MODE}" >> "$GITHUB_OUTPUT"
           echo "Resolved mode: ${MODE}"
 
