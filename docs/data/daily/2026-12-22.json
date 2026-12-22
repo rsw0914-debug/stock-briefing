@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T12:12:52+09:00",
+  "updated_at": "2026-12-22T13:48:48+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3742,38 +3742,38 @@
   },
   "key_news": [
     {
-      "headline": "美 대중 반도체 수출통제 법안 통과… 코스피 하락 압력",
-      "summary": "미국 연방 하원이 첨단 AI 반도체 및 장비의 대중국 수출통제 강화 법안을 통과시키면서 국내 증시가 약세를 보였다. 이 여파로 필라델피아 반도체 지수가 하락했고, 삼성전자와 SK하이닉스 등 국내 반도체 대형주들이 큰 폭으로 조정을 받으며 코스피 5200선 지지 테스트가 진행됐다.",
+      "headline": "미국 대중 반도체 수출규제 강화에 코스피 5200선 붕괴",
+      "summary": "미국 의회의 대중국 첨단 AI 반도체 수출통제 강화 법안 가결 여파로 필라델피아 반도체 지수가 하락했다. 이로 인해 삼성전자와 SK하이닉스 등 국내 반도체 대형주가 약세를 보이며 코스피 5200선이 위협받고 있다.",
       "impact_tag": "반도체",
-      "source_title": "코스피, 美 반도체 수출통제법 통과에 개장초 1%대 약세(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016513171?sid=101",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-22T09:46:00+09:00",
+      "source_title": "美 대중 반도체 수출규제 강화에 삼전·하닉 '뚝'…코스피 장중 5200선 붕...",
+      "url": "https://n.news.naver.com/mnews/article/014/0005622897?sid=101",
+      "press": "fnnews.com",
+      "published_at": "2026-12-22T10:56:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "뉴욕증시, 기술주 강세 속 4거래일 연속 상승 '산타랠리 기대'",
-      "summary": "간밤 뉴욕증시는 알파벳과 메타 등 대형 빅테크 기업들의 주도 아래 3대 지수가 동반 상승하며 4거래일 연속 오름세를 기록했다. 나스닥 지수가 2만 5천 선을 회복하는 등 연말 산타랠리에 대한 기대감이 커졌으나, 반도체 업종 내에서는 규제 우려로 혼조세가 나타났다.",
+      "headline": "뉴욕증시, 기술주 강세 속 4거래일 연속 상승 마감",
+      "summary": "알파벳과 메타 등 대형 빅테크의 주도 속에 뉴욕증시 3대 지수가 동반 상승하며 4거래일 연속 오름세를 기록했다. 나스닥 지수가 2만 5천 선을 회복하는 등 연말 산타랠리 기대감이 유입되고 있다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , 기술주 강세에 4거래일 연속 상승",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612220016",
-      "press": "sentv.co.kr",
-      "published_at": "2026-12-22T08:54:00+09:00",
+      "source_title": "뉴욕증시 , 기술주 반등에 나흘 연속 상승…S&P500 0.66%↑",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=890073",
+      "press": "gokorea.kr",
+      "published_at": "2026-12-22T10:52:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "코스피 배당락 이후 산타랠리 기대… 외국인 수급 주목",
-      "summary": "국내 증시는 미국 증시의 훈풍과 배당락 이후의 산타랠리 기대감을 반영하며 방향성을 탐색하고 있다. 다만 외국인 투자자가 13거래일 연속 순매도 기조를 이어가는 등 수급 불안 요인이 상존해 연말 리밸런싱과 11월 PCE 물가지수가 향후 증시 향방을 가를 핵심 변수로 꼽힌다.",
-      "impact_tag": "수급",
-      "source_title": "코스피 ‘배당락’ 딛고 산타랠리 기대감",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740257?sid=101",
-      "press": "biz.heraldcorp.com",
-      "published_at": "2026-12-22T11:14:00+09:00",
+      "headline": "코스피 반등 국면 속 비반도체 소부장 순환매 장세 전개",
+      "summary": "코스피가 기관 수급에 힘입어 20일선 위에 안착한 가운데, 반도체 대형주 약세를 만회하기 위한 비반도체 소부장 중심의 순환매가 지속되고 있다. 향후 20일선 이탈 여부와 PCE 물가 지표가 핵심 변수로 꼽힌다.",
+      "impact_tag": "강세섹터",
+      "source_title": "非 반도체 순환매 지속 \"20일선 이탈 여부·PCE 확인하며 소부장·순환매...",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277094?sid=101",
+      "press": "wowtv.co.kr",
+      "published_at": "2026-12-22T13:35:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "美 10년물 국채금리 5% 재돌파… 거시경제 변동성 확대",
-      "summary": "미국 10년물 국채 금리가 5.02%를 다시 돌파하면서 고금리 장기화 우려와 거시경제적 부담이 커지고 있다. 연말 연방준비제도의 통화정책 경계감이 지속되는 가운데, 채권금리 상승이 글로벌 증시 전반의 밸류에이션 압박 요인으로 작용하고 있다.",
+      "headline": "미국 10년물 국채금리 5.02% 재돌파 및 외국인 순매도 지속",
+      "summary": "미국 10년물 국채 금리가 5.02%를 재돌파하며 거시경제적 변동성이 확대되고 있다. 국내 증시에서는 외국인이 13거래일 연속 순매도를 이어가며 지수에 하방 압력을 가하고 있다.",
       "impact_tag": "거시경제",
       "source_title": "미국 나스닥 25,000 돌파·S&P500 나흘째 상승에도 반도체 0.67% 하락…미 10년물 금리 5.02% 재돌파 - https://www.newscenterkorea.com/",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ISmNldHdiNkJJOWk4M2RMRDhXaWl4OVdPSjhKMlFKM0kzczdaVDNfX2kwTS11VVZoalhSbC12SDY0d0V3NmFxTnpOX1RQelB4QVNxX0ZuZDN3TFZSclRkc3RkaUNLS2t1N3l0MWNJcmhjZw?oc=5",
@@ -3782,13 +3782,13 @@
       "session": "장전"
     },
     {
-      "headline": "정부, 내년 증시 체질 개선 추진… 장기 투자 유도",
-      "summary": "정부가 자본시장 경쟁력 강화를 위해 내년 증시 체질 개선 방안을 추진한다. 장기 투자 인센티브 확대와 부실기업 퇴출 병행, 외국인 접근성 제고 등을 통해 MSCI 선진국 지수 편입 및 국내 증시의 구조적 도약을 도모할 계획이다.",
-      "impact_tag": "정책",
-      "source_title": "[2027 경방] 장기투자엔 당근, 부실기업엔 채찍…정부, 내년 증시 체질개...",
-      "url": "https://n.news.naver.com/mnews/article/119/0003169144?sid=101",
-      "press": "dailian.co.kr",
-      "published_at": "2026-12-22T10:35:00+09:00",
+      "headline": "마크로젠 등 비대면 진료 및 신규 테마주 중심 급등세",
+      "summary": "마크로젠이 비대면 진료 정식 시행 기대감에 힘입어 장중 급등세를 기록하는 등 개별 종목 장세가 연출됐다. 다만 단기 급등에 따른 차익 실현 매물 출회 가능성에 주의가 요구된다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] 마크로젠, 비대면 진료 정식 시행 기대감 속 전일 상한가 이어...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306771",
+      "press": "widedaily.com",
+      "published_at": "2026-12-22T13:20:00+09:00",
       "session": "장중"
     }
   ],
@@ -5490,6 +5490,66 @@
         "stage_badge": "장중",
         "ai_summary": "하이트진로는 비용 절감과 해외 사업 확대를 추진하며 투자자들의 주목을 받고 있습니다. 12월 들어 수급 측면에서 기관은 대부분의 거래일 동안 매수세를 이어갔으며, 외국인과 개인도 각각 일부를 제외하고 매수에 동참했습니다. 올해 상반기 국내 주류시장 수요 변동 속에서도 향후 실적 개선 기대감이 유입되는 양상입니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wowtv.co.kr",
+        "title": "非 반도체 순환매 지속 \"20일선 이탈 여부·PCE 확인하며 소부장·순환매...",
+        "description": "김도윤 리서치알음 연구원은 코스피 반등 과정에서 거래대금이 전주 평균(15조2000억원)을 밑돌았지만 기관 수급 으로 지수와 삼성전자·SK하이닉스가 20일선 위에 올라선 점은 고무적이라고 평가했다. 다만 외국인 ...",
+        "url": "https://n.news.naver.com/mnews/article/215/0001277094?sid=101",
+        "original_url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220093&t=NN",
+        "published_at": "2026-12-22T13:35:00+09:00",
+        "id": "url:6c3954346546790341cb",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피 반등 과정에서 거래대금이 전주 평균인 15조2000억원을 밑돌았으나, 기관 수급에 힘입어 지수와 반도체 대형주들이 20일선 위에 안착했습니다. 전문가들은 향후 20일선 이탈 여부와 PCE 물가 지표를 주시하며 비반도체 소부장 중심의 순환매 대응을 조언하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "앤트로픽, 나스닥100 입성…주가 날개 달까? [직설]",
+        "description": "올해 외국인 이 국내 증시 에서 230조 원 가까이 팔아치운 가운데, 기타법인의 순매수 규모가 90조 원을... 앤트로픽의 나스닥 100 편입과 내년 오픈AI 상장 등의 일정으로 볼 때, 국내 증시 의 수급 공백이 좀 더 길어질 수도...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000550801?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000354325?division=NAVER",
+        "published_at": "2026-12-22T13:26:00+09:00",
+        "id": "url:6a90881ca4469e9e9419",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "앤트로픽의 나스닥100 편입과 내년 오픈AI 상장 등 글로벌 이벤트가 이어지고 있습니다. 올해 국내 증시에서 외국인이 230조원 가까이 순매도한 가운데, 이러한 해외 대형 이슈와 수급 공백이 맞물려 국내 증시의 변동성이 지속될 수 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 마크로젠, 비대면 진료 정식 시행 기대감 속 전일 상한가 이어...",
+        "description": "마크로젠은 전 거래일인 21일 가격제한폭(+29.98%)까지 오른 1만8990원에 마감한 데 이어 이날도 장중 두... 다만 시장에서는 전일 상한가 에 이은 단기 급등 으로 차익 실현 매물이 출회될 수 있는 만큼 변동성 확대에...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306771",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306771",
+        "published_at": "2026-12-22T13:20:00+09:00",
+        "id": "url:320d41f0cb3f7f733ec1",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "마크로젠이 비대면 진료 정식 시행 기대감에 힘입어 전일 상한가에 이어 장중 급등세를 기록했습니다. 다만 단기 급등에 따른 차익 실현 매물 출회 가능성이 커 투자자들의 주의와 변동성 확대 대비가 요구됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "naeil.com",
+        "title": "주요국 긴축 지속에도 내년 1월 물가·금리 채권시장 심리 호전",
+        "description": "배분과 기관 투자자의 연초 자금 집행이 맞물리면서 수급 개선 효과가 나타날 수 있다”며 “이후 3월... 금투협은 “ 국내 증시 에서 외국인 주식 순매도가 지속되고 미국 연방준비제도의 추가 긴축 우려에 따른 달러...",
+        "url": "https://www.naeil.com/news/read/613259?ref=naver",
+        "original_url": "https://www.naeil.com/news/read/613259?ref=naver",
+        "published_at": "2026-12-22T13:04:00+09:00",
+        "id": "url:ab1e66732dd77a6ab923",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "주요국의 긴축 기조에도 불구하고 연초 자산 배분과 기관 투자자들의 자금 집행이 맞물려 내년 1월 채권시장 심리가 호전될 것으로 보입니다. 다만 외국인의 지속적인 주식 순매도와 연준의 추가 긴축 우려는 여전히 시장의 주요 변수로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -5521,5 +5581,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-22T11:52:45+09:00"
+  "news_synced_at": "2026-12-22T13:48:48+09:00"
 }
