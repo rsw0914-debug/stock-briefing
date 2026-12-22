@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T17:04:28+09:00",
+  "updated_at": "2026-12-22T18:19:47+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3335,9 +3335,9 @@
   },
   "key_news": [
     {
-      "headline": "美 반도체 수출통제법 여파, 코스피 2.21% 급락하며 5200선 붕괴",
-      "summary": "미국의 대중국 반도체 수출통제법 강화 조치로 인해 삼성전자와 SK하이닉스 등 반도체 대형주가 급락하며 코스피가 2.21% 하락한 5,173.41에 마감했습니다. 외국인의 13거래일 연속 순매도세가 지수 하락을 주도하며 투자 심리가 크게 위축되었습니다.",
-      "impact_tag": "반도체|미국증시|수급",
+      "headline": "美 반도체 수출통제법 여파, 코스피 5200선 붕괴",
+      "summary": "미국의 대중국 AI 반도체 수출통제 강화 법안 가결로 투자 심리가 위축되며 코스피가 전일 대비 2.21% 하락한 5173.41에 마감했다. 삼성전자와 SK하이닉스 등 반도체 대형주가 3~5%대 급락하며 지수 하락을 주도했다.",
+      "impact_tag": "반도체|미국증시|정책",
       "source_title": "[KDF 시황 ] 코스피 , 미 반도체 규제법 여파에 2%대 하락… 외국인 13거래...",
       "url": "http://www.kdfnews.com/news/articleView.html?idxno=192657",
       "press": "kdfnews.com",
@@ -3345,8 +3345,18 @@
       "session": "본장"
     },
     {
-      "headline": "우주항공 테마 강세 지속, AP위성 등 관련주 급등세",
-      "summary": "글로벌 우주 개발 경쟁과 스페이스X 발사 확정 등 산업 성장 기대감이 부각되며 우주항공 관련주가 강세를 보였습니다. 특히 AP위성은 상한가를 기록하는 등 시장의 하락세 속에서도 독보적인 상승 탄력을 나타냈습니다.",
+      "headline": "외국인 13거래일 연속 '셀 코리아', 수급 불안 가중",
+      "summary": "외국인 투자자가 13거래일 연속 순매도세를 이어가며 국내 증시의 수급 부담을 키우고 있다. 이날 외국인은 유가증권시장에서 1조 원 이상의 물량을 쏟아냈으며, 이는 지수 하락의 핵심 요인으로 작용했다.",
+      "impact_tag": "수급|거시경제",
+      "source_title": "외국인 , 13거래일 연속 팔았다…코스피, 2%대 하락 마감 [마켓시그널]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695508?sid=101",
+      "press": "sedaily.com",
+      "published_at": "2026-12-22T15:58:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "우주항공·보안 등 테마주 강세, 시장 하락 속 차별화",
+      "summary": "지수 급락장 속에서도 우주항공산업과 정보 보안 섹터는 강세를 보였다. 특히 AP위성은 상한가를 기록하는 등 개별 이슈를 보유한 종목들에 매수세가 집중되며 시장 하락세와 대비되는 흐름을 나타냈다.",
       "impact_tag": "강세섹터|특징주",
       "source_title": "[ 오늘 의 특징주 ] 삼성에피스홀딩스·AP위성·주성엔지니어링",
       "url": "https://www.bigtanews.co.kr/article/view/big202612220020",
@@ -3355,34 +3365,24 @@
       "session": "본장"
     },
     {
-      "headline": "연말 증시 변동성 확대, 美 11월 경제지표 발표 앞두고 관망세",
-      "summary": "산타랠리 기대감이 약화된 가운데, 시장은 23일 발표될 미국 11월 경제지표를 연말 증시의 최대 분수령으로 주목하고 있습니다. 외국인 수급 부진과 대외 불확실성이 겹치며 지수의 상방 돌파가 제한적인 흐름을 보이고 있습니다.",
-      "impact_tag": "거시경제|미국증시|수급",
-      "source_title": "'산타랠리' 대신 롤러 코스피…2.5%대 급락 중",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053716?sid=101",
-      "press": "news.bizwatch.co.kr",
-      "published_at": "2026-12-22T13:57:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "외국인 수급 의존도 심화, 국내 증시 하방 압력 가중",
-      "summary": "외국인의 지속적인 '셀 코리아' 기조로 인해 국내 증시의 취약성이 드러나고 있습니다. 개인 투자자의 거래대금 급감과 맞물려 외국인 수급이 지수 향방을 결정짓는 핵심 변수로 작용하며 증시 변동성을 키우고 있습니다.",
-      "impact_tag": "수급|거시경제",
-      "source_title": "외국인 , 220조 매도...상반기엔 개미, 하반기엔 자사주가 방어했다",
-      "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261714",
-      "press": "insightkorea.co.kr",
-      "published_at": "2026-12-22T15:36:00+09:00",
+      "headline": "채권시장 온기에도 새해 금리·환율 변동성 우려",
+      "summary": "채권시장에 온기가 감돌고 있으나, 새해에도 금리와 환율이 국내 증시의 주요 복병으로 작용할 전망이다. 외국인의 지속적인 순매도와 대외 불확실성이 맞물리며 환율 관련 지표가 하락하는 등 거시경제 부담이 지속되고 있다.",
+      "impact_tag": "거시경제|정책",
+      "source_title": "채권시장에 감도는 온기… 새해에도 금리·환율은 복병",
+      "url": "https://m.skyedaily.com/news_view.html?ID=316631",
+      "press": "m.skyedaily.com",
+      "published_at": "2026-12-22T17:38:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "일양약품 등 일부 특징주, 차익실현 매물 출회에 급락",
-      "summary": "치료제 처방 범위 확대 기대감으로 전날 급등했던 일양약품이 차익실현 매물 출회로 9%대 하락했습니다. 시장 전반의 하락세 속에서 단기 급등했던 종목들을 중심으로 변동성이 커지며 투자자들의 주의가 요구됩니다.",
-      "impact_tag": "특징주|수급",
-      "source_title": "[ 특징주 ] '놀텍' 처방 범위 확대 기대에도…일양약품, 차익실현에 9%↓",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907686",
-      "press": "newsworks.co.kr",
-      "published_at": "2026-12-22T14:10:00+09:00",
-      "session": "장중"
+      "headline": "10.7조 증안펀드 가동에도 외국인 투매에 속수무책",
+      "summary": "10조 7000억 원 규모의 증안펀드 가동에도 불구하고 외국인의 대규모 매도 공세에 코스피가 5200선을 내주며 무너졌다. 전문가들은 외국인의 수급 동향이 향후 국내 증시의 방향성을 결정할 가장 중요한 변수라고 분석했다.",
+      "impact_tag": "정책|수급",
+      "source_title": "10.7조 증안펀드 가동에도…외인 230조 투매에 코스피 ‘속수무책’",
+      "url": "https://n.news.naver.com/mnews/article/029/0003065819?sid=101",
+      "press": "dt.co.kr",
+      "published_at": "2026-12-22T15:43:00+09:00",
+      "session": "본장"
     }
   ],
   "news": {
@@ -5880,6 +5880,111 @@
         "stage_badge": "본장",
         "ai_summary": "외국인 투자자들의 지속적인 '셀 코리아' 현상이 국내 증시의 수급 불안을 가중시키고 있습니다. 대외적인 반도체 규제 이슈와 맞물려 시장의 수급 개선 시점에 대한 불확실성이 커지고 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thereport.co.kr",
+        "title": "미국, 중국 반도체 수출통제 강화···코스피 5200선 내줬다",
+        "description": "22일 국내 증시 가 미국 의회의 대중국 반도체 수출통제 강화 법안 가결 여파로 하루 만에 하락... 수급 은 개인(+3166억원) 매수 우위 속에 외국인 (-1496억원)과 기관 (-1499억원)이 동반 순매도했다. 외환·금리...",
+        "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94616",
+        "original_url": "https://www.thereport.co.kr/news/articleView.html?idxno=94616",
+        "published_at": "2026-12-22T17:40:00+09:00",
+        "id": "url:24f9d36a70b39f6d0d92",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 대중국 반도체 수출통제 강화 법안 가결 여파로 국내 증시가 하락하며 코스피가 5200선을 내줬습니다. 수급 측면에서는 개인이 3166억 원을 순매수한 반면, 외국인과 기관은 각각 1496억 원, 1499억 원을 동반 순매도했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ilyosisa.co.kr",
+        "title": "<오늘의 주식 시황 > 반등세 꺾인 코스피 ⋯2%대 추락",
+        "description": "하한가를 기록한 종목은 1개로 모두 코스닥 시장에서 나왔다. ▲ 상한가 = 비트맥스, AP위성, 크레오에스지, 디에스케이, 퀀텀레일 ▼ 하한가 = 디티앤씨알오 22일 국내 증시( 코스피 · 코스닥 ) 마감 현황 ⓒ<일요시사> DB",
+        "url": "https://www.ilyosisa.co.kr/news/article.html?no=259759",
+        "original_url": "https://www.ilyosisa.co.kr/news/article.html?no=259759",
+        "published_at": "2026-12-22T17:38:00+09:00",
+        "id": "url:2a4f0d9f45d018e9d679",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "반등세가 꺾인 국내 코스피와 코스닥 시장이 2%대 급락세를 기록하며 마감했습니다. 코스닥 시장에서는 하한가 종목이 1개 발생했으며, 상한가에는 비트맥스, AP위성 등이 이름을 올렸습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "m.skyedaily.com",
+        "title": "채권시장에 감도는 온기… 새해에도 금리·환율은 복병",
+        "description": "이번 조사는 지난 11~16일 52개 기관 의 채권시장 종사자 100명을 대상으로 진행했다. BMSI는 100보다 높으면... 채권 수급 에 긍정적이다. 반면 환율 BMSI는 89.0으로 전월보다 5p 하락했다. 외국인 의 국내 주식 순매도와...",
+        "url": "https://m.skyedaily.com/news_view.html?ID=316631",
+        "original_url": "https://m.skyedaily.com/news_view.html?ID=316631",
+        "published_at": "2026-12-22T17:38:00+09:00",
+        "id": "url:b1d4571f516b6282d70f",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "채권시장에 온기가 감돌고 있으나 새해에도 금리와 환율은 여전히 주요 복병으로 작용하고 있습니다. 특히 환율 BMSI는 외국인의 국내 주식 순매도 등의 영향으로 전월보다 5p 하락했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "futurechosun.com",
+        "title": "코스피, 하루 만에 5200선 붕괴…美 반도체 규제에 외국인 1.1조 투매",
+        "description": "여기에 전날 급등에 따른 차익실현 매물까지 더해지며 국내 증시 의 하락 폭이 커졌다는 분석이다.... 수급 별로는 외국인 과 기관 이 각각 1500억 원, 1499억 원을 순매도한 반면, 개인은 홀로 3168억 원을 사들였다....",
+        "url": "https://futurechosun.com/?p=170471",
+        "original_url": "https://futurechosun.com/?p=170471",
+        "published_at": "2026-12-22T17:36:00+09:00",
+        "id": "url:e90ee69f87433d2c23f4",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 반도체 규제와 전날 급등에 따른 차익실현 매물이 겹치면서 코스피가 하루 만에 5200선 아래로 붕괴되었습니다. 수급별로는 외국인과 기관이 각각 물량을 순매도한 반면, 개인은 홀로 3000억 원 이상을 사들이며 방어에 나섰습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kfenews.co.kr",
+        "title": "코스피, 美 반도체 규제에 5170선 하락",
+        "description": "외국인 과 기관 은 각각 1506억원, 1499억원을 순매도했다. 임정은 KB증권 연구원은 \"미국의 대중 첨단 AI... 전환했다\"며 \" 국내 증시 는 동맹국의 대중 반도체 장비 수출통제 강화와 기존 장비의 유지보수 규제 확대...",
+        "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670526",
+        "original_url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670526",
+        "published_at": "2026-12-22T17:22:00+09:00",
+        "id": "url:0196da711926fa062e13",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 대중 첨단 AI 반도체 장비 수출통제 강화 및 유지보수 규제 확대 여파로 코스피가 5170선으로 하락했습니다. 증권가에서는 이러한 동맹국의 규제 강화가 국내 증시의 투자 심리에 악영향을 미쳤다고 분석했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "businesskorea.co.kr",
+        "title": "[ 마감 시황 ] 美 AI 반도체 수출 통제 직격탄… 코스피 5,173, 코스닥 744로...",
+        "description": "이에 따라 코스피 는 전 거래일 기록했던 급등분을 상당 부분 반납하며 5,200선 아래로 밀려났고, 코스닥 ... SK하이닉스는 이날 전 거래일보다 5.21% 급락 마감 하며 코스피 하락분의 상당 부분을 차지했다. 시장에서는...",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284431",
+        "original_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284431",
+        "published_at": "2026-12-22T17:12:00+09:00",
+        "id": "url:a4b78d235bbb006d7314",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 AI 반도체 수출 통제 직격탄을 맞아 코스피가 5,173선, 코스닥이 744선으로 급락 마감했습니다. 특히 SK하이닉스가 5.21% 급락하며 코스피 하락분의 상당 부분을 차지했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "폴리뉴스 Polinews",
+        "title": "[마감시황] 코스피 2.21% 급락, 5173.41 마감…美 반도체 수출통제법 여파 - 폴리뉴스 Polinews",
+        "description": "[마감시황] 코스피 2.21% 급락, 5173.41 마감…美 반도체 수출통제법 여파 폴리뉴스 Polinews",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZOHRhUnVMQ2xIc2FlMGx4VjFKUHlTNE9tOEFqQmx6Yll5TnV2NUZ3cnNwa2R1MUpiUmd2TTJHZW1DUS1zcHBSRGk5d3hUMGE5U09PdGU5ZHU4dXV6OTJfR3Nsd21od0NYNjc3V1RR?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZOHRhUnVMQ2xIc2FlMGx4VjFKUHlTNE9tOEFqQmx6Yll5TnV2NUZ3cnNwa2R1MUpiUmd2TTJHZW1DUS1zcHBSRGk5d3hUMGE5U09PdGU5ZHU4dXV6OTJfR3Nsd21od0NYNjc3V1RR?oc=5",
+        "published_at": "2026-12-22T16:57:11+09:00",
+        "id": "url:a2dadb062d9abf51ea49",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 대중국 반도체 수출통제법 여파로 코스피가 전 거래일 대비 2.21% 급락하며 5173.41로 장을 마쳤습니다. 이번 하락은 미국 의회의 강력한 반도체 규제 법안 가결이 직접적인 원인으로 작용했습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -5910,5 +6015,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-22T17:04:28+09:00"
+  "news_synced_at": "2026-12-22T18:19:47+09:00"
 }
