@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T08:55:44+09:00",
-  "count": 130,
+  "updated_at": "2026-12-22T21:03:24+09:00",
+  "count": 140,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -682,13 +682,24 @@
       "origin": "antwiki"
     },
     {
-      "id": "ant-2026-12-22-863e206a833f",
+      "id": "ant-2026-12-22-2c88c0987bb2",
       "date": "2026-12-22",
       "time": "",
-      "title": "삼성액티브자산운용, KoAct 미국S&P500액티브 ETF 상장",
+      "title": "MLYS, 로룬드로스타트 FDA 심사 목표일 내용 보기",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "삼성액티브자산운용, KoAct 미국S&P500액티브 ETF 상장 시장 전체 출처: hankyung_fin 삼성액티브자산운용의 KoAct 미국S&P500액티브 ETF가 2026년 12월 22일 상장한다.",
+      "description": "M MLYS 로룬드로스타트 FDA 심사 목표일 로룬드로스타트 FDA 심사 목표일 서비스/제품 출시 서비스/제품 출시",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_dcc6a0646cb15647845701cb?d=2026-12-22",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-22-e025d965f680",
+      "date": "2026-12-22",
+      "time": "",
+      "title": "삼성액티브자산운용, KoAct 미국S&P500액티브 ETF 상장 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "삼성액티브자산운용, KoAct 미국S&P500액티브 ETF 상장 삼성액티브자산운용, KoAct 미국S&P500액티브 ETF 상장 수급 이벤트 수급 이벤트",
       "url": "https://www.ant.wiki/schedule/event/schedevt_a6ecc9ab7e59e13f5e1d31be?d=2026-12-22",
       "origin": "antwiki"
     },
@@ -704,6 +715,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-22-eaa03eafd5f5",
+      "date": "2026-12-22",
+      "time": "",
+      "title": "플래티어, 그루비 MCP 커넥터 베타 고객 제공 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "플래티어 그루비 MCP 커넥터 베타 고객 제공 그루비 MCP 커넥터 베타 고객 제공 서비스/제품 출시 서비스/제품 출시",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_32f516908a0bb9fe58be630d?d=2026-12-22&t=367000",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-23-838c03d3d298",
       "date": "2026-12-23",
       "time": "",
@@ -711,6 +733,17 @@
       "category": "거시지표",
       "importance": "high",
       "description": "pce 시장 전체",
+      "url": "https://www.ant.wiki/schedule/event/user_539e5e18eb5645f5?d=2026-12-23",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-23-d0562a578fb5",
+      "date": "2026-12-23",
+      "time": "",
+      "title": "pce 내용 보기",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "pce pce 기타 기타",
       "url": "https://www.ant.wiki/schedule/event/user_539e5e18eb5645f5?d=2026-12-23",
       "origin": "antwiki"
     },
@@ -770,6 +803,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-23-4cd363c7fd08",
+      "date": "2026-12-23",
+      "time": "",
+      "title": "미국, 11월 PCE 물가지수 발표 내용 보기",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국, 11월 PCE 물가지수 발표 미국, 11월 PCE 물가지수 발표 지표 발표 지표 발표",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_b45eb80df5884602bb56a0a9?d=2026-12-23",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-23-c155f2f3baa8",
       "date": "2026-12-23",
       "time": "",
@@ -777,6 +821,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "길리어드 사이언스 Anito-cel PDUFA 결정 시장 전체 길리어드 Anito-cel PDUFA 결정 예정일 2026년 12월 23일",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_178202a0d9e2b1bb015371cd?d=2026-12-23",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-23-b4b7eee35f40",
+      "date": "2026-12-23",
+      "time": "",
+      "title": "길리어드 사이언스 Anito-cel PDUFA 결정 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "길리어드 사이언스 Anito-cel PDUFA 결정 길리어드 사이언스 Anito-cel PDUFA 결정 서비스/제품 출시 서비스/제품 출시",
       "url": "https://www.ant.wiki/schedule/event/schedevt_178202a0d9e2b1bb015371cd?d=2026-12-23",
       "origin": "antwiki"
     },
@@ -792,6 +847,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-23-3a459aa1cb6d",
+      "date": "2026-12-23",
+      "time": "",
+      "title": "와이즈플래닛컴퍼니 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "와이즈플래닛컴퍼니 락업해제 락업해제 25만 주 · 발행주식 2.45% 25만 주 · 발행주식 2.45%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_8186cea4d6f92b4aca915403b5c5e3f315cd58d67fcf4c1429dcfa624057c83b?d=2026-12-23&t=0010S0",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-24-d5545321b0a6",
       "date": "2026-12-24",
       "time": "",
@@ -799,6 +865,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "국민연금, 제9차 기금운용위원회 개최 시장 전체 출처: INSIGHTVALUELEE 국민연금이 12월 24일 제9차 기금운용위원회를 열어 국내주식 투자비중과 리밸런싱 기준 등을 검토할 예정이다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_819dfd1d3b15a7f7d9c86344?d=2026-12-24",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-24-3fefd10780f1",
+      "date": "2026-12-24",
+      "time": "",
+      "title": "국민연금, 제9차 기금운용위원회 개최 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "국민연금, 제9차 기금운용위원회 개최 국민연금, 제9차 기금운용위원회 개최 수급 이벤트 수급 이벤트",
       "url": "https://www.ant.wiki/schedule/event/schedevt_819dfd1d3b15a7f7d9c86344?d=2026-12-24",
       "origin": "antwiki"
     },
@@ -817,7 +894,7 @@
       "title": "미국 뉴욕증시 크리스마스이브 조기 폐장",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "크리스마스이브를 맞아 뉴욕 증시가 오후 1시에 조기 폐장함.",
+      "description": "크리스마스이브를 맞아 뉴욕증시 오후 1시 조기 폐장",
       "url": "https://www.etoday.co.kr/news/view/2663206",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-24-dde462c11a00"
@@ -844,6 +921,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-24-54761bb6bafa",
+      "date": "2026-12-24",
+      "time": "",
+      "title": "엠비디 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "엠비디 락업해제 락업해제 454만 주 · 발행주식 31.64% 454만 주 · 발행주식 31.64%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_59b01bfa6d7a1d49608af6ba4b432e1f1f5f33bc5fe4e322ca14fc7982f5836f?d=2026-12-24&t=498150",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-25-c42721dfb304",
       "date": "2026-12-25",
       "time": "",
@@ -855,11 +943,22 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-25-5dc001f5a818",
+      "date": "2026-12-25",
+      "time": "",
+      "title": "국내 증시 휴장 · 성탄절 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "국내 증시 휴장 · 성탄절 국내 증시 휴장 · 성탄절 휴장일 휴장일",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2026-12-25?d=2026-12-25",
+      "origin": "antwiki"
+    },
+    {
       "date": "2026-12-25",
       "title": "크리스마스 휴장",
       "category": "주요 이벤트",
-      "importance": "high",
-      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시 휴장",
+      "importance": "medium",
+      "description": "성탄절을 맞아 국내 및 미국, 유럽 등 주요국 증시 휴장",
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-25-ddcd8d028f31"
@@ -872,6 +971,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "비아트리스, MR-107A-02 PDUFA 심사 결정 시장 전체 비아트리스의 통증 치료제 MR-107A-02 FDA PDUFA 심사 결정 예정",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_c1809ca74352dc2f7021ce66?d=2026-12-27",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-27-9b1e7f5b5183",
+      "date": "2026-12-27",
+      "time": "",
+      "title": "비아트리스, MR-107A-02 PDUFA 심사 결정 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "비 비아트리스 MR-107A-02 PDUFA 심사 결정 MR-107A-02 PDUFA 심사 결정 서비스/제품 출시 서비스/제품 출시",
       "url": "https://www.ant.wiki/schedule/event/schedevt_c1809ca74352dc2f7021ce66?d=2026-12-27",
       "origin": "antwiki"
     },
