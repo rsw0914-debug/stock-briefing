@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T21:03:17+09:00",
+  "updated_at": "2026-12-22T21:31:43+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -20,7 +20,7 @@
     },
     "final_close": {
       "completed": true,
-      "updated_at": "2026-12-22T21:01:11+09:00"
+      "updated_at": "2026-12-22T21:31:05+09:00"
     }
   },
   "market_status": {
@@ -49,9 +49,9 @@
         "symbol": "NQ=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 27844.0,
-        "change": -333.5,
-        "change_pct": -1.18,
+        "close": 27825.5,
+        "change": -352.0,
+        "change_pct": -1.25,
         "trade_date": "2026-12-22"
       },
       {
@@ -60,9 +60,9 @@
         "symbol": "ES=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 7388.5,
-        "change": -26.25,
-        "change_pct": -0.35,
+        "close": 7387.5,
+        "change": -27.25,
+        "change_pct": -0.37,
         "trade_date": "2026-12-22"
       },
       {
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1337.92,
-        "change": -4.48,
-        "change_pct": -0.33,
+        "close": 1338.28,
+        "change": -4.12,
+        "change_pct": -0.31,
         "trade_date": "2026-12-22"
       },
       {
@@ -148,9 +148,9 @@
         "symbol": "DX-Y.NYB",
         "market": "FX",
         "unit": "pt",
-        "close": 106.15,
-        "change": -0.01,
-        "change_pct": -0.01,
+        "close": 106.13,
+        "change": -0.03,
+        "change_pct": -0.03,
         "trade_date": "2026-12-22"
       },
       {
@@ -159,9 +159,9 @@
         "symbol": "CL=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 82.74,
-        "change": 0.8,
-        "change_pct": 0.98,
+        "close": 82.97,
+        "change": 1.03,
+        "change_pct": 1.26,
         "trade_date": "2026-12-22"
       },
       {
@@ -170,13 +170,13 @@
         "symbol": "GC=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 3602.9,
-        "change": -33.0,
-        "change_pct": -0.91,
+        "close": 3606.5,
+        "change": -29.4,
+        "change_pct": -0.81,
         "trade_date": "2026-12-22"
       }
     ],
-    "updated_at": "2026-12-22T21:01:14+09:00"
+    "updated_at": "2026-12-22T21:31:07+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-22T08:54:56+09:00",
@@ -457,7 +457,7 @@
     ]
   },
   "sectors": {
-    "captured_at": "2026-12-22T21:01:14+09:00",
+    "captured_at": "2026-12-22T21:31:07+09:00",
     "min_trading_value_eok": 300,
     "score_log_exponent": 2.0,
     "items": [
@@ -2116,8 +2116,8 @@
   "kr_stocks": {
     "midday_captured_at": "2026-12-22T12:12:03+09:00",
     "regular_captured_at": "2026-12-22T16:53:03+09:00",
-    "after_market_captured_at": "2026-12-22T21:01:11+09:00",
-    "final_captured_at": "2026-12-22T21:01:11+09:00",
+    "after_market_captured_at": "2026-12-22T21:31:05+09:00",
+    "final_captured_at": "2026-12-22T21:31:05+09:00",
     "strong_pool": [
       {
         "code": "273940",
@@ -3909,8 +3909,8 @@
   },
   "key_news": [
     {
-      "headline": "미국 반도체 규제 여파에 코스피 2%대 하락 5170선 마감",
-      "summary": "미국의 대중국 반도체 수출통제 강화 법안 가결 여파로 삼성전자와 SK하이닉스 등 반도체 대형주가 급락하며 코스피가 2.21% 내린 5173.41에 마감했습니다. 외국인은 13거래일 연속 순매도 행진을 이어가며 지수 하락을 주도했고 하루 만에 5200선이 무너졌습니다.",
+      "headline": "美 반도체 규제 여파에 코스피 5200선 붕괴",
+      "summary": "미국의 대중국 반도체 수출통제 강화 법안 가결 여파로 삼성전자와 SK하이닉스 등 대형 반도체주가 급락하며 코스피는 2.21% 하락한 5,173.41로 마감했습니다. 외국인은 13거래일 연속 대규모 순매도 행진을 이어가며 지수의 5,200선 하향 이탈을 주도했습니다.",
       "impact_tag": "반도체",
       "source_title": "[KDF 시황 ] 코스피 , 미 반도체 규제법 여파에 2%대 하락… 외국인 13거래...",
       "url": "http://www.kdfnews.com/news/articleView.html?idxno=192657",
@@ -3919,8 +3919,8 @@
       "session": "본장"
     },
     {
-      "headline": "코스닥 740선 하락 마감 속 AP위성 등 우주항공주 강세",
-      "summary": "코스닥 지수가 1.97% 하락한 744.27을 기록하며 약세를 보인 가운데, 글로벌 우주 개발 경쟁과 산업 성장 기대감이 부각되며 AP위성 등 우주항공 관련 종목들이 상한가를 기록하는 등 강세를 보였습니다.",
+      "headline": "양자보안·우주항공 섹터 강세 속 코스닥 하락",
+      "summary": "코스닥 지수가 1.97% 하락하며 740선으로 부진한 모습을 보인 가운데, 양자내성암호 및 웹 보안 기술 기대감이 유입된 보안주와 우주 개발 모멘텀이 부각된 우주항공 관련주가 강세를 나타냈습니다.",
       "impact_tag": "강세섹터",
       "source_title": "<오늘의 주식 시황 > 반등세 꺾인 코스피 ⋯2%대 추락",
       "url": "https://www.ilyosisa.co.kr/news/article.html?no=259759",
@@ -3929,18 +3929,8 @@
       "session": "본장"
     },
     {
-      "headline": "반도체 부진 속 방산·자동차주 방어력 발휘",
-      "summary": "미국발 반도체 규제 악재로 코스피가 큰 폭으로 하락한 가운데, 시가총액 상위 종목 중 방산과 자동차 업종은 상대적으로 선방하며 지수의 추가 하락을 방어하는 흐름을 나타냈습니다.",
-      "impact_tag": "특징주",
-      "source_title": "반도체에 발목 잡힌 코스피 2.2%↓…방산·자동차가 버텼다[ 시황 종합]",
-      "url": "https://n.news.naver.com/mnews/article/421/0009359899?sid=101",
-      "press": "news1.kr",
-      "published_at": "2026-12-22T16:36:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "채권시장 온기에도 환율·금리 여전히 주요 변수",
-      "summary": "채권시장에 온기가 돌고 있으나 새해를 앞두고 금리와 환율은 여전히 증시의 주요 복병으로 작용하고 있습니다. 특히 외국인 순매도 등의 영향으로 환율 관련 지표가 하락하며 매크로 불확실성이 지속되고 있습니다.",
+      "headline": "채권시장 온기에도 환율·금리 불확실성 지속",
+      "summary": "채권시장에 일부 온기가 감돌고 있으나 환율과 금리는 여전히 새해 증시의 주요 복병으로 작용하고 있습니다. 특히 외국인 순매도 심화의 영향으로 환율 관련 지표가 악화되며 거시경제적 부담을 가중시켰습니다.",
       "impact_tag": "거시경제",
       "source_title": "채권시장에 감도는 온기… 새해에도 금리·환율은 복병",
       "url": "https://m.skyedaily.com/news_view.html?ID=316631",
@@ -3949,9 +3939,19 @@
       "session": "본장"
     },
     {
-      "headline": "산타랠리 기대 약화 속 미 PCE 물가와 외국인 수급 주목",
-      "summary": "외국인의 지속적인 대규모 '셀 코리아'와 반도체 규제 우려로 연말 산타랠리 기대감이 타격을 입었습니다. 향후 국내 증시의 방향성은 미국의 PCE 물가 지표 발표와 외국인 수급 개선 여부에 따라 결정될 전망입니다.",
+      "headline": "10.7조 증안펀드 속 외국인 '셀 코리아' 지속",
+      "summary": "10조 7,000억 원 규모의 증안펀드 가동에도 불구하고 외국인의 지속적인 투매 공세에 국내 증시가 속수무책으로 흔들렸습니다. 전문가들은 향후 외국인의 수급 방향과 매도 압력 완화 여부가 국내 증시 반등의 핵심 변수라고 분석했습니다.",
       "impact_tag": "수급",
+      "source_title": "10.7조 증안펀드 가동에도…외인 230조 투매에 코스피 ‘속수무책’",
+      "url": "https://n.news.naver.com/mnews/article/029/0003065819?sid=101",
+      "press": "dt.co.kr",
+      "published_at": "2026-12-22T15:43:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "산타랠리 기대감 제동…美 PCE 물가 주목",
+      "summary": "미국의 반도체 규제와 중국 보복 경고 여파로 연말 산타랠리 기대감이 한풀 꺾였습니다. 향후 국내 증시의 방향성은 미국의 PCE 물가 지표 발표와 외국인 수급 개선 여부에 따라 결정될 전망입니다.",
+      "impact_tag": "미국증시",
       "source_title": "코스피 ‘산타랠리’ 가능할까…“美 PCE 물가· 외국인 수급 이 변수”",
       "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221517075850455",
       "press": "dnews.co.kr",
@@ -6621,7 +6621,25 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "[생방송] 미 의회, 대중국 AI 반도체 수출 규제안 통과 ｜중국, 미국 수출통제에 맞대응 예고 ｜인텔, 중국에서 AI 반도체 구매 약정 확보 ｜ - 오선의 미국 증시 라이브",
+        "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=PY7LkQOZdAk",
+        "published_at": "2026-12-22T20:59:15+09:00",
+        "id": "yt:PY7LkQOZdAk",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "본 방송에서는 미 의회의 대중국 AI 반도체 수출 규제안 통과 소식을 다룹니다. 이어 중국의 맞대응 예고와 인텔의 중국 내 AI 반도체 구매 약정 확보 등 관련 주요 이슈를 점검합니다.",
+        "overview_summary": "본 방송에서는 미 의회의 대중국 AI 반도체 수출 규제안 통과 소식을 다룹니다. 이어 중국의 맞대응 예고와 인텔의 중국 내 AI 반도체 구매 약정 확보 등 관련 주요 이슈를 점검합니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 미 의회의 대중국 AI 반도체 수출 규제안 통과\n- 중국의 미국 수출통제 맞대응 예고\n- 인텔의 중국 시장 내 AI 반도체 구매 약정 확보\n\n### 언급 종목 · 섹터\n- 인텔 (반도체 섹터): 중국에서 AI 반도체 구매 약정 확보\n\n### 주요 근거 · 수치\n- 구체적인 거시지표나 수치 데이터는 본문에 제시되지 않음\n\n### 결론 및 대응 전략\n- 미·중 간 반도체 규제 및 대응 흐름을 주시하며 관련 기업들의 수급 변화 모니터링 필요",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "news_synced_at": "2026-12-22T20:14:26+09:00"
 }
