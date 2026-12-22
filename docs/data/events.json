@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T21:33:42+09:00",
-  "count": 140,
+  "updated_at": "2026-12-23T08:33:39+09:00",
+  "count": 144,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -901,11 +901,11 @@
     },
     {
       "date": "2026-12-24",
-      "title": "미국 증시 크리스마스이브 조기 폐장",
+      "title": "미국 증시 크리스마스 이브 조기 폐장",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "뉴욕 증시 크리스마스이브로 오후 1시 조기 폐장",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550598?sid=101",
+      "description": "미국 증시가 크리스마스 이브를 맞아 오후 1시에 조기 폐장함.",
+      "url": "https://www.etoday.co.kr/news/view/2663206",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-24-57b74c7aef2b"
     },
@@ -958,7 +958,7 @@
       "title": "크리스마스 휴장",
       "category": "주요 이벤트",
       "importance": "high",
-      "description": "성탄절을 맞아 한국, 미국, 유럽 등 주요국 증시 휴장",
+      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장함.",
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-25-ddcd8d028f31"
@@ -997,6 +997,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-29-ae5b50864f7d",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "빅웨이브로보틱스 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "빅웨이브로보틱스 락업해제 락업해제 96만 주 · 발행주식 9.33% 96만 주 · 발행주식 9.33%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_bbb1e59933a4a8d49a85f1b9fa1a02df6c83b77608390b4c298489c17a60ade7?d=2026-12-29&t=0035S0",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-29-07f9e623903f",
       "date": "2026-12-29",
       "time": "",
@@ -1004,6 +1015,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "락업해제 해제 192,075주 · 지분 1.59% · 보유 6개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_8bd8e4fc65a8b8e51c2d8372539c2c3df9edd372914f74056ad2530bbef9a5e9?d=2026-12-29&t=153890",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-29-d73c60fc1f3e",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "져스텍 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "져스텍 락업해제 락업해제 19만 주 · 발행주식 1.59% 19만 주 · 발행주식 1.59%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_8bd8e4fc65a8b8e51c2d8372539c2c3df9edd372914f74056ad2530bbef9a5e9?d=2026-12-29&t=153890",
       "origin": "antwiki"
     },
@@ -1019,6 +1041,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-29-c47ed9f2cecd",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "카카오, AI 에이전트 하츠 시범 서비스 시작 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "카카오 AI 에이전트 하츠 시범 서비스 시작 AI 에이전트 하츠 시범 서비스 시작 서비스/제품 출시 서비스/제품 출시",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_8032e42436458f4966496684?d=2026-12-29&t=035720",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-29-e5ea50487585",
       "date": "2026-12-29",
       "time": "",
@@ -1026,6 +1059,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "카카오게임즈 오딘Q 지역별 사전예약 시작 오딘Q 지역별 사전예약 시작 출처: ssi_game 카카오게임즈가 2026년 12월 29일부터 한국·대만·일본에서 '오딘Q' 사전예약을 시작한다.",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_117d438f34a14adcd3e74ca1?d=2026-12-29&t=293490",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-29-6d8f3975a593",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "카카오게임즈, 오딘Q 지역별 사전예약 시작 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "카카오게임즈 오딘Q 지역별 사전예약 시작 오딘Q 지역별 사전예약 시작 서비스/제품 출시 서비스/제품 출시",
       "url": "https://www.ant.wiki/schedule/event/schedevt_117d438f34a14adcd3e74ca1?d=2026-12-29&t=293490",
       "origin": "antwiki"
     },
@@ -1300,7 +1344,7 @@
       "title": "메타(META) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: META · EPS 컨센서스: $8.72 · 매출 컨센서스: $75.17B",
+      "description": "티커: META · EPS 컨센서스: $8.72 · 매출 컨센서스: $75.19B",
       "url": "https://finance.yahoo.com/quote/META",
       "origin": "yfinance_earnings"
     },
@@ -1311,7 +1355,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.11B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.13B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },
@@ -1388,7 +1432,7 @@
       "title": "AMD(AMD) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: AMD · EPS 컨센서스: $2.93 · 매출 컨센서스: $17.06B",
+      "description": "티커: AMD · EPS 컨센서스: $2.94 · 매출 컨센서스: $17.06B",
       "url": "https://finance.yahoo.com/quote/AMD",
       "origin": "yfinance_earnings"
     },
@@ -1421,7 +1465,7 @@
       "title": "알파벳 A(GOOGL) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: GOOGL · EPS 컨센서스: $3.25 · 매출 컨센서스: $142.27B",
+      "description": "티커: GOOGL · EPS 컨센서스: $3.25 · 매출 컨센서스: $142.26B",
       "url": "https://finance.yahoo.com/quote/GOOGL",
       "origin": "yfinance_earnings"
     },

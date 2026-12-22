@@ -1,11 +1,13 @@
 {
-  "updated_at": "2026-12-23T07:38:45+09:00",
+  "updated_at": "2026-12-23T08:33:32+09:00",
   "latest_date": "2026-12-23",
   "dates": [
     {
       "date": "2026-12-23",
-      "updated_at": "2026-12-23T07:38:45+09:00",
-      "completed_stages": [],
+      "updated_at": "2026-12-23T08:33:32+09:00",
+      "completed_stages": [
+        "pre_market"
+      ],
       "kr_open": true
     },
     {
