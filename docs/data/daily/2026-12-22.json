@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T22:36:36+09:00",
+  "updated_at": "2026-12-22T23:50:49+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3909,18 +3909,28 @@
   },
   "key_news": [
     {
-      "headline": "美 반도체 규제 여파에 코스피 5200선 붕괴",
-      "summary": "미국의 대중국 반도체 수출통제 강화 법안 가결 여파로 삼성전자와 SK하이닉스 등 대형 반도체주가 급락하며 코스피는 2.21% 하락한 5,173.41로 마감했습니다. 외국인은 13거래일 연속 대규모 순매도 행진을 이어가며 지수의 5,200선 하향 이탈을 주도했습니다.",
+      "headline": "미국 대중 반도체 규제 여파에 코스피 5200선 붕괴",
+      "summary": "미국의 대중국 반도체 수출 규제 강화 여파로 코스피가 2.21% 하락하며 5,173.41에 마감해 하루 만에 5200선을 내줬습니다. 삼성전자와 SK하이닉스 등 대형 반도체주가 3~5%대 급락세를 보였으며, 외국인의 대규모 순매도세가 지수 하락을 주도했습니다.",
       "impact_tag": "반도체",
-      "source_title": "[KDF 시황 ] 코스피 , 미 반도체 규제법 여파에 2%대 하락… 외국인 13거래...",
-      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192657",
-      "press": "kdfnews.com",
-      "published_at": "2026-12-22T17:00:00+09:00",
+      "source_title": "( 마감시황 ) 코스피 , 美 대중 반도체 규제 강화 우려에 2%대 하락…5,200선...",
+      "url": "https://www.news2day.co.kr/article/20261222500259",
+      "press": "news2day.co.kr",
+      "published_at": "2026-12-22T16:12:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "양자보안·우주항공 섹터 강세 속 코스닥 하락",
-      "summary": "코스닥 지수가 1.97% 하락하며 740선으로 부진한 모습을 보인 가운데, 양자내성암호 및 웹 보안 기술 기대감이 유입된 보안주와 우주 개발 모멘텀이 부각된 우주항공 관련주가 강세를 나타냈습니다.",
+      "headline": "미 의회 반도체 수출 통제안 통과에 나스닥 선물 급락",
+      "summary": "미국 의회가 한층 강화된 반도체 수출 통제안을 통과시키면서 S&P 500과 나스닥 지수 선물이 일제히 하락세를 나타냈습니다. 이로 인해 인공지능(AI) 및 핵심 기술 섹터 전반에 불확실성이 확대되며 투자 심리가 크게 위축되었습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "Morning Kickstart: Nasdaq futures tumble as Congress passes tighter chip export controls - investingLive",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFNySDBTbVMxRmg1NllBZWpHZm14dTRycXZSaW5BNC1XZ2JaM1hkQkY5eW92RTE4cjQ2Vkp1WW5JbDZDdG5sQmtKX0xqUVB6c1B3S3l5alZvOWVPV2JNbTlUUm41d0kwRWdEa2syVzYwR3BpLS1PR1hibXZTOFF3bG42eDBXUnZWSDJ1ak9kNVYtdXAyVFNoT0JiMlk5TVZBMi04U2t2UkZiWnhVQXBrbmVyLVU5ZHItdy1GUk5ocWhsM1BnSE1zaUo1SGtOdw?oc=5",
+      "press": "investingLive",
+      "published_at": "2026-12-22T22:18:46+09:00",
+      "session": "장후"
+    },
+    {
+      "headline": "코스닥 2%대 동반 급락, AP위성 등 우주항공株 강세",
+      "summary": "국내 코스닥 지수가 1.97% 하락하며 744선으로 부진한 마감을 기록한 가운데, 종목별 차별화 장세가 나타났습니다. 글로벌 우주 개발 경쟁 기대감에 힘입어 AP위성을 비롯한 우주항공 및 보안 관련 종목들이 강세를 보였습니다.",
       "impact_tag": "강세섹터",
       "source_title": "<오늘의 주식 시황 > 반등세 꺾인 코스피 ⋯2%대 추락",
       "url": "https://www.ilyosisa.co.kr/news/article.html?no=259759",
@@ -3929,33 +3939,23 @@
       "session": "본장"
     },
     {
-      "headline": "채권시장 온기에도 환율·금리 불확실성 지속",
-      "summary": "채권시장에 일부 온기가 감돌고 있으나 환율과 금리는 여전히 새해 증시의 주요 복병으로 작용하고 있습니다. 특히 외국인 순매도 심화의 영향으로 환율 관련 지표가 악화되며 거시경제적 부담을 가중시켰습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "채권시장에 감도는 온기… 새해에도 금리·환율은 복병",
-      "url": "https://m.skyedaily.com/news_view.html?ID=316631",
-      "press": "m.skyedaily.com",
-      "published_at": "2026-12-22T17:38:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "10.7조 증안펀드 속 외국인 '셀 코리아' 지속",
-      "summary": "10조 7,000억 원 규모의 증안펀드 가동에도 불구하고 외국인의 지속적인 투매 공세에 국내 증시가 속수무책으로 흔들렸습니다. 전문가들은 향후 외국인의 수급 방향과 매도 압력 완화 여부가 국내 증시 반등의 핵심 변수라고 분석했습니다.",
+      "headline": "외국인 13거래일 연속 '셀 코리아'…수급 불안 심화",
+      "summary": "외국인 투자자가 13거래일 동안 대규모 순매도 행진을 이어가며 국내 증시의 수급 부담을 가중시키고 있습니다. 미국의 반도체 규제 우려와 맞물려 외국인 이탈이 가속화되면서 향후 증시 반등의 주요 변수로 작용하고 있습니다.",
       "impact_tag": "수급",
-      "source_title": "10.7조 증안펀드 가동에도…외인 230조 투매에 코스피 ‘속수무책’",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065819?sid=101",
-      "press": "dt.co.kr",
-      "published_at": "2026-12-22T15:43:00+09:00",
+      "source_title": "美 ‘반도체 족쇄’에 삼전·하닉 뚝…외인 13일째 13.8조 투매 [투자360...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740483?sid=101",
+      "press": "biz.heraldcorp.com",
+      "published_at": "2026-12-22T16:37:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "산타랠리 기대감 제동…美 PCE 물가 주목",
-      "summary": "미국의 반도체 규제와 중국 보복 경고 여파로 연말 산타랠리 기대감이 한풀 꺾였습니다. 향후 국내 증시의 방향성은 미국의 PCE 물가 지표 발표와 외국인 수급 개선 여부에 따라 결정될 전망입니다.",
-      "impact_tag": "미국증시",
-      "source_title": "코스피 ‘산타랠리’ 가능할까…“美 PCE 물가· 외국인 수급 이 변수”",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221517075850455",
-      "press": "dnews.co.kr",
-      "published_at": "2026-12-22T16:22:00+09:00",
+      "headline": "반도체 부진 속 방산·자동차주 상대적 지수 방어",
+      "summary": "반도체 대형주들이 일제히 약세를 보인 가운데 방산과 자동차 업종은 상대적으로 견조한 흐름을 보이며 하방 압력을 방어했습니다. 시총 상위 종목 내에서도 업종별 차별화가 나타나며 지수의 추가 낙폭을 제한했습니다.",
+      "impact_tag": "특징주",
+      "source_title": "반도체에 발목 잡힌 코스피 2.2%↓…방산·자동차가 버텼다[ 시황 종합]",
+      "url": "https://n.news.naver.com/mnews/article/421/0009359899?sid=101",
+      "press": "news1.kr",
+      "published_at": "2026-12-22T16:36:00+09:00",
       "session": "본장"
     }
   ],
@@ -6578,7 +6578,68 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "investingLive",
+        "title": "Morning Kickstart: Nasdaq futures tumble as Congress passes tighter chip export controls - investingLive",
+        "description": "Morning Kickstart: Nasdaq futures tumble as Congress passes tighter chip export controls investingLive",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFNySDBTbVMxRmg1NllBZWpHZm14dTRycXZSaW5BNC1XZ2JaM1hkQkY5eW92RTE4cjQ2Vkp1WW5JbDZDdG5sQmtKX0xqUVB6c1B3S3l5alZvOWVPV2JNbTlUUm41d0kwRWdEa2syVzYwR3BpLS1PR1hibXZTOFF3bG42eDBXUnZWSDJ1ak9kNVYtdXAyVFNoT0JiMlk5TVZBMi04U2t2UkZiWnhVQXBrbmVyLVU5ZHItdy1GUk5ocWhsM1BnSE1zaUo1SGtOdw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFNySDBTbVMxRmg1NllBZWpHZm14dTRycXZSaW5BNC1XZ2JaM1hkQkY5eW92RTE4cjQ2Vkp1WW5JbDZDdG5sQmtKX0xqUVB6c1B3S3l5alZvOWVPV2JNbTlUUm41d0kwRWdEa2syVzYwR3BpLS1PR1hibXZTOFF3bG42eDBXUnZWSDJ1ak9kNVYtdXAyVFNoT0JiMlk5TVZBMi04U2t2UkZiWnhVQXBrbmVyLVU5ZHItdy1GUk5ocWhsM1BnSE1zaUo1SGtOdw?oc=5",
+        "published_at": "2026-12-22T22:18:46+09:00",
+        "id": "url:87920d207ecaa27eb1b5",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국 의회가 한층 강화된 반도체 수출 통제안을 통과시키면서 나스닥 지수 선물이 급락세를 나타내고 있습니다. 규제 강화로 인해 핵심 기술 섹터 내 불확실성이 확대되며 지수 전반에 하방 압력을 가하는 모습입니다. 반도체 관련 기술주의 투심 위축에 따른 변동성 확대에 유의할 필요가 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Benzinga",
+        "title": "RF Industries, PowerFleet And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session - Benzinga",
+        "description": "RF Industries, PowerFleet And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0F6UG12MHNqc05wNTVqUVNxdngwNlNFSUVwQkNBSjBsdGN3bFhCU2tncUh2ZnlCUjVUMEs2bTYxSjNvWHROYk0xeDVsTWVmRzZFaDZoa0ZWZ1hWemQzbENiV01MQ3J4ZElXdV9YUHhLemJmQ0U0ejRtZXVBcFZ4WGhydnRXb3JiSThvT2hkVm9IM1VsSjFHb2Q2VU9lSGxfUjF1SXRfTGpnU05sR0tPWl9rYURHVnNSbHhneFVKOGpnUVJaVU5rbFF1RXZjTm1ORDBibUNBZnZUcDE1eGRRVmZfNjg?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0F6UG12MHNqc05wNTVqUVNxdngwNlNFSUVwQkNBSjBsdGN3bFhCU2tncUh2ZnlCUjVUMEs2bTYxSjNvWHROYk0xeDVsTWVmRzZFaDZoa0ZWZ1hWemQzbENiV01MQ3J4ZElXdV9YUHhLemJmQ0U0ejRtZXVBcFZ4WGhydnRXb3JiSThvT2hkVm9IM1VsSjFHb2Q2VU9lSGxfUjF1SXRfTGpnU05sR0tPWl9rYURHVnNSbHhneFVKOGpnUVJaVU5rbFF1RXZjTm1ORDBibUNBZnZUcDE1eGRRVmZfNjg?oc=5",
+        "published_at": "2026-12-22T22:04:05+09:00",
+        "id": "url:3953bfd55725c36f2d5b",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "화요일 프리마켓(장전 거래) 거래에서 RF 인더스트리스와 파워플릿을 비롯한 주요 대형주들이 일제히 하락세를 기록 중입니다. 본 개장 전 주요 기업들의 약세 흐름이 나타남에 따라 관련 종목들에 대한 관망세가 짙어지고 있습니다. 개별 종목의 장전 동향과 변동성 요인을 지속적으로 관측해야 합니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Reuters",
+        "title": "S&P 500, Nasdaq futures dip as chip export-control bill rekindles AI jitters - Reuters",
+        "description": "S&P 500, Nasdaq futures dip as chip export-control bill rekindles AI jitters Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+        "published_at": "2026-12-22T21:31:33+09:00",
+        "id": "url:3cfb60af384dce3c32c9",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "반도체 수출 통제 법안 통과 여파로 인공지능(AI) 관련 불확실성이 다시 불거지면서 S&P 500과 나스닥 지수 선물이 일제히 하락했습니다. AI 모멘텀을 받아온 시장 내 리스크 관리가 부각되며 투자 심리를 위축시키고 있습니다. 관련 규제 이슈가 AI 및 반도체 섹터에 미칠 파장에 주목해야 합니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Yahoo Finance",
+        "title": "Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus - Yahoo Finance",
+        "description": "Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0pBUl9pRUJkNFRHelNBV0ZjRmNRTUpMUzRubXZ2b2pfZ2hmOXZBVGpmaF93bTJkQTBSWUVGbGNZSWY2THJTRnNMdWVzaGhwaG82anBLemVuY0tNcG5iT0NOOUl6YnQ3VE02Tk85ZkZ6TG53cDd2RUMtVDIyYjJuTnQ5SXQ0TUhmZWhoc0xLLUpNOE9xN2tZbw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0pBUl9pRUJkNFRHelNBV0ZjRmNRTUpMUzRubXZ2b2pfZ2hmOXZBVGpmaF93bTJkQTBSWUVGbGNZSWY2THJTRnNMdWVzaGhwaG82anBLemVuY0tNcG5iT0NOOUl6YnQ3VE02Tk85ZkZ6TG53cDd2RUMtVDIyYjJuTnQ5SXQ0TUhmZWhoc0xLLUpNOE9xN2tZbw?oc=5",
+        "published_at": "2026-12-22T19:53:03+09:00",
+        "id": "url:9bef9c2e5ac201be359a",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "4일 연속 이어진 주가 상승 이후 미 지수 선물 시장은 혼조세를 보이며 숨고르기에 들어갔습니다. 이러한 흐름 속에 엔비디아(NVDA), 오라클(ORCL), 인텔(INTC), 바이킹 테라퓨틱스(VKTX) 등 주요 개별 종목들이 시장의 집중 조명을 받고 있습니다. 랠리 이후 종목별 차별화 장세가 펼쳐질지 주목됩니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "sources": {
     "pre_market": [
@@ -6641,5 +6702,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-22T22:36:36+09:00"
+  "news_synced_at": "2026-12-22T23:50:49+09:00"
 }
