@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T16:53:54+09:00",
+  "updated_at": "2026-12-22T17:04:28+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3335,19 +3335,19 @@
   },
   "key_news": [
     {
-      "headline": "코스피, 美 반도체 규제 여파에 5200선 붕괴…외인 1조 매도",
-      "summary": "미국의 대중국 반도체 수출 통제 강화 우려와 외국인의 대규모 매도세로 인해 코스피가 2.21% 하락하며 5200선을 내주었습니다. 삼성전자와 SK하이닉스 등 반도체 대형주가 일제히 급락하며 지수 하락을 주도했습니다.",
-      "impact_tag": "반도체",
-      "source_title": "코스피, 美 기술주 약세에 반도체주 부진…2.21% 하락 마감",
-      "url": "http://www.paxetv.com/news/articleView.html?idxno=290092",
-      "press": "paxetv.com",
-      "published_at": "2026-12-22T16:52:00+09:00",
+      "headline": "美 반도체 수출통제법 여파, 코스피 2.21% 급락하며 5200선 붕괴",
+      "summary": "미국의 대중국 반도체 수출통제법 강화 조치로 인해 삼성전자와 SK하이닉스 등 반도체 대형주가 급락하며 코스피가 2.21% 하락한 5,173.41에 마감했습니다. 외국인의 13거래일 연속 순매도세가 지수 하락을 주도하며 투자 심리가 크게 위축되었습니다.",
+      "impact_tag": "반도체|미국증시|수급",
+      "source_title": "[KDF 시황 ] 코스피 , 미 반도체 규제법 여파에 2%대 하락… 외국인 13거래...",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192657",
+      "press": "kdfnews.com",
+      "published_at": "2026-12-22T17:00:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "우주항공 테마 강세 속 AP위성 상한가 기록 등 급등",
-      "summary": "글로벌 우주 개발 경쟁과 산업 성장 기대감이 부각되면서 우주항공 관련 종목들에 강한 매수세가 유입되었습니다. 특히 AP위성이 종가 기준 상한가를 기록하는 등 관련 섹터가 높은 상승세를 나타냈습니다.",
-      "impact_tag": "강세섹터",
+      "headline": "우주항공 테마 강세 지속, AP위성 등 관련주 급등세",
+      "summary": "글로벌 우주 개발 경쟁과 스페이스X 발사 확정 등 산업 성장 기대감이 부각되며 우주항공 관련주가 강세를 보였습니다. 특히 AP위성은 상한가를 기록하는 등 시장의 하락세 속에서도 독보적인 상승 탄력을 나타냈습니다.",
+      "impact_tag": "강세섹터|특징주",
       "source_title": "[ 오늘 의 특징주 ] 삼성에피스홀딩스·AP위성·주성엔지니어링",
       "url": "https://www.bigtanews.co.kr/article/view/big202612220020",
       "press": "bigtanews.co.kr",
@@ -3355,33 +3355,33 @@
       "session": "본장"
     },
     {
-      "headline": "반도체 휘청인 코스피, 방산·자동차株가 하락 방어",
-      "summary": "미국발 규제로 반도체 투톱이 큰 폭으로 하락한 가운데, 자동차와 방산 업종은 상대적으로 견조한 흐름을 보였습니다. 지수 전반의 약세 속에서도 일부 업종이 방어력을 발휘하며 순환매 장세를 형성했습니다.",
-      "impact_tag": "특징주",
-      "source_title": "[ 마감시황 ]美 반도체 수출규제에 삼전닉스 '휘청'…자동차·방산株만 웃...",
-      "url": "https://www.ajunews.com/view/20261222153215777",
-      "press": "ajunews.com",
-      "published_at": "2026-12-22T15:58:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "강달러 기조 속 외국인 13일째 이탈…국내 증시 수급 악화",
-      "summary": "강달러 기조가 이어지는 가운데 외국인 투자자가 장기간 순매도세를 지속하며 국내 증시의 하방 압력을 가중시켰습니다. 개인의 매수세에도 불구하고 외국인 수급 공백으로 인해 지수의 변동성이 확대되었습니다.",
-      "impact_tag": "수급",
-      "source_title": "[기획] 강달러·외인 12일째 이탈…고금리에 흔들리는 증시 ·환율",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2034110",
-      "press": "m-i.kr",
-      "published_at": "2026-12-22T14:50:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "산타랠리 기대 꺾인 증시…美 PCE 물가 지표가 최대 분수령",
-      "summary": "코스피가 급락세를 보인 가운데 오는 23일 발표될 미국 11월 PCE 물가 지표가 연말 증시의 향방을 가를 최대 변수로 떠올랐습니다. 물가 지표와 연준의 통화정책 경계감이 겹치며 투자자들의 관망세가 짙어지고 있습니다.",
-      "impact_tag": "거시경제",
+      "headline": "연말 증시 변동성 확대, 美 11월 경제지표 발표 앞두고 관망세",
+      "summary": "산타랠리 기대감이 약화된 가운데, 시장은 23일 발표될 미국 11월 경제지표를 연말 증시의 최대 분수령으로 주목하고 있습니다. 외국인 수급 부진과 대외 불확실성이 겹치며 지수의 상방 돌파가 제한적인 흐름을 보이고 있습니다.",
+      "impact_tag": "거시경제|미국증시|수급",
       "source_title": "'산타랠리' 대신 롤러 코스피…2.5%대 급락 중",
       "url": "https://n.news.naver.com/mnews/article/648/0000053716?sid=101",
       "press": "news.bizwatch.co.kr",
       "published_at": "2026-12-22T13:57:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "외국인 수급 의존도 심화, 국내 증시 하방 압력 가중",
+      "summary": "외국인의 지속적인 '셀 코리아' 기조로 인해 국내 증시의 취약성이 드러나고 있습니다. 개인 투자자의 거래대금 급감과 맞물려 외국인 수급이 지수 향방을 결정짓는 핵심 변수로 작용하며 증시 변동성을 키우고 있습니다.",
+      "impact_tag": "수급|거시경제",
+      "source_title": "외국인 , 220조 매도...상반기엔 개미, 하반기엔 자사주가 방어했다",
+      "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261714",
+      "press": "insightkorea.co.kr",
+      "published_at": "2026-12-22T15:36:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "일양약품 등 일부 특징주, 차익실현 매물 출회에 급락",
+      "summary": "치료제 처방 범위 확대 기대감으로 전날 급등했던 일양약품이 차익실현 매물 출회로 9%대 하락했습니다. 시장 전반의 하락세 속에서 단기 급등했던 종목들을 중심으로 변동성이 커지며 투자자들의 주의가 요구됩니다.",
+      "impact_tag": "특징주|수급",
+      "source_title": "[ 특징주 ] '놀텍' 처방 범위 확대 기대에도…일양약품, 차익실현에 9%↓",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907686",
+      "press": "newsworks.co.kr",
+      "published_at": "2026-12-22T14:10:00+09:00",
       "session": "장중"
     }
   ],
@@ -5775,6 +5775,111 @@
         "stage_badge": "본장",
         "ai_summary": "미국의 반도체 수출 통제 강화 여파로 반도체주 심리가 위축되며 코스피 5,200선이 붕괴됐다. 외국인은 13거래일째 매도세를 지속한 반면, 개인은 1조 3,664억원을 순매수했고 코스닥도 1.97% 하락했다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yonhapnewstv.co.kr",
+        "title": "코스피 , 5,170선 하락 마감 …반도체주 흔들",
+        "description": "코스닥 지수도 떨어져 740선에서 장을 마쳤습니다. 자세한 마감 시황 취재기자 연결해 알아봅니다. 이화영 기자. [기자] 네, 을지로 하나은행 딜링룸에 나와 있습니다. 오늘(22일) 코스피 는 장중 낙폭을 키우며 5...",
+        "url": "https://n.news.naver.com/mnews/article/422/0000938843?sid=101",
+        "original_url": "http://www.yonhapnewstv.co.kr/news/MYH20261222170018MwM",
+        "published_at": "2026-12-22T17:01:00+09:00",
+        "id": "url:728159bd11c7a1da1d17",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피가 반도체주 약세와 함께 장중 낙폭을 키우며 5,170선으로 하락 마감했습니다. 코스닥 지수 또한 동반 하락하며 740선에서 장을 마쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kdfnews.com",
+        "title": "[KDF 시황 ] 코스피 , 미 반도체 규제법 여파에 2%대 하락… 외국인 13거래...",
+        "description": "이날 코스피 는 전 거래일보다 2.21% 내린 5173.41에 마감 했다. 외국인은 1조1357억원을 순매도해 13거래일... 코스닥 지수는 14.92포인트(1.97%) 내린 744.27에 마감 했다. 지수는 0.37포인트(0.05%) 오른 759.56에 출발했으나...",
+        "url": "http://www.kdfnews.com/news/articleView.html?idxno=192657",
+        "original_url": "http://www.kdfnews.com/news/articleView.html?idxno=192657",
+        "published_at": "2026-12-22T17:00:00+09:00",
+        "id": "url:d0e42107bd6bf1d391b3",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 대중국 반도체 규제 여파로 코스피가 전 거래일 대비 2.21% 하락한 5,173.41에 마감했습니다. 외국인은 1조 1,357억 원을 순매도하며 13거래일 연속 매도세를 이어갔고, 코스닥도 1.97% 하락했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "한양경제",
+        "title": "[마감시황] 코스피, 대중 반도체 수출규제 여파에 2.21% 하락…외국인·기관 매도 - 한양경제",
+        "description": "[마감시황] 코스피, 대중 반도체 수출규제 여파에 2.21% 하락…외국인·기관 매도 한양경제",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ScmxLNl9TSk43QVdOQWVVV0o2TmtVV2NHU0RPTF9pWU9GcldMaUJRMHNmTEc2ck1CM3NHSFREOVVDaGVpSmRBdThlaGx0REVmeml6eHpjOFJmY3BGa0ctQTRyV1ZFam5JM3ZfbmxySnVaUQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ScmxLNl9TSk43QVdOQWVVV0o2TmtVV2NHU0RPTF9pWU9GcldMaUJRMHNmTEc2ck1CM3NHSFREOVVDaGVpSmRBdThlaGx0REVmeml6eHpjOFJmY3BGa0ctQTRyV1ZFam5JM3ZfbmxySnVaUQ?oc=5",
+        "published_at": "2026-12-22T16:58:01+09:00",
+        "id": "url:bd5fcc3ab55f571014fd",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 대중 반도체 수출 규제 강화가 국내 증시에 악재로 작용하며 코스피가 2.21% 급락했습니다. 외국인과 기관의 동반 매도세가 지수 하락을 주도했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hanyangeconomy.com",
+        "title": "[ 마감시황 ] 코스피 , 대중 반도체 수출규제 여파에 2.21% 하락…외국인·...",
+        "description": "코스피 가 미국의 대중국 반도체 수출 규제 강화 여파와 외국인·기관의 동반 순매도에 하락했다. 반도체... 코스닥 도 전 거래일보다 14.92포인트(1.97%) 내린 744.27에 거래를 마쳤다. 장중 잠정치 기준 외국인과 기관은...",
+        "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80278",
+        "original_url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80278",
+        "published_at": "2026-12-22T16:58:00+09:00",
+        "id": "url:4a541bdcff0911dc8ff3",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 대중국 반도체 수출 규제 강화 조치로 인해 반도체 업종을 중심으로 투자 심리가 위축되었습니다. 외국인과 기관의 동반 순매도 여파로 코스피는 2.21%, 코스닥은 1.97% 하락 마감했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "polinews.co.kr",
+        "title": "[ 마감시황 ] 코스피 2.21% 급락, 5173.41 마감 …美 반도체 수출통제법 여...",
+        "description": "이날 코스피 시장에서는 상승 종목이 486개로 하락 종목(377개)보다 많았으며, 45개 종목은 보합에 머물렀다. 코스닥 지수는 전장보다 14.92포인트(1.97%) 내린 744.27에 마감 했다. 지수는 전장 대비 0.37포인트(0.05%) 오른...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751439",
+        "original_url": "https://www.polinews.co.kr/news/articleView.html?idxno=751439",
+        "published_at": "2026-12-22T16:57:00+09:00",
+        "id": "url:df8b0fd705bef5d14163",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국 반도체 수출통제법의 영향으로 코스피가 2.21% 하락한 5,173.41에 거래를 마쳤습니다. 코스닥 지수 역시 1.97% 내린 744.27을 기록하며 약세장을 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "shinailbo.co.kr",
+        "title": "[ 마감시황 ] 美 반도체 규제 우려·외인 '팔자'에… 코스피 , 하루 만에 520...",
+        "description": "코스닥 도 전 거래일 대비 14.92p(1.97%) 내린 744.27에 장을 마쳤다. 지수는 759.56으로 상승 출발해 장중 759.99까지 올랐지만 하락 전환하며 741.34까지 밀렸다. 이후 낙폭을 일부 줄이며 740선에서 마감 했다. 서울...",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098241",
+        "original_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098241",
+        "published_at": "2026-12-22T16:54:00+09:00",
+        "id": "url:ef031bbaefe69029d890",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 반도체 규제 우려와 외국인의 매도세가 겹치며 코스피가 5,200선 아래로 밀려났습니다. 코스닥 또한 장중 상승 전환을 시도했으나 결국 1.97% 하락하며 740선에서 마감했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "SBS Biz",
+        "title": "외국인 '셀 코리아' 계속…국내증시 수급 개선은 언제? [증시 인사이트] - SBS Biz",
+        "description": "외국인 '셀 코리아' 계속…국내증시 수급 개선은 언제? [증시 인사이트] SBS Biz",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fQ25kVmZFWllNay0xYkdzUk5UQnRpajh4QktiTzZqVTJsczF1aElQUTN6amJaOEVic25RNnpYT1Z6ZW1SZ2kwRUhqTGJlckl2dmtN0gFYQVVfeXFMTWkwNnF2OUJueG5mcHBhVzIxNExfSkpOQTJXVktyaGY2UjlQUlR2RzJuZzg5YjVaMFkyX21jcnQwcUlsQXdWYlpOWDJJazYzVkNUVllxWTVoZQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fQ25kVmZFWllNay0xYkdzUk5UQnRpajh4QktiTzZqVTJsczF1aElQUTN6amJaOEVic25RNnpYT1Z6ZW1SZ2kwRUhqTGJlckl2dmtN0gFYQVVfeXFMTWkwNnF2OUJueG5mcHBhVzIxNExfSkpOQTJXVktyaGY2UjlQUlR2RzJuZzg5YjVaMFkyX21jcnQwcUlsQXdWYlpOWDJJazYzVkNUVllxWTVoZQ?oc=5",
+        "published_at": "2026-12-22T16:00:00+09:00",
+        "id": "url:e7e0cca44c3b6c34ae2f",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인 투자자들의 지속적인 '셀 코리아' 현상이 국내 증시의 수급 불안을 가중시키고 있습니다. 대외적인 반도체 규제 이슈와 맞물려 시장의 수급 개선 시점에 대한 불확실성이 커지고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -5805,5 +5910,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-22T15:57:32+09:00"
+  "news_synced_at": "2026-12-22T17:04:28+09:00"
 }
