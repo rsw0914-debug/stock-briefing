@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T11:33:15+09:00",
+  "updated_at": "2026-12-22T11:52:45+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3642,54 +3642,54 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 대형 기술주 강세 속 4거래일 연속 상승",
-      "summary": "뉴욕증시가 빅테크 주도의 매수세에 힘입어 나흘 연속 상승하며 S&P500과 나스닥이 강세를 기록했습니다. 연말 산타랠리 기대감이 확산되는 가운데 주요 지수 상승은 글로벌 투자 심리를 지지하는 요인으로 작용했습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "뉴욕증시 , 기술주 반등에 나흘 연속 상승…S&P500 0.66%↑",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=890073",
-      "press": "gokorea.kr",
-      "published_at": "2026-12-22T10:52:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "美 대중 반도체 수출통제 법안 통과…국내 증시 타격",
-      "summary": "미 의회가 첨단 AI 반도체 수출통제 강화 법안을 통과시키면서 필라델피아 반도체 지수가 약세를 보였습니다. 이 여파로 삼성전자와 SK하이닉스 등 국내 대형 반도체주가 급락하며 코스피 지수에 하방 압력을 가했습니다.",
+      "headline": "美 대중 반도체 수출통제 강화에 삼전·하닉 급락…코스피 5,200선 위협",
+      "summary": "미국 하원의 대중국 AI 반도체 수출통제 강화 법안 통과 여파로 삼성전자와 SK하이닉스가 약세를 보였다. 이에 따라 코스피 지수가 5,200선 등락을 거듭하고 있으며 외국인의 13거래일 연속 순매도세가 가중되며 투자 심리가 냉각되고 있다.",
       "impact_tag": "반도체",
-      "source_title": "코스피, 美 반도체 수출통제법 통과에 개장초 1%대 약세(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016513171?sid=101",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-22T09:46:00+09:00",
+      "source_title": "美 대중 반도체 수출규제 강화에 삼전·하닉 '뚝'…코스피 장중 5200선 붕...",
+      "url": "https://n.news.naver.com/mnews/article/014/0005622897?sid=101",
+      "press": "fnnews.com",
+      "published_at": "2026-12-22T10:56:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "美 10년물 국채금리 5% 재돌파…거시경제 변동성 확대",
-      "summary": "미국 10년물 국채 금리가 5.02%를 다시 넘어어서며 고금리 장기화 우려와 함께 거시경제적 부담이 커지고 있습니다. 국채금리 상승은 글로벌 증시의 밸류에이션 압박과 외국인 수급 변동성을 높이는 핵심 요인입니다.",
-      "impact_tag": "거시경제",
-      "source_title": "미국 나스닥 25,000 돌파·S&P500 나흘째 상승에도 반도체 0.67% 하락…미 10년물 금리 5.02% 재돌파 - https://www.newscenterkorea.com/",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ISmNldHdiNkJJOWk4M2RMRDhXaWl4OVdPSjhKMlFKM0kzczdaVDNfX2kwTS11VVZoalhSbC12SDY0d0V3NmFxTnpOX1RQelB4QVNxX0ZuZDN3TFZSclRkc3RkaUNLS2t1N3l0MWNJcmhjZw?oc=5",
-      "press": "https://www.newscenterkorea.com/",
-      "published_at": "2026-12-22T09:02:49+09:00",
+      "headline": "뉴욕증시, 빅테크 주도 나흘 연속 상승…나스닥 2만5천선 회복",
+      "summary": "알파벳과 메타 등 주요 빅테크 종목이 상승을 이끌며 뉴욕증시 3대 지수가 나흘 연속 오름세로 마감했다. 연말 산타랠리 기대감이 부각되며 나스닥 지수가 2만 5천 선을 회복했으나 미 국채 10년물 금리가 5%대를 상회하는 등 거시경제 부담은 여전하다.",
+      "impact_tag": "미국증시",
+      "source_title": "산타 랠리 시동 거나…3대 지수 동반 상승 [뉴욕 증시 ]",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110499?sid=101",
+      "press": "mk.co.kr",
+      "published_at": "2026-12-22T09:43:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "외국인 13거래일째 순매도…코스피 수급 불안 지속",
-      "summary": "미국의 반도체 규제와 고금리 부담이 겹치면서 외국인 투자자들이 13거래일 연속 매도 우위를 지속했습니다. 수급 측면의 지속적인 이탈이 국내 증시의 상단을 제한하고 지수 변동성을 확대시키는 원인이 되고 있습니다.",
+      "headline": "국민연금 국내주식 비중 20.8% 하락…31조원 매수 여력 확보",
+      "summary": "국민연금의 국내 주식 비중이 20.8% 수준으로 하락한 것으로 추정되면서 약 31조 원의 추가 매수 여력이 발생했다. 외국인 매도세 속에서 연기금의 자금 집행 여력이 향후 국내 증시의 변동성을 완화할 핵심 수급 변수로 부각되고 있다.",
       "impact_tag": "수급",
-      "source_title": "외국인 13거래일째 ‘팔자’…美 반도체 수출 규제 우려에 코스피 1%대 ...",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740165?sid=101",
-      "press": "biz.heraldcorp.com",
-      "published_at": "2026-12-22T09:55:00+09:00",
-      "session": "장전"
+      "source_title": "국민연금 국내 주식 비중 20.8%로 하락 추정…31조원 매수 여력에 증시 주...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751371",
+      "press": "polinews.co.kr",
+      "published_at": "2026-12-22T09:58:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "코스피 배당락 앞두고 산타랠리 및 수급 반등 주시",
-      "summary": "코스피가 연말 배당락을 앞두고 산타랠리 기대감과 기관 리밸런싱 수급 유입 가능성 사이에서 등락을 거듭하고 있습니다. 향후 발표될 경제 지표와 외국인 수급 변화가 연말 증시의 방향성을 결정할 전망입니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "코스피 ‘배당락’ 딛고 산타랠리 기대감",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740257?sid=101",
-      "press": "biz.heraldcorp.com",
-      "published_at": "2026-12-22T11:14:00+09:00",
+      "headline": "정부, 장기투자 유도·부실기업 퇴출로 내년 증시 체질 개선 추진",
+      "summary": "정부가 내년 국내 자본시장의 체질 개선을 위해 장기 투자 유도와 부실기업 퇴출 조치를 동시 추진한다. 외국인 투자자의 시장 접근성을 제고함으로써 MSCI 선진국 지수 편입 기반을 다지고 시장 경쟁력을 한층 강화할 계획이다.",
+      "impact_tag": "정책",
+      "source_title": "[2027 경방] 장기투자엔 당근, 부실기업엔 채찍…정부, 내년 증시 체질개...",
+      "url": "https://n.news.naver.com/mnews/article/119/0003169144?sid=101",
+      "press": "dailian.co.kr",
+      "published_at": "2026-12-22T10:35:00+09:00",
       "session": "장중"
+    },
+    {
+      "headline": "빅테크 AI 차입 1조달러 육박…전력망·ESS 강세 섹터 부각",
+      "summary": "글로벌 기술기업들의 AI 관련 차입 규모가 내년 1조 달러에 육박할 것으로 전망되는 가운데 데이터센터 및 전력 인프라 투자 경쟁이 가열되고 있다. 이에 따라 데스틴파워 상장 효과와 맞물려 고체산화물 연료전지(SOFC)와 ESS 테마가 급등세를 주도했다.",
+      "impact_tag": "강세섹터",
+      "source_title": "세계 기술기업 AI 차입 내년 1조달러 육박…미 금리 상승·데이터센터 과...",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010008967",
+      "press": "asiatoday.co.kr",
+      "published_at": "2026-12-22T08:46:00+09:00",
+      "session": "장전"
     }
   ],
   "news": {
@@ -5345,6 +5345,36 @@
         "stage_badge": "장중",
         "ai_summary": "일양약품이 자체 개발한 위식도역류질환 치료제 '놀텍'의 임상 3상 결과가 입증되면서 주가가 전일 대비 24.96% 급등했다. 이번 임상 성공은 해당 치료제의 효능과 안전성을 재확인한 것으로, 향후 시장 점유율 확대 및 매출 성장에 긍정적인 영향을 미칠 것으로 전망된다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstnt.com",
+        "title": "[특징주] 브리핑] 외국인 DB· 기관 엠비디 순매수…기아 동반 매수",
+        "description": "22일 오전 국내 증시 에서 키움증권 창구를 통한 장중 수급 을 집계한 결과, 외국인 은 DB와 메타바이오메드, 기관 은 엠비디와 지씨지놈을 순매수 상위권에 올렸다. 기아가 외국인 과 기관 의 동반 순매수 상위...",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=735352",
+        "original_url": "https://www.newstnt.com/news/articleView.html?idxno=735352",
+        "published_at": "2026-12-22T11:34:00+09:00",
+        "id": "url:f157c96d2678eb087176",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "22일 오전 국내 증시 키움증권 장중 수급에 따르면, 외국인은 DB와 메타바이오메드를, 기관은 엠비디와 지씨지놈을 각각 순매수 상위권에 올렸다. 특히 기아는 외국인과 기관의 동반 순매수 상위 종목에 이름을 올리며 주목받았다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "뉴스티앤티",
+        "title": "[특징주] 브리핑] 외국인 DB·기관 엠비디 순매수…기아 동반 매수 - 뉴스티앤티",
+        "description": "[특징주] 브리핑] 외국인 DB·기관 엠비디 순매수…기아 동반 매수 뉴스티앤티",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00SXhFd3FRQzVyYW02ZVVqXzdxUVV5NTBITkR0cXlUXzB6WTdRSHYxZWFjM1hvQjRmVEJoUFdnYXJ6RGRVSjZEbE0xUC03MDE0cUJQRk16eVVHLVJqUzVkQVZjVkF1d0lmTkE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00SXhFd3FRQzVyYW02ZVVqXzdxUVV5NTBITkR0cXlUXzB6WTdRSHYxZWFjM1hvQjRmVEJoUFdnYXJ6RGRVSjZEbE0xUC03MDE0cUJQRk16eVVHLVJqUzVkQVZjVkF1d0lmTkE?oc=5",
+        "published_at": "2026-12-22T11:32:57+09:00",
+        "id": "url:3f78c20d2366c66ba67f",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시 장중 수급 집계 결과 외국인과 기관의 주요 순매수 종목이 공개됐다. 외국인은 DB 등을, 기관은 엠비디 등을 매수했으며 기아는 양측 모두에게 동반 매수세를 기록했다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -5376,5 +5406,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-22T10:58:17+09:00"
+  "news_synced_at": "2026-12-22T11:52:45+09:00"
 }
