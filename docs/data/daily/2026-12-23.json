@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T14:47:07+09:00",
+  "updated_at": "2026-12-23T15:56:38+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3594,54 +3594,54 @@
   },
   "key_news": [
     {
-      "headline": "코스피 5300선 돌파…외국인 13거래일 만에 순매수",
-      "summary": "미국 반도체 악재에도 불구하고 외국인이 13거래일 만에 매수세로 전환하고 기관이 동반 매수에 나서며 코스피가 5300선을 돌파했다. 반도체주가 강하게 반등하며 지수 상승을 견인했으나, 오후 들어 일부 상승폭을 반납하며 숨 고르기에 들어갔다.",
+      "headline": "코스피, 기관 9596억 순매수에 5223선 마감",
+      "summary": "반도체 수출통제 우려에도 불구하고 기관의 9,596억 원 대규모 순매수 유입에 힘입어 코스피는 0.97% 오른 5223.44로 상승 마감했습니다. 반면 코스닥은 소폭 하락하며 양 시장 간의 엇갈린 흐름이 나타났습니다.",
       "impact_tag": "미국증시",
-      "source_title": "코스피 5,300선 돌파… 외국인 13거래일 매도 행진 끊고 반도체株 반등",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=854478",
-      "press": "jemin.com",
-      "published_at": "2026-12-23T11:36:00+09:00",
-      "session": "장중"
+      "source_title": "[ 마감 시황 ] 코스피 , 상승 마감 … 코스닥 은 하락",
+      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34170",
+      "press": "fieldnews.kr",
+      "published_at": "2026-12-23T15:42:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "美 대중 반도체 규제 여파 속 희귀금속 테마 급등",
-      "summary": "미국의 대중국 반도체 수출통제 강화 조치와 미국 희토류 관련 주가의 급등세에 힘입어 국내 희귀금속 테마가 강세를 보였다. 노바텍과 유니온머티리얼 등 관련 종목들이 연일 급등하며 투자심리를 크게 자극했다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 노바텍, 미국 희토류주 급등·국내 희귀금속 테마 강세에 12%대...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306799",
-      "press": "widedaily.com",
-      "published_at": "2026-12-23T13:54:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "한미 원전 협력 강화 및 해체 시장 기대감에 원전주 급등",
-      "summary": "한미 원전 협력과 방사선 관리 및 원전 해체 시장에 대한 기대감이 유입되며 관련 테마가 큰 폭으로 상승했다. 오르비텍과 한전기술 등 원자력 및 풍력 관련 종목들로 매수세가 집중되며 테마 전반의 강세를 이끌었다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 오르비텍, 한미 원전 협력· 해체 시장 기대감에 하루 만에 급반...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306785",
-      "press": "widedaily.com",
-      "published_at": "2026-12-23T09:46:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "연말 대주주 양도세 회피 매물 경계감과 수급 변동성",
-      "summary": "연말 국내 증시 폐장을 앞두고 대주주 양도소득세 과세를 피하기 위한 주식 매도 시한이 다가오며 시장의 경계감이 높아지고 있다. 외국인의 장기 순매도 흐름과 맞물려 연말 수급 변동성에 대한 주의가 요구되고 있다.",
-      "impact_tag": "수급",
-      "source_title": "대주주 양도세 회피 매물 경계…연말 증시 수급 변수는",
-      "url": "https://www.mediapen.com/news/view/1146694",
-      "press": "mediapen.com",
-      "published_at": "2026-12-23T11:36:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "뉴욕증시 반도체 규제 하락 및 국제유가·환율 동향",
-      "summary": "미 의회의 대중국 AI 반도체 규제와 엔비디아 신용등급 강등 여파로 뉴욕증시가 하락 마감한 가운데 원/달러 환율은 1330원대 중후반에서 등락했다. 원자재 시장에서는 WTI 국제유가가 상승세를 보이며 글로벌 거시경제 지표에 영향을 미쳤다.",
+      "headline": "뉴욕증시, 반도체 규제 및 엔비디아 강등 하락",
+      "summary": "미 의회의 대중국 반도체 수출통제 강화 법안 통과와 엔비디아 신용등급 강등 여파로 뉴욕증시 주요 지수가 일제히 하락했습니다. 이로 인해 국내 증시 초반 투자심리가 위축되었으나 저가 매수세가 유입되며 지수 방어력을 시험했습니다.",
       "impact_tag": "거시경제",
-      "source_title": "원달러 환율 1339.3원 마감…WTI 3.27%↑, 국제 금 0.79%↓",
-      "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39022",
-      "press": "junggi.co.kr",
-      "published_at": "2026-12-23T10:12:00+09:00",
+      "source_title": "뉴욕 증시 , 반도체 규제·엔비디아 강등에 하락… 나스닥 1.08%↓",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=890225",
+      "press": "gokorea.kr",
+      "published_at": "2026-12-23T10:34:00+09:00",
       "session": "장전"
+    },
+    {
+      "headline": "미중 갈등 및 반도체 규제에 희귀금속 테마 급등",
+      "summary": "미국의 대중국 반도체 수출통제 강화와 미·중 갈등 재점화 우려 속에서 비중국 희토류 공급망 관련주들이 연일 강세를 보였습니다. 유니온머티리얼이 상한가를 기록하는 등 희귀금속 테마 전반으로 매수세가 강하게 유입되었습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 현대비앤지스틸, 희토류 테마 매수세 유입에 급등 ...영구자석...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306794",
+      "press": "widedaily.com",
+      "published_at": "2026-12-23T11:24:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "원전 투자 확대 및 해체 테마 동반 상승세",
+      "summary": "글로벌 빅테크의 원전 투자 확대와 국제유가 상승의 영향으로 한전기술 등 원전 관련 종목들이 동반 급등했습니다. 특히 한미 원전 협력과 맞물린 원자력발전소 해체 테마에 기대감이 유입되며 시장의 주목을 받았습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 한전기술, 원전·풍력 테마 매수세 유입에 급등...원전 전주기...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306795",
+      "press": "widedaily.com",
+      "published_at": "2026-12-23T11:24:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "외국인 14거래일 만에 순매수 전환하며 반등",
+      "summary": "그동안 매도 공세를 지속하던 외국인 투자자가 14거래일 만에 매수 우위로 돌아서며 코스피의 2%대 상승세를 이끌었습니다. 기관의 동반 매수세와 맞물려 지수가 5280선에 도달하는 등 수급 여건이 단기적으로 개선되었습니다.",
+      "impact_tag": "수급",
+      "source_title": "14거래일 만에 돌아온 외국인… 코스피 2%대 상승세 [ 시황 ]",
+      "url": "https://n.news.naver.com/mnews/article/119/0003169699?sid=101",
+      "press": "dailian.co.kr",
+      "published_at": "2026-12-23T10:11:00+09:00",
+      "session": "본장"
     }
   ],
   "news": {
@@ -5539,7 +5539,173 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "gukjenews.com",
+        "title": "\"삼성전자 웃었다\"...반도체 수출통제 우려 속 코스피 상승 마감",
+        "description": "수급 을 보면 기관 이 9596억 원을 순매수하며 지수 상승을 주도했다. 반면 개인은 9839억 원, 외국인 은 30억... 예상치를 웃돌 경우 금리 인하 기대감이 후퇴해 다음 날 국내 증시 방향성을 가를 핵심 변수가 될 전망이다.",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791241",
+        "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3791241",
+        "published_at": "2026-12-23T15:54:00+09:00",
+        "id": "url:b1a770b3d690bcca9157",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "반도체 수출통제 우려 속에서도 기관의 9,596억 원 순매수에 힘입어 코스피가 상승 마감했습니다. 개인은 9,839억 원을 순매도했으며, 향후 금리 인하 기대감 관련 지표가 국내 증시의 핵심 변수가 될 전망입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "m-i.kr",
+        "title": "반도체 주춤하자 원전·희토류로... 코스피 5200선 회복 [ 마감시황 ]",
+        "description": "매일일보 = 정수연 기자 | 코스피 가 기관의 대규모 매수와 원전·건설·희토류주 강세에 힘입어 하루 만에... 코스닥 은 전 거래일보다 3.74p(0.50%) 내린 740.53에 마감 했다. 서울 외환시장에서 원/달러 환율은 전...",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2034777",
+        "original_url": "https://www.m-i.kr/news/articleView.html?idxno=2034777",
+        "published_at": "2026-12-23T15:52:00+09:00",
+        "id": "url:49378fec333e01510aa9",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "반도체 업종이 주춤한 가운데 원전, 건설, 희토류 관련주가 강세를 보이며 코스피가 5200선을 회복했습니다. 반면 코스닥은 0.50% 하락한 740.53에 마감했고, 서울 외환시장에서 원달러 환율이 변동성을 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "매일일보",
+        "title": "반도체 주춤하자 원전·희토류로...코스피 5200선 회복 [마감시황] - 매일일보",
+        "description": "반도체 주춤하자 원전·희토류로...코스피 5200선 회복 [마감시황] 매일일보",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OcmhaQl9wNzJHak9nVFZ5T2hHU1VTTlpfZ1k0cFFkQjhBVTd1UWU5ZHdMRGJoRm9wR3huSGtyOU5DMV9iWE1xdzlNSWpLNlY4TUk4SFg3UjRvcmI5TnZQR01FTlM?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OcmhaQl9wNzJHak9nVFZ5T2hHU1VTTlpfZ1k0cFFkQjhBVTd1UWU5ZHdMRGJoRm9wR3huSGtyOU5DMV9iWE1xdzlNSWpLNlY4TUk4SFg3UjRvcmI5TnZQR01FTlM?oc=5",
+        "published_at": "2026-12-23T15:50:23+09:00",
+        "id": "url:739decd358e24c184aa6",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "반도체 주춤세에 대응하여 원전 및 희토류 관련 종목으로 매수세가 유입되면서, 코스피가 5200선을 회복하며 마감시황을 형성했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hankyung.com",
+        "title": "기관 1조 쓸어담자 코스피 5220선 회복… 외국인 은 14일째 '팔자'",
+        "description": "수급 에서는 기관 의 매수세가 두드러졌다. 유가증권시장에서 기관 은 9596억원어치를 순매수했다. 반면 개인과 외국인 은 각각 9839억원, 30억원어치를 순매도했다. 외국인 은 14거래일 연속 순매도 행진을 이어갔지만...",
+        "url": "https://n.news.naver.com/mnews/article/015/0005369000?sid=101",
+        "original_url": "https://www.hankyung.com/article/2026122382436",
+        "published_at": "2026-12-23T15:44:00+09:00",
+        "id": "url:0f19f30440fdb3adbcf6",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "기관이 9,596억 원어치를 쓸어 담으며 코스피 지수가 5220선을 회복했습니다. 반면 개인은 9,839억 원, 외국인은 30억 원어치를 순매도하며 외국인은 14거래일 연속 매도 행진을 이어갔습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fieldnews.kr",
+        "title": "[ 마감 시황 ] 코스피 , 상승 마감 … 코스닥 은 하락",
+        "description": "코스피 는 상승, 코스닥 은 하락 마감 했다. 23일 코스피 는 전 거래일보다 50.03포인트(0.97%) 오른 5223.44로 마감 했다. 코스닥 은 전 거래일보다 3.74포인트(0.50%) 내린 740.53으로 장을 마쳤다. 지난 22일 뉴욕...",
+        "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34170",
+        "original_url": "http://www.fieldnews.kr/news/articleView.html?idxno=34170",
+        "published_at": "2026-12-23T15:42:00+09:00",
+        "id": "url:284e317eeac8ab129462",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "23일 코스피는 전 거래일 대비 50.03포인트(0.97%) 상승한 5223.44로 마감한 반면, 코스닥은 3.74포인트(0.50%) 내린 740.53으로 장을 마쳐 양 시장의 희비가 엇갈렸습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "joseilbo.com",
+        "title": "코스피, '美 반도체 쇼크'에도 0.97% 오른 5220선 마감…코스닥은 약세",
+        "description": "전날까지 13거래일 연속 매도세를 이어온 외국인 이 장중 매수 우위로 돌아서고 기관 의 매수세가... 한편, 미국의 반도체 규제와 지정학적 불확실성이 해소되지 않은 가운데 외국인 수급 의 지속성이 증시 반등의...",
+        "url": "https://n.news.naver.com/mnews/article/123/0002396825?sid=101",
+        "original_url": "http://www.joseilbo.com/news/news_read.php?uid=582494&class=53&grp=",
+        "published_at": "2026-12-23T15:40:00+09:00",
+        "id": "url:77ec33bff783e3e518fa",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 반도체 규제와 지정학적 불확실성에도 불구하고 코스피는 기관과 외국인의 수급 개선에 힘입어 0.97% 오른 5220선으로 마감했습니다. 다만 외국인 수급의 지속성이 향후 증시 반등의 주요 과제로 남았습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "viva100.com",
+        "title": "[ 마감시황 ] 코스피 , 기관 순매수에 5220선 회복… 코스닥 은 하락",
+        "description": "코스닥 은 반도체 소재·부품·장비주 약세에 하락 마감 했다. 23일 한국거래소에 따르면 코스피 는 전 거래일 대비 50.03포인트(0.97%) 오른 5223.44에 거래를 마쳤다. 지수는 전장보다 0.53% 오른 5200.64에 출발해 장중...",
+        "url": "https://www.viva100.com/article/20261223500962",
+        "original_url": "https://www.viva100.com/article/20261223500962",
+        "published_at": "2026-12-23T15:38:00+09:00",
+        "id": "url:2e9e3b6508a70a56d646",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스닥은 반도체 소부장주 약세로 하락 마감한 반면, 코스피는 기관의 순매수 유입에 힘입어 전장 대비 0.97% 오른 5223.44에 거래를 마쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wikitree.co.kr",
+        "title": "코스피 5223.44 상승 마감… 기관 9596억원 순매수에 코스닥은 하락",
+        "description": "23일 국내 증시 는 유가증권시장과 코스닥시장의 희비가 엇갈리며 마감했다. 코스피는 기관 투자자의 대규모 매수세에 힘입어 5223.44로 상승 마감했으며, 코스닥은 외국인 과 기관 의 동반 매도세 속에...",
+        "url": "https://www.wikitree.co.kr/articles/1185813",
+        "original_url": "https://www.wikitree.co.kr/articles/1185813",
+        "published_at": "2026-12-23T15:38:00+09:00",
+        "id": "url:9ac066e108e51fa3dfd8",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "23일 국내 증시는 유가증권시장의 상승과 코스닥의 하락으로 엇갈린 결과를 보였습니다. 코스피는 기관의 9,596억 원 순매수로 5223.44에 상승 마감했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "브릿지경제",
+        "title": "[마감시황] 코스피, 기관 순매수에 5220선 회복…코스닥은 하락 - 브릿지경제",
+        "description": "[마감시황] 코스피, 기관 순매수에 5220선 회복…코스닥은 하락 브릿지경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yQ19JUkdyS3AzTnJkTkNKLW1rb1FSS2dtck80dlhxYjBmYWx5a3IyejhMbnIzTGVwNjdFY2ZZekRJbDcwRmdISDhJTVZfcjF2RzN2SGRaY0RoUQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yQ19JUkdyS3AzTnJkTkNKLW1rb1FSS2dtck80dlhxYjBmYWx5a3IyejhMbnIzTGVwNjdFY2ZZekRJbDcwRmdISDhJTVZfcjF2RzN2SGRaY0RoUQ?oc=5",
+        "published_at": "2026-12-23T15:37:00+09:00",
+        "id": "url:6f1e3f58330690bbc0a7",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "기관의 대규모 순매수세에 힘입어 코스피가 5220선을 회복하며 상승 마감한 반면, 코스닥 지수는 약세로 장을 마쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "dailian.co.kr",
+        "title": "14거래일 만에 돌아온 외국인… 코스피 2%대 상승세 [ 시황 ]",
+        "description": "한국거래소에 따르면, 이날 오전 9시 52분 코스피 지수는 전 거래일 대비 107.91포인트(2.09%) 오른 5281.32를... 같은시각 코스닥 지수는 전장보다 1.15포인트(0.15%) 내린 743.12를 나타내고 있다. 지수는 전 거래일보다...",
+        "url": "https://n.news.naver.com/mnews/article/119/0003169699?sid=101",
+        "original_url": "https://www.dailian.co.kr/news/view/1730956/?sc=Naver",
+        "published_at": "2026-12-23T10:11:00+09:00",
+        "id": "url:e7c026b31e25527c00c0",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인이 14거래일 만에 매수 우위로 돌아선 가운데 코스피 지수가 2%대 상승세를 기록하며 5281선에 도달했습니다. 반면 코스닥 지수는 소폭 하락세를 나타냈습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mt.co.kr",
+        "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변... 코스피 2% 반등",
+        "description": "간밤 뉴욕증시 3대지수가 하락 마감 했지만 외국인 순매수로 수급이 개선되며 코스피 상승을 견인했다.... 코스닥 은 혼조세다. 전 거래일 대비 1.38포인트(0.19%) 오른 745.65에 출발한 코스닥 은 오전 9시20분 0.27포인트...",
+        "url": "https://n.news.naver.com/mnews/article/008/0005459248?sid=101",
+        "original_url": "https://www.mt.co.kr/stock/2026/12/23/2026122309350417191",
+        "published_at": "2026-12-23T09:42:00+09:00",
+        "id": "url:2406da485e2a043feb18",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "뉴욕증시 하락 마감에도 불구하고 외국인의 순매수 전환이 K주식 수급을 개선시키며 코스피의 2%대 반등을 견인했습니다. 코스닥은 혼조세를 보이며 출발했습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
@@ -5568,5 +5734,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-23T14:47:07+09:00"
+  "news_synced_at": "2026-12-23T15:56:38+09:00"
 }
