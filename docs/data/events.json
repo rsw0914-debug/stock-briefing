@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:00:41+09:00",
+  "updated_at": "2026-12-23T21:04:24+09:00",
   "count": 144,
   "events": [
     {
@@ -831,7 +831,7 @@
       "title": "길리어드 사이언스 Anito-cel PDUFA 결정 내용 보기",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "길리어드 사이언스 Anito-cel PDUFA 결정 길리어드 사이언스 Anito-cel PDUFA 결정 서비스/제품 출시 서비스/제품 출시",
+      "description": "길리어드 사이언스 Anito-cel PDUFA 결정 길리어드 사이언스 Anito-cel PDUFA 결정 허가·승인 허가·승인",
       "url": "https://www.ant.wiki/schedule/event/schedevt_178202a0d9e2b1bb015371cd?d=2026-12-23",
       "origin": "antwiki"
     },
@@ -901,10 +901,10 @@
     },
     {
       "date": "2026-12-24",
-      "title": "미국 증시 크리스마스 이브 조기 폐장",
+      "title": "미국 증시 크리스마스이브 조기 폐장",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "크리스마스 이브를 맞아 미국 뉴욕 증시가 오후 1시에 조기 폐장함.",
+      "description": "크리스마스이브를 맞아 미국 뉴욕증시가 오후 1시에 조기 폐장합니다.",
       "url": "https://www.etoday.co.kr/news/view/2663206",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-24-57b74c7aef2b"
@@ -958,7 +958,7 @@
       "title": "크리스마스 휴장",
       "category": "주요 이벤트",
       "importance": "high",
-      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장함.",
+      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장합니다.",
       "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-25-ddcd8d028f31"
@@ -981,7 +981,7 @@
       "title": "비아트리스, MR-107A-02 PDUFA 심사 결정 내용 보기",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "비 비아트리스 MR-107A-02 PDUFA 심사 결정 MR-107A-02 PDUFA 심사 결정 서비스/제품 출시 서비스/제품 출시",
+      "description": "비 비아트리스 MR-107A-02 PDUFA 심사 결정 MR-107A-02 PDUFA 심사 결정 허가·승인 허가·승인",
       "url": "https://www.ant.wiki/schedule/event/schedevt_c1809ca74352dc2f7021ce66?d=2026-12-27",
       "origin": "antwiki"
     },
