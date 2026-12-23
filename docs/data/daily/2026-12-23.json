@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T21:32:01+09:00",
+  "updated_at": "2026-12-23T23:49:41+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2853,54 +2853,54 @@
   },
   "key_news": [
     {
-      "headline": "기관 1조 순매수에 코스피 5,223 반등…코스닥은 0.5% 하락",
-      "summary": "기관 투자자가 9,596억 원을 순매수하며 코스피 지수가 전일 대비 0.97% 상승한 5,223.44에 마감했습니다. 반면 코스닥 지수는 수급 쏠림 현상과 반도체 업종의 약세로 0.50% 하락한 740.53을 기록하며 양 시장 간 차별화된 흐름을 보였습니다.",
-      "impact_tag": "수급|미국증시",
-      "source_title": "[ 마감시황 ] 코스피 , 기관 9596억 순매수에 0.97% 반등···5223.44 마감",
-      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806763",
-      "press": "weeklytoday.com",
-      "published_at": "2026-12-23T17:58:00+09:00",
+      "headline": "코스피, 기관 1조 순매수 및 5220선 회복",
+      "summary": "코스피 지수가 기관의 1조원대 순매수와 외국인 매수세 유입에 힘입어 0.97% 상승한 5223.44로 마감하며 5200선을 회복했습니다. 반면 코스닥은 하락세를 기록하며 양 시장 간 엇갈린 흐름이 나타났습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "코스피 , 0.97% 상승한 5,223 마감 …엔비디아 악재 뚫고 외국인 순매수",
+      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270033",
+      "press": "whitepaper.co.kr",
+      "published_at": "2026-12-23T18:16:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "미래대응기금 운용 개시…정책 자금 유입 기대감에 증시 방어",
-      "summary": "미래대응기금의 여유자금 위탁운용이 본격적으로 시작되면서 기관의 대규모 매수세가 유입되어 지수 하단을 지지했습니다. 정책 자금 투입에 따른 수급 개선 효과가 확인되면서 전날 급락했던 코스피의 반등을 견인하는 핵심 동력으로 작용했습니다.",
-      "impact_tag": "정책|수급",
-      "source_title": "코스피, 미래대응기금 투자 개시·외인 14일 만의 '사자'에 0.97% 반등…...",
-      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331170",
-      "press": "pointdaily.co.kr",
-      "published_at": "2026-12-23T16:56:00+09:00",
+      "headline": "미래대응기금 운용 개시와 기관 수급 유입",
+      "summary": "정부의 미래대응기금 여유자금 위탁운용이 첫날부터 개시되면서 대규모 기관 매수세를 견인했습니다. 이는 전일 급락세를 딛고 코스피가 반등하는 데 핵심적인 수급 요인으로 작용했습니다.",
+      "impact_tag": "수급",
+      "source_title": "삼성전자 1.06% 상승·SK하이닉스 0.42% 하락 마감",
+      "url": "http://www.kjdaily.com/article.php?aid=1798012052696231276",
+      "press": "kjdaily.com",
+      "published_at": "2026-12-23T16:50:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "중국 희토류 수출 제한 우려에 관련주 급등…고려아연 9%대 상승",
-      "summary": "중국의 희토류 수출 제한 조치 및 보복 우려가 부각되면서 희토류 및 핵심광물 관련 종목들이 강세를 보였습니다. 고려아연이 9%대 급등하는 등 관련 섹터로 매수세가 집중되며 반도체 등 기존 주도주가 주춤한 틈을 타 순환매 장세가 연출되었습니다.",
-      "impact_tag": "강세섹터|원자재",
+      "headline": "반도체 장비 수출규제 우려 속 원전·희토류 강세",
+      "summary": "미국의 대중국 반도체 장비 수출규제 강화 여파로 반도체 소부장주가 약세를 보였습니다. 반면 원전 및 희토류 관련 테마가 강세를 보이며 순환매 장세를 이끌었습니다.",
+      "impact_tag": "반도체",
+      "source_title": "삼전닉스 '뒷심 부족'…원전·희토류 덕에 코스피 0.97%↑[ 시황 종합]",
+      "url": "https://n.news.naver.com/mnews/article/421/0009362135?sid=101",
+      "press": "news1.kr",
+      "published_at": "2026-12-23T16:10:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "미국 PCE 물가 지표 발표 앞둔 글로벌 증시 관망",
+      "summary": "미국 인플레이션 지표 발표를 앞두고 다우 및 S&P 500 등 미 주가지수 선물이 혼조세와 관망세를 보였습니다. 글로벌 투자자들은 향후 연방준비제도의 통화정책 방향성을 가늠할 물가 데이터에 주목하고 있습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data — SPCX, ANT, KOD - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5",
+      "press": "Benzinga",
+      "published_at": "2026-12-23T22:40:00+09:00",
+      "session": "장후"
+    },
+    {
+      "headline": "중국 희토류 보복 우려 속 고려아연 등 관련주 급등",
+      "summary": "중국의 희토류 수출 제한 우려가 부각되면서 고려아연 등 관련 종목들이 강한 상승세를 기록했습니다. 미·중 공급망 갈등 리스크가 원자재 및 핵심광물 관련 섹터의 투자심리를 자극했습니다.",
+      "impact_tag": "원자재",
       "source_title": "[오늘의 주목주] '중국 희토류 보복 우려' 고려아연 주가 9%대 올라, 코스...",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455195",
       "press": "businesspost.co.kr",
       "published_at": "2026-12-23T17:22:00+09:00",
       "session": "본장"
-    },
-    {
-      "headline": "원전·방산주 강세…수출 통제 불확실성 속 대안 섹터 부상",
-      "summary": "미국의 대중국 반도체 수출 통제법 서명 등 지정학적 불확실성이 지속되는 가운데, 원전 및 방산 관련주가 시장의 대안 투자처로 부상하며 강세를 보였습니다. 특히 체코 원전 EU 승인 등 개별 호재가 더해지며 지수 상승을 뒷받침했습니다.",
-      "impact_tag": "강세섹터|정책",
-      "source_title": "코스피, 기관 1조원 순매수에 반등···원전·희토류주 강세 속 5220선 ...",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646674",
-      "press": "seoulfn.com",
-      "published_at": "2026-12-23T16:59:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "미국 CPI 발표 앞둔 글로벌 증시 관망세…AI 성장성 의구심 지속",
-      "summary": "미국 소비자물가지수(CPI) 발표를 앞두고 글로벌 증시가 신중한 흐름을 보이고 있습니다. 시장 일각에서는 AI 산업의 성장성에 대한 의구심이 여전히 해소되지 않아 향후 금리 정책 방향성과 물가 지표에 따른 변동성 확대 가능성이 제기됩니다.",
-      "impact_tag": "거시경제|미국증시",
-      "source_title": "Premarket: Global shares rise ahead of U.S. inflation data as AI doubts linger - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeWtFSnZqVTlyQXVFX3RQbmxCM203NE0tZDhDR3llVlZRY1Zlb0FkMXFKODNuLUl6Vm1IVlFQWm15MG1FZU1Jdng4ZEk4SW55VkpsajhPc05CdkRKZ25uSy15dVNBQnVqNFNFSGpYcmdzUUJaOFd2bWFRWTdBcjZ4LVcxcm9hVTFnRHZxNUFaa2NCSzNlRnJvdUdHS25wRkZvVXdSdkxjS1NoZGlXTXYwQ3B2TnFpbXo3U0FoRGlib3FWMG5qVE1RWHBVbm9McVpoaldWUWtRM0p2Z1REOE5MRVV6blc3SEFjOU1rVlJULWE?oc=5",
-      "press": "The Globe and Mail",
-      "published_at": "2026-12-23T19:15:05+09:00",
-      "session": "장후"
     }
   ],
   "news": {
@@ -5642,6 +5642,36 @@
         "stage_badge": "장후 신규",
         "ai_summary": "미국 소비자물가지수(CPI) 발표를 앞두고 글로벌 증시가 상승세를 보이고 있습니다. 다만 시장 일각에서는 인공지능(AI) 산업의 성장성에 대한 의구심이 여전히 해소되지 않은 상태입니다. 투자자들은 이번 물가 지표를 통해 향후 금리 정책 방향성을 가늠하며 신중한 태도를 유지하고 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Benzinga",
+        "title": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data — SPCX, ANT, KOD - Benzinga",
+        "description": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data — SPCX, ANT, KOD Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5",
+        "published_at": "2026-12-23T22:40:00+09:00",
+        "id": "url:3858041c84be7637d9a5",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "PCE 물가지수 발표를 앞두고 다우, S&P 500, 나스닥 100 지수 선물이 상승세를 보이고 있습니다. 투자자들은 향후 통화정책 향방을 가늠할 인플레이션 지표에 주목하며 관망세를 이어가고 있습니다. 주요 관심 종목 및 지수 관련 자산으로는 SPCX, ANT, KOD 등이 꼽힙니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Yahoo Finance",
+        "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus - Yahoo Finance",
+        "description": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdThUOE5fQWxwYncwSkt4alk1UG93anFFMFJkd0Z5cnBhSE9QX0dBcndPZDZjemhSXzFjU0NEbjgtcHVsTlpycU83RVVNdmx6U3AzWDJyeFZhb1F0UFE5dGxVcHlzeE1LQ3NJZzNPQ0NFTGtlNWtBRExxMkdMV2NXcUtTT2NMOVRLbXhnZlh6eU03WjU1TERVV0hR?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdThUOE5fQWxwYncwSkt4alk1UG93anFFMFJkd0Z5cnBhSE9QX0dBcndPZDZjemhSXzFjU0NEbjgtcHVsTlpycU83RVVNdmx6U3AzWDJyeFZhb1F0UFE5dGxVcHlzeE1LQ3NJZzNPQ0NFTGtlNWtBRExxMkdMV2NXcUtTT2NMOVRLbXhnZlh6eU03WjU1TERVV0hR?oc=5",
+        "published_at": "2026-12-23T20:08:50+09:00",
+        "id": "url:66d4996153a820a185f7",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "주요 인플레이션 지표 발표를 앞두고 미 주가지수 선물이 혼조세를 나타내고 있습니다. 물가 데이터 결과에 따른 시장 변동성 확대 가능성에 투자자들의 경계감이 높아진 상황입니다. 이러한 환경 속에서 엔비디아(NVDA), 팔란티어(PLTR), ANT, 시스코(CSCO) 등이 시장의 주요 관심 종목으로 부각되고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ]
   },
@@ -5724,5 +5754,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-23T21:12:31+09:00"
+  "news_synced_at": "2026-12-23T23:49:41+09:00"
 }
