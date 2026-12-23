@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T13:51:25+09:00",
+  "updated_at": "2026-12-23T14:47:07+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3594,38 +3594,28 @@
   },
   "key_news": [
     {
-      "headline": "美 반도체 악재 극복한 코스피, 外人 14일 만의 순매수에 반등",
-      "summary": "미 의회의 대중 규제와 엔비디아 악재로 뉴욕증시가 하락했으나, 코스피는 외국인의 14거래일 만의 순매수 전환에 힘입어 장중 5,300선을 돌파했습니다. 기관과 외국인의 동반 매수세가 지수 하방을 받치며 반도체 대형주 중심의 저가 매수세가 유입되었습니다. 연말 수급 변동성 속에서도 지수의 기술적 반등 흐름이 돋보였습니다.",
-      "impact_tag": "수급",
-      "source_title": "외인 14거래일 만에 '사자'⋯코스피 2%대 반등 '5300선' 탈환",
-      "url": "https://n.news.naver.com/mnews/article/031/0001086435?sid=101",
-      "press": "inews24.com",
-      "published_at": "2026-12-23T09:47:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "美 대중 반도체 규제 및 엔비디아 강등에 뉴욕증시 4일 만에 하락",
-      "summary": "미국 의회의 대중국 첨단 AI 반도체 수출통제 강화 법안 통과와 엔비디아의 신용등급 강등 악재가 겹치며 뉴욕증시 3대 지수가 일제히 하락 마감했습니다. 나스닥지수가 1.08% 내리며 AI 반도체 대표주 전반의 투자심리가 위축되었습니다. 이에 따라 글로벌 증시 내 반도체 인프라 투자 지속성에 대한 경계감이 확대되었습니다.",
+      "headline": "코스피 5300선 돌파…외국인 13거래일 만에 순매수",
+      "summary": "미국 반도체 악재에도 불구하고 외국인이 13거래일 만에 매수세로 전환하고 기관이 동반 매수에 나서며 코스피가 5300선을 돌파했다. 반도체주가 강하게 반등하며 지수 상승을 견인했으나, 오후 들어 일부 상승폭을 반납하며 숨 고르기에 들어갔다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , 반도체 규제·엔비디아 강등에 하락… 나스닥 1.08%↓",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=890225",
-      "press": "gokorea.kr",
-      "published_at": "2026-12-23T10:34:00+09:00",
-      "session": "장전"
+      "source_title": "코스피 5,300선 돌파… 외국인 13거래일 매도 행진 끊고 반도체株 반등",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=854478",
+      "press": "jemin.com",
+      "published_at": "2026-12-23T11:36:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "美 대중 반도체 규제 반사이익 기대에 희토류·희귀금속 테마 급등",
-      "summary": "미국의 대중국 반도체 규제 강화 여파로 비중국 희토류 공급망 기업들의 반사이익 기대감이 부각되며 희귀금속 테마가 급등했습니다. 유니온머티리얼이 상한가를 기록하고 유니온, 현대비앤지스틸 등 관련주로 강력한 매수세가 쏠렸습니다. 북미 로봇용 영구자석 수주 등 호재까지 더해지며 테마 전반의 강세를 이끌었습니다.",
+      "headline": "美 대중 반도체 규제 여파 속 희귀금속 테마 급등",
+      "summary": "미국의 대중국 반도체 수출통제 강화 조치와 미국 희토류 관련 주가의 급등세에 힘입어 국내 희귀금속 테마가 강세를 보였다. 노바텍과 유니온머티리얼 등 관련 종목들이 연일 급등하며 투자심리를 크게 자극했다.",
       "impact_tag": "강세섹터",
-      "source_title": "[특징주] 美 대중 반도체 규제 여파에 희토류株 연일 '강세'",
-      "url": "https://www.newspim.com/news/view/20261223000321",
-      "press": "newspim.com",
-      "published_at": "2026-12-23T09:50:00+09:00",
-      "session": "장전"
+      "source_title": "[ 특징주 ] 노바텍, 미국 희토류주 급등·국내 희귀금속 테마 강세에 12%대...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306799",
+      "press": "widedaily.com",
+      "published_at": "2026-12-23T13:54:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "한미 원전 협력 및 해체 시장 확대 기대에 원전·풍력 테마 동반 상승",
-      "summary": "한미 원전 협력 강화와 방사선 관리, 원전 해체 시장에 대한 기대감이 유입되면서 오르비텍과 한전기술 등 관련 종목이 급등했습니다. 글로벌 빅테크의 원전 투자 확대와 유가 상승 모멘텀이 어우러지며 원자력발전소 해체 및 풍력에너지 섹터 전반으로 투자심리가 대폭 개선되었습니다.",
+      "headline": "한미 원전 협력 강화 및 해체 시장 기대감에 원전주 급등",
+      "summary": "한미 원전 협력과 방사선 관리 및 원전 해체 시장에 대한 기대감이 유입되며 관련 테마가 큰 폭으로 상승했다. 오르비텍과 한전기술 등 원자력 및 풍력 관련 종목들로 매수세가 집중되며 테마 전반의 강세를 이끌었다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 오르비텍, 한미 원전 협력· 해체 시장 기대감에 하루 만에 급반...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306785",
@@ -3634,13 +3624,23 @@
       "session": "장중"
     },
     {
-      "headline": "미 연준 금리 인상 속 달러지수 급등… 원자재 및 외환 시장 불확실성 증대",
-      "summary": "미국 연준의 기준금리 인상 여파로 달러지수가 가파른 상승세를 이어가며 자산시장 내 외국인 자금 이탈 압력이 제기되고 있습니다. 간밤 WTI 국제유가가 3.27% 급등하는 등 원자재 가격 변동성도 확대되는 양상입니다. 높은 달러 강세 압력과 원화 약세 흐름이 연말 국내 증시 수급의 주요 변수로 떠올랐습니다.",
+      "headline": "연말 대주주 양도세 회피 매물 경계감과 수급 변동성",
+      "summary": "연말 국내 증시 폐장을 앞두고 대주주 양도소득세 과세를 피하기 위한 주식 매도 시한이 다가오며 시장의 경계감이 높아지고 있다. 외국인의 장기 순매도 흐름과 맞물려 연말 수급 변동성에 대한 주의가 요구되고 있다.",
+      "impact_tag": "수급",
+      "source_title": "대주주 양도세 회피 매물 경계…연말 증시 수급 변수는",
+      "url": "https://www.mediapen.com/news/view/1146694",
+      "press": "mediapen.com",
+      "published_at": "2026-12-23T11:36:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "뉴욕증시 반도체 규제 하락 및 국제유가·환율 동향",
+      "summary": "미 의회의 대중국 AI 반도체 규제와 엔비디아 신용등급 강등 여파로 뉴욕증시가 하락 마감한 가운데 원/달러 환율은 1330원대 중후반에서 등락했다. 원자재 시장에서는 WTI 국제유가가 상승세를 보이며 글로벌 거시경제 지표에 영향을 미쳤다.",
       "impact_tag": "거시경제",
-      "source_title": "달러지수 상승추세 가파르다 … 22년 자산시장 침체 재현되나",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350062.html",
-      "press": "biz.newdaily.co.kr",
-      "published_at": "2026-12-23T09:42:00+09:00",
+      "source_title": "원달러 환율 1339.3원 마감…WTI 3.27%↑, 국제 금 0.79%↓",
+      "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39022",
+      "press": "junggi.co.kr",
+      "published_at": "2026-12-23T10:12:00+09:00",
       "session": "장전"
     }
   ],
@@ -5492,6 +5492,51 @@
         "stage_badge": "장중",
         "ai_summary": "20조 원 규모의 기술수출 성과에도 불구하고 국내 증시의 수급 악화로 인해 차가운 반응이 이어졌다. 2026년 이탈한 외국인 자금을 연기금과 코스닥 벤처펀드 등 국내 기관이 메우지 못하고 있다. 여기에 9월 말 이후 지속된 반도체 업종의 조정까지 더해지며 증시 약세를 부추겼다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "코스피 5200선 지켰지만 상승폭 축소… 외국인 '팔자' 전환[fn오후시황]",
+        "description": "오전 외국인 과 기관 이 함께 지수 상승을 이끌었던 것과 달리 오후에는 기관 중심의 수급 구도가 형성된... 미국발 반도체 악재를 딛고 반등한 국내 증시 가 오후 들어 숨 고르기에 들어간 가운데 외국인 의 매매 방향과...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005623694?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612231359289531",
+        "published_at": "2026-12-23T14:07:00+09:00",
+        "id": "url:553f4e074fe49cdfa281",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피는 5200선을 지켰으나 외국인이 순매도로 전환하면서 오후 들어 상승폭이 축소되었다. 미국발 반도체 악재를 극복하고 반등했던 국내 증시는 기관 중심의 수급 구도를 형성하며 숨 고르기에 들어갔다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[외환] 북클로징 앞두고 네고·外人 선물 매도…1,330원대 중후반",
+        "description": "이어갔던 외국인 이 이날 주식 순매수로 돌아서며 환율의 하방 압력을 키웠다. 간밤 미국 의회의 대중국 반도체 수출통제법안 통과 여파에 필라델피아 반도체지수가 4.5%가량 급락했으나, 국내증시 에서는 관련...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451050",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451050",
+        "published_at": "2026-12-23T14:02:00+09:00",
+        "id": "url:8179a1a8624a4ade0272",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "북클로징을 앞둔 시점에서 원/달러 환율은 네고 물량과 외국인 선물 매도 등의 영향으로 1330원대 중후반에서 등락했다. 미국 의회의 대중국 반도체 수출통제 법안 통과 여파로 필라델피아 반도체지수가 급락했으나 국내 증시에서 외국인은 주식 순매수를 기록하며 환율 하방 압력을 가중시켰다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 노바텍, 미국 희토류주 급등·국내 희귀금속 테마 강세에 12%대...",
+        "description": "미·중 갈등 재점화 우려와 간밤 미국 희토류 관련주 의 강세가 맞물리며 국내 희귀금속 테마가 급등하는 가운데 노바텍도 이틀 연속 상승세를 이어가고 있다. 23일 오후 1시 14분 기준 코스닥시장에서 노바텍은 전...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306799",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306799",
+        "published_at": "2026-12-23T13:54:00+09:00",
+        "id": "url:3f608cf7723edd56fa7a",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미·중 갈등 재점화 우려와 미국 희토류 관련 주의 급등세에 힘입어 국내 희귀금속 테마가 강세를 보였다. 이 영향으로 노바텍은 코스닥 시장에서 12% 이상 급등하며 이틀 연속 상승세를 이어갔다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -5523,5 +5568,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-23T13:51:25+09:00"
+  "news_synced_at": "2026-12-23T14:47:07+09:00"
 }
