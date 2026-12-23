@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:33:39+09:00",
+  "updated_at": "2026-12-23T09:00:41+09:00",
   "count": 144,
   "events": [
     {
@@ -904,7 +904,7 @@
       "title": "미국 증시 크리스마스 이브 조기 폐장",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "미국 증시가 크리스마스 이브를 맞아 오후 1시에 조기 폐장함.",
+      "description": "크리스마스 이브를 맞아 미국 뉴욕 증시가 오후 1시에 조기 폐장함.",
       "url": "https://www.etoday.co.kr/news/view/2663206",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-24-57b74c7aef2b"

@@ -1,10 +1,10 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T08:33:32+09:00",
+  "updated_at": "2026-12-23T09:00:32+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
-      "updated_at": "2026-12-23T08:30:55+09:00"
+      "updated_at": "2026-12-23T08:55:27+09:00"
     },
     "midday": {
       "completed": false,
@@ -38,7 +38,7 @@
       "change_pct": -0.18,
       "regular_close": 785.45,
       "observed_at": "2026-12-23T06:00:01+09:00",
-      "captured_at": "2026-12-23T08:30:58+09:00",
+      "captured_at": "2026-12-23T08:55:30+09:00",
       "source": "hangon",
       "url": "https://hangon.co.kr/kospi-night-futures"
     },
@@ -49,9 +49,9 @@
         "symbol": "NQ=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 27887.75,
-        "change": -289.75,
-        "change_pct": -1.03,
+        "close": 27884.25,
+        "change": -293.25,
+        "change_pct": -1.04,
         "trade_date": "2026-12-22"
       },
       {
@@ -60,9 +60,9 @@
         "symbol": "ES=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 7394.25,
-        "change": -20.5,
-        "change_pct": -0.28,
+        "close": 7393.25,
+        "change": -21.5,
+        "change_pct": -0.29,
         "trade_date": "2026-12-22"
       },
       {
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1336.74,
-        "change": -5.66,
-        "change_pct": -0.42,
+        "close": 1336.96,
+        "change": -5.44,
+        "change_pct": -0.41,
         "trade_date": "2026-12-22"
       },
       {
@@ -159,9 +159,9 @@
         "symbol": "CL=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 84.24,
-        "change": 2.3,
-        "change_pct": 2.81,
+        "close": 84.32,
+        "change": 2.38,
+        "change_pct": 2.9,
         "trade_date": "2026-12-22"
       },
       {
@@ -170,16 +170,16 @@
         "symbol": "GC=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 3619.2,
-        "change": -16.7,
-        "change_pct": -0.46,
+        "close": 3617.4,
+        "change": -18.5,
+        "change_pct": -0.51,
         "trade_date": "2026-12-22"
       }
     ],
-    "updated_at": "2026-12-23T08:30:58+09:00"
+    "updated_at": "2026-12-23T08:55:32+09:00"
   },
   "us_stocks": {
-    "captured_at": "2026-12-23T08:30:58+09:00",
+    "captured_at": "2026-12-23T08:55:32+09:00",
     "m8": [
       {
         "symbol": "AAPL",
@@ -210,7 +210,18 @@
         "change_pct": 0.03,
         "trade_date": "2026-12-22",
         "url": "https://finance.yahoo.com/quote/MSFT",
-        "news": []
+        "news": [
+          {
+            "title": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZW55TFk3TnB3ZDVscmZSWXZ1a180djExNGlNeGgwU2hyb1RLdnMwclBtY2JxQVlEdTQxaWR6LTFOcVdzekVhRTNZeGZ1aTRsZW9oWXBJNGdtX0VCNEw0QXZBeU1kUGJBb2wyQmJ6ODNiQ0VWNW1YUFVXN2J2M1Y0QzhtMmV4eUR6SDdKV056ZXMyeUhYOW5BNURRbw?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "What's Going on With Microsoft Stock on Tuesday? - Benzinga",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjBJS2s0TjFUZGhMZkZWNnFVT1JMVEhrLTR1SUtER3JyNU1Tb1BQVU0welE1VE5rRWlpNTNGOGMtbXFQV21jMzJNbDRyc0tSRkh1Y2hHX00wWUtqSTJzY2FvaUVOd3pCZXR4Vnd5bENFMnpyU01JVVQ2Q1k2ZDlXVkx1VkVfY285LVNqWW5CVWp3emtoWV8wRmo3d3lGYjN4dzlmRFJWSWd4cFh3Smc?oc=5",
+            "source": "Benzinga"
+          }
+        ]
       },
       {
         "symbol": "NVDA",
@@ -257,7 +268,18 @@
         "change_pct": -0.08,
         "trade_date": "2026-12-22",
         "url": "https://finance.yahoo.com/quote/GOOGL",
-        "news": []
+        "news": [
+          {
+            "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmZSM2RGNHRRdnJ0VFVnQ1lQY1ZpXzgxYjBPdkdoR1NrWGNDQXNuTzdKdUJUNjZJN19ZTktTNHVXRHFWdVdUZ2plRzFUZ0JoZjAtdXFTeWw4QjN5UkpLa3FZWE92a0ZuSDJNRUR3SGEyTnZueFFTTWhfcUlmSUMtZGstdFItU1NNeGZvNTVYaXBVdU1FNUE?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost? - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObkpsMWdGRlJPNWx6NnpnOWxickpMeHhaZDlXTTlXdTFXZS0xUU04bWJYQWR4QlNwNlJtYkdMQ2tqNmVmczBwcklqclVQRzhFaUxRa1FBNmJPeVZ6dHI2MnJZVUg1VTJOaWRhUUpVMlpJdlRZbl9Da2ZVZnM0Vkw4OUdDUWdaM0R3YW5WSWZHUnUwVV9scDk3cmExVllYdHpnRU11OVBDY2tTQ19nVXpPLTF6UjBOdmRSeVNWcDluS2VHSDlrcDFJaFBBU1VIQWlvYzBjay10MTVUZVBkcWxSSWV3?oc=5",
+            "source": "The Motley Fool"
+          }
+        ]
       },
       {
         "symbol": "META",
@@ -309,7 +331,18 @@
         "change_pct": -2.71,
         "trade_date": "2026-12-22",
         "url": "https://finance.yahoo.com/quote/AVGO",
-        "news": []
+        "news": [
+          {
+            "title": "Broadcom: A Wonderful Company At A Fair Price (NASDAQ:AVGO) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1VUY3NLTHJ2V3pzcXhrRWFkQjhPeTluQ1hjR0NuSnR4dUZYV2NITEZjOE5oUzJsdkV5Z095d2p2VXlYZElWZUN1dFdrMFRvYzVzWFlRZ19JX2hYbDhEMEVvSzZ0UFlvYXoyNEhlVzNEenoyTUVDVFdVdUxnVm84Y255WTAzdnM1VGJuanVB?oc=5",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Why does Broadcom (AVGO) Rank Among the Top 10 Most Valuable Companies in the World? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDlVQnpsd2NMbmFfUTVESnlheW14b09ERTBXVTdlYVdVVHJrQzBQNjU0SGNhRDU5MEhqNklaV2tGdFJMeWRVZy1JSks1dV9VQlJxT0pHZllPZVNtVGM0Z1dPS0xDMTB2M1hET3pPUUR5SmlUM1gxSGhtc24zUDI3WWctbHp3QXB5U0EwZW5KcmZKVm9XaHZz?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
       }
     ],
     "semiconductors": [
@@ -342,7 +375,18 @@
         "change_pct": -3.06,
         "trade_date": "2026-12-22",
         "url": "https://finance.yahoo.com/quote/TSM",
-        "news": []
+        "news": [
+          {
+            "title": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTJSdkwwR2dERzhSXzY1VzZGYVZtOW53Q2lHUVJ2cE9EVWY2Y3hJZFpLWUlTdHZURUhRMGYwNERRZ0JjWVh6Y1ZiMzRMT2V5emt3ZTRab3ZOLU5faVpaczU1Y3hjcHg2dEN5ZHFGNTFOU3dYR3doWm5ZeWtldDA5Zmk0T3BFWWZKT0pldFN0SjNWM2lyVmJBRw?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Taiwan Semiconductor (TSM) Down 3.1%, Now Undervalued? - GuruFocus",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05VHI1ZGRLRDFWa1hpTUpaaVJZLTRKcWNtRkl4azVyak45bm9JbFZyMmdITEFYeHFuVkFFbGgxNXFuVTN3VlJFb2ZkQ3IxYW8?oc=5",
+            "source": "GuruFocus"
+          }
+        ]
       },
       {
         "symbol": "AMD",
@@ -442,53 +486,33 @@
   },
   "key_news": [
     {
-      "headline": "미국 대중국 반도체 규제에 뉴욕증시·기술주 급락",
-      "summary": "미국 의회의 대중국 AI 반도체 및 첨단 장비 수출통제 법안 통과 여파로 필라델피아 반도체 지수가 4.57% 급락했습니다. 이 악재로 나스닥 지수가 1.08% 내리는 등 뉴욕증시 주요 지수가 일제히 하락 전환했습니다.",
+      "headline": "미·중 반도체 갈등 격화 및 엔비디아 강등에 뉴욕증시 하락",
+      "summary": "미국 의회의 대중국 반도체 수출 통제 법안 통과와 엔비디아 신용등급 강등 악재가 겹치며 뉴욕증시 3대 지수가 일제히 하락했다. 반도체주 중심의 강력한 매도세가 집중되면서 필라델피아 반도체 지수가 급락했고, 기술주 약세가 국내 증시에도 하방 압력을 가하고 있다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕증시 하락 마감… 반도체 지수 4.57% 급락",
-      "url": "http://www.kjdaily.com/article.php?aid=1797982008696206276",
-      "press": "kjdaily.com",
-      "published_at": "2026-12-23T08:30:00+09:00",
+      "source_title": "뉴욕 3대 지수 하락…대중 반도체 규제에 나스닥 1.08%↓",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612230029",
+      "press": "sentv.co.kr",
+      "published_at": "2026-12-23T08:46:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "엔비디아 신용등급 강등 및 반도체 통제법 악재 겹쳐",
-      "summary": "대중국 반도체 수출 통제 법안과 더불어 엔비디아의 신용등급 하향 조정 소식이 겹치면서 투자심리가 크게 위축되었습니다. 엔비디아를 비롯한 주요 AI 반도체 관련 종목들이 큰 폭의 하락세를 기록했습니다.",
-      "impact_tag": "반도체",
-      "source_title": "뉴욕 증시 , 반도체 통제법·엔비디아 강등에 하락… 나스닥 1.1%↓",
-      "url": "https://n.news.naver.com/mnews/article/056/0012318645?sid=104",
-      "press": "news.kbs.co.kr",
-      "published_at": "2026-12-23T07:59:00+09:00",
+      "headline": "뉴욕 증시 기술주 약세 속 국제유가 3%대 급등",
+      "summary": "반도체 통제법 가결과 엔비디아 강등 여파로 뉴욕증시 기술주가 일제히 조정을 받은 반면, 국제유가는 강한 급등세를 나타냈다. 유가 급등과 고유가 부담은 국내외 증시의 인플레이션 우려를 키우며 업종별 차별화 장세를 이끌고 있다.",
+      "impact_tag": "원자재",
+      "source_title": "뉴욕 증시 , 반도체통제법·엔비디아 강등에 하락...국제유가, 급등",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897473",
+      "press": "hansbiz.co.kr",
+      "published_at": "2026-12-23T08:44:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "美 반도체주 폭락 여파로 국내 코스피·코스닥 약세",
-      "summary": "미국 뉴욕증시의 기술주 급락과 반도체 지수 폭락 부담이 국내 증시로 고스란히 전해졌습니다. 이로 인해 코스닥과 코스피 지수가 동반 하락하며 투자자들의 경계감이 확산되는 모습을 보였습니다.",
+      "headline": "美 PCE 물가지수 발표 앞두고 뉴욕 환시 관망세 유지",
+      "summary": "미 하원의 반도체 수출통제 법안 통과로 AI 투자 우려가 재부각되었으나 달러 가치는 소폭 약세에 머물렀다. 외환시장은 연방준비제도가 주시하는 12월 PCE 물가지수 발표와 연말 장세를 대기하며 관망세를 유지하고 있다.",
       "impact_tag": "거시경제",
-      "source_title": "[오늘 증시 전망] 美 반도체주 급락 부담",
-      "url": "http://www.kjdaily.com/article.php?aid=1797981730696205276",
-      "press": "kjdaily.com",
-      "published_at": "2026-12-23T08:28:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "외인 자금 이탈 우려 속 원/달러 환율 상승 압력",
-      "summary": "미국의 AI 반도체 수출 규제로 글로벌 증시 내 반도체 매도세가 강화되었습니다. 주식시장 약세와 외국인 역송금 수요 등 결제 수요가 겹치면서 원/달러 환율이 상승 압력을 받을 것으로 전망됩니다.",
-      "impact_tag": "수급",
-      "source_title": "외인 자금 이탈·결제 수요에 상승… 원/달러 환율, 1340원 진입 전망",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733945",
-      "press": "the-biz.co.kr",
+      "source_title": "[ 뉴욕 환시] 달러, PCE 대기·연말 장세에 소폭 약세",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450933",
+      "press": "news.einfomax.co.kr",
       "published_at": "2026-12-23T08:24:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "PCE 물가지표 대기 속 금리 인상 가능성 주목",
-      "summary": "시장 참가자들은 향후 연준의 기준금리 결정 방향을 가늠하기 위해 11월 PCE 물가지수 발표에 주목하고 있습니다. 유가 급등과 증시 약세 속에서도 미 국채 금리는 혼조세를 보이며 관망세를 유지 중입니다.",
-      "impact_tag": "정책",
-      "source_title": "[채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고...",
-      "url": "https://www.newspim.com/news/view/20261223000067",
-      "press": "newspim.com",
-      "published_at": "2026-12-23T07:27:00+09:00",
       "session": "장전"
     }
   ],
@@ -1152,6 +1176,291 @@
         "stage": "pre_market",
         "stage_badge": "장전",
         "ai_summary": "10년 후 엔비디아의 시가총액을 뛰어넘을 잠재력을 가진 3가지 인공지능(AI) 주식이 제시되었다. 급변하는 AI 생태계 속에서 장기 성장을 견인할 종목들에 투자자들의 관심이 쏠린다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kidd.co.kr",
+        "title": "[구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 ...",
+        "description": "뉴욕증시 는 미국의 반도체 수출 통제 강화 움직임에 혼조세로 출발했다. NH농협선물은 미국 상원과 하원에서 중국의 첨단 AI 반도체 접근을 제한하기 위한 수출 통제 강화 법안이 통과됐으며, 대통령 서명...",
+        "url": "https://kidd.co.kr/news/248584",
+        "original_url": "https://kidd.co.kr/news/248584",
+        "published_at": "2026-12-23T08:50:00+09:00",
+        "id": "url:a16ca0307a230d9f4901",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 상·하원에서 중국의 첨단 AI 반도체 접근을 제한하는 수출 통제 강화 법안이 통과되며 뉴욕증시가 혼조세로 출발했다. 이에 따라 구리 가격이 1만 2,000달러 선 아래로 붕괴했고 알루미늄 등 원자재 시장에도 영향을 미쳤다. 대중 수출 규제 여파가 금융시장과 원자재 시황 전반으로 확장되는 양상이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "getnews.co.kr",
+        "title": "반도체 주, 美 수출통제 강화에 '휘청'... 장중 6%대 급락",
+        "description": "중국의 첨단 인공지능( AI ) 기술 접근을 제한하기 위한 수출통제 강화 법안이 미국 의회를 통과하면서 22일(현지시간) 뉴욕증시 에서 반도체 관련주가 동반 급락했다. 이날 필라델피아 반도체 지수는 전장보다 462....",
+        "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891700",
+        "original_url": "https://www.getnews.co.kr/news/articleView.html?idxno=891700",
+        "published_at": "2026-12-23T08:50:00+09:00",
+        "id": "url:0644489d855d6f160f6d",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "중국의 첨단 AI 기술 접근을 제한하는 수출통제 강화 법안이 미국 의회를 통과하면서 22일(현지시간) 뉴욕증시 반도체 주가 장중 6%대 급락했다. 이날 필라델피아 반도체 지수도 전장 대비 462포인트 급락했다. 투자자들은 미 정부의 법안 가결로 인한 반도체 기업들의 실적 악화 우려에 주목하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sentv.co.kr",
+        "title": "뉴욕 3대 지수 하락…대중 반도체 규제에 나스닥 1.08%↓",
+        "description": "뉴욕증시 3대 지수가 22일(현지시간) 대중 반도체 규제 입법과 엔비디아 신용등급 하향의 영향으로 모두... 반도체 주 매도는 미 하원이 전날 중국의 인공지능( AI ) 칩과 첨단 제조장비 확보를 막는 법안을 가결한 데...",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612230029",
+        "original_url": "https://www.sentv.co.kr/article/view/sentv202612230029",
+        "published_at": "2026-12-23T08:46:00+09:00",
+        "id": "url:2733c101832a62826db5",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 하원의 대중 AI 칩 및 첨단 제조장비 규제 법안 가결과 엔비디아 신용등급 강등이 겹치며 22일(현지시간) 뉴욕증시 3대 지수가 일제히 하락했다. 반도체주 중심의 강력한 매도세가 집중되면서 나스닥 지수는 1.08% 하락 마감했다. 규제 입법과 기업 신용 이슈가 동시에 기술주에 악재로 작용했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "뉴욕증시 , 美 반도체 통제법·엔비디아 강등에 일제히 하락",
+        "description": "겹치면서 반도체 주에 매도세가 집중됐습니다. 22일(현지시간) 뉴욕증시 에서 다우지수는 전 거래일보다... 미 의회가 중국의 인공지능( AI ) 반도체 및 첨단 제조장비 접근을 제한하는 법안을 가결하면서 반도체 ...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000550947?sid=104",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000354537?division=NAVER",
+        "published_at": "2026-12-23T08:46:00+09:00",
+        "id": "url:908ecc6331929e4eac3b",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 의회가 중국의 AI 반도체 및 첨단 제조장비 접근을 제한하는 법안을 가결하고 엔비디아 신용등급 강등 악재가 겹치며 22일(현지시간) 뉴욕증시가 하락했다. 다우지수를 비롯한 주요 지수가 내림세를 보였으며 반도체 업종에 매도세가 집중됐다. 글로벌 반도체 기업들의 대중 수출 차질 불안감이 시장을 압박하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hansbiz.co.kr",
+        "title": "뉴욕 증시 , 반도체통제법·엔비디아 강등에 하락...국제유가, 급등",
+        "description": "뉴욕 증시 에서 다우존스30 산업평균지수는 전 거래일보다 18.60포인트(0.04%) 내린 4만9781.23에 마감 했다. 스탠더드앤드푸어스(S&P) 500지수는 전 거래일보다 31.09 포인트(0.42%) 내린 7318.07에, 기술주 중심의 나스닥 지수는...",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897473",
+        "original_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897473",
+        "published_at": "2026-12-23T08:44:00+09:00",
+        "id": "url:eb0792377897b02f2c8a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 반도체 통제법 가결과 엔비디아 신용등급 강등 여파로 뉴욕증시 주요 지수가 일제히 내렸다. 다우지수는 전 거래일 대비 0.04% 내린 4만9781.23, S&P500지수는 0.42% 내린 7318.07, 나스닥 지수도 하락 마감했다. 기술주 약세와 대비되게 국제유가는 강한 급등세를 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "etoday.co.kr",
+        "title": "[ 증시 키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차...",
+        "description": "미국 증시 에서도 반도체주는 상대적으로 부진했다. 현지시간 21일 다우존스30 산업평균지수와 스탠더드앤드푸어스(S&P)500지수, 나스닥 지수가 각각 0.45%, 0.66%, 0.52% 상승한 반면 필라델피아 반도체지수는 0.67...",
+        "url": "https://www.etoday.co.kr/news/view/2664318",
+        "original_url": "https://www.etoday.co.kr/news/view/2664318",
+        "published_at": "2026-12-23T08:44:00+09:00",
+        "id": "url:4768b61f500e3b51e1df",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 대중 반도체 수출 통제 영향으로 국내 증시의 삼성전자와 SK하이닉스 주가가 급락했다. 현지시간 21일 다우(0.45%), S&P500(0.66%), 나스닥(0.52%) 등 뉴욕 주요 지수가 상승한 반면 필라델피아 반도체 지수는 0.67% 하락하며 부진을 보였다. 반도체 관련 밸류체인 전반에 하방 압력이 가중되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstopkorea.com",
+        "title": "뉴욕 증시 , 美 수출통제에 기술주 휘청…반도체지수 4.57%↓",
+        "description": "미국 뉴욕 증시 3대 주요 지수가 4거래일 연속 상승세를 마감 했다. 22일(현지시간) 뉴욕증권거래소(NYSE)... 스탠더드앤드푸어스(S&P)500지수는 0.42% 하락한 7318.07에, 나스닥 종합지수는 1.08% 떨어진 2만4745.98에...",
+        "url": "https://www.newstopkorea.com/ko-kr/articles/49905",
+        "original_url": "https://www.newstopkorea.com/ko-kr/articles/49905",
+        "published_at": "2026-12-23T08:42:00+09:00",
+        "id": "url:80c8ea0073f84286ca77",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 수출 통제 여파로 뉴욕 증시 3대 지수가 4거래일 연속 상승세를 멈추고 하락했다. 22일(현지시간) S&P500지수는 0.42% 내린 7318.07, 나스닥 지수는 1.08% 내린 2만4745.98에 마감했다. 기술주 전반이 휘청인 가운데 필라델피아 반도체 지수는 4.57% 폭락했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "신용등급 강등 엔비디아…' 반도체 임대'로 위기 돌파",
+        "description": "엔비디아 주가는 이날 뉴욕증시 에서 전 거래일 대비 4.60% 하락한 134.93달러에 거래를 마쳤다. 표면금리가 4.5%인 2031년 만기 엔비디아 회사채 수익률도 약 0.08%p 상승한 5.71%를 기록했다. 반도체 판매 대신 임대 미국...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005623429?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612230837211192",
+        "published_at": "2026-12-23T08:41:00+09:00",
+        "id": "url:83d1cc011707bf27fac4",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "신용등급이 강등된 엔비디아 주가가 뉴욕증시에서 전 거래일 대비 4.60% 하락한 134.93달러에 거래를 마쳤다. 2031년 만기 회사채(표면금리 4.5%) 수익률은 약 0.08%p 상승한 5.71%를 기록하며 채권 금리가 올라갔다. 엔비디아는 규제 돌파를 위해 반도체 직접 판매 대신 임대 사업으로 대안을 모색 중이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsprime.co.kr",
+        "title": "[해외시황] 뉴욕증시 , 반도체 수출통제·엔비디아 강등에 '하락'…나스...",
+        "description": "뉴욕증시 가 반도체 주를 중심으로 매도세가 확산하면서 5거래일 만에 일제히 하락했다. 미국 의회의... 대중국 반도체 수출통제 강화 법안 통과와 엔비디아의 신용등급 강등이 맞물리면서 인공지능( AI ) 관련주에...",
+        "url": "http://www.newsprime.co.kr/news/article.html?no=760395",
+        "original_url": "http://www.newsprime.co.kr/news/article.html?no=760395",
+        "published_at": "2026-12-23T08:40:00+09:00",
+        "id": "url:03392ded0a52087c8295",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 의회의 대중국 반도체 수출 통제 강화 법안 통과와 엔비디아 신용등급 강등이 맞물려 뉴욕증시가 5거래일 만에 일제히 하락했다. 반도체 및 AI 관련주에 매도세가 집중되며 나스닥을 비롯한 지수 하락을 견인했다. 정부 규제와 기업 자체 악재가 겹쳐 투자 심리가 가파르게 위축됐다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wikitree.co.kr",
+        "title": "멈칫한 뉴욕 3대 지수…자금이 몰린 의외의 섹터는?",
+        "description": "12월 22일 (현지시간) 마감 된 뉴욕 증시 3대 지수가 일제히 하락했다. 반도체 업종의 가파른 내림세가 지수 전반의 발목을 잡았다. 연방준비제도(Fed, 미국 의 중앙은행)가 선호하는 물가 지표 발표를 앞두고...",
+        "url": "https://www.wikitree.co.kr/articles/1185584",
+        "original_url": "https://www.wikitree.co.kr/articles/1185584",
+        "published_at": "2026-12-23T08:36:00+09:00",
+        "id": "url:d00acc5f40b188b8c38f",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "12월 22일(현지시간) 뉴욕증시 3대 지수가 반도체 업종의 급락세로 인해 일제히 하락 마감했다. 연방준비제도(Fed)가 주시하는 선호 물가 지표 발표를 앞두고 관망세와 매도세가 교차했다. 반도체 등 기술주 가치 조정 속에 일부 자금이 의외의 섹터로 유입되는 흐름이 관찰됐다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsquest.co.kr",
+        "title": "[박정식의 국내 주식시황] 美 반도체 수출 봉쇄 강화에 엔비디아 신용 ...",
+        "description": "오늘 국내 증시 는 미국 의 대중국 반도체 수출 규제 강화와 엔비디아의 신용등급 강등이라는 이중 악재로... 엔비디아를 비롯한 주요 반도체 기업들이 약세를 보이면서 S&P500지수와 나스닥 지수도 하락했다. 다만 반도체...",
+        "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307626",
+        "original_url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307626",
+        "published_at": "2026-12-23T08:14:00+09:00",
+        "id": "url:ddd7a912f1ac6825d432",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 대중국 반도체 수출 봉쇄 강화와 엔비디아 신용등급 강등이라는 이중 악재로 국내외 증시 반도체주가 약세를 보였다. 엔비디아 등 주요 반도체 기업들의 약세에 따라 S&P500과 나스닥 지수가 하락 마감했다. 다만 반도체 섹터 외 업종별 흐름에 따라 증시 내 차별화 양상도 나타났다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "M이코노미뉴스",
+        "title": "뉴욕증시, 대중 반도체 수출통제 강화에 하락...AI 데이터센터 관련주도 급락 - M이코노미뉴스",
+        "description": "뉴욕증시, 대중 반도체 수출통제 강화에 하락...AI 데이터센터 관련주도 급락 M이코노미뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9veGlVbHc2R2VraExRMXM4cW53ekZPeW9fY2g0bmJ6MENPbjdkR2JfZmdnb0gwdWo1M0RVZnRnSEVEbFdDaVAxSkZKVWJWVU1RbHpCaWctV1pzYTBfZjIydVNjRVFJZ1U?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9veGlVbHc2R2VraExRMXM4cW53ekZPeW9fY2g0bmJ6MENPbjdkR2JfZmdnb0gwdWo1M0RVZnRnSEVEbFdDaVAxSkZKVWJWVU1RbHpCaWctV1pzYTBfZjIydVNjRVFJZ1U?oc=5",
+        "published_at": "2026-12-23T07:30:36+09:00",
+        "id": "url:58173918229d27da0d4a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 대중국 반도체 수출 통제 강화 여파로 뉴욕증시가 하락 흐름을 나타냈다. 반도체 제조 종목뿐만 아니라 AI 데이터센터 관련주까지 투자 심리가 악화되며 동반 급락했다. 기술 규제 강화가 AI 산업 생태계 전반으로 여파를 미치며 시장 불안감을 키우고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "조선일보",
+        "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 - 조선일보",
+        "description": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5",
+        "published_at": "2026-12-23T06:52:00+09:00",
+        "id": "url:826a8456783a214f0ea4",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 반도체 수출 규제 강화 조치와 엔비디아의 신용등급 강등 악재가 겹치면서 뉴욕증시가 닷새 만에 하락세로 돌아섰다. 엔비디아를 비롯한 주요 반도체 종목에 대한 규제 및 신용 리스크가 글로벌 증시의 투자심리를 위축시킨 주요 원인으로 분석된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "연합뉴스",
+        "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발 - 연합뉴스",
+        "description": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발 연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUHlSN2VXaXM2QlkzQVpQQ0RTZWtlamR1T2pJYkZUWFRobjVoNnl5SmlQSU1tUkp1TGlqbWEyTUIwamc3UmdDNzVnZTRscFFLWU5VaTV2MVR0MUnSAWBBVV95cUxOWHpKdm1jYXVJeklxS3Azem1oN1ZpVUJxakFDR2hTVTJ3WENuOVUxWWExRU9DdTdZRTNYT01GMG9JcXplYUpyT0hVbHZ1V3Y5TndFRUpIWGJKWkg2Z2JwRTk?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUHlSN2VXaXM2QlkzQVpQQ0RTZWtlamR1T2pJYkZUWFRobjVoNnl5SmlQSU1tUkp1TGlqbWEyTUIwamc3UmdDNzVnZTRscFFLWU5VaTV2MVR0MUnSAWBBVV95cUxOWHpKdm1jYXVJeklxS3Azem1oN1ZpVUJxakFDR2hTVTJ3WENuOVUxWWExRU9DdTdZRTNYT01GMG9JcXplYUpyT0hVbHZ1V3Y5TndFRUpIWGJKWkg2Z2JwRTk?oc=5",
+        "published_at": "2026-12-23T00:01:28+09:00",
+        "id": "url:fab50b1bdab7c348d6da",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 의회의 반도체 수출통제법안 통과 소식이 전달되며 뉴욕증시가 경계감을 반영한 채 혼조세로 출발했다. 글로벌 반도체 공급망에 대한 규제 강화 우려가 시장 전반의 불확실성을 높이고 투자 유인책을 제한하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "CNBC",
+        "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+        "description": "Chip stocks fall after House passes bill tightening AI export controls CNBC",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+        "published_at": "2026-12-22T16:49:33+09:00",
+        "id": "url:e8938481a5acf0ea4b8c",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 하원이 인공지능(AI) 관련 기술의 대외 수출 통제를 강화하는 법안을 통과시키면서 주요 반도체 종목들이 일제히 하락했다. 해당 규제 법안 가결로 인해 반도체 기업들의 AI 기술 및 장비 수출 차질에 대한 시장의 우려가 커진 영향이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "polinews.co.kr",
+        "title": "[전망] 2027년 채권 전망, 매파·비둘기파의 분수령은 '반도체 성과급'",
+        "description": "유입, 환율 안정이 맞물리며 외국인의 국내 채권 매수세가 강화될 것이란 전망이 다수를 이룬다. 이를 바라보는 잣대는 증권사마다 갈린다. 중립 금리 수렴 모델, 과거 인상 사이클의 패턴 분석, 내수 경기 판단, AI...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751427",
+        "original_url": "https://www.polinews.co.kr/news/articleView.html?idxno=751427",
+        "published_at": "2026-12-22T16:06:00+09:00",
+        "id": "url:fb3f4c1615c2501caae7",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "2027년 채권 시장 전망에서 외국인 자금 유입과 환율 안정을 바탕으로 국내 채권 매수세가 강화될 것이란 관측이 우세하다. 반도체 성과급, 중립 금리 수렴 모델, 내수 경기 및 AI 성과 등 증권가별 시각 차이가 향후 매파와 비둘기파 향방을 가르는 기준이 될 전망이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hankyung.com",
+        "title": "美 Fed 소통 방식 대수술 임박…불붙는 점도표 존폐 논쟁",
+        "description": "점도표를 포함한 경제전망요약(SEP)과 연방공개시장위원회( FOMC ) 직후 의장 기자회견, 의사록 작성·공개... 시장이 Fed의 금리 전망을 국채 금리 와 환율 에 반영하고 Fed는 다시 이를 토대로 정책을 결정하다 보면...",
+        "url": "https://n.news.naver.com/mnews/article/015/0005368518?sid=104",
+        "original_url": "https://www.hankyung.com/article/202612225432i",
+        "published_at": "2026-12-22T15:51:00+09:00",
+        "id": "url:9c9515152498963df073",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 연방준비제도(Fed)의 경제전망요약(SEP) 및 점도표를 둘러싼 커뮤니케이션 방식 수술과 존폐 논쟁이 불붙고 있다. 연준의 금리 전망이 국채 금리와 환율에 직접 반영되어 정책 수립과 상호 영향을 미치는 선순환·악순환 고리를 완화하려는 취지로 풀이된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "강릉뉴스",
+        "title": "국내·미국 증시 연말 휴장일은 언제…크리스마스부터 새해까지 거래 달력 - 강릉뉴스",
+        "description": "국내·미국 증시 연말 휴장일은 언제…크리스마스부터 새해까지 거래 달력 강릉뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyZDlmS1U4NU5iU0J2TjdIWUVva1I2RS1zdmhFS3M5SmpkN3M5VUhNc0k1cXJCN3drYWtPYnJLS0RuaUl0bG93bDJaUlc2SEhCSEhWMW9NNUpRbmU1WXZqNGUwX1NmdjZDc05JZVc3dw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyZDlmS1U4NU5iU0J2TjdIWUVva1I2RS1zdmhFS3M5SmpkN3M5VUhNc0k1cXJCN3drYWtPYnJLS0RuaUl0bG93bDJaUlc2SEhCSEhWMW9NNUpRbmU1WXZqNGUwX1NmdjZDc05JZVc3dw?oc=5",
+        "published_at": "2026-12-22T14:56:53+09:00",
+        "id": "url:65a147dccd18ed714600",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "크리스마스부터 새해 연휴 기간까지 국내 및 미국 증시의 연말 휴장 일정과 거래 달력이 안내되었다. 연말연시 시장 변동성 확대 및 유동성 감소에 대비해 투자자들의 사전 거래 계획 수립이 요구된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wikitree.co.kr",
+        "title": "오늘 금시세(금값) 4거래일 연속 폭락... 국내 금가격이 맥 못 추는 결정...",
+        "description": "통상 원·달러 환율 상승은 국내 금값을 지지하는 요인으로 작용하지만, 이날은 국제 금시세의 하락 폭과... 시장은 연준이 내년 1월 연방공개시장위원회( FOMC )에서 기준 금리 를 한 차례 더 올리고, 이후에도 최소 한...",
+        "url": "https://www.wikitree.co.kr/articles/1185398",
+        "original_url": "https://www.wikitree.co.kr/articles/1185398",
+        "published_at": "2026-12-22T14:40:00+09:00",
+        "id": "url:1f35b29f032ff72e65fb",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "국내 금시세가 국제 금가격 폭락의 영향을 받아 4거래일 연속 하락세를 지속하고 있다. 원·달러 환율 상승에도 불구하고 내년 1월 연방공개시장위원회(FOMC)에서 연준이 기준금리를 추가 인상할 것이라는 경계감이 금값 약세를 압박하는 요인으로 작용했다.",
         "summary_mode": "gemini_batch"
       }
     ],
