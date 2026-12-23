@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T12:55:00+09:00",
+  "updated_at": "2026-12-23T13:51:25+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3594,18 +3594,18 @@
   },
   "key_news": [
     {
-      "headline": "코스피 5,300선 돌파, 외국인 매수 전환 및 반도체 반등",
-      "summary": "미국 반도체 악재에도 불구하고 국내 증시는 13거래일 만에 외국인 투자자가 매수세로 돌아어서고 기관이 동반 가담하며 코스피 5,300선을 돌파했다. 대형 반도체주를 중심으로 저가 매수세가 강하게 유입되며 지수 상승 탄력이 크게 강화된 모습이다.",
+      "headline": "美 반도체 악재 극복한 코스피, 外人 14일 만의 순매수에 반등",
+      "summary": "미 의회의 대중 규제와 엔비디아 악재로 뉴욕증시가 하락했으나, 코스피는 외국인의 14거래일 만의 순매수 전환에 힘입어 장중 5,300선을 돌파했습니다. 기관과 외국인의 동반 매수세가 지수 하방을 받치며 반도체 대형주 중심의 저가 매수세가 유입되었습니다. 연말 수급 변동성 속에서도 지수의 기술적 반등 흐름이 돋보였습니다.",
       "impact_tag": "수급",
-      "source_title": "코스피 5,300선 돌파… 외국인 13거래일 매도 행진 끊고 반도체株 반등",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=854478",
-      "press": "jemin.com",
-      "published_at": "2026-12-23T11:36:00+09:00",
-      "session": "장중"
+      "source_title": "외인 14거래일 만에 '사자'⋯코스피 2%대 반등 '5300선' 탈환",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086435?sid=101",
+      "press": "inews24.com",
+      "published_at": "2026-12-23T09:47:00+09:00",
+      "session": "장전"
     },
     {
-      "headline": "미국 증시 반도체 규제 및 엔비디아 신용등급 강등에 하락",
-      "summary": "미 의회의 대중국 첨단 AI 반도체 수출통제 규제 법안 가결과 엔비디아 신용등급 강등 여파로 간밤 뉴욕증시 3대 지수가 일제히 하락 마감했다. 4거래일간 이어지던 상승세를 접고 나스닥이 1% 이상 내리는 등 글로벌 AI 투자심리가 일시적으로 위축됐다.",
+      "headline": "美 대중 반도체 규제 및 엔비디아 강등에 뉴욕증시 4일 만에 하락",
+      "summary": "미국 의회의 대중국 첨단 AI 반도체 수출통제 강화 법안 통과와 엔비디아의 신용등급 강등 악재가 겹치며 뉴욕증시 3대 지수가 일제히 하락 마감했습니다. 나스닥지수가 1.08% 내리며 AI 반도체 대표주 전반의 투자심리가 위축되었습니다. 이에 따라 글로벌 증시 내 반도체 인프라 투자 지속성에 대한 경계감이 확대되었습니다.",
       "impact_tag": "미국증시",
       "source_title": "뉴욕 증시 , 반도체 규제·엔비디아 강등에 하락… 나스닥 1.08%↓",
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=890225",
@@ -3614,28 +3614,28 @@
       "session": "장전"
     },
     {
-      "headline": "미 대중 반도체 규제 반사이익에 희토류 및 영구자석 테마 급등",
-      "summary": "미국의 대중국 반도체 수출통제 강화 조치와 영구자석 수주 소식이 겹치며 희토류 및 희귀금속 관련 종목들이 연일 강세를 나타냈다. 유니온머티리얼 상한가를 비롯해 관련 테마 전반으로 매수세가 집중되며 투자심리를 크게 자극했다.",
+      "headline": "美 대중 반도체 규제 반사이익 기대에 희토류·희귀금속 테마 급등",
+      "summary": "미국의 대중국 반도체 규제 강화 여파로 비중국 희토류 공급망 기업들의 반사이익 기대감이 부각되며 희귀금속 테마가 급등했습니다. 유니온머티리얼이 상한가를 기록하고 유니온, 현대비앤지스틸 등 관련주로 강력한 매수세가 쏠렸습니다. 북미 로봇용 영구자석 수주 등 호재까지 더해지며 테마 전반의 강세를 이끌었습니다.",
       "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 현대비앤지스틸, 희토류 테마 매수세 유입에 급등 ...영구자석...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306794",
+      "source_title": "[특징주] 美 대중 반도체 규제 여파에 희토류株 연일 '강세'",
+      "url": "https://www.newspim.com/news/view/20261223000321",
+      "press": "newspim.com",
+      "published_at": "2026-12-23T09:50:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "한미 원전 협력 및 해체 시장 확대 기대에 원전·풍력 테마 동반 상승",
+      "summary": "한미 원전 협력 강화와 방사선 관리, 원전 해체 시장에 대한 기대감이 유입되면서 오르비텍과 한전기술 등 관련 종목이 급등했습니다. 글로벌 빅테크의 원전 투자 확대와 유가 상승 모멘텀이 어우러지며 원자력발전소 해체 및 풍력에너지 섹터 전반으로 투자심리가 대폭 개선되었습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 오르비텍, 한미 원전 협력· 해체 시장 기대감에 하루 만에 급반...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306785",
       "press": "widedaily.com",
-      "published_at": "2026-12-23T11:24:00+09:00",
+      "published_at": "2026-12-23T09:46:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "한미 원전 협력 및 해체 시장 기대감에 원자력·풍력 테마 강세",
-      "summary": "글로벌 빅테크의 원전 투자 확대와 한미 원전 협력에 따른 방사선 관리 및 해체 시장 기대감이 유입되며 관련주가 급등했다. 원자력발전소 해체 테마가 상위권 등락률을 기록하는 등 신재생에너지 전반의 매수세를 견인했다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 한전기술, 원전·풍력 테마 매수세 유입에 급등...원전 전주기...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306795",
-      "press": "widedaily.com",
-      "published_at": "2026-12-23T11:24:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "연준 금리 인상 후 달러지수 가파른 상승세와 환율 영향",
-      "summary": "미 연준의 기준금리 인상 이후 달러지수의 가파른 상승세가 이어지며 외환시장의 불확실성이 커지고 있다. 환율 상승에 따른 수출주 수혜 기대와 함께 글로벌 위험자산 회피 심리가 공존하며 자산시장 전반에 경계감이 작용하고 있다.",
+      "headline": "미 연준 금리 인상 속 달러지수 급등… 원자재 및 외환 시장 불확실성 증대",
+      "summary": "미국 연준의 기준금리 인상 여파로 달러지수가 가파른 상승세를 이어가며 자산시장 내 외국인 자금 이탈 압력이 제기되고 있습니다. 간밤 WTI 국제유가가 3.27% 급등하는 등 원자재 가격 변동성도 확대되는 양상입니다. 높은 달러 강세 압력과 원화 약세 흐름이 연말 국내 증시 수급의 주요 변수로 떠올랐습니다.",
       "impact_tag": "거시경제",
       "source_title": "달러지수 상승추세 가파르다 … 22년 자산시장 침체 재현되나",
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350062.html",
@@ -5447,6 +5447,51 @@
         "stage_badge": "장중",
         "ai_summary": "국내 증시가 보름 넘게 박스권에 갇힌 가운데 외국인의 순매도 물량을 기관과 기타법인, 개인이 받아내는 흐름이 이어지고 있다. 향후 물가 상승세 둔화 여부 등에 따라 외국인 투자심리와 국내 증시 향방이 결정될 것으로 보인다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "edaily.co.kr",
+        "title": "코스피, 외인 매도 전환에 상승폭 축소…5200선 등락",
+        "description": "수급 별로 보면 유가증권시장에서 기관 은 6378억원을 순매수하고 있다. 반면 개인과 외국인 은 각각... 전날 국내 증시 에 반영됐다”며 “이번 법안에 중국 밖에 본사를 둔 기업의 기존 생산시설에 대한 예외...",
+        "url": "https://n.news.naver.com/mnews/article/018/0006429938?sid=101",
+        "original_url": "https://www.edaily.co.kr/News/Read?newsId=03824486645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "published_at": "2026-12-23T13:36:00+09:00",
+        "id": "url:532ceef9f9673760ddc3",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 외국인의 매도 전환으로 상승폭을 축소하며 5200선에서 등락을 거듭하고 있다. 유가증권시장에서 기관이 6378억 원을 순매수하고 있으나 개인과 외국인은 순매도를 기록 중이다. 시장에는 중국 외 본사를 둔 기업의 기존 생산시설 예외 관련 법안 영향 등이 반영된 것으로 풀이된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mstoday.co.kr",
+        "title": "코스피 5300 찍고 5180선으로… 외국인 다시 '팔자'",
+        "description": "유가증권시장에서 기관 은 5994억원을 순매수한 반면 개인과 외국인 은 각각 5574억원, 531억원을... 국내 증시 가 장 초반 급반등에도 상승폭을 대부분 반납하면서 외국인 수급 불안이 다시 부각되고 있다. 미국의...",
+        "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200883",
+        "original_url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200883",
+        "published_at": "2026-12-23T13:14:00+09:00",
+        "id": "url:354439ef66aa4f9aae11",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 장 초반 5300선을 돌파한 뒤 상승폭을 반납하며 5180선으로 밀려났다. 기관이 5994억 원을 순매수한 반면 개인과 외국인은 각각 5574억 원, 531억 원을 순매도했다. 미국발 변수와 함께 외국인 수급 불안이 다시 부각되며 장 초반의 급반등세를 유지하지 못했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thebell.co.kr",
+        "title": "[더벨][Market Outlook | Hot Issue] '20조 기술수출'에도 싸늘하다…약발...",
+        "description": "국내 증시 의 수급 환경도 우호적이지 않았다. 2026년 외국인 자금이 빠져나간 자리를 연기금과 코스닥 벤처펀드 등 국내 기관 투자자들이 충분히 채우지 못했다는 분석이다. 9월 말 이후 반도체 업종이 조정받는...",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611120044121760109532",
+        "original_url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611120044121760109532",
+        "published_at": "2026-12-23T13:12:00+09:00",
+        "id": "url:dd6fca196a699d9f1b5c",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "20조 원 규모의 기술수출 성과에도 불구하고 국내 증시의 수급 악화로 인해 차가운 반응이 이어졌다. 2026년 이탈한 외국인 자금을 연기금과 코스닥 벤처펀드 등 국내 기관이 메우지 못하고 있다. 여기에 9월 말 이후 지속된 반도체 업종의 조정까지 더해지며 증시 약세를 부추겼다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -5478,5 +5523,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-23T12:55:00+09:00"
+  "news_synced_at": "2026-12-23T13:51:25+09:00"
 }
