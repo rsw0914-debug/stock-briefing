@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:04:24+09:00",
+  "updated_at": "2026-12-23T21:32:11+09:00",
   "count": 144,
   "events": [
     {
@@ -904,7 +904,7 @@
       "title": "미국 증시 크리스마스이브 조기 폐장",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "크리스마스이브를 맞아 미국 뉴욕증시가 오후 1시에 조기 폐장합니다.",
+      "description": "미국 뉴욕 증시가 크리스마스이브를 맞아 오후 1시에 조기 폐장",
       "url": "https://www.etoday.co.kr/news/view/2663206",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-24-57b74c7aef2b"
@@ -958,8 +958,8 @@
       "title": "크리스마스 휴장",
       "category": "주요 이벤트",
       "importance": "high",
-      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시가 휴장합니다.",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550353?sid=101",
+      "description": "크리스마스를 맞아 한국, 미국, 유럽 등 주요국 증시 휴장",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550353",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-25-ddcd8d028f31"
     },

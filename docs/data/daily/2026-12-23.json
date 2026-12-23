@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T21:12:31+09:00",
+  "updated_at": "2026-12-23T21:32:01+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -20,7 +20,7 @@
     },
     "final_close": {
       "completed": true,
-      "updated_at": "2026-12-23T21:01:04+09:00"
+      "updated_at": "2026-12-23T21:29:56+09:00"
     }
   },
   "market_status": {
@@ -49,9 +49,9 @@
         "symbol": "NQ=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 27813.25,
-        "change": -1.25,
-        "change_pct": -0.0,
+        "close": 27828.5,
+        "change": 14.0,
+        "change_pct": 0.05,
         "trade_date": "2026-12-23"
       },
       {
@@ -60,9 +60,9 @@
         "symbol": "ES=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 7394.25,
-        "change": 10.75,
-        "change_pct": 0.15,
+        "close": 7397.5,
+        "change": 14.0,
+        "change_pct": 0.19,
         "trade_date": "2026-12-23"
       },
       {
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1338.54,
-        "change": 7.03,
-        "change_pct": 0.53,
+        "close": 1338.66,
+        "change": 7.15,
+        "change_pct": 0.54,
         "trade_date": "2026-12-23"
       },
       {
@@ -159,9 +159,9 @@
         "symbol": "CL=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 81.67,
-        "change": -2.67,
-        "change_pct": -3.17,
+        "close": 81.71,
+        "change": -2.63,
+        "change_pct": -3.12,
         "trade_date": "2026-12-23"
       },
       {
@@ -170,13 +170,13 @@
         "symbol": "GC=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 3617.8,
-        "change": 10.5,
-        "change_pct": 0.29,
+        "close": 3617.3,
+        "change": 10.0,
+        "change_pct": 0.28,
         "trade_date": "2026-12-23"
       }
     ],
-    "updated_at": "2026-12-23T21:01:07+09:00"
+    "updated_at": "2026-12-23T21:29:58+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-23T08:55:32+09:00",
@@ -472,18 +472,18 @@
     ]
   },
   "sectors": {
-    "captured_at": "2026-12-23T21:04:03+09:00",
+    "captured_at": "2026-12-23T21:31:46+09:00",
     "min_trading_value_eok": 300,
     "score_log_exponent": 2.0,
     "items": [
       {
         "rank": 1,
         "theme_no": null,
-        "name": "개별 호재·솔루션",
-        "change_pct": 18.17,
-        "filtered_avg_change_pct": 18.17,
-        "filtered_trading_value": 12063.8,
-        "composite_score": 302.685,
+        "name": "신규상장",
+        "change_pct": 21.76,
+        "filtered_avg_change_pct": 21.76,
+        "filtered_trading_value": 19880.6,
+        "composite_score": 402.049,
         "min_trading_value_eok": 300,
         "filtered_stock_count": 3,
         "total_count": 3,
@@ -491,7 +491,7 @@
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/480200/total",
-        "ai_summary": "인터엑스, 엔키화이트햇 등 개별 기업의 시장 주목도 상승과 라온시큐어의 양자내성암호 솔루션 출시 등 개별 호재가 주가에 반영됨.",
+        "ai_summary": "엠디에스코리아가 연말 새내기주 강세 흐름에 합류하며 급등했다.",
         "stocks": [
           {
             "code": "480200",
@@ -504,6 +504,16 @@
             "url": "https://stock.naver.com/domestic/stock/480200/total"
           },
           {
+            "code": "0159M0",
+            "name": "엠디에스코리아",
+            "market": "KOSDAQ",
+            "price": 14060,
+            "change_pct": 22.26,
+            "trading_value_eok": 8593.2,
+            "market_cap_eok": 996.9,
+            "url": "https://stock.naver.com/domestic/stock/0159M0/total"
+          },
+          {
             "code": "0091L0",
             "name": "엔키화이트햇",
             "market": "KOSDAQ",
@@ -512,19 +522,16 @@
             "trading_value_eok": 9178.6,
             "market_cap_eok": 10238.1,
             "url": "https://stock.naver.com/domestic/stock/0091L0/total"
-          },
-          {
-            "code": "042510",
-            "name": "라온시큐어",
-            "market": "KOSDAQ",
-            "price": 28150,
-            "change_pct": 11.49,
-            "trading_value_eok": 776.4,
-            "market_cap_eok": 3126.3,
-            "url": "https://stock.naver.com/domestic/stock/042510/total"
           }
         ],
         "related_news": [
+          {
+            "title": "엠디에스코리아, 연말 새내기주 강세 합류…주가 안착 열쇠는 수익성",
+            "url": "https://www.newstopkorea.com/ko-kr/articles/49931",
+            "published_at": "2026-12-23T16:20:00+09:00",
+            "source": "newstopkorea.com",
+            "is_carryover": false
+          },
           {
             "title": "엔키화이트햇 , 시총 1조 돌파...PER 250배, 美 1등 보안업체도 제쳤다",
             "url": "https://www.thelec.kr/news/articleView.html?idxno=67355",
@@ -533,17 +540,10 @@
             "is_carryover": false
           },
           {
-            "title": "라온시큐어 , 암호자산 진단부터 PQC 전환까지 지원하는 솔루션 2종 선보...",
-            "url": "https://www.lawissue.co.kr/view.php?ud=202612231713006202204ead0791_12",
-            "published_at": "2026-12-23T17:14:00+09:00",
-            "source": "lawissue.co.kr",
-            "is_carryover": false
-          },
-          {
-            "title": "라온시큐어 , 양자내성암호 진단·전환 솔루션 2종 출시",
-            "url": "https://www.itdaily.kr/news/articleView.html?idxno=243906",
-            "published_at": "2026-12-23T16:28:00+09:00",
-            "source": "itdaily.kr",
+            "title": "‘샐러드미인’ 엠디에스코리아 , 상장 첫날 28% ‘쑥’ [오늘, 이 종목]",
+            "url": "https://n.news.naver.com/mnews/article/024/0000110551?sid=101",
+            "published_at": "2026-12-23T17:06:00+09:00",
+            "source": "mk.co.kr",
             "is_carryover": false
           }
         ]
@@ -551,19 +551,72 @@
       {
         "rank": 2,
         "theme_no": null,
-        "name": "희토류·핵심광물",
-        "change_pct": 19.26,
-        "filtered_avg_change_pct": 19.26,
-        "filtered_trading_value": 2092.4,
-        "composite_score": 212.374,
+        "name": "삼표시멘트-개별호재",
+        "change_pct": 22.32,
+        "filtered_avg_change_pct": 22.32,
+        "filtered_trading_value": 1463.1,
+        "composite_score": 223.623,
         "min_trading_value_eok": 300,
-        "filtered_stock_count": 4,
-        "total_count": 4,
-        "rise_count": 4,
+        "filtered_stock_count": 1,
+        "total_count": 1,
+        "rise_count": 1,
+        "fall_count": 0,
+        "steady_count": 0,
+        "url": "https://stock.naver.com/domestic/stock/038500/total",
+        "ai_summary": "삼표시멘트는 임직원 지역 식당 이용 등 골목상권 지원 활동이 부각됐다.",
+        "stocks": [
+          {
+            "code": "038500",
+            "name": "삼표시멘트",
+            "market": "KOSDAQ",
+            "price": 7180,
+            "change_pct": 22.32,
+            "trading_value_eok": 1463.1,
+            "market_cap_eok": 7748.4,
+            "url": "https://stock.naver.com/domestic/stock/038500/total"
+          }
+        ],
+        "group_size_tag": "single",
+        "related_news": [
+          {
+            "title": "삼표시멘트 , 임직원 지역 식당 이용으로 삼척 골목상권 지원",
+            "url": "https://www.lawissue.co.kr/view.php?ud=202612231742355867204ead0791_12",
+            "published_at": "2026-12-23T17:46:00+09:00",
+            "source": "lawissue.co.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "\"점심시간 20분늘려 골목식당 매출살린다\" 삼표시멘트 , 삼척서 매월 두...",
+            "url": "https://www.catchnews.kr/news/articleView.html?idxno=131964",
+            "published_at": "2026-12-23T17:18:00+09:00",
+            "source": "catchnews.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "삼표시멘트 '외식데이', 삼척 골목상권 상생 모델로 확산",
+            "url": "http://www.breaknews.com/1263495",
+            "published_at": "2026-12-23T20:40:00+09:00",
+            "source": "breaknews.com",
+            "is_carryover": false
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "theme_no": null,
+        "name": "희토류·핵심광물",
+        "change_pct": 16.42,
+        "filtered_avg_change_pct": 16.42,
+        "filtered_trading_value": 2557.4,
+        "composite_score": 190.687,
+        "min_trading_value_eok": 300,
+        "filtered_stock_count": 5,
+        "total_count": 5,
+        "rise_count": 5,
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/229640/total",
-        "ai_summary": "중국의 희토류 수출 제한 우려와 미국 반도체 규제에 따른 희토류 공급망 병목 현상 부각으로 관련주들이 동반 급등함.",
+        "ai_summary": "중국의 희토류 수출 제한 우려와 북미 로봇용 영구자석 수주가 부각됐다.",
         "stocks": [
           {
             "code": "229640",
@@ -604,6 +657,16 @@
             "trading_value_eok": 386.6,
             "market_cap_eok": 74256.0,
             "url": "https://stock.naver.com/domestic/stock/006260/total"
+          },
+          {
+            "code": "388050",
+            "name": "지투파워",
+            "market": "KOSDAQ",
+            "price": 8740,
+            "change_pct": 5.05,
+            "trading_value_eok": 465.0,
+            "market_cap_eok": 1635.2,
+            "url": "https://stock.naver.com/domestic/stock/388050/total"
           }
         ],
         "related_news": [
@@ -631,147 +694,21 @@
         ]
       },
       {
-        "rank": 3,
-        "theme_no": null,
-        "name": "신규상장·식품",
-        "change_pct": 12.39,
-        "filtered_avg_change_pct": 12.39,
-        "filtered_trading_value": 9051.5,
-        "composite_score": 193.973,
-        "min_trading_value_eok": 300,
-        "filtered_stock_count": 2,
-        "total_count": 2,
-        "rise_count": 2,
-        "fall_count": 0,
-        "steady_count": 0,
-        "url": "https://stock.naver.com/domestic/stock/0159M0/total",
-        "ai_summary": "코스닥 시장에 신규 상장한 엠디에스코리아가 강세를 보였으며, 삼양식품은 중국 자싱공장 준공으로 생산능력 확대 기대감이 반영됨.",
-        "stocks": [
-          {
-            "code": "0159M0",
-            "name": "엠디에스코리아",
-            "market": "KOSDAQ",
-            "price": 14060,
-            "change_pct": 22.26,
-            "trading_value_eok": 8593.2,
-            "market_cap_eok": 996.9,
-            "url": "https://stock.naver.com/domestic/stock/0159M0/total"
-          },
-          {
-            "code": "003230",
-            "name": "삼양식품",
-            "market": "KOSPI",
-            "price": 1141000,
-            "change_pct": 2.52,
-            "trading_value_eok": 458.3,
-            "market_cap_eok": 85951.7,
-            "url": "https://stock.naver.com/domestic/stock/003230/total"
-          }
-        ],
-        "group_size_tag": "small",
-        "related_news": [
-          {
-            "title": "엠디에스코리아, 연말 새내기주 강세 합류…주가 안착 열쇠는 수익성",
-            "url": "https://www.newstopkorea.com/ko-kr/articles/49931",
-            "published_at": "2026-12-23T16:20:00+09:00",
-            "source": "newstopkorea.com",
-            "is_carryover": false
-          },
-          {
-            "title": "[마켓 HOT 뉴스] 삼양식품 , '중국 자싱공장 가동'…연간 11억개 생산으로...",
-            "url": "http://www.bizwnews.com/news/articleView.html?idxno=156350",
-            "published_at": "2026-12-23T21:00:00+09:00",
-            "source": "bizwnews.com",
-            "is_carryover": false
-          },
-          {
-            "title": "삼양식품 , 중국 자싱공장 준공…연간 라면 생산능력 11억개",
-            "url": "https://www.lawissue.co.kr/view.php?ud=202612232018313154204ead0791_12",
-            "published_at": "2026-12-23T20:20:00+09:00",
-            "source": "lawissue.co.kr",
-            "is_carryover": false
-          }
-        ]
-      },
-      {
         "rank": 4,
         "theme_no": null,
-        "name": "건설·수주",
-        "change_pct": 15.25,
-        "filtered_avg_change_pct": 15.25,
-        "filtered_trading_value": 1766.3,
-        "composite_score": 160.787,
+        "name": "원전·원자력발전",
+        "change_pct": 8.99,
+        "filtered_avg_change_pct": 8.99,
+        "filtered_trading_value": 6686.4,
+        "composite_score": 131.543,
         "min_trading_value_eok": 300,
-        "filtered_stock_count": 2,
-        "total_count": 2,
-        "rise_count": 2,
-        "fall_count": 0,
-        "steady_count": 0,
-        "url": "https://stock.naver.com/domestic/stock/038500/total",
-        "ai_summary": "계룡건설의 삼성전자 기흥캠퍼스 사무동 단독 수주 소식과 삼표시멘트의 지역 상생 경영 활동 등이 시장의 관심을 받으며 상승함.",
-        "stocks": [
-          {
-            "code": "038500",
-            "name": "삼표시멘트",
-            "market": "KOSDAQ",
-            "price": 7180,
-            "change_pct": 22.32,
-            "trading_value_eok": 1463.1,
-            "market_cap_eok": 7748.4,
-            "url": "https://stock.naver.com/domestic/stock/038500/total"
-          },
-          {
-            "code": "013580",
-            "name": "계룡건설",
-            "market": "KOSPI",
-            "price": 29050,
-            "change_pct": 8.19,
-            "trading_value_eok": 303.2,
-            "market_cap_eok": 2590.7,
-            "url": "https://stock.naver.com/domestic/stock/013580/total"
-          }
-        ],
-        "group_size_tag": "small",
-        "related_news": [
-          {
-            "title": "삼표시멘트 , 임직원 지역 식당 이용으로 삼척 골목상권 지원",
-            "url": "https://www.lawissue.co.kr/view.php?ud=202612231742355867204ead0791_12",
-            "published_at": "2026-12-23T17:46:00+09:00",
-            "source": "lawissue.co.kr",
-            "is_carryover": false
-          },
-          {
-            "title": "계룡건설 , 삼성전자 기흥캠퍼스 사무동 3958억원 단독 수주",
-            "url": "https://www.ppss.kr/news/articleView.html?idxno=328333",
-            "published_at": "2026-12-23T17:25:00+09:00",
-            "source": "ppss.kr",
-            "is_carryover": false
-          },
-          {
-            "title": "\"점심시간 20분늘려 골목식당 매출살린다\" 삼표시멘트 , 삼척서 매월 두...",
-            "url": "https://www.catchnews.kr/news/articleView.html?idxno=131964",
-            "published_at": "2026-12-23T17:18:00+09:00",
-            "source": "catchnews.kr",
-            "is_carryover": false
-          }
-        ]
-      },
-      {
-        "rank": 5,
-        "theme_no": null,
-        "name": "원전·원전해체",
-        "change_pct": 9.95,
-        "filtered_avg_change_pct": 9.95,
-        "filtered_trading_value": 6283.3,
-        "composite_score": 143.541,
-        "min_trading_value_eok": 300,
-        "filtered_stock_count": 6,
-        "total_count": 6,
-        "rise_count": 6,
+        "filtered_stock_count": 7,
+        "total_count": 7,
+        "rise_count": 7,
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/052690/total",
-        "ai_summary": "체코 원전 EU 승인 및 한미 원전 협력 강화, 원전 해체 시장 기대감과 AI 기술 적용 소식에 관련주들이 일제히 강세를 보임.",
+        "ai_summary": "체코 두코바니 원전 EU 승인 및 한미 원전 협력 기대감이 유입되었다.",
         "stocks": [
           {
             "code": "052690",
@@ -832,6 +769,16 @@
             "trading_value_eok": 343.6,
             "market_cap_eok": 14486.2,
             "url": "https://stock.naver.com/domestic/stock/032820/total"
+          },
+          {
+            "code": "015760",
+            "name": "한국전력",
+            "market": "KOSPI",
+            "price": 27100,
+            "change_pct": 3.24,
+            "trading_value_eok": 403.1,
+            "market_cap_eok": 173972.3,
+            "url": "https://stock.naver.com/domestic/stock/015760/total"
           }
         ],
         "related_news": [
@@ -859,21 +806,21 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 5,
         "theme_no": null,
-        "name": "자원개발·에너지",
-        "change_pct": 7.95,
-        "filtered_avg_change_pct": 7.95,
-        "filtered_trading_value": 1035.4,
-        "composite_score": 72.272,
+        "name": "자원개발·광구",
+        "change_pct": 12.89,
+        "filtered_avg_change_pct": 12.89,
+        "filtered_trading_value": 635.5,
+        "composite_score": 101.283,
         "min_trading_value_eok": 300,
-        "filtered_stock_count": 2,
-        "total_count": 2,
-        "rise_count": 2,
+        "filtered_stock_count": 1,
+        "total_count": 1,
+        "rise_count": 1,
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/047050/total",
-        "ai_summary": "포스코인터내셔널이 안다만 해상 광구 확보 소식에 상승했으며, HD한국조선해양은 부유식 원자력 발전설비 개념승인으로 주목받음.",
+        "ai_summary": "포스코인터내셔널이 안다만 해상 3개 광구 확보 소식에 강세를 보였다.",
         "stocks": [
           {
             "code": "047050",
@@ -884,19 +831,9 @@
             "trading_value_eok": 635.5,
             "market_cap_eok": 97813.1,
             "url": "https://stock.naver.com/domestic/stock/047050/total"
-          },
-          {
-            "code": "009540",
-            "name": "HD한국조선해양",
-            "market": "KOSPI",
-            "price": 274500,
-            "change_pct": 3.0,
-            "trading_value_eok": 399.9,
-            "market_cap_eok": 194272.2,
-            "url": "https://stock.naver.com/domestic/stock/009540/total"
           }
         ],
-        "group_size_tag": "small",
+        "group_size_tag": "single",
         "related_news": [
           {
             "title": "[특징주] 포스코인터내셔널, 안다만 해상 3개 광구 확보 소식에 5만4600원...",
@@ -906,17 +843,152 @@
             "is_carryover": false
           },
           {
-            "title": "KR, HD현대중· HD한국조선해양 부유식 원자력 발전설비 AIP 수여",
-            "url": "http://amenews.kr/news/view.php?idx=69256",
-            "published_at": "2026-12-23T16:50:00+09:00",
-            "source": "amenews.kr",
+            "title": "포스코 인터 “LNG 베팅” 인니 가스전 인수",
+            "url": "https://n.news.naver.com/mnews/article/032/0003490921?sid=101",
+            "published_at": "2026-12-23T20:24:00+09:00",
+            "source": "khan.co.kr",
             "is_carryover": false
           },
           {
-            "title": "KR-HD현대重- HD한국조선해양 FNPP 개념승인",
-            "url": "https://n.news.naver.com/mnews/article/008/0005459577?sid=102",
-            "published_at": "2026-12-23T16:44:00+09:00",
-            "source": "mt.co.kr",
+            "title": "미얀마·호주·미국 찍고 인니까지… 포스코 인터, 글로벌 가스전 영토 ...",
+            "url": "https://n.news.naver.com/mnews/article/005/0001893087?sid=101",
+            "published_at": "2026-12-23T18:20:00+09:00",
+            "source": "kmib.co.kr",
+            "is_carryover": false
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "theme_no": null,
+        "name": "보안·솔루션",
+        "change_pct": 11.49,
+        "filtered_avg_change_pct": 11.49,
+        "filtered_trading_value": 776.4,
+        "composite_score": 95.971,
+        "min_trading_value_eok": 300,
+        "filtered_stock_count": 1,
+        "total_count": 1,
+        "rise_count": 1,
+        "fall_count": 0,
+        "steady_count": 0,
+        "url": "https://stock.naver.com/domestic/stock/042510/total",
+        "ai_summary": "라온시큐어가 암호자산 진단 및 PQC 전환 지원 솔루션을 선보였다.",
+        "stocks": [
+          {
+            "code": "042510",
+            "name": "라온시큐어",
+            "market": "KOSDAQ",
+            "price": 28150,
+            "change_pct": 11.49,
+            "trading_value_eok": 776.4,
+            "market_cap_eok": 3126.3,
+            "url": "https://stock.naver.com/domestic/stock/042510/total"
+          }
+        ],
+        "group_size_tag": "single",
+        "related_news": [
+          {
+            "title": "라온시큐어 , 암호자산 진단부터 PQC 전환까지 지원하는 솔루션 2종 선보...",
+            "url": "https://www.lawissue.co.kr/view.php?ud=202612231713006202204ead0791_12",
+            "published_at": "2026-12-23T17:14:00+09:00",
+            "source": "lawissue.co.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "라온시큐어 , 양자내성암호 진단·전환 솔루션 2종 출시",
+            "url": "https://www.itdaily.kr/news/articleView.html?idxno=243906",
+            "published_at": "2026-12-23T16:28:00+09:00",
+            "source": "itdaily.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "[특징주] 엑스게이트 주가 13% 급락…가비아·부사장 172만주 매도 계획",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307728",
+            "published_at": "2026-12-23T13:26:00+09:00",
+            "source": "topstarnews.net",
+            "is_carryover": false
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "theme_no": null,
+        "name": "우주항공·방산",
+        "change_pct": 3.01,
+        "filtered_avg_change_pct": 3.01,
+        "filtered_trading_value": 2339.6,
+        "composite_score": 34.167,
+        "min_trading_value_eok": 300,
+        "filtered_stock_count": 4,
+        "total_count": 4,
+        "rise_count": 4,
+        "fall_count": 0,
+        "steady_count": 0,
+        "url": "https://stock.naver.com/domestic/stock/011070/total",
+        "ai_summary": "LG이노텍의 초소형 위성 카메라 지구 촬영 성공 등으로 우주 사업이 부각됐다.",
+        "stocks": [
+          {
+            "code": "011070",
+            "name": "LG이노텍",
+            "market": "KOSPI",
+            "price": 348000,
+            "change_pct": 3.57,
+            "trading_value_eok": 532.7,
+            "market_cap_eok": 82352.5,
+            "url": "https://stock.naver.com/domestic/stock/011070/total"
+          },
+          {
+            "code": "047810",
+            "name": "한국항공우주",
+            "market": "KOSPI",
+            "price": 109600,
+            "change_pct": 2.91,
+            "trading_value_eok": 409.8,
+            "market_cap_eok": 106832.7,
+            "url": "https://stock.naver.com/domestic/stock/047810/total"
+          },
+          {
+            "code": "012450",
+            "name": "한화에어로스페이스",
+            "market": "KOSPI",
+            "price": 747000,
+            "change_pct": 2.89,
+            "trading_value_eok": 1060.1,
+            "market_cap_eok": 385178.6,
+            "url": "https://stock.naver.com/domestic/stock/012450/total"
+          },
+          {
+            "code": "064350",
+            "name": "현대로템",
+            "market": "KOSPI",
+            "price": 73400,
+            "change_pct": 2.66,
+            "trading_value_eok": 337.0,
+            "market_cap_eok": 80110.4,
+            "url": "https://stock.naver.com/domestic/stock/064350/total"
+          }
+        ],
+        "related_news": [
+          {
+            "title": "LG이노텍 , 초소형 위성 카메라로 지구 촬영 성공…\"우주 분야 사업 확대...",
+            "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2428833",
+            "published_at": "2026-12-23T20:10:00+09:00",
+            "source": "webeconomy.co.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "하늘은 레이저로, 지상은 전차로…한화시스템· 현대로템 군 전력 강화",
+            "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=458277",
+            "published_at": "2026-12-23T19:10:00+09:00",
+            "source": "goodmorningcc.com",
+            "is_carryover": false
+          },
+          {
+            "title": "‘A4용지 2장 무게’ LG이노텍 우주 카메라, 첫 지구 촬영 성공",
+            "url": "https://n.news.naver.com/mnews/article/081/0003711737?sid=101",
+            "published_at": "2026-12-23T17:51:00+09:00",
+            "source": "seoul.co.kr",
             "is_carryover": false
           }
         ]
@@ -928,8 +1000,8 @@
   "kr_stocks": {
     "midday_captured_at": "2026-12-23T12:09:00+09:00",
     "regular_captured_at": "2026-12-23T16:52:48+09:00",
-    "after_market_captured_at": "2026-12-23T21:01:04+09:00",
-    "final_captured_at": "2026-12-23T21:01:04+09:00",
+    "after_market_captured_at": "2026-12-23T21:29:56+09:00",
+    "final_captured_at": "2026-12-23T21:29:56+09:00",
     "strong_pool": [
       {
         "code": "480200",
@@ -2781,9 +2853,9 @@
   },
   "key_news": [
     {
-      "headline": "기관 1조원대 순매수 속 코스피 5220선 반등 마감",
-      "summary": "23일 코스피 지수는 기관의 9,596억 원 순매수와 미래대응기금 여유자금 운용 개시 등에 힘입어 전 거래일 대비 0.97% 오른 5,223.44로 반등했습니다. 반면 미국 대중국 수출통제 우려 및 외국인 매도세 영향으로 코스닥은 0.50% 하락하며 양 시장의 혼조세가 나타났습니다.",
-      "impact_tag": "수급",
+      "headline": "기관 1조 순매수에 코스피 5,223 반등…코스닥은 0.5% 하락",
+      "summary": "기관 투자자가 9,596억 원을 순매수하며 코스피 지수가 전일 대비 0.97% 상승한 5,223.44에 마감했습니다. 반면 코스닥 지수는 수급 쏠림 현상과 반도체 업종의 약세로 0.50% 하락한 740.53을 기록하며 양 시장 간 차별화된 흐름을 보였습니다.",
+      "impact_tag": "수급|미국증시",
       "source_title": "[ 마감시황 ] 코스피 , 기관 9596억 순매수에 0.97% 반등···5223.44 마감",
       "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806763",
       "press": "weeklytoday.com",
@@ -2791,44 +2863,44 @@
       "session": "본장"
     },
     {
-      "headline": "반도체 주춤 속 원전·희토류·건설 테마 강세",
-      "summary": "미국의 반도체 장비 수출 규제 여파로 대형 반도체주가 주춤한 가운데, 원전 및 건설, 희토류 관련 종목으로 순환매가 유입되었습니다. 특히 중국의 희토류 수출 제한 우려와 원전 해체 시장 기대감이 더해지며 관련 테마주가 큰 폭의 상승세를 기록했습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "반도체 주춤하자 원전·희토류로...코스피 5200선 회복 [마감시황] - 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OcmhaQl9wNzJHak9nVFZ5T2hHU1VTTlpfZ1k0cFFkQjhBVTd1UWU5ZHdMRGJoRm9wR3huSGtyOU5DMV9iWE1xdzlNSWpLNlY4TUk4SFg3UjRvcmI5TnZQR01FTlM?oc=5",
-      "press": "매일일보",
-      "published_at": "2026-12-23T15:50:23+09:00",
+      "headline": "미래대응기금 운용 개시…정책 자금 유입 기대감에 증시 방어",
+      "summary": "미래대응기금의 여유자금 위탁운용이 본격적으로 시작되면서 기관의 대규모 매수세가 유입되어 지수 하단을 지지했습니다. 정책 자금 투입에 따른 수급 개선 효과가 확인되면서 전날 급락했던 코스피의 반등을 견인하는 핵심 동력으로 작용했습니다.",
+      "impact_tag": "정책|수급",
+      "source_title": "코스피, 미래대응기금 투자 개시·외인 14일 만의 '사자'에 0.97% 반등…...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331170",
+      "press": "pointdaily.co.kr",
+      "published_at": "2026-12-23T16:56:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "외국인 14거래일 연속 '팔자' 이어져…美 PCE 주목",
-      "summary": "국내 증시에서 외국인이 14거래일 연속 순매도 행진을 이어가며 올해 두 번째 최장 기간 매도세를 기록했습니다. 트럼프 대통령의 수출통제법 서명 관련 불확실성과 수급 공백 부담 속에서 투자자들은 향후 발표될 미국의 PCE 지표를 주목하고 있습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목",
-      "url": "https://n.news.naver.com/mnews/article/008/0005459596?sid=101",
-      "press": "mt.co.kr",
-      "published_at": "2026-12-23T17:00:00+09:00",
+      "headline": "중국 희토류 수출 제한 우려에 관련주 급등…고려아연 9%대 상승",
+      "summary": "중국의 희토류 수출 제한 조치 및 보복 우려가 부각되면서 희토류 및 핵심광물 관련 종목들이 강세를 보였습니다. 고려아연이 9%대 급등하는 등 관련 섹터로 매수세가 집중되며 반도체 등 기존 주도주가 주춤한 틈을 타 순환매 장세가 연출되었습니다.",
+      "impact_tag": "강세섹터|원자재",
+      "source_title": "[오늘의 주목주] '중국 희토류 보복 우려' 고려아연 주가 9%대 올라, 코스...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455195",
+      "press": "businesspost.co.kr",
+      "published_at": "2026-12-23T17:22:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "삼전·닉스 대형 반도체주 혼조세 속 소부장주 주목",
-      "summary": "전일 급락했던 삼성전자는 반발 매수세로 1.06% 상승한 반면 SK하이닉스는 0.42% 하락하며 대형주 간 희비가 엇갈렸습니다. 증권가에서는 내년 상반기 반도체 대형주 대신 소부장 종목을 주목할 것을 조언하며, 올해 대기업 설비투자 전망이 이어지고 있습니다.",
-      "impact_tag": "반도체",
-      "source_title": "삼성전자 1.06% 상승·SK하이닉스 0.42% 하락 마감",
-      "url": "http://www.kjdaily.com/article.php?aid=1798012052696231276",
-      "press": "kjdaily.com",
-      "published_at": "2026-12-23T16:50:00+09:00",
+      "headline": "원전·방산주 강세…수출 통제 불확실성 속 대안 섹터 부상",
+      "summary": "미국의 대중국 반도체 수출 통제법 서명 등 지정학적 불확실성이 지속되는 가운데, 원전 및 방산 관련주가 시장의 대안 투자처로 부상하며 강세를 보였습니다. 특히 체코 원전 EU 승인 등 개별 호재가 더해지며 지수 상승을 뒷받침했습니다.",
+      "impact_tag": "강세섹터|정책",
+      "source_title": "코스피, 기관 1조원 순매수에 반등···원전·희토류주 강세 속 5220선 ...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646674",
+      "press": "seoulfn.com",
+      "published_at": "2026-12-23T16:59:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "국고채 금리 하락에 성장주 수혜 기대…금리·물가 변수",
-      "summary": "국고채 금리 하락에 따라 바이오와 반도체 등 성장주 중심의 수혜 기대감이 형성되고 있습니다. 다만 국제유가, 글로벌 금리 상승, 물가 불안 및 채권시장 안정이 향후 증시 방향성을 결정할 주요 변수로 꼽힙니다.",
-      "impact_tag": "거시경제",
-      "source_title": "국고채 금리 떨어지자 성장주 기대…바이오·반도체 수혜 가능성",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517414",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2026-12-23T18:18:00+09:00",
-      "session": "본장"
+      "headline": "미국 CPI 발표 앞둔 글로벌 증시 관망세…AI 성장성 의구심 지속",
+      "summary": "미국 소비자물가지수(CPI) 발표를 앞두고 글로벌 증시가 신중한 흐름을 보이고 있습니다. 시장 일각에서는 AI 산업의 성장성에 대한 의구심이 여전히 해소되지 않아 향후 금리 정책 방향성과 물가 지표에 따른 변동성 확대 가능성이 제기됩니다.",
+      "impact_tag": "거시경제|미국증시",
+      "source_title": "Premarket: Global shares rise ahead of U.S. inflation data as AI doubts linger - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeWtFSnZqVTlyQXVFX3RQbmxCM203NE0tZDhDR3llVlZRY1Zlb0FkMXFKODNuLUl6Vm1IVlFQWm15MG1FZU1Jdng4ZEk4SW55VkpsajhPc05CdkRKZ25uSy15dVNBQnVqNFNFSGpYcmdzUUJaOFd2bWFRWTdBcjZ4LVcxcm9hVTFnRHZxNUFaa2NCSzNlRnJvdUdHS25wRkZvVXdSdkxjS1NoZGlXTXYwQ3B2TnFpbXo3U0FoRGlib3FWMG5qVE1RWHBVbm9McVpoaldWUWtRM0p2Z1REOE5MRVV6blc3SEFjOU1rVlJULWE?oc=5",
+      "press": "The Globe and Mail",
+      "published_at": "2026-12-23T19:15:05+09:00",
+      "session": "장후"
     }
   ],
   "news": {
@@ -5555,7 +5627,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "The Globe and Mail",
+        "title": "Premarket: Global shares rise ahead of U.S. inflation data as AI doubts linger - The Globe and Mail",
+        "description": "Premarket: Global shares rise ahead of U.S. inflation data as AI doubts linger The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeWtFSnZqVTlyQXVFX3RQbmxCM203NE0tZDhDR3llVlZRY1Zlb0FkMXFKODNuLUl6Vm1IVlFQWm15MG1FZU1Jdng4ZEk4SW55VkpsajhPc05CdkRKZ25uSy15dVNBQnVqNFNFSGpYcmdzUUJaOFd2bWFRWTdBcjZ4LVcxcm9hVTFnRHZxNUFaa2NCSzNlRnJvdUdHS25wRkZvVXdSdkxjS1NoZGlXTXYwQ3B2TnFpbXo3U0FoRGlib3FWMG5qVE1RWHBVbm9McVpoaldWUWtRM0p2Z1REOE5MRVV6blc3SEFjOU1rVlJULWE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeWtFSnZqVTlyQXVFX3RQbmxCM203NE0tZDhDR3llVlZRY1Zlb0FkMXFKODNuLUl6Vm1IVlFQWm15MG1FZU1Jdng4ZEk4SW55VkpsajhPc05CdkRKZ25uSy15dVNBQnVqNFNFSGpYcmdzUUJaOFd2bWFRWTdBcjZ4LVcxcm9hVTFnRHZxNUFaa2NCSzNlRnJvdUdHS25wRkZvVXdSdkxjS1NoZGlXTXYwQ3B2TnFpbXo3U0FoRGlib3FWMG5qVE1RWHBVbm9McVpoaldWUWtRM0p2Z1REOE5MRVV6blc3SEFjOU1rVlJULWE?oc=5",
+        "published_at": "2026-12-23T19:15:05+09:00",
+        "id": "url:fe136ea9fd1df92bd2f9",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국 소비자물가지수(CPI) 발표를 앞두고 글로벌 증시가 상승세를 보이고 있습니다. 다만 시장 일각에서는 인공지능(AI) 산업의 성장성에 대한 의구심이 여전히 해소되지 않은 상태입니다. 투자자들은 이번 물가 지표를 통해 향후 금리 정책 방향성을 가늠하며 신중한 태도를 유지하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "sources": {
     "pre_market": [
