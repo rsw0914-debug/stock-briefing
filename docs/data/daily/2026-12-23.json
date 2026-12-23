@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T21:04:11+09:00",
+  "updated_at": "2026-12-23T21:12:31+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -5616,7 +5616,25 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "[생방송] 트럼프, 'AI법안, 서명 여부 아직 결정하지 않았다' ｜경제지표: PCE, GDP ｜중국, 희토류 수출 통제 확대 검토 ｜ - 오선의 미국 증시 라이브",
+        "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=cHTfqGom994",
+        "published_at": "2026-12-23T20:59:47+09:00",
+        "id": "yt:cHTfqGom994",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "트럼프의 AI 법안 서명 미결정 발언과 PCE·GDP 등 핵심 경제지표, 중국의 희토류 수출 통제 확대 검토 소식을 다룬 미 증시 라이브 방송입니다. 이와 함께 빠른 투자 속보와 경제지표 캘린더를 제공하는 무료 투자 앱 'SAVE' 출시 소식을 전합니다.",
+        "overview_summary": "트럼프의 AI 법안 서명 미결정 발언과 PCE·GDP 등 핵심 경제지표, 중국의 희토류 수출 통제 확대 검토 소식을 다룬 미 증시 라이브 방송입니다. 이와 함께 빠른 투자 속보와 경제지표 캘린더를 제공하는 무료 투자 앱 'SAVE' 출시 소식을 전합니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 트럼프의 AI 법안 서명 여부 미결정 관련 발언 및 정책 불확실성 점검\n- PCE(개인소비지출) 및 GDP 등 주요 미국 경제지표 관련 시황 분석\n- 중국의 희토류 수출 통제 확대 검토 움직임 및 영향\n- 빠른 투자 속보와 경제지표 캘린더 기능을 갖춘 무료 투자 앱/웹 'SAVE' 출시 안내\n\n### 언급 종목 · 섹터\n- AI 관련 섹터\n- 희토류 관련 섹터\n\n### 주요 근거 · 수치\n- 주요 경제지표: PCE, GDP\n\n### 결론 및 대응 전략\n- 트럼프의 AI 법안 관련 최종 결정 및 중국 희토류 수출 통제 구체화 여부 모니터링 필요\n- 발표되는 PCE 및 GDP 지표 결과에 따른 미 증시 변동성 대응",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
-  "news_synced_at": "2026-12-23T18:42:07+09:00"
+  "news_synced_at": "2026-12-23T21:12:31+09:00"
 }
