@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T16:53:29+09:00",
+  "updated_at": "2026-12-23T17:04:14+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3457,29 +3457,29 @@
   },
   "key_news": [
     {
-      "headline": "미래대응기금 가동 및 기관 매수에 코스피 5220선 반등",
-      "summary": "미래대응기금 운용 개시와 기관 투자자의 9,500억 원대 순매수세가 유입되며 코스피가 전일 급락을 딛고 0.97% 상승한 5223.44에 마감했습니다. 정책 자금 투입 기대감이 지수 방어와 반등을 견인했으나, 코스닥은 수급 쏠림 현상으로 0.50% 하락하며 양 시장 간 차별화된 흐름을 보였습니다.",
-      "impact_tag": "정책|수급|미국증시",
-      "source_title": "코스피, 미래기금 가동에 0.97% 반등…5220선 마감",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612230196",
-      "press": "sentv.co.kr",
-      "published_at": "2026-12-23T16:24:00+09:00",
+      "headline": "코스피, 기관 1조 순매수 및 외인 반등에 5220선 회복",
+      "summary": "미국의 대중국 반도체 수출통제 불확실성에도 불구하고 기관의 1조원대 순매수와 외국인의 14거래일 만의 순매수 전환에 힘입어 코스피가 5220선을 회복했다. 다만 코스닥은 수급 쏠림과 반도체 소부장주 약세로 0.50% 하락하며 양시장 간 엇갈린 흐름을 보였다.",
+      "impact_tag": "미국증시",
+      "source_title": "코스피, 기관 1조원 순매수에 반등···원전·희토류주 강세 속 5220선 ...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646674",
+      "press": "seoulfn.com",
+      "published_at": "2026-12-23T16:59:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "외국인 14거래일 연속 순매도…연말 수급 공백 우려 지속",
-      "summary": "외국인 투자자가 14거래일 연속 매도세를 이어가며 올해 두 번째 최장 기간 순매도를 기록했습니다. 기관이 대규모 매수로 지수를 방어하고 있으나, 외국인의 매도 장기화와 연말 대주주 양도세 회피 매물 출회 가능성이 겹치며 증시 상단 제한 및 수급 불안 요인으로 작용하고 있습니다.",
-      "impact_tag": "수급|거시경제",
-      "source_title": "외국인 ‘14일 연속 팔자’ 올해 두 번째 최장…코스피 연말 반등 이어...",
-      "url": "https://www.etoday.co.kr/news/view/2664723",
-      "press": "etoday.co.kr",
-      "published_at": "2026-12-23T16:40:00+09:00",
+      "headline": "미래대응기금 여유자금 운용 개시로 기관 대규모 매수 유입",
+      "summary": "미래대응기금 여유자금 위탁운용이 첫 가동되면서 기관 투자가들이 대규모 순매수세를 기록해 코스피 지수의 1% 가까운 반등을 강력하게 견인했다. 정책적 수급 지원 효과가 유가증권시장의 하방을 탄탄하게 방어하며 지수 회복의 주요 동력으로 작용했다.",
+      "impact_tag": "정책",
+      "source_title": "코스피, 미래대응기금 투자 개시·외인 14일 만의 '사자'에 0.97% 반등…...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331170",
+      "press": "pointdaily.co.kr",
+      "published_at": "2026-12-23T16:56:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "미국 반도체 수출 규제 여파…소부장 약세 속 원전·희토류 강세",
-      "summary": "미국의 대중국 반도체 장비 수출통제 강화 소식에 반도체 소부장주가 약세를 보이며 투자 심리를 위축시켰습니다. 반면, 지정학적 리스크 부각에 따른 희토류 관련주와 한미 원전 협력 강화 기대감이 반영된 원전·건설 섹터로 매수세가 순환매되며 지수 하락을 방어했습니다.",
-      "impact_tag": "반도체|강세섹터|특징주",
+      "headline": "반도체 장비 수출규제 여파…원전·희토류 테마주 급등",
+      "summary": "미국의 반도체 장비 수출규제 강화 여파로 반도체 대형주와 소부장 종목들이 주춤한 모습을 보였다. 반면 원전 및 중국의 수출 통제 우려가 겹친 희토류 관련 테마주가 강세를 보이며 코스피의 순환매 장세를 이끌었다.",
+      "impact_tag": "반도체",
       "source_title": "삼전닉스 '뒷심 부족'…원전·희토류 덕에 코스피 0.97%↑[ 시황 종합]",
       "url": "https://n.news.naver.com/mnews/article/421/0009362135?sid=101",
       "press": "news1.kr",
@@ -3487,9 +3487,9 @@
       "session": "본장"
     },
     {
-      "headline": "미·중 갈등 재점화에 희귀금속 및 전선 테마 급등",
-      "summary": "중국의 희토류 수출 통제 및 보복 우려가 확산되면서 비중국 공급망 관련주인 희귀금속 테마가 16%대 급등세를 보였습니다. 또한 전력 수요 급증과 공급망 다변화 이슈가 맞물리며 전선 관련주 역시 동반 강세를 기록, 지정학적 리스크가 특정 섹터의 수급 쏠림을 가속화하고 있습니다.",
-      "impact_tag": "강세섹터|원자재",
+      "headline": "미국 희토류주 급등 및 지정학적 갈등에 희귀금속 테마 강세",
+      "summary": "미·중 갈등 재점화 우려와 미국 현지 희토류 관련 주의 급등세에 힘입어 국내 희귀금속 및 관련 테마주에 강한 매수세가 집중되었다. 노바텍 등 관련 종목들이 두 자리 수 급등세를 기록하며 시장의 주목을 받았다.",
+      "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 노바텍, 미국 희토류주 급등·국내 희귀금속 테마 강세에 12%대...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306799",
       "press": "widedaily.com",
@@ -3497,14 +3497,14 @@
       "session": "장중"
     },
     {
-      "headline": "원전 해체 및 풍력 등 에너지 인프라 관련주 동반 상승",
-      "summary": "한미 원전 협력 강화 및 해체 시장 성장 기대감으로 원전 해체 관련주가 8%대 급등했습니다. 글로벌 에너지 인프라 투자 확대 기조 속에서 풍력에너지 등 신재생 에너지 테마로도 매수세가 유입되며, 반도체 중심의 시장 조정기에 에너지 관련 종목들이 강세 섹터로 부상했습니다.",
-      "impact_tag": "강세섹터|정책",
-      "source_title": "[ 마감시황 ] 기관 매수에 코스피 하루 만에 반등…원전·건설로 순환매",
-      "url": "https://www.metroseoul.co.kr/article/20261223500878",
-      "press": "metroseoul.co.kr",
-      "published_at": "2026-12-23T15:56:00+09:00",
-      "session": "본장"
+      "headline": "북클로징 앞둔 환율 등락 및 외국인 선물 매도 속 동향",
+      "summary": "연말 북클로징을 앞둔 시점에서 원/달러 환율은 네고 물량과 외국인 선물 매도 등의 영향으로 1330원대 중후반에서 등락을 거듭했다. 미 의회의 대중국 반도체 수출통제 법안 통과 여파가 글로벌 증시와 외환시장의 변동성 요인으로 작용했다.",
+      "impact_tag": "거시경제",
+      "source_title": "[외환] 북클로징 앞두고 네고·外人 선물 매도…1,330원대 중후반",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451050",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-23T14:02:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -5972,6 +5972,66 @@
         "stage_badge": "본장",
         "ai_summary": "트럼프 대통령의 수출통제법 관련 불확실성 속에서도 투자심리가 일부 회복되며 코스피가 5200선을 회복했다. 다만 코스닥 시장은 코스피로의 수급 쏠림 현상이 나타나며 하락 마감했다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mt.co.kr",
+        "title": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목",
+        "description": "연구원은 \" 국내증시 는 미국 트럼프 대통령의 수출통제법 서명 여부 불확실성 발언에 투자심리가 일부 회복되며 코스피가 반등했지만, 코스닥은 코스피로의 수급 쏠림에 하락했다\"고 분석했다. 외국인 이 코스피...",
+        "url": "https://n.news.naver.com/mnews/article/008/0005459596?sid=101",
+        "original_url": "https://www.mt.co.kr/stock/2026/12/23/2026122316395622209",
+        "published_at": "2026-12-23T17:00:00+09:00",
+        "id": "url:cfc026c865a6b7fdf39f",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인이 14거래일 만에 순매수로 돌아서며 코스피가 반등했습니다. 다만 트럼프 대통령의 수출통제법 서명 관련 불확실성과 코스피로의 수급 쏠림 현상으로 인해 코스닥은 하락세를 보였습니다. 투자자들은 향후 발표될 미국 PCE 지표를 주목하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "코스피, 올해 6월 종가 기준 9114.55까지 상승 [투자 노하우]",
+        "description": "주목 - 국내증시 , 외국인 매물 흡수할 개인· 기관 수급 이 관건 - LS證 \"내년 상반기 반도체 대형주보다 소부장 주목\" - 삼성전자·SK하이닉스, 올해 설비투자 120조원대 전망 - 삼성전자 DS부문 올해 시설투자 76조8000억원...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000551072?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000354694?division=NAVER",
+        "published_at": "2026-12-23T16:59:00+09:00",
+        "id": "url:53763627ad58b692c6e8",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피가 상승 흐름을 보이는 가운데, 외국인의 매물을 흡수할 개인과 기관의 수급이 주요 관건으로 꼽힙니다. LS증권은 내년 상반기 반도체 대형주보다는 소부장 종목에 주목할 것을 조언했습니다. 올해 삼성전자와 SK하이닉스의 설비투자는 120조원대에 이를 전망입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "seoulfn.com",
+        "title": "코스피, 기관 1조원 순매수에 반등···원전·희토류주 강세 속 5220선 ...",
+        "description": "하락했으나, 국내 증시 는 트럼프 대통령의 수출통제법 서명 여부가 불확실하다는 발언에 투자심리가 일부 회복되며 반등했다\"며 \" 외국인 이 14거래일 만에 코스피에서 순매수로 전환한 가운데 코스닥은...",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=646674",
+        "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=646674",
+        "published_at": "2026-12-23T16:59:00+09:00",
+        "id": "url:30a37b6f3edf9215ce1e",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "기관의 1조원대 순매수와 외국인의 14거래일 만에 순매수 전환에 힘입어 코스피가 반등했습니다. 트럼프 대통령의 수출통제법 서명 여부 불확실성 발언으로 투자심리가 일부 회복되었습니다. 증시 내에서는 원전주와 희토류 관련 주가 강세를 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pointdaily.co.kr",
+        "title": "코스피, 미래대응기금 투자 개시·외인 14일 만의 '사자'에 0.97% 반등…...",
+        "description": "사진=연합뉴스 23일 국내 증시 가 미래대응기금 여유자금 운용 개시에 힘입은 기관 의 대규모 매수세와 14거래일 만에 순매수로 돌아선 외국인 의 수급 개선에 힘입어 하루 만에 반등했다. 한국거래소에 따르면...",
+        "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331170",
+        "original_url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331170",
+        "published_at": "2026-12-23T16:56:00+09:00",
+        "id": "url:5d96c463960828195a3b",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "국내 증시는 미래대응기금 여유자금 운용 개시에 따른 기관의 대규모 매수세 유입되었습니다. 여기에 14거래일 만에 순매수로 돌아선 외국인 수급 개선이 더해졌습니다. 이러한 요인들에 힘입어 코스피는 하루 만에 0.97% 반등에 성공했습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -5998,9 +6058,27 @@
       }
     ],
     "midday": [],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "주덕의 실전투자",
+        "title": "[🔴LIVE] 12/23 (수) 다시 불안한 악재 부각, 산타 아니라 사탄 랠리?",
+        "description": "",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=CxxyDnavR4Q",
+        "published_at": "2026-12-23T16:33:04+09:00",
+        "id": "yt:CxxyDnavR4Q",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "12월 23일(수) 시장 상황을 점검하는 라이브 방송으로, 산타 랠리 대신 불안한 악재가 부각되는 장세의 흐름과 원인을 짚어봅니다. 시장을 위협하는 주요 요인들과 향후 대응 방향을 다룹니다.",
+        "overview_summary": "12월 23일(수) 시장 상황을 점검하는 라이브 방송으로, 산타 랠리 대신 불안한 악재가 부각되는 장세의 흐름과 원인을 짚어봅니다. 시장을 위협하는 주요 요인들과 향후 대응 방향을 다룹니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 산타 랠리 기대를 꺾고 다시 불안한 악재가 부각되는 시장 상황 점검\n- 현재 증시를 누르는 하방 압력과 투자 심리 분석\n\n### 언급 종목 · 섹터\n- 본문 내용상 구체적인 종목 및 섹터 언급 없음\n\n### 주요 근거 · 수치\n- 본문 내용상 구체적인 거시지표나 수치 언급 없음\n\n### 결론 및 대응 전략\n- 불안한 악재가 부각되는 국면에서 리스크 관리 및 시장 변동성 주의",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-23T15:56:38+09:00"
+  "news_synced_at": "2026-12-23T17:04:14+09:00"
 }
