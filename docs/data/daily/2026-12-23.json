@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T11:32:43+09:00",
+  "updated_at": "2026-12-23T11:50:06+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3322,28 +3322,28 @@
   },
   "key_news": [
     {
-      "headline": "미 반도체 악재 딛고 코스피 5,200선 탈환",
-      "summary": "미국의 대중국 반도체 규제와 엔비디아 강등 여파로 뉴욕증시가 하락했으나, 국내 코스피는 외국인과 기관의 저가 매수세 유입에 힘입어 5,200선을 회복하며 반등에 성공했습니다. 삼성전자와 SK하이닉스 등 대형 반도체주가 강세를 보이며 지수 상승을 견인했습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "[개장 시황] 美 반도체 급락 악재 딛고 코스피 5,200선 탈환…외인· 기관 ...",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284485",
-      "press": "businesskorea.co.kr",
-      "published_at": "2026-12-23T11:02:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "외국인 13거래일 연속 순매도 기록",
-      "summary": "외국인 투자자가 13거래일 연속 순매도를 지속하며 누적 매도세를 이어간 반면, 기관이 순매수로 지수 방어에 나섰습니다. 미국의 대중국 반도체 규제 조치가 국내 증시의 수급 변동성을 키우는 주요 배경으로 작용했습니다.",
+      "headline": "美 반도체 악재 극복한 코스피, 外人 14일 만에 순매수 전환하며 5,300선 돌파",
+      "summary": "미국 대중 반도체 규제 여파로 뉴욕증시가 약세를 보였으나 국내 증시는 저가 매수세가 유입되며 코스피 5,300선을 회복했습니다. 13거래일 연속 순매도를 이어가던 외국인이 1,678억 원 순매수로 돌아서고 기관도 가세하며 삼성전자와 SK하이닉스 등 반도체 대형주가 반등을 주도했습니다.",
       "impact_tag": "수급",
-      "source_title": "13거래일 연속 순매도 外人, 13.7조 팔았다",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740829?sid=101",
-      "press": "biz.heraldcorp.com",
-      "published_at": "2026-12-23T11:17:00+09:00",
+      "source_title": "코스피 5,300선 돌파… 외국인 13거래일 매도 행진 끊고 반도체株 반등",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=854478",
+      "press": "jemin.com",
+      "published_at": "2026-12-23T11:36:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "미 대중국 반도체 규제 반사이익 속 희토류 테마 급등",
-      "summary": "미국의 대중국 첨단 AI 반도체 수출통제 강화 법안 여파로 뉴욕증시 반도체주가 약세를 보인 반면, 국내 증시에서는 비중국 공급망 관련 희토류 및 영구자석 테마가 연일 강세를 나타냈습니다. 유니온머티리얼과 현대비앤지스틸 등 관련 종목들이 매수세 유입으로 급등했습니다.",
+      "headline": "美 대중 반도체 통제법 통과 및 엔비디아 강등 여파… 나스닥 1.08% 하락",
+      "summary": "미 의회의 대중국 AI 반도체 및 장비 수출통제 강화 법안 통과와 엔비디아 신용등급 강등 악재로 뉴욕증시 주요 지수가 하락 마감했습니다. 나스닥지수가 1.08%, S&P500이 0.42% 내렸으며 필라델피아 반도체지수가 급락하며 AI 투자심리가 위축되었습니다. 중국 측도 반격을 예고해 글로벌 파장이 지속되고 있습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "뉴욕 증시 , 반도체통제법·엔비디아 강등에 하락… 나스닥 1.1%↓",
+      "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548056",
+      "press": "obsnews.co.kr",
+      "published_at": "2026-12-23T09:10:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "미국의 대중 반도체 규제 반사이익 기대… 희토류·영구자석 테마 연일 급등",
+      "summary": "미국의 대중국 첨단 반도체 수출통제 강화 법안 여파로 비중국 희토류 공급망 관련주에 강한 매수세가 집중되었습니다. 현대비앤지스틸이 급등하고 유니온머티리얼이 상한가를 기록하는 등 영구자석 및 희귀금속 테마 전반이 동반 강세를 나타냈습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 현대비앤지스틸, 희토류 테마 매수세 유입에 급등 ...영구자석...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306794",
@@ -3352,8 +3352,8 @@
       "session": "장중"
     },
     {
-      "headline": "한미 원전 협력 및 해체 테마 동반 강세",
-      "summary": "글로벌 빅테크의 원전 투자 확대와 한미 원전 협력 강화 기대감에 힘입어 원자력발전소 해체 및 풍력에너지 테마가 급등세를 기록했습니다. 한전기술과 오르비텍 등 관련 종목들이 상위권 등락률을 보이며 투자 심리를 견인했습니다.",
+      "headline": "빅테크 원전 투자 확대 및 한미 협력 강화… 원전해체·풍력 테마 동반 급등",
+      "summary": "글로벌 빅테크의 원전 투자 확대와 한미 원전 협력 소식에 힘입어 한전기술과 오르비텍 등 관련 종목이 동반 급등했습니다. 방사선 관리 및 해체 시장 기대감이 유입된 원자력발전소 해체 테마는 상위권 등락률을 기록했으며 풍력에너지 섹터로도 온기가 확산되었습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 한전기술, 원전·풍력 테마 매수세 유입에 급등...원전 전주기...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306795",
@@ -3362,14 +3362,14 @@
       "session": "장중"
     },
     {
-      "headline": "원달러 환율 1339원 마감 및 원자재 가격 엇갈려",
-      "summary": "원/달러 환율이 1,339.3원에 마감한 가운데, 뉴욕증시 반도체 규제 여파로 구리 가격이 하락세를 보였습니다. 반면 WTI 국제유가는 상승하고 금값은 하락하는 등 글로벌 거시경제 지표와 원자재 시장의 변동성이 확대되었습니다.",
+      "headline": "연말 증시 폐장 앞두고 대주주 양도세 회피 매물 출회 경계감 고조",
+      "summary": "연말 국내 증시 폐장을 앞두고 대주주 양도소득세 과세를 피하기 위한 주식 매도 시한이 다가오면서 시장 내 수급 경계감이 높아지고 있습니다. 연말 증시의 주요 변수로 작용하는 대주주 회피 매물 출회 가능성과 수급 향방에 투자자들의 주의가 요구됩니다.",
       "impact_tag": "거시경제",
-      "source_title": "원달러 환율 1339.3원 마감…WTI 3.27%↑, 국제 금 0.79%↓",
-      "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39022",
-      "press": "junggi.co.kr",
-      "published_at": "2026-12-23T10:12:00+09:00",
-      "session": "장전"
+      "source_title": "대주주 양도세 회피 매물 경계…연말 증시 수급 변수는",
+      "url": "https://www.mediapen.com/news/view/1146694",
+      "press": "mediapen.com",
+      "published_at": "2026-12-23T11:36:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -5040,6 +5040,51 @@
         "stage_badge": "장중",
         "ai_summary": "외국인과 기관의 동반 매수세에 힘입어 코스피가 1%대 강세를 보이며 5,270선을 회복했습니다. 수급 여건이 개선되면서 국내 증시는 안정적인 반등 흐름을 나타냈습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstnt.com",
+        "title": "[특징주] 외국인 삼성전자· 기관 한온시스템 순매수…두산에너빌리티 동...",
+        "description": "23일 오전 국내 증시 에서 키움증권 창구를 통한 장중 수급 을 집계한 결과, 외국인 과 기관 이 삼성전자와 한온시스템, 두산에너빌리티를 공통 순매수 상위 종목에 올렸다. 외국인 은 삼성전자를 순매수 1위로...",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=735537",
+        "original_url": "https://www.newstnt.com/news/articleView.html?idxno=735537",
+        "published_at": "2026-12-23T11:48:00+09:00",
+        "id": "url:7d4077e59e2506c555a6",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시 장중 수급 집계 결과, 외국인과 기관이 삼성전자, 한온시스템, 두산에너빌리티를 공통 순매수 상위 종목으로 올렸다. 특히 외국인은 삼성전자를 순매수 1위로 기록하며 매수세를 집중시켰다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mediapen.com",
+        "title": "대주주 양도세 회피 매물 경계…연말 증시 수급 변수는",
+        "description": "올해 국내 증시 폐장을 앞두고 연말 수급 에 대한 경계감이 높아지고 있다. 대주주 양도소득세 과세를 피하기 위한 주식 매도 시한이 오는 28일로 다가오면서다. 외국인 의 매도세가 좀처럼 잦아들지 않는 가운데...",
+        "url": "https://www.mediapen.com/news/view/1146694",
+        "original_url": "https://www.mediapen.com/news/view/1146694",
+        "published_at": "2026-12-23T11:36:00+09:00",
+        "id": "url:ddf5c848cabc048c3a71",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "연말 국내 증시 폐장을 앞두고 대주주 양도소득세 과세를 피하기 위한 주식 매도 시한인 28일이 다가오며 수급 경계감이 높아지고 있다. 이와 함께 외국인의 매도세도 지속되면서 연말 증시의 주요 변수로 작용하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "코스피 5,300선 돌파… 외국인 13거래일 매도 행진 끊고 반도체株 반등",
+        "description": "변화는 외국인 투자자의 수급 방향이다. 앞서 13거래일 동안 매도 우위를 유지했던 외국인 이 매수세로 돌아서면서 국내 증시 의 상승 탄력이 강화됐다. 투자 주체별로는 외국인 이 1,678억 원어치를 사들였으며 기관 도 3...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=854478",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=854478",
+        "published_at": "2026-12-23T11:36:00+09:00",
+        "id": "url:aefde62eb384685400a8",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 5,300선을 돌파한 가운데, 13거래일 동안 이어지던 외국인의 매도 행진이 끊기고 반도체주가 반등했다. 외국인이 1,678억 원어치를 순매수하고 기관도 매수에 가담하며 국내 증시의 상승 탄력이 강화되었다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -5071,5 +5116,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-23T10:57:37+09:00"
+  "news_synced_at": "2026-12-23T11:50:06+09:00"
 }
