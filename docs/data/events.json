@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T21:32:11+09:00",
-  "count": 144,
+  "updated_at": "2026-12-24T08:32:30+09:00",
+  "count": 148,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1074,13 +1074,13 @@
       "origin": "antwiki"
     },
     {
-      "id": "ant-2026-12-30-87802dfaf983",
+      "id": "ant-2026-12-30-9e7f287a2d23",
       "date": "2026-12-30",
       "time": "",
-      "title": "MBN·손오공·서울경제진흥원, 2026 서울콘 아트토이 페어 개최",
+      "title": "MBN·손오공·서울경제진흥원, 2026 서울콘 아트토이 페어 개최 내용 보기",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "MBN· 손오공 ·서울경제진흥원, 2026 서울콘 아트토이 페어 개최 출처: valjuman MBN·손오공·서울경제진흥원이 2026년 12월 30일 서울 DDP 아트홀에서 서울콘 아트토이 페어를 공동 개최한다.",
+      "description": "손오공 ·서울경제진흥원 MBN· 2026 서울콘 아트토이 페어 개최 MBN· 2026 서울콘 아트토이 페어 개최 서비스/제품 출시 서비스/제품 출시",
       "url": "https://www.ant.wiki/schedule/event/schedevt_c7e98565875df8e49520c002?d=2026-12-30&t=066910",
       "origin": "antwiki"
     },
@@ -1096,6 +1096,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-30-1e5a32a03c4c",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "국내 증시 폐장일 · 2026년 마지막 거래일 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "국내 증시 폐장일 · 2026년 마지막 거래일 국내 증시 폐장일 · 2026년 마지막 거래일 개장·폐장 개장·폐장",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_session_close_2026-12-30?d=2026-12-30",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-30-6c6e30dcb9f2",
       "date": "2026-12-30",
       "time": "",
@@ -1103,6 +1114,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "락업해제 해제 272,781주 · 지분 1.44% · 보유 3개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_04dcbe8688db88538e107e58988220cff5e5c5298c96289043f47c2f60d35c7d?d=2026-12-30&t=266690",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-30-3599d2d31f99",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "덕산넵코어스 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "덕산넵코어스 락업해제 락업해제 27만 주 · 발행주식 1.44% 27만 주 · 발행주식 1.44%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_04dcbe8688db88538e107e58988220cff5e5c5298c96289043f47c2f60d35c7d?d=2026-12-30&t=266690",
       "origin": "antwiki"
     },
@@ -1118,6 +1140,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-30-59552e6c88bc",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "스트라드비젼 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "스트라드비젼 락업해제 락업해제 127만 주 · 발행주식 2.39% 127만 주 · 발행주식 2.39%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_e4c7be69e0619ff195a4a81431572ac1214ccb8d8865783acc8ccd5c8d7e6c5d?d=2026-12-30&t=475040",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-30-bcfc8bfcffaa",
       "date": "2026-12-30",
       "time": "",
@@ -1125,6 +1158,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "락업해제 해제 469,481주 · 지분 7.96% · 보유 1개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_009b9a58be44b8b76701d0dd608dcfe9cc4312343d778cdae852943ab8a1b9b7?d=2026-12-30&t=0175C0",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-30-6a45402dbe35",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "유캐스트 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "유캐스트 락업해제 락업해제 47만 주 · 발행주식 7.96% 47만 주 · 발행주식 7.96%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_009b9a58be44b8b76701d0dd608dcfe9cc4312343d778cdae852943ab8a1b9b7?d=2026-12-30&t=0175C0",
       "origin": "antwiki"
     },
