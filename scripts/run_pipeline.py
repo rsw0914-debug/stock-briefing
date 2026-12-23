@@ -15,21 +15,33 @@ from scripts.collect_events import collect_and_merge_events
 from scripts.collect_market import (
     SECTOR_MIN_STOCK_TRADING_VALUE_EOK,
     SECTOR_MIN_STOCK_TRADING_VALUE_MIDDAY_EOK,
+    SECTOR_NEWS_MAX_AGE_DAYS,
     VALID_MODES,
+    build_fallback_sector_groups,
     collect_market,
     default_daily_skeleton,
+    finalize_clustered_sectors,
+    get_sector_min_trading_value,
     rebuild_data_index,
 )
 from scripts.collect_news_sources import (
     canonicalize_url,
+    collect_candidate_tier1_news,
     collect_news_and_sources,
+    hydrate_sector_related_news,
     make_dedup_key,
     mark_keys_seen,
     refresh_pending_youtube_sources,
 )
-from scripts.summarize_ai import curate_key_news, summarize_items_batch, summarize_sectors_batch
+from scripts.summarize_ai import (
+    cluster_bottom_up_sectors,
+    curate_key_news,
+    summarize_items_batch,
+    summarize_sectors_batch,
+)
 from scripts.utils import (
     DATA_DIR,
+    get_http_session,
     get_logger,
     load_config,
     load_env,
@@ -306,19 +318,72 @@ def run_pipeline(
             skip_ai=skip_ai,
         )
 
-    # 1. Market data collection (updates prices, indices, sectors, KR pools, NXT)
+    # 1. Market data collection (updates prices, indices, KR pools, NXT, and single price_map context)
     daily = collect_market(mode=mode, target_date=date_str, force_kr=force_kr, data_dir=target_data_dir)
+    sector_ctx = daily.pop("_sector_context", None)
+    daily["_defer_sector_news"] = bool(sector_ctx)
 
     # 2. News & Subscription Sources Diff collection + Stock news linking
     diff = collect_news_and_sources(mode=mode, daily_data=daily, seen_path=seen_path, target_date=date_str)
+    daily.pop("_defer_sector_news", None)
     new_news = diff.get("news", [])
     new_sources = diff.get("sources", [])
     sector_hints = diff.get("sector_news_hints", {})
     seen_keys = diff.get("seen_keys", [])
 
+    # 2B. Bottom-up KR Sector Issue Clustering (Tier-1 news + price_map + LLM / rule fallback + Python safety net)
+    if (
+        mode in ("midday", "regular_close", "after_market", "final_close", "all")
+        and daily.get("market_status", {}).get("kr_open")
+        and sector_ctx
+    ):
+        session = get_http_session()
+        news_bundle = collect_candidate_tier1_news(
+            session,
+            candidates=sector_ctx.get("candidates", []),
+            target_date=date_str,
+            max_age_days=SECTOR_NEWS_MAX_AGE_DAYS,
+            daily_dir=target_daily_dir,
+            extra_news=[*_flatten_daily_news(daily), *new_news],
+        )
+        llm_groups = cluster_bottom_up_sectors(
+            candidates=sector_ctx.get("candidates", []),
+            tier1_news_pool=news_bundle.get("tier1_news_pool", []),
+            config=config,
+            skip_ai=skip_ai,
+        )
+        if llm_groups:
+            proposed = llm_groups
+            clustering_mode = "llm_bottom_up"
+        else:
+            proposed = build_fallback_sector_groups(
+                candidates=sector_ctx.get("candidates", []),
+                raw_themes=sector_ctx.get("raw_themes", []),
+                tier1_by_code=news_bundle.get("tier1_by_code", {}),
+                mode=mode,
+            )
+            clustering_mode = "rule_fallback"
+
+        sectors_payload = finalize_clustered_sectors(
+            proposed,
+            price_map=sector_ctx.get("price_map", {}),
+            mode=mode,
+            tier1_news_pool=news_bundle.get("tier1_news_pool", []),
+        )
+        sectors_payload["captured_stage"] = mode
+        sectors_payload["clustering_mode"] = clustering_mode
+
+        if sectors_payload["items"] or not sector_ctx.get("api_failed"):
+            sector_hints = hydrate_sector_related_news(
+                session,
+                sectors_payload["items"],
+                news_bundle=news_bundle,
+                max_per_sector=3,
+                max_age_days=SECTOR_NEWS_MAX_AGE_DAYS,
+            )
+            daily["sectors"] = sectors_payload
+
     # 3. Batch AI Summarization
-    # Note: In final_close, existing regular_close + after_market news/sources already have summaries,
-    # so only newly discovered final_diff items trigger item AI calls, while sectors refresh with final close.
     if new_news or new_sources:
         combined_pending = new_news + new_sources
         summarize_items_batch(combined_pending, config=config, skip_ai=skip_ai)
@@ -364,11 +429,7 @@ def run_pipeline(
 
     sector_min_eok = daily.get("sectors", {}).get("min_trading_value_eok")
     if sector_min_eok is None and mode in ("midday", "regular_close", "after_market", "final_close", "all"):
-        sector_min_eok = (
-            SECTOR_MIN_STOCK_TRADING_VALUE_MIDDAY_EOK
-            if mode == "midday"
-            else SECTOR_MIN_STOCK_TRADING_VALUE_EOK
-        )
+        sector_min_eok = get_sector_min_trading_value(mode)
 
     logger.info(
         "=== Finished pipeline: mode=%s | added_news=%d | added_sources=%d | sectors=%d (min>%s억) ===",

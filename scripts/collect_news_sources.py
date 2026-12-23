@@ -764,46 +764,342 @@ BOILERPLATE_NEWS_RE = re.compile(
     re.IGNORECASE,
 )
 
+TIER1_CATALYST_RE = re.compile(r"(?:\[\s*특징주\s*\]|특징주|재부각|급등|강세|상한가)")
+NON_CATALYST_PR_RE = re.compile(r"(?:외식데이|사회공헌|봉사활동|기부|MOU\s*홍보|캠페인|ESG\s*경영\s*강화)", re.IGNORECASE)
 
-def fetch_sector_related_news(
+
+def get_prev_kr_trading_close(target_date: str, daily_dir: Path | None = None) -> datetime:
+    """Resolve previous KRX trading day close (15:30 KST) using local daily records with weekday fallback."""
+    t_dir = daily_dir or (DATA_DIR / "daily")
+    try:
+        base_dt = datetime.fromisoformat(f"{target_date}T00:00:00+09:00")
+    except ValueError:
+        base_dt = now_kst().replace(hour=0, minute=0, second=0, microsecond=0)
+
+    for offset in range(1, 15):
+        cand_dt = base_dt - timedelta(days=offset)
+        cand_str = cand_dt.strftime("%Y-%m-%d")
+        rec = read_json(t_dir / f"{cand_str}.json")
+        if isinstance(rec, dict) and isinstance(rec.get("market_status"), dict):
+            kr_open = rec["market_status"].get("kr_open")
+            if kr_open is True:
+                return datetime.fromisoformat(f"{cand_str}T15:30:00+09:00")
+            if kr_open is False:
+                continue
+        if cand_dt.weekday() < 5:
+            return datetime.fromisoformat(f"{cand_str}T15:30:00+09:00")
+
+    fallback_day = (base_dt - timedelta(days=1)).strftime("%Y-%m-%d")
+    return datetime.fromisoformat(f"{fallback_day}T15:30:00+09:00")
+
+
+def _article_priority_tuple(art: dict[str, Any], name_list: list[str]) -> tuple[int, int, int, int, float]:
+    """Rank Tier-1 direct stock-in-title matches, [특징주], and catalyst headlines first."""
+    title = str(art.get("title", ""))
+    matched_in_title = 1 if any(nm and nm in title for nm in name_list) else 0
+    has_feature = 1 if re.search(r"\[\s*특징주\s*\]|특징주", title) else 0
+    has_catalyst = 1 if TIER1_CATALYST_RE.search(title) else 0
+    not_pr = 0 if NON_CATALYST_PR_RE.search(title) else 1
+    pub_dt = art.get("_pub_dt") or parse_pub_datetime(art.get("published_at", ""))
+    pub_ts = pub_dt.timestamp() if pub_dt else 0.0
+    return (matched_in_title, not_pr, has_feature, has_catalyst, pub_ts)
+
+
+def _strip_article_for_sector_news(art: dict[str, Any], is_carryover: bool) -> dict[str, Any]:
+    return {
+        "title": art["title"],
+        "url": art["url"],
+        "published_at": art.get("published_at", ""),
+        "source": art.get("source", ""),
+        "is_carryover": bool(is_carryover),
+    }
+
+
+def collect_candidate_tier1_news(
+    session,
+    candidates: list[dict[str, Any]],
+    target_date: str,
+    max_age_days: int = 5,
+    daily_dir: Path | None = None,
+    extra_news: list[dict[str, Any]] | None = None,
+) -> dict[str, Any]:
+    """Collect fresh NAVER news for bottom-up candidates separated into Tier-1 (>= prev 15:30) and Tier-2 (<= max_age_days)."""
+    now_dt = now_kst()
+    max_age_cutoff = now_dt - timedelta(days=max_age_days)
+    tier1_cutoff = get_prev_kr_trading_close(target_date, daily_dir=daily_dir)
+
+    cand_map = {str(c.get("code", "")): c for c in candidates if c.get("code") and c.get("name")}
+    raw_pool: list[dict[str, Any]] = []
+
+    for a in extra_news or []:
+        copy_a = dict(a)
+        if "_pub_dt" not in copy_a:
+            copy_a["_pub_dt"] = parse_pub_datetime(copy_a.get("published_at", ""))
+        raw_pool.append(copy_a)
+
+    sorted_cands = sorted(
+        cand_map.values(),
+        key=lambda x: (x.get("trading_value_eok", 0), x.get("change_pct", 0)),
+        reverse=True,
+    )
+    for cand in sorted_cands[:45]:
+        name = cand["name"]
+        raw_pool.extend(fetch_naver_hub_news(session, name, display=10, sort="date"))
+
+    seen_urls: set[str] = set()
+    seen_fps: set[str] = set()
+    tier1_pool: list[dict[str, Any]] = []
+    tier1_by_code: dict[str, list[dict[str, Any]]] = {}
+    tier2_by_code: dict[str, list[dict[str, Any]]] = {}
+
+    for art in raw_pool:
+        title = str(art.get("title") or "").strip()
+        url = str(art.get("url") or "").strip()
+        if not title or not url:
+            continue
+        if BOILERPLATE_NEWS_RE.search(title):
+            continue
+        pub_dt = art.get("_pub_dt") or parse_pub_datetime(art.get("published_at", ""))
+        # Hard exclusion for missing dates or articles older than max_age_days (5 days)
+        if not pub_dt or pub_dt < max_age_cutoff:
+            continue
+
+        c_url = canonicalize_url(url)
+        fp = normalize_title_fingerprint(title)
+        if c_url in seen_urls or (fp and fp in seen_fps):
+            continue
+        seen_urls.add(c_url)
+        if fp:
+            seen_fps.add(fp)
+
+        desc = str(art.get("description") or "")
+        full_txt = f"{title} {desc}"
+        matched_codes = [
+            code
+            for code, c in cand_map.items()
+            if c["name"] in title or c["name"] in full_txt
+        ]
+        if not matched_codes:
+            continue
+
+        norm_art = {
+            "title": title,
+            "url": url,
+            "published_at": pub_dt.isoformat(timespec="seconds"),
+            "source": str(art.get("source") or "").strip(),
+            "_pub_dt": pub_dt,
+            "matched_codes": matched_codes,
+        }
+
+        if pub_dt >= tier1_cutoff:
+            tier1_pool.append(norm_art)
+            for code in matched_codes:
+                tier1_by_code.setdefault(code, []).append(norm_art)
+        else:
+            for code in matched_codes:
+                tier2_by_code.setdefault(code, []).append(norm_art)
+
+    all_names = [c["name"] for c in cand_map.values()]
+    tier1_pool.sort(key=lambda a: _article_priority_tuple(a, all_names), reverse=True)
+    for idx, a in enumerate(tier1_pool):
+        a["idx"] = idx
+
+    for code, lst in tier1_by_code.items():
+        cname = cand_map[code]["name"]
+        lst.sort(key=lambda a: _article_priority_tuple(a, [cname]), reverse=True)
+    for code, lst in tier2_by_code.items():
+        cname = cand_map[code]["name"]
+        lst.sort(key=lambda a: _article_priority_tuple(a, [cname]), reverse=True)
+
+    logger.info(
+        "Candidate 2-tier news: candidates=%d, tier1=%d, tier2_codes=%d (tier1_cutoff=%s, max_age=%dd)",
+        len(cand_map),
+        len(tier1_pool),
+        len(tier2_by_code),
+        tier1_cutoff.strftime("%Y-%m-%d %H:%M"),
+        max_age_days,
+    )
+    return {
+        "tier1_cutoff": tier1_cutoff,
+        "max_age_cutoff": max_age_cutoff,
+        "tier1_news_pool": tier1_pool,
+        "tier1_by_code": tier1_by_code,
+        "tier2_by_code": tier2_by_code,
+    }
+
+
+def hydrate_sector_related_news(
     session,
     sectors: list[dict[str, Any]],
+    news_bundle: dict[str, Any],
     max_per_sector: int = 3,
+    max_age_days: int = 5,
 ) -> dict[str, list[str]]:
-    """Fetch 2-3 catalyst news articles per strong sector using NAVER API HUB (sim + date)."""
+    """Attach Tier-1 news first; supplement Tier-2 (is_carryover=True, <=5d) only if Tier-1 < 2."""
     sector_hints: dict[str, list[str]] = {}
     if not sectors:
         return sector_hints
 
     now_dt = now_kst()
-    max_age_cutoff = now_dt - timedelta(days=14)
+    max_age_cutoff = news_bundle.get("max_age_cutoff") or (now_dt - timedelta(days=max_age_days))
+    tier1_cutoff = news_bundle.get("tier1_cutoff") or (now_dt - timedelta(hours=24))
+    tier1_pool: list[dict[str, Any]] = news_bundle.get("tier1_news_pool") or []
+    tier1_by_code: dict[str, list[dict[str, Any]]] = news_bundle.get("tier1_by_code") or {}
+    tier2_by_code: dict[str, list[dict[str, Any]]] = news_bundle.get("tier2_by_code") or {}
 
     for sec in sectors:
         sname = str(sec.get("name", "")).strip()
         if not sname:
             continue
-        if sec.get("related_news") and len(sec["related_news"]) >= 2:
-            sector_hints[sname] = [n.get("title", "") for n in sec["related_news"][:3] if n.get("title")]
+        clean_sname = re.sub(r"\([^)]*\)", "", sname).strip()
+        stocks = sec.get("stocks", []) or []
+        stock_names = [str(s.get("name", "")).strip() for s in stocks if s.get("name")]
+        stock_codes = [str(s.get("code", "")).strip() for s in stocks if s.get("code")]
+
+        tier1_candidates: list[dict[str, Any]] = []
+        tier2_candidates: list[dict[str, Any]] = []
+
+        # 1) Exact LLM-selected Tier-1 indices first
+        for raw_idx in sec.pop("_news_indices", []) or []:
+            if isinstance(raw_idx, int) and 0 <= raw_idx < len(tier1_pool):
+                tier1_candidates.append(tier1_pool[raw_idx])
+
+        # 2) Tier-1 news matching any stock in this sector
+        for code in stock_codes:
+            tier1_candidates.extend(tier1_by_code.get(code, []))
+            tier2_candidates.extend(tier2_by_code.get(code, []))
+
+        # Deduplicate & score Tier-1 candidates
+        seen_urls: set[str] = set()
+        seen_fps: set[str] = set()
+        picked: list[dict[str, Any]] = []
+
+        # Rank Tier-1 candidates: prioritize LLM-picked indices, [특징주]/재부각/급등/강세, sector stock hits, and recency
+        llm_idx_set = {a.get("idx") for a in tier1_candidates[:4] if "idx" in a}
+
+        def _score_tier1(art: dict[str, Any]) -> tuple[int, int, int, int, int, float]:
+            title = str(art.get("title", ""))
+            stk_title = 1 if any(nm and nm in title for nm in stock_names) else 0
+            in_llm = 1 if ("idx" in art and art["idx"] in llm_idx_set) else 0
+            not_pr = 0 if NON_CATALYST_PR_RE.search(title) else 1
+            cat_feat = 1 if re.search(r"\[\s*특징주\s*\]|특징주", title) else 0
+            cat_kw = 1 if TIER1_CATALYST_RE.search(title) else 0
+            pub_dt = art.get("_pub_dt") or parse_pub_datetime(art.get("published_at", ""))
+            return (stk_title, in_llm, not_pr, cat_feat, cat_kw, pub_dt.timestamp() if pub_dt else 0.0)
+
+        tier1_sorted = sorted(tier1_candidates, key=_score_tier1, reverse=True)
+        for art in tier1_sorted:
+            pub_dt = art.get("_pub_dt") or parse_pub_datetime(art.get("published_at", ""))
+            if not pub_dt or pub_dt < tier1_cutoff or pub_dt < max_age_cutoff:
+                continue
+            c_url = canonicalize_url(art["url"])
+            fp = normalize_title_fingerprint(art["title"])
+            if c_url in seen_urls or (fp and fp in seen_fps):
+                continue
+            seen_urls.add(c_url)
+            if fp:
+                seen_fps.add(fp)
+            picked.append(_strip_article_for_sector_news(art, is_carryover=False))
+            if len(picked) >= max_per_sector:
+                break
+
+        # 3) If still < 2 Tier-1 articles, do 1 targeted NAVER query for fresh Tier-1 / Tier-2 supplement
+        extra_searched: list[dict[str, Any]] = []
+        if len(picked) < 2 and clean_sname:
+            top_nm = stock_names[0] if stock_names else ""
+            q = f"{clean_sname} {top_nm}".strip()
+            extra_searched.extend(fetch_naver_hub_news(session, q, display=6, sort="date"))
+            for art in extra_searched:
+                title = art.get("title", "").strip()
+                url = art.get("url", "").strip()
+                pub_dt = art.get("_pub_dt")
+                if not title or not url or not pub_dt or pub_dt < max_age_cutoff or BOILERPLATE_NEWS_RE.search(title):
+                    continue
+                if pub_dt >= tier1_cutoff:
+                    c_url = canonicalize_url(url)
+                    fp = normalize_title_fingerprint(title)
+                    if c_url in seen_urls or (fp and fp in seen_fps):
+                        continue
+                    seen_urls.add(c_url)
+                    if fp:
+                        seen_fps.add(fp)
+                    picked.append(_strip_article_for_sector_news(art, is_carryover=False))
+                    if len(picked) >= max_per_sector:
+                        break
+                else:
+                    tier2_candidates.append(art)
+
+        # 4) Strict Tier-2 rule: supplement <= 5d carryover news ONLY when Tier-1 < 2, up to 3 total
+        if len(picked) < 2:
+            tier2_sorted = sorted(
+                tier2_candidates,
+                key=lambda a: _article_priority_tuple(a, stock_names),
+                reverse=True,
+            )
+            for art in tier2_sorted:
+                title = str(art.get("title") or "").strip()
+                url = str(art.get("url") or "").strip()
+                pub_dt = art.get("_pub_dt") or parse_pub_datetime(art.get("published_at", ""))
+                if not title or not url or not pub_dt or pub_dt < max_age_cutoff or pub_dt >= tier1_cutoff:
+                    continue
+                if BOILERPLATE_NEWS_RE.search(title):
+                    continue
+                c_url = canonicalize_url(url)
+                fp = normalize_title_fingerprint(title)
+                if c_url in seen_urls or (fp and fp in seen_fps):
+                    continue
+                seen_urls.add(c_url)
+                if fp:
+                    seen_fps.add(fp)
+                picked.append(_strip_article_for_sector_news(art, is_carryover=True))
+                if len(picked) >= max_per_sector:
+                    break
+
+        sec["related_news"] = picked
+        sector_hints[sname] = [p["title"] for p in picked if p.get("title")]
+
+    return sector_hints
+
+
+def fetch_sector_related_news(
+    session,
+    sectors: list[dict[str, Any]],
+    max_per_sector: int = 3,
+    target_date: str | None = None,
+    max_age_days: int = 5,
+) -> dict[str, list[str]]:
+    """Fetch 2-tier freshness-filtered catalyst news (<= 5d; Tier-1 >= prev close, Tier-2 only if Tier-1 < 2)."""
+    sector_hints: dict[str, list[str]] = {}
+    if not sectors:
+        return sector_hints
+
+    now_dt = now_kst()
+    date_str = target_date or now_dt.strftime("%Y-%m-%d")
+    max_age_cutoff = now_dt - timedelta(days=max_age_days)
+    tier1_cutoff = get_prev_kr_trading_close(date_str)
+
+    for sec in sectors:
+        sname = str(sec.get("name", "")).strip()
+        if not sname:
             continue
 
         clean_sname = re.sub(r"\([^)]*\)", "", sname).strip()
-        # Pick top 2 rising constituent stocks inside the sector
         sorted_stocks = sorted(
             sec.get("stocks", []),
             key=lambda x: float(x.get("change_pct") or 0.0),
             reverse=True,
         )
-        top_names = [s.get("name", "").strip() for s in sorted_stocks[:2] if s.get("name")]
+        top_names = [s.get("name", "").strip() for s in sorted_stocks[:3] if s.get("name")]
 
         queries: list[tuple[str, str]] = []
         if clean_sname and top_names:
-            queries.append((f"{clean_sname} {top_names[0]}", "sim"))
+            queries.append((f"{clean_sname} {top_names[0]}", "date"))
         if len(top_names) >= 2:
             queries.append((f"{top_names[0]} {top_names[1]} 특징주", "date"))
         elif top_names:
-            queries.append((f"{top_names[0]} 급등 이유", "date"))
+            queries.append((f"{top_names[0]} 급등 특징주", "date"))
         if clean_sname:
-            queries.append((f"{clean_sname} 관련주 테마", "date"))
+            queries.append((f"{clean_sname} 관련주 특징주", "date"))
 
         candidates: list[dict[str, Any]] = []
         for q, sort_mode in queries:
@@ -811,7 +1107,8 @@ def fetch_sector_related_news(
 
         seen_fp: set[str] = set()
         seen_urls: set[str] = set()
-        scored: list[tuple[float, dict[str, Any]]] = []
+        tier1_scored: list[tuple[tuple[int, int, float], dict[str, Any]]] = []
+        tier2_scored: list[tuple[tuple[int, int, float], dict[str, Any]]] = []
 
         for art in candidates:
             title = art.get("title", "").strip()
@@ -821,49 +1118,33 @@ def fetch_sector_related_news(
             if not title or not url or c_url in seen_urls or (fp and fp in seen_fp):
                 continue
             pub_dt = art.get("_pub_dt")
-            if pub_dt and pub_dt < max_age_cutoff:
+            if not pub_dt or pub_dt < max_age_cutoff:
+                continue
+            if BOILERPLATE_NEWS_RE.search(title):
                 continue
 
             seen_urls.add(c_url)
             if fp:
                 seen_fp.add(fp)
 
-            score = 0.0
-            full_txt = f"{title} {art.get('description', '')}"
-            if clean_sname and clean_sname in title:
-                score += 4.0
-            elif clean_sname and clean_sname in full_txt:
-                score += 2.0
-            for idx_s, tname in enumerate(top_names):
-                if tname in title:
-                    score += 4.0 - idx_s
-                elif tname in full_txt:
-                    score += 1.5
-            if any(k in title for k in ("강세", "급등", "상승", "수혜", "특징주", "인수", "수주", "계약", "출시", "개화")):
-                score += 1.5
-            if BOILERPLATE_NEWS_RE.search(title):
-                score -= 5.0
-            if pub_dt:
-                days_old = max(0.0, (now_dt - pub_dt).total_seconds() / 86400.0)
-                score -= min(days_old * 0.25, 2.5)
+            prio = _article_priority_tuple(art, [*top_names, clean_sname])
+            if pub_dt >= tier1_cutoff:
+                tier1_scored.append((prio, art))
+            else:
+                tier2_scored.append((prio, art))
 
-            scored.append((score, art))
+        tier1_scored.sort(key=lambda pair: pair[0], reverse=True)
+        tier2_scored.sort(key=lambda pair: pair[0], reverse=True)
 
-        scored.sort(key=lambda pair: pair[0], reverse=True)
-        picked: list[dict[str, Any]] = []
-        for score, art in scored:
-            if score < -1.0 and picked:
-                continue
-            picked.append(
-                {
-                    "title": art["title"],
-                    "url": art["url"],
-                    "published_at": art.get("published_at", ""),
-                    "source": art.get("source", ""),
-                }
-            )
-            if len(picked) >= max_per_sector:
-                break
+        picked: list[dict[str, Any]] = [
+            _strip_article_for_sector_news(art, is_carryover=False)
+            for _, art in tier1_scored[:max_per_sector]
+        ]
+        if len(picked) < 2:
+            for _, art in tier2_scored:
+                picked.append(_strip_article_for_sector_news(art, is_carryover=True))
+                if len(picked) >= max_per_sector:
+                    break
 
         sec["related_news"] = picked
         sector_hints[sname] = [p["title"] for p in picked]
@@ -876,13 +1157,21 @@ def match_stock_news(
     daily_data: dict[str, Any],
     collected_news: list[dict[str, Any]],
     mode: str,
+    defer_sector_news: bool = False,
 ) -> dict[str, list[str]]:
-    """Attach relevant 1-line news links to KR featured stocks and fetch sector related_news."""
+    """Attach relevant 1-line news links to KR featured stocks and optionally fetch sector related_news."""
     all_news_pool = list(collected_news)
 
-    # 1. Sector catalyst news (2-3 articles per sector saved as related_news)
+    # 1. Sector catalyst news (skipped when run_pipeline handles bottom-up clustering separately)
     sectors = daily_data.get("sectors", {}).get("items", [])
-    sector_hints = fetch_sector_related_news(session, sectors, max_per_sector=3)
+    sector_hints: dict[str, list[str]] = {}
+    if not defer_sector_news and sectors:
+        sector_hints = fetch_sector_related_news(
+            session,
+            sectors,
+            max_per_sector=3,
+            target_date=daily_data.get("date"),
+        )
 
     # 2. Match KR featured stocks (strong_pool, top_value_pool, nxt_after_market)
     kr_stocks = daily_data.get("kr_stocks", {})
@@ -1017,7 +1306,13 @@ def collect_news_and_sources(
 
     sector_hints: dict[str, list[str]] = {}
     if daily_data is not None and mode != "news_sync":
-        sector_hints = match_stock_news(session, daily_data, filtered_news, mode=mode)
+        sector_hints = match_stock_news(
+            session,
+            daily_data,
+            filtered_news,
+            mode=mode,
+            defer_sector_news=bool(daily_data.get("_defer_sector_news")),
+        )
 
     logger.info(
         "Collected Diff items (mode=%s, stage=%s): news=%d, sources=%d",

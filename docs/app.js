@@ -1065,7 +1065,13 @@
           })
           .join("");
 
-        const secUrl = safeUrl(sec.url);
+        const secUrl = sec.theme_no || sec.group_size_tag === "single" ? safeUrl(sec.url) : "";
+        const sizeBadgeHtml =
+          sec.group_size_tag === "single"
+            ? `<span class="sector-size-badge is-single">단독</span>`
+            : sec.group_size_tag === "small"
+            ? `<span class="sector-size-badge is-small">소수</span>`
+            : "";
         const relatedNewsHtml =
           Array.isArray(sec.related_news) && sec.related_news.length
             ? `
@@ -1075,15 +1081,20 @@
                   .map((n) => {
                     const nHref = safeUrl(n.url);
                     const nDate = formatShortNewsTime(n.published_at);
+                    const carryoverHtml = n.is_carryover
+                      ? `<span class="sector-news-carryover">기존</span>`
+                      : "";
                     return nHref
                       ? `<a class="sector-news-item" href="${escapeHtml(
                           nHref
                         )}" target="_blank" rel="noopener noreferrer">
                           <span class="sector-news-title">${escapeHtml(n.title || "")}</span>
+                          ${carryoverHtml}
                           <span class="sector-news-date num">${escapeHtml(nDate)}</span>
                         </a>`
                       : `<div class="sector-news-item">
                           <span class="sector-news-title">${escapeHtml(n.title || "")}</span>
+                          ${carryoverHtml}
                           <span class="sector-news-date num">${escapeHtml(nDate)}</span>
                         </div>`;
                   })
@@ -1112,6 +1123,7 @@
                         )}</a>`
                       : escapeHtml(sec.name)
                   }
+                  ${sizeBadgeHtml}
                 </div>
                 <div class="sector-counts num">${escapeHtml(countsLabel)}</div>
               </div>

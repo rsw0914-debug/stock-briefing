@@ -303,6 +303,91 @@ def summarize_items_batch(
     return items
 
 
+def cluster_bottom_up_sectors(
+    candidates: list[dict[str, Any]],
+    tier1_news_pool: list[dict[str, Any]],
+    config: dict[str, Any] | None = None,
+    skip_ai: bool = False,
+) -> list[dict[str, Any]] | None:
+    """Cluster bottom-up candidate stocks into co-rising issue sectors using Gemini JSON output."""
+    if skip_ai or not candidates:
+        return None
+
+    client = get_gemini_client()
+    if client is None:
+        return None
+
+    cfg = config or load_config()
+    cand_payload = [
+        {
+            "code": c["code"],
+            "name": c["name"],
+            "chg": c.get("change_pct"),
+            "tv_eok": c.get("trading_value_eok"),
+            "mcap_eok": c.get("market_cap_eok"),
+            "hints": (c.get("theme_hints") or [])[:5],
+        }
+        for c in candidates
+    ]
+    news_payload = [
+        {
+            "idx": a["idx"],
+            "title": a["title"],
+            "codes": (a.get("matched_codes") or [])[:4],
+        }
+        for a in tier1_news_pool[:80]
+        if "idx" in a
+    ]
+
+    prompt = (
+        "너는 한국 증시 시황·수급 애널리스트다. 아래 당일 강세 후보 종목 리스트와 1순위 뉴스(직전 거래일 15:30 이후~현재)를 바탕으로, "
+        "실제 당일 동반 상승 이슈·재료 기준으로 종목들을 바텀업 그룹핑하라.\n"
+        "[필수 제약]\n"
+        "1. 중복 배정 절대 금지: 1개 종목코드(code)는 오늘 가장 주된 상승 이슈 1개 섹터에만 배정하라.\n"
+        "2. 동일 재료·수급 테마는 반드시 1개로 통합하라 (예: 원자력발전+원전해체 → '원전·원전해체', 희귀금속+비철금속 → '희토류·핵심광물').\n"
+        "3. '지주사', '밸류업', '부동산 보유 자산주', '그룹주', '대형주', '종합상사' 같은 정적 태그는 1순위 뉴스에 당일 직접 상승 원인으로 명시되지 않은 한 절대 생성하지 말라.\n"
+        "4. 등락률 +8% 이상 & 거래대금 500억 이상(장중 200억) 대장주나 상한가·신규상장·실적/수주 급등주는 절대 누락하지 말라. 동반 종목과 묶이거나, 개별 호재라면 1순위 뉴스 실제 원인 기준 단독 1종목 섹터(예: '시멘트·개별실적', '신규상장·바이오/솔루션')로 포함하라.\n"
+        "5. 기존 Naver hints는 참고만 하고, 반드시 tier1_news의 실제 상승 원인을 최우선 근거로 분류하라.\n"
+        "6. 없는 수치·사실을 지어내지 말고, 너는 수치 계산 없이 섹터명·요약·종목코드·사용 뉴스 인덱스만 JSON으로 반환하라.\n"
+        '- 반드시 JSON 형식 {"sectors": [{"name": "이슈/섹터명", "summary": "오늘 상승 배경 1문장 한국어 요약(45~65자)", "codes": ["000000"], "news_indices": [0, 3]}]} 로만 응답하라.\n\n'
+        f"후보 종목:\n{json.dumps(cand_payload, ensure_ascii=False)}\n\n"
+        f"1순위 뉴스:\n{json.dumps(news_payload, ensure_ascii=False)}"
+    )
+
+    result = call_gemini_json(client, prompt, config=cfg)
+    if not isinstance(result, dict):
+        return None
+    raw_sectors = result.get("sectors")
+    if not isinstance(raw_sectors, list) or not raw_sectors:
+        return None
+
+    parsed: list[dict[str, Any]] = []
+    for entry in raw_sectors:
+        if not isinstance(entry, dict):
+            continue
+        name = str(entry.get("name") or "").strip()
+        codes = [str(c).strip() for c in (entry.get("codes") or []) if str(c).strip()]
+        if not name or not codes:
+            continue
+        raw_indices = entry.get("news_indices") or []
+        news_indices: list[int] = []
+        for x in raw_indices:
+            if isinstance(x, int):
+                news_indices.append(x)
+            elif isinstance(x, str) and x.strip().isdigit():
+                news_indices.append(int(x.strip()))
+        parsed.append(
+            {
+                "name": name,
+                "summary": str(entry.get("summary") or "").strip(),
+                "codes": codes,
+                "news_indices": news_indices,
+            }
+        )
+
+    return parsed or None
+
+
 def summarize_sectors_batch(
     sectors: list[dict[str, Any]],
     sector_news_hints: dict[str, list[str]] | None = None,
