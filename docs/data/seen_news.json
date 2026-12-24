@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:52:55+09:00",
+  "updated_at": "2026-12-24T11:00:15+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -7307,6 +7307,66 @@
     },
     "url:afec58b2939ef74c213e": {
       "seen_at": "2026-12-24T09:52:55+09:00",
+      "stage": "news_sync"
+    },
+    "url:3e81cffbfd38f7a1eff0": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:403e1e07acf2e4ce62fa": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:20ee7f50ad7a8d5f445d": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:89c80093d4ac03ffb13e": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:89657245e31ff8f066f5": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:592de9bed4a4e0b86a3b": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:0304c58cd428c4347480": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:8fa11ea2760666854b57": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:27464b27d5b47c0e19ae": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:192cb1b71002e6167346": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:36f87f9908c748625118": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:7481f5e38208ff0b121f": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:3f13507a8ddd83da8144": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:d2010bd01f79da5c5dc8": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
+      "stage": "news_sync"
+    },
+    "url:a29745cb5f142e9fa7e0": {
+      "seen_at": "2026-12-24T11:00:15+09:00",
       "stage": "news_sync"
     }
   }
