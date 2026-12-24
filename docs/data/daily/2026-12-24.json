@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T16:54:04+09:00",
+  "updated_at": "2026-12-24T17:07:37+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2151,18 +2151,18 @@
   },
   "key_news": [
     {
-      "headline": "코스피, 미·중 무역휴전 연장과 기관 1.5조 순매수에 이틀 연속 상승",
-      "summary": "24일 코스피는 미·중 무역휴전 6개월 연장 호재와 기관의 1조 5442억 원 순매수에 힘입어 0.44% 상승한 5246.43에 마감했습니다. 다만 외국인의 매도세로 인해 지수 상승폭은 제한되었으며, 코스닥은 하락하며 혼조세를 보였습니다.",
+      "headline": "코스피, 미·중 무역휴전 연장과 기관 1.5조 매수에 이틀째 상승",
+      "summary": "미·중 무역휴전 연장 합의 소식과 기관의 1조 5,000억 원대 대규모 순매수에 힘입어 코스피가 0.44% 오른 5246.43으로 마감하며 이틀 연속 상승했습니다. 다만 외국인 매도세로 인해 지수 상승 폭은 다소 제한되었으며, 원/달러 환율은 3.5원 내린 1,335.4원을 기록했습니다.",
       "impact_tag": "거시경제",
-      "source_title": "코스피, 5246선 마감···올해는 '쉬었음 산타'",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508544",
-      "press": "enewstoday.co.kr",
-      "published_at": "2026-12-24T16:48:00+09:00",
+      "source_title": "코스피, 미·중 무역휴전 연장에 0.44% 상승…환율은 3.5원 내린 1천335.4...",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231667",
+      "press": "youthdaily.co.kr",
+      "published_at": "2026-12-24T16:58:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "CES 휴머노이드 로봇 공개 기대감에 LG전자 등 관련주 강세",
-      "summary": "LG전자가 CES에서 휴머노이드 로봇을 공개할 것이라는 기대감이 부각되며 주가가 5%대 상승했습니다. 이는 피지컬 AI 및 로봇부품 섹터 전반에 긍정적인 수급 유입을 이끌며 시장의 주목을 받았습니다.",
+      "headline": "LG전자, CES 휴머노이드 로봇 공개 기대감에 5%대 강세",
+      "summary": "LG전자가 다가오는 CES에서 휴머노이드 로봇을 공개할 것이라는 기대감이 부각되며 주가가 5%대 상승세를 기록했습니다. 이와 함께 피지컬AI 및 데이터센터, 로봇부품 관련 섹터 전반으로 매수세가 확산되며 시장의 주목을 받았습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[오늘의 주목주] 'CES 휴머노이드 공개 기대' LG전자 주가 5%대 올라, 코...",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455307",
@@ -2171,8 +2171,8 @@
       "session": "본장"
     },
     {
-      "headline": "스페이스X 호재 및 국민성장펀드 기대감에 벤처캐피털·창투사 급등",
-      "summary": "스페이스X 투자 성과 기대감과 국내 벤처투자 정책인 국민성장펀드 모멘텀이 맞물려 창투사 관련 종목이 강세를 보였습니다. 미래에셋벤처투자를 비롯한 관련 테마주 전반에 매수세가 유입되었습니다.",
+      "headline": "미래에셋벤처투자 등 창투사 테마, 스페이스X 및 국민성장펀드 기대감에 강세",
+      "summary": "스페이스X 관련 호재와 국민성장펀드 등 국내 벤처투자 정책에 대한 기대감이 맞물리며 미래에셋벤처투자를 비롯한 창투사 관련 종목들이 동반 강세를 나타냈습니다. 관련 테마의 상승세는 벤처투자 시장 전반의 투자심리를 자극하는 요인으로 작용했습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 미래에셋 벤처투자 , 스페이스X 호재·국민성장펀드 기대감에 1...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306900",
@@ -2181,24 +2181,24 @@
       "session": "장중"
     },
     {
-      "headline": "제논 신규상장 첫날 급등에 AI·딥페이크 테마 전반 동반 상승",
-      "summary": "생성형 AI 기업 제논이 코스닥 시장 상장 첫날 급등세를 기록하며 AI 및 딥페이크 테마 전반의 투자심리를 자극했습니다. 이에 따라 알체라 등 관련 종목들이 장중 강세를 나타냈습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 알체라, 제논 상장 첫날 급등 속 AI·딥페이크 테마 강세에 24...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306879",
-      "press": "widedaily.com",
-      "published_at": "2026-12-24T11:16:00+09:00",
-      "session": "장중"
+      "headline": "코스닥, 반도체 부진 속 하락 전환…737선 마감",
+      "summary": "성탄절 연휴를 앞두고 코스닥 지수는 반도체 소재·부품·장비주의 약세가 지속되면서 0.45% 하락한 737.23으로 거래를 마쳤습니다. 기관의 매도 물량이 출회되면서 코스피의 상승 흐름과 디커플링 현상을 보였습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "[ 마감시황 ] 코스피 , 22.99포인트(+0.44%) 오른 5246.43 마감",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213652",
+      "press": "lcnews.co.kr",
+      "published_at": "2026-12-24T15:58:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "하이브리드 근무 및 클라우드 전환 가속화에 보안·클라우드 테마 강세",
-      "summary": "기업들의 클라우드 업무환경 전환과 하이브리드 근무 확산에 따라 데이터 보안 관련 테마에 매수세가 집중되었습니다. 파수 등 관련 종목들이 장중 급등세를 보이며 양호한 흐름을 기록했습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 파수AI, 보안·클라우드 테마 매수세 유입에 강세...데이터 보...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306882",
-      "press": "widedaily.com",
-      "published_at": "2026-12-24T11:20:00+09:00",
-      "session": "장중"
+      "headline": "규제 기관 신설 및 보안 원칙 부각에 보안주 엔키화이트햇 강세",
+      "summary": "보안 관련 규제 기관 신설 및 5대 원칙 제안 소식이 전해지면서 보안주인 엔키화이트햇이 4.3% 오르는 등 강세를 보였습니다. 공공 조달 점유율 및 보안 운영 AI 시제품 개발 모멘텀이 더해지며 관련 섹터에 온기가 유입되었습니다.",
+      "impact_tag": "정책",
+      "source_title": "\"반도체 산타 왔다?\"… 외국인 '하루 만의 변심'에 반쪽 선물 그친 코스...",
+      "url": "https://www.etoday.co.kr/news/view/2665257",
+      "press": "etoday.co.kr",
+      "published_at": "2026-12-24T17:02:00+09:00",
+      "session": "본장"
     }
   ],
   "news": {
@@ -4471,6 +4471,81 @@
         "stage_badge": "본장",
         "ai_summary": "코스피가 상승 흐름을 유지하며 마감한 가운데, 현대차가 강세를 나타내며 지수 상승을 견인했다. 기관의 매수세가 지수 방어와 상승을 주도한 것으로 분석된다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hanyangeconomy.com",
+        "title": "[ 마감시황 ] 코스피 , 기관 매수에 0.44% 상승... 코스닥 은 0.45% 하락",
+        "description": "코스피 가 기관의 대규모 순매수에 힘입어 상승 마감 했지만 외국인 매도세에 상승 폭은 제한됐다. 코스닥 은 반도체 소재·부품·장비주 약세가 이어지며 하락했다. 24일 한국거래소에 다르면 코스피 는 전...",
+        "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80310",
+        "original_url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80310",
+        "published_at": "2026-12-24T17:06:00+09:00",
+        "id": "url:70dd25dc67a8e93eb8c6",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "24일 코스피는 기관의 대규모 순매수에 힘입어 0.44% 상승 마감했으나 외국인 매도세로 상승 폭이 제한됐습니다. 반면 코스닥은 반도체 소재·부품·장비주의 약세가 지속되면서 0.45% 하락했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "etoday.co.kr",
+        "title": "\"반도체 산타 왔다?\"… 외국인 '하루 만의 변심'에 반쪽 선물 그친 코스...",
+        "description": "하지만 국내 증시 에서 관건은 역시 외국인 이었다. 전날 외국인 은 14거래일 만에 순매수로 돌아서며... 규제 기관 신설·5대 원칙 제안 소식에 보안주 엔키화이트햇도 4.3% 오르며 강세를 나타냈다. 반면 최근 수급 이...",
+        "url": "https://www.etoday.co.kr/news/view/2665257",
+        "original_url": "https://www.etoday.co.kr/news/view/2665257",
+        "published_at": "2026-12-24T17:02:00+09:00",
+        "id": "url:463d56cf15816579cb11",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "국내 증시에서 외국인이 14거래일 만에 순매수로 돌아서는 등 수급 변동성을 보였습니다. 종목별로는 규제 기관 신설 및 5대 원칙 제안 소식에 힘입어 보안주인 엔키화이트햇이 4.3% 오르며 강세를 나타냈습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yonhapnewstv.co.kr",
+        "title": "반도체주 회복에도 외국인 매도… 코스피 소폭 상승",
+        "description": "자세한 마감 시황 취재기자 연결해 알아보겠습니다. 신현정 기자. [기자] 네. 서울 을지로 하나은행 딜링룸에 나와 있습니다. 오늘(24일) 코스피 는 장중 5,300선에 근접하기도 했지만, 상승폭을 줄이며 5,200선에서 소폭...",
+        "url": "https://n.news.naver.com/mnews/article/422/0000939524?sid=101",
+        "original_url": "http://www.yonhapnewstv.co.kr/news/MYH20261224165947QRp",
+        "published_at": "2026-12-24T17:00:00+09:00",
+        "id": "url:287b6d87cde6e6798d24",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "24일 코스피는 반도체주 회복에 힘입어 장중 5,300선에 근접했으나 외국인 매도세로 인해 상승폭을 축소했습니다. 지수는 상승 세가 둔화된 채 5,200선에서 소폭 상승 마감했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "youthdaily.co.kr",
+        "title": "코스피, 미·중 무역휴전 연장에 0.44% 상승…환율은 3.5원 내린 1천335.4...",
+        "description": "미·중 무역갈등 완화 기대…투자심리 개선 외국인 매도에도 기관 1조5천억원 순매수 코스닥은 하락... 간밤 뉴욕 증시 가 미·중 무역 휴전 연장 합의 소식에 상승한 데 이어 국내 증시 도 오름세를 보이면서 달러...",
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=231667",
+        "original_url": "https://www.youthdaily.co.kr/news/article.html?no=231667",
+        "published_at": "2026-12-24T16:58:00+09:00",
+        "id": "url:799314a755c909fc73e1",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미·중 무역휴전 연장 합의 소식에 투자심리가 개선되며 코스피가 0.44% 상승했습니다. 외국인 매도 속에서도 기관이 1조 5,000억 원을 순매수하며 증시를 지지했고 원/달러 환율은 3.5원 내린 1,335.4원에 거래를 마쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "강릉뉴스",
+        "title": "[증시분석] 코스피 5,246선 상승, 기관 1.5조원 매수…산타랠리 이어질까 - 강릉뉴스",
+        "description": "[증시분석] 코스피 5,246선 상승, 기관 1.5조원 매수…산타랠리 이어질까 강릉뉴스",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qM2Z2eVRwdGpJdjNDbWVxR1doWmFMQWFOdGsxbE10cjhwQjV6VVZXSXVXdWJUSFViXzM3YVF5M3gxeDN5OGJqUWV4UFNjdVZhUzhWX3IxUU55QTc1aDBxeWgyMGxST0VqRGtDMTNCZw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qM2Z2eVRwdGpJdjNDbWVxR1doWmFMQWFOdGsxbE10cjhwQjV6VVZXSXVXdWJUSFViXzM3YVF5M3gxeDN5OGJqUWV4UFNjdVZhUzhWX3IxUU55QTc1aDBxeWgyMGxST0VqRGtDMTNCZw?oc=5",
+        "published_at": "2026-12-24T16:49:39+09:00",
+        "id": "url:f2f26de0ded6227b6ae8",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피가 기관의 1.5조 원 대규모 순매수에 힘입어 5,246선까지 상승 마감했습니다. 연말을 맞아 기관의 강한 매수세가 유입되면서 산타랠리가 이어질 수 있을지 시장의 관심이 집중되고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -4501,5 +4576,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-24T15:58:08+09:00"
+  "news_synced_at": "2026-12-24T17:07:37+09:00"
 }
