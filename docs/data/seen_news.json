@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:03:58+09:00",
+  "updated_at": "2026-12-24T16:54:04+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -7539,6 +7539,74 @@
     },
     "url:0192761b544537e18c25": {
       "seen_at": "2026-12-24T16:03:58+09:00",
+      "stage": "regular_close"
+    },
+    "url:bef1fff0aeab7f281869": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:05ad3bc80692fd35deac": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:7f088b16f66a88005fe2": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:707b131a29a4312e3aeb": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:258bcab1cfa607b43623": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:740754becd9c6f552d38": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:6f93729bb096af48f3d4": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:66f7e3ac0d439f2b2f51": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:493930cd755239aba85d": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:ee25bac52cd6796f8d75": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:fd334d502c45ad639668": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:4de4c4bd632b5fd268ed": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:f84c983ed95d22d8e3a8": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:fd0a12c17a037514f20a": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:d517c68870e62a2fcb17": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:960b38cf94eb8d84748d": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
+      "stage": "regular_close"
+    },
+    "url:64d664dce75d60e50e79": {
+      "seen_at": "2026-12-24T16:54:04+09:00",
       "stage": "regular_close"
     }
   }
