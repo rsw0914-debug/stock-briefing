@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T12:47:51+09:00",
+  "updated_at": "2026-12-24T14:48:28+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2292,8 +2292,8 @@
   "key_news": [
     {
       "headline": "미중 무역휴전 연장 및 뉴욕증시 기술주 반등",
-      "summary": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의한 가운데, 뉴욕증시에서 AI 및 반도체주가 일제히 반등했다. 이 같은 글로벌 훈풍에 힘입어 국내 코스피와 코스닥 시장도 상승 출발하며 투자심리가 개선되는 양상을 보였다.",
-      "impact_tag": "미국증시",
+      "summary": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의한 가운데 뉴욕증시가 기술주 반등에 힘입어 3대 지수 모두 상승 마감했다. 이로 인해 국내 코스피와 코스닥 시장도 상승 출발하며 투자 심리가 개선되는 흐름을 보였다.",
+      "impact_tag": "거시경제",
       "source_title": "코스피, 미·중 무역 휴전 연장 소식에 상승 출발…코스닥도 반등",
       "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734047",
       "press": "the-biz.co.kr",
@@ -2301,39 +2301,39 @@
       "session": "장전"
     },
     {
-      "headline": "삼성전자·SK하이닉스 강세 속 코스피 상승",
-      "summary": "간밤 뉴욕증시의 반도체주 반등 훈풍을 받아 삼성전자와 SK하이닉스 등 국내 대형 반도체주가 강세를 나타냈다. 기관 순매수 유입과 맞물려 코스피는 1%대 상승세를 기록하며 5200~5300선에서 지지력을 다지고 있다.",
-      "impact_tag": "반도체",
-      "source_title": "코스피, 미중 무역휴전 연장에 1%대 상승…삼전·하이닉스 강세",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612240055",
-      "press": "sentv.co.kr",
-      "published_at": "2026-12-24T10:30:00+09:00",
+      "headline": "뉴욕증시 반도체 반등에 코스피 5300선 목전",
+      "summary": "미국 증시에서 AI 및 반도체 관련 종목이 강세를 보인 영향으로 국내 증시에서도 삼성전자와 SK하이닉스 등 대형주가 동반 상승했다. 코스피는 기관의 순매수 유입과 함께 5300선 목전까지 오르며 강세를 나타냈다.",
+      "impact_tag": "미국증시",
+      "source_title": "美 반도체 주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782171?sid=101",
+      "press": "mk.co.kr",
+      "published_at": "2026-12-24T09:48:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "삼성·SK, 메모리 장기계약 7년 연장 단행",
-      "summary": "삼성전자와 SK하이닉스가 메모리 반도체 장기 공급 계약 기간을 기존보다 대폭 늘린 7년으로 연장하며 장기 공급 체제로 전환했다. 이는 향후 안정적인 수요처 확보와 함께 반도체 생태계 전반의 실적 가시성을 높이는 요인으로 작용한다.",
-      "impact_tag": "반도체",
-      "source_title": "“5년도 부족하다”…삼성·SK, 메모리 장기계약 7년으로 연장",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696255?sid=101",
-      "press": "sedaily.com",
-      "published_at": "2026-12-24T10:23:00+09:00",
+      "headline": "외국인 5천억 팔자… 코스피 반등 동력 제한",
+      "summary": "성탄절을 앞두고 코스피가 외국인의 5,000억 원대 순매도세로 인해 상승 폭이 제한되며 다소 정체된 흐름을 보였다. 기관이 1조 원 넘게 순매수하며 지수 하단을 방어했으나 외국인 수급의 부재로 지수 상단이 무거워졌다.",
+      "impact_tag": "수급",
+      "source_title": "코스피, 성탄절 앞두고 반등 힘 빠져… 외국인 5000억 ‘팔자’",
+      "url": "https://n.news.naver.com/mnews/article/018/0006430618?sid=101",
+      "press": "edaily.co.kr",
+      "published_at": "2026-12-24T13:53:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "LG전자 휴머노이드 로봇 기대감에 관련주 강세",
-      "summary": "LG전자의 CES 휴머노이드 로봇 공개 및 산업 현장 상용화 추진 소식이 전해지면서 로봇 사업 성장에 대한 기대감이 부각되었다. 이에 힘입어 관련 전자제품 및 로봇 부품·휴머노이드 테마 전반에 매수세가 유입되었다.",
+      "headline": "스페이스X 엔비디아 대규모 칩 구매 및 관련주 강세",
+      "summary": "일론 머스크의 스페이스X가 엔비디아 칩 구매에 334조 원을 투자할 계획을 밝히며 관련 반도체 및 우주항공 테마가 주목받았다. 국내 증시에서도 스페이스X 및 벤처투자 관련주로 뭉칫돈이 유입되며 강세를 기록했다.",
       "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] LG전자, CES 휴머노이드 기대.. 전자제품주 '강세'",
-      "url": "https://www.g-enews.com/view.php?ud=20261224095436417544093b5d4e_1",
-      "press": "g-enews.com",
-      "published_at": "2026-12-24T10:06:00+09:00",
-      "session": "장중"
+      "source_title": "머스크의 스페이스X, 엔비디아 칩 구매에 334조원 쏜다",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163423",
+      "press": "smartbizn.com",
+      "published_at": "2026-12-24T09:48:00+09:00",
+      "session": "장전"
     },
     {
-      "headline": "신규상장 제논 급등 및 AI·딥페이크 테마 확산",
-      "summary": "코스닥 시장에 신규 상장한 AI 솔루션 기업 제논이 생성형 AI 신사업 기대감에 힘입어 첫날 급등세를 기록했다. 이로 인해 알체라와 파수AI 등 AI·딥페이크 및 정보보안 관련 테마주 전반으로 온기가 확산되며 동반 강세를 보였다.",
-      "impact_tag": "강세섹터",
+      "headline": "신규 상장 및 AI·보안 테마 동반 강세 지속",
+      "summary": "생성형 AI 신사업 기대를 안고 코스닥에 신규 상장한 제논이 첫날 급등세를 보이며 관련 AI 테마 전반의 투자심리를 자극했다. 이와 함께 정보보안 및 로봇 부품주 등 주요 강세 테마로 매수세가 집중되었다.",
+      "impact_tag": "특징주",
       "source_title": "[ 특징주 ] 알체라, 제논 상장 첫날 급등 속 AI·딥페이크 테마 강세에 24...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306879",
       "press": "widedaily.com",
@@ -4024,6 +4024,36 @@
         "stage_badge": "장중",
         "ai_summary": "국내 증시 특징주로 외국인은 화신정공을, 기관은 삼성전자를 각각 순매수한 것으로 나타났습니다. 아울러 아주IB투자는 외국인과 기관 양측으로부터 동반 매수세를 기록하며 주목을 받았습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 미래에셋 벤처투자 , 스페이스X 호재·국민성장펀드 기대감에 1...",
+        "description": "창투사 테마 역시 등락률 6위(평균 3.10% 상승)를 기록한 가운데 대성창투(4.69%)와 SV인베스트먼트(3.86... 스페이스X 관련주 전반의 매수세를 자극했다. 국내 벤처투자 시장에 대한 정책 기대감도 투자 심리를...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306900",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306900",
+        "published_at": "2026-12-24T14:26:00+09:00",
+        "id": "url:660caa5bcfa5e540f046",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "스페이스X 호재와 국내 벤처투자 정책 기대감에 힘입어 미래에셋벤처투자를 비롯한 창투사 관련 종목이 강세를 보였습니다. 창투사 테마는 평균 3.10% 상승을 기록한 가운데 대성창투(4.69%)와 SV인베스트먼트(3.86%) 등이 동반 상승했습니다. 스페이스X 모멘텀과 국민성장펀드 기대감이 벤처투자 시장 전반의 매수세를 자극하는 모습입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "edaily.co.kr",
+        "title": "코스피, 성탄절 앞두고 반등 힘 빠져… 외국인 5000억 ‘팔자’",
+        "description": "수급 별로는 기관 이 1조1085억원을 순매수하며 지수 하단을 지지하고 있다. 외국인 과 개인은 각각... 작용했으나 국내 증시 는 외국인 수급 전환 실패로 반도체주 상승폭이 제한되고 있다”고 분석했다....",
+        "url": "https://n.news.naver.com/mnews/article/018/0006430618?sid=101",
+        "original_url": "https://www.edaily.co.kr/News/Read?newsId=03758886645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "published_at": "2026-12-24T13:53:00+09:00",
+        "id": "url:e2054bed1732b84d33ef",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "성탄절을 앞두고 코스피가 외국인의 5,000억 원대 순매도 영향으로 반등 동력을 잃었습니다. 기관이 1조 1,085억 원을 순매수하며 지수 하단을 지지하고 있으나, 외국인 수급 전환 실패로 인해 반도체 주요 종목의 상승폭은 제한적인 수준에 그쳤습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -4055,5 +4085,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-24T12:47:51+09:00"
+  "news_synced_at": "2026-12-24T14:48:28+09:00"
 }
