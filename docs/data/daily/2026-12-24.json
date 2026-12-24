@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T11:33:11+09:00",
+  "updated_at": "2026-12-24T11:51:58+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2413,19 +2413,9 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 기술주 반등과 무역휴전 연장에 상승",
-      "summary": "간밤 뉴욕증시는 미·중 무역휴전 연장과 AI·반도체 기술주 중심의 저가 매수세 유입에 힘입어 하루 만에 반등 마감했다. S&P500과 나스닥 지수가 일제히 오르며 국내 증시를 비롯한 글로벌 시장 전반에 긍정적인 투자 심리를 확산시켰다.",
-      "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , 하루 만에 반등…미중 무역휴전 연장·기술주 강세",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551171?sid=104",
-      "press": "biz.sbs.co.kr",
-      "published_at": "2026-12-24T08:50:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "코스피, 미중 무역휴전 6개월 연장에 1%대 상승",
-      "summary": "미·중 무역휴전 연장과 뉴욕증시 반도체주 강세의 영향으로 코스피는 1%대 상승하며 5280선을 회복했다. 기관의 매수세가 지수 상승을 견인한 가운데 대형 반도체주가 강세를 보였고 신규 상장한 제논이 급등했다.",
-      "impact_tag": "강세섹터",
+      "headline": "미중 무역휴전 연장에 코스피 1%대 상승…5280선 회복",
+      "summary": "미·중 무역휴전 6개월 연장 합의와 간밤 뉴욕증시 반도체주 강세에 힘입어 코스피가 1%대 상승하며 5280선을 회복했다. 기관 중심의 매수세가 유입되는 가운데 반도체 대형주가 상승을 주도하며 산타랠리 기대감을 높이고 있다.",
+      "impact_tag": "거시경제",
       "source_title": "코스피, 미·중 무역휴전 6개월 연장에 1%대 상승…5280선 회복",
       "url": "https://www.ppss.kr/news/articleView.html?idxno=328433",
       "press": "ppss.kr",
@@ -2433,8 +2423,8 @@
       "session": "장전"
     },
     {
-      "headline": "삼성·SK하이닉스, 메모리 장기계약 7년으로 연장",
-      "summary": "삼성전자와 SK하이닉스가 메모리 장기계약 기간을 7년으로 연장하며 안정적인 장기 공급 체제로 전환했다. 국내 대형 반도체주의 호실적 기대감과 맞물려 외국인의 장중 수급 유입 조짐을 이끌어냈다.",
+      "headline": "삼성·SK하이닉스, 메모리 장기계약 7년 연장…장기 공급 전환",
+      "summary": "삼성전자와 SK하이닉스가 메모리 장기 공급 계약 기간을 7년으로 연장하며 안정적인 장기 공급 체제로 전환했다. 이에 따라 반도체 업황 안정성이 강화되었으며, 장중 외국인의 매수세 전환 조짐도 포착되었다.",
       "impact_tag": "반도체",
       "source_title": "“5년도 부족하다”…삼성·SK, 메모리 장기계약 7년으로 연장",
       "url": "https://n.news.naver.com/mnews/article/011/0004696255?sid=101",
@@ -2443,18 +2433,28 @@
       "session": "장중"
     },
     {
-      "headline": "미중 갈등 및 수출통제 법안에 희토류주 급등",
-      "summary": "미중 공급망 갈등과 AI 반도체 대중 수출통제 강화 법안 가결 소식에 힘입어 MP머티리얼즈와 USA레어어스 등 희토류 관련주가 급등했다. 관련 원자재 및 기술주 테마의 주가 변동성을 키우는 핵심 요인으로 작용했다.",
-      "impact_tag": "원자재",
-      "source_title": "미중 갈등에 들썩인 희토류주…MP·USAR 급등",
-      "url": "https://n.news.naver.com/mnews/article/008/0005459870?sid=101",
-      "press": "mt.co.kr",
-      "published_at": "2026-12-24T10:47:00+09:00",
+      "headline": "스페이스X, 엔비디아 칩 334조원 투입…창투사·관련주 강세",
+      "summary": "스페이스X가 엔비디아 칩 구매에 334조 원을 투자하기로 하면서 우주·AI 공급망 모멘텀이 크게 강화되었다. 이에 따라 아주IB투자, 미래에셋벤처 등 국내 벤처투자 및 스페이스X 관련 종목으로 매수세가 확산됐다.",
+      "impact_tag": "강세섹터",
+      "source_title": "머스크의 스페이스X, 엔비디아 칩 구매에 334조원 쏜다",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163423",
+      "press": "smartbizn.com",
+      "published_at": "2026-12-24T09:48:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "미국 근원물가 3년래 최고치…추가 금리 우려",
-      "summary": "미국의 근원물가가 3년래 최고 수준을 기록하면서 연방준비제도의 추가 금리 인상 우려가 확대되고 있다. 이는 향후 국내 물가와 환율 방어 등 한국은행의 통화정책 운용에 적지 않은 부담으로 작용할 전망이다.",
+      "headline": "신규 상장 제논 급등…보안·클라우드 및 AI 테마 동반 상승",
+      "summary": "코스닥 시장에 신규 상장한 생성형 AI 기업 제논이 공모가 대비 급등세를 기록하며 투자심리를 자극했다. 이에 파수, 알체라, 엔키화이트햇 등 데이터 보안 및 AI·딥페이크 관련주들이 장중 강세를 나타냈다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 알체라, 제논 상장 첫날 급등 속 AI·딥페이크 테마 강세에 24...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306879",
+      "press": "widedaily.com",
+      "published_at": "2026-12-24T11:16:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "美 근원물가 3년래 최고…새해 연준 금리 운용 부담 가중",
+      "summary": "미국의 11월 근원 PCE 물가지수가 3년 만에 최고 수준을 기록하면서 연준의 통화정책 긴축 유지 우려가 제기됐다. 이는 달러 강세를 자극하고 한국은행의 금리 및 환율 대응 부담을 가중시킬 전망이다.",
       "impact_tag": "거시경제",
       "source_title": "美 근원물가 3년來 최고 수준…새해 첫 FOMC 금리 또 올리나",
       "url": "https://sateconomy.co.kr/news/view/1065572181479345",
@@ -4056,6 +4056,51 @@
         "stage_badge": "장중",
         "ai_summary": "기관 매수에 힘입어 코스피가 0.97% 반등했으나, 5,300선 안착에는 실패했습니다. 지수 상단에서 매물 소화 과정이 이어지고 있는 모습입니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 파수AI, 보안·클라우드 테마 매수세 유입에 강세...데이터 보...",
+        "description": "딥페이크와 정보 보안 , 스마트워크 관련주 전반에 매수세가 유입되면서 파수AI가 장중 급등세를 보이고... 주가 상승의 배경으로는 기업들의 하이브리드 근무 확산과 클라우드 업무환경 전환에 따른 데이터 보안 ...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306882",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306882",
+        "published_at": "2026-12-24T11:20:00+09:00",
+        "id": "url:a65426b3d55ec7e12953",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "딥페이크, 정보 보안, 스마트워크 테마 전반에 매수세가 유입되면서 파수 주가가 장중 급등세를 나타냈다. 이는 기업들의 하이브리드 근무 확산과 클라우드 업무환경 전환으로 데이터 보안 관련 모멘텀이 강화된 배경이 반영된 결과다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 알체라, 제논 상장 첫날 급등 속 AI·딥페이크 테마 강세에 24...",
+        "description": "신규 상장 한 생성형 인공지능(AI) 기업 제논이 코스닥 입성 첫날 급등세를 보이며 AI 관련주 전반의 투자심리를 자극한 가운데 알체라도 동반 강세를 나타내고 있다. 24일 오전 11시 3분 기준 코스닥 시장에서...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306879",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=306879",
+        "published_at": "2026-12-24T11:16:00+09:00",
+        "id": "url:4b3372b66ba0f787b0c9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "신규 상장한 생성형 인공지능(AI) 기업 제논이 코스닥 입성 첫날 급등세를 보이며 테마 전반의 투자심리를 자극했다. 이에 따라 AI·딥페이크 관련주로 꼽히는 알체라 역시 24일 오전 장중 동반 강세를 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "g-enews.com",
+        "title": "[ 특징주 ] LG전자, CES 휴머노이드 기대.. 전자제품주 '강세'",
+        "description": "LG전자를 비롯한 전자제품 관련주 가 동반 강세를 보이고 있다. LG전자의 휴머노이드 로봇 공개와 산업 현장 상용화 추진 소식에 로봇 사업 성장 기대감이 반영된 것으로 풀이된다. 24일 한국거래소에 따르면 오전...",
+        "url": "https://www.g-enews.com/view.php?ud=20261224095436417544093b5d4e_1",
+        "original_url": "https://www.g-enews.com/view.php?ud=20261224095436417544093b5d4e_1",
+        "published_at": "2026-12-24T10:06:00+09:00",
+        "id": "url:74f3ac8ffcda485adf08",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "LG전자를 비롯한 전자제품 관련주가 24일 한국거래소 시장에서 동반 강세를 기록했다. LG전자의 CES 휴머노이드 로봇 공개와 산업 현장 상용화 추진 소식이 전해지며 로봇 사업 성장에 대한 기대감이 주가 상승을 이끈 것으로 풀이된다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -4087,5 +4132,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-24T11:00:15+09:00"
+  "news_synced_at": "2026-12-24T11:51:58+09:00"
 }
