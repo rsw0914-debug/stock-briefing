@@ -1,10 +1,10 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T07:38:31+09:00",
+  "updated_at": "2026-12-25T08:32:23+09:00",
   "stages": {
     "pre_market": {
-      "completed": false,
-      "updated_at": null
+      "completed": true,
+      "updated_at": "2026-12-25T08:31:02+09:00"
     },
     "midday": {
       "completed": false,
@@ -24,20 +24,436 @@
     }
   },
   "market_status": {
-    "kr_open": true,
-    "kr_last_trading_date": "2026-12-25",
-    "holiday_notice": ""
+    "kr_open": false,
+    "kr_last_trading_date": "2026-12-24",
+    "kr_market_status": "CLOSE",
+    "holiday_notice": "2026-12-25은(는) 한국 증시 휴장일 또는 장 개시 전입니다 (최근 거래일: 2026-12-24)."
   },
   "indices": {
-    "kospi200_night_futures": null,
-    "snapshots": [],
-    "updated_at": null
+    "kospi200_night_futures": {
+      "name": "코스피200 야간선물",
+      "contract": "F 2703",
+      "close": 795.0,
+      "change": -1.75,
+      "change_pct": -0.22,
+      "regular_close": 796.75,
+      "observed_at": "2026-12-25T06:00:01+09:00",
+      "captured_at": "2026-12-25T08:31:05+09:00",
+      "source": "hangon",
+      "url": "https://hangon.co.kr/kospi-night-futures"
+    },
+    "snapshots": [
+      {
+        "key": "nasdaq_futures",
+        "name": "나스닥100 선물",
+        "symbol": "NQ=F",
+        "market": "US_FUT",
+        "unit": "pt",
+        "close": 28272.5,
+        "change": 130.0,
+        "change_pct": 0.46,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "sp500_futures",
+        "name": "S&P500 선물",
+        "symbol": "ES=F",
+        "market": "US_FUT",
+        "unit": "pt",
+        "close": 7494.25,
+        "change": 52.75,
+        "change_pct": 0.71,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "nasdaq",
+        "name": "나스닥 종합",
+        "symbol": "^IXIC",
+        "market": "US",
+        "unit": "pt",
+        "close": 25187.15,
+        "change": 158.19,
+        "change_pct": 0.63,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "sp500",
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "market": "US",
+        "unit": "pt",
+        "close": 7430.93,
+        "change": 52.49,
+        "change_pct": 0.71,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "dow",
+        "name": "다우존스",
+        "symbol": "^DJI",
+        "market": "US",
+        "unit": "pt",
+        "close": 50539.15,
+        "change": 432.69,
+        "change_pct": 0.86,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "sox",
+        "name": "필라델피아 반도체",
+        "symbol": "^SOX",
+        "market": "US",
+        "unit": "pt",
+        "close": 9743.25,
+        "change": -88.02,
+        "change_pct": -0.9,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "kospi",
+        "name": "코스피",
+        "symbol": "^KS11",
+        "market": "KR",
+        "unit": "pt",
+        "close": 5246.43,
+        "change": 22.99,
+        "change_pct": 0.44,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "kosdaq",
+        "name": "코스닥",
+        "symbol": "^KQ11",
+        "market": "KR",
+        "unit": "pt",
+        "close": 737.23,
+        "change": -3.3,
+        "change_pct": -0.45,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "usdkrw",
+        "name": "원/달러 환율",
+        "symbol": "KRW=X",
+        "market": "FX",
+        "unit": "원",
+        "close": 1332.99,
+        "change": -3.34,
+        "change_pct": -0.25,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "dxy",
+        "name": "달러인덱스",
+        "symbol": "DX-Y.NYB",
+        "market": "FX",
+        "unit": "pt",
+        "close": 106.06,
+        "change": -0.31,
+        "change_pct": -0.29,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "wti",
+        "name": "WTI 원유",
+        "symbol": "CL=F",
+        "market": "CMDTY",
+        "unit": "$",
+        "close": 80.93,
+        "change": -0.36,
+        "change_pct": -0.44,
+        "trade_date": "2026-12-24"
+      },
+      {
+        "key": "gold",
+        "name": "국제 금",
+        "symbol": "GC=F",
+        "market": "CMDTY",
+        "unit": "$",
+        "close": 3646.7,
+        "change": 28.1,
+        "change_pct": 0.78,
+        "trade_date": "2026-12-24"
+      }
+    ],
+    "updated_at": "2026-12-25T08:31:05+09:00"
   },
   "us_stocks": {
-    "captured_at": null,
-    "m8": [],
-    "semiconductors": [],
-    "watchlist": []
+    "captured_at": "2026-12-25T08:31:05+09:00",
+    "m8": [
+      {
+        "symbol": "AAPL",
+        "name": "애플",
+        "close": 345.67,
+        "change": 3.24,
+        "change_pct": 0.95,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/AAPL",
+        "news": [
+          {
+            "title": "[속보] MS 466.63· 애플 345.67·앤트로픽 157.05달러…美 빅테크·반도체...",
+            "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639180",
+            "source": "cbci.co.kr"
+          }
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "마이크로소프트",
+        "close": 466.63,
+        "change": 6.42,
+        "change_pct": 1.4,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/MSFT",
+        "news": [
+          {
+            "title": "Microsoft Plans for Office’s Future in an AI World, Microsoft Stock (NASDAQ:MSFT) Slips - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG4tY3R6M2VVdkl6RGdmMk5yczZqRjlXcURVTEI5Q1lqYzhDLWZCSEZHeGxUS1czamo5UDh3Z2VTREt5aGZuaVFtRVRUajNTWVlxM1lNeC0wLUZTcVB5SzZuaTJhcWkycHI2dm5BMS1zZWkyRWhQWGZEZ0Q1V1lKNzVSZlFQVTljcFB0akNrVEs0T1UzdG9XRlZLMlEtam4wcGlHZWJ6QUdQTS1SYl8xNEVn?oc=5",
+            "source": "TipRanks"
+          },
+          {
+            "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2FiNDZNa2xhaDR3TUNYZ05LSkc2VjVpNlRpTGwwMjIyUVBPX2FzeFg0dkgteHdWOUZqOXhWaE5RNTdmZUpmZmxaRE9fMlNEMnJRTldFRzhRMWtXQjI4dkoxLVFFTl9Ham4yV2JUd01WMFloVmFrOURDcVppVjRBZm5FTjlDeUVhOUxKUXQweVRnVFZ2SWpjaDhtMEhaNkk?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "name": "엔비디아",
+        "close": 141.83,
+        "change": 1.02,
+        "change_pct": 0.72,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/NVDA",
+        "news": []
+      },
+      {
+        "symbol": "AMZN",
+        "name": "아마존",
+        "close": 274.21,
+        "change": 0.97,
+        "change_pct": 0.35,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/AMZN",
+        "news": [
+          {
+            "title": "Is Now a Good Time to Buy Amazon Stock? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkNfNTJicmg0UDBES0RmNVdqTjQ4SXZyczF0SENzNnRiRGJJLWE5QUZpZi1xRzlFY01fZkNqSGROcmtIV1VqbzgxY2JGYWlhQUtTeUw1NGx5OGtNR2RkVzhtZHNRbnFZTlBXdHE4MFBWM1VRQ2xCM2xZLXdtbUFzazA5b3h3ZkEzTXA3Sy11bjlSa00?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQV0l4S0tSY3doQlRVQnBqVE5SaTltbW9yUmtEanM1cFhhaDNmVms0S0hIR0lZeTgxdWw1QTY3MWkzRG1MMVR0SS1zSmhJT2w0dVhtYmU1TFExZG91dGJaSFItTklZSUJ3U0dEV0s2LWNvRVJTOS1qSHlzNE5BeU53eVNOSDJRZDdqSVVKeWg3aTRCOHVOS2w5TFFCLWpueHJwbll4Z09Ic3YwVnFVMXluYUtHbWxQN2wyWHNNckN1Y29lWk9sNWtxdnZiRGRMZTc5QWVvM3BteXV5cHVuYXpyRDI1Z2I1VDZxMWZCTlpEbUQwN2UtZ0hVT19rVndNLVhBWU1SdUN2YzhBRjladUNqeFl2VTM3MUdHbmk1ZHVmWDRmNXczVjR1SHNBNERCWGlSeDJNazYtd3RSWnhsZGV5ajcwbEpKSWQyd0dwWG1seno1NzlQdWJfU2h4SQ?oc=5",
+            "source": "24/7 Wall St."
+          }
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "알파벳 A",
+        "close": 292.91,
+        "change": 3.49,
+        "change_pct": 1.21,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/GOOGL",
+        "news": [
+          {
+            "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2VWYUpnSUpUYWt2MjhBeGQwZkNrT1JEcktUYnpYdnJTbGtlRk5Rdy12bWZRekZlWnNfQmVnbGc3V1NTaDR3dHI1VUdDYkJ4RElxbDc2OHNzQklBdkxQMVBuUVB5ZGx6cHRLakZuWThxV0hGWmZtV2pveGtwcWNUMWxuTHN3WXVXbTc2QTg5MzB5U0Nna05aNlItUVphTTNpV1RB?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Google Stock Gets $400 Price Target from Dan Ives – Here’s Why - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORGdPLVEzamVYVWFCb3gzaTF5aXZBSEVRbU1HSXA0ZXZnYlRvNUxGVGFFMDhFU3dycGZlV1ZnejVWdFNZdGtwZjV5MkV5bnFicmRHZ3VXNzRuUkNoY0xnUERaa1dnR2lKRTN6aEhTYW9QRUdxbUlZUmNCN0hNa2Vtemc0WVhlU2JERXVfYjVXZ0hfUQ?oc=5",
+            "source": "TipRanks"
+          }
+        ]
+      },
+      {
+        "symbol": "META",
+        "name": "메타",
+        "close": 736.89,
+        "change": 6.67,
+        "change_pct": 0.91,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/META",
+        "news": [
+          {
+            "title": "Meta Smart Glasses Sales Banned In Netherlands Over Privacy Concerns - Investor's Business Daily",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjhBdDY1djkydFZybXZheUpVYWtUckt5Z3ZtM0F3SV8zNGxLV1ZuNE8zMG5EZXlhenVnQU9IVGNCRFlRcG1XM1E0Ym5wcUNfSHJ5VnNlb1hmQ0RrS1FkcjRBNEx0WnNpSHNaNnBKdWx3bkpfLVUyclplMHUtaFEzZEJmQWdLYXVSaHdj?oc=5",
+            "source": "Investor's Business Daily"
+          },
+          {
+            "title": "Citi’s Stock Picks for 2027: Meta, Amazon—and Some Surprises - Barron's",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYjhXV2RpSUhJNm8zT0lfZ1hTSmFneXVYSWtDZGxsUVdiYzVKelhMajlrTFZibDRGd1ZyVDJhWXJ6cWFkME5FY3JCTWNMRzFTd3Z1azg0M211ZURxSU43dG1LZ0pFTXBLcFc2TWRreDUxbXdZZmhtQkl4N2dCYXNNNy1R?oc=5",
+            "source": "Barron's"
+          }
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "테슬라",
+        "close": 393.52,
+        "change": -0.5,
+        "change_pct": -0.13,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/TSLA",
+        "news": [
+          {
+            "title": "A Major Breakthrough Could Change the Future of Tesla Stock - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVGVHZm5IV19kTzluMk5hd3JGOGhWU1l4c3FQZzJyQkVReUhCQm5tVHNDbTZyMGxaZEdnSzZPX2gzajZ0TzUwWlg3MVNYNElYWXpTUmhXYjlBM050VFdzUVlESjFMRTRxamNQLTZ1SjlNQ1d6LW85UjRDb2l0S0hzZWlDZEc1eHZoUmVCem5JaThkNm10dHl5UnVzWEhvM2NXMW5iazZB?oc=5",
+            "source": "24/7 Wall St."
+          },
+          {
+            "title": "Should You Pay $400 for a Share of Tesla Before 2027? - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMklGbHRkZTc4SUNsamxDMF9TaEllNzlTT1BiS2lBZkhHTk9rcV9QaGFTU3Q3OXVieEhvWV9EaDBDNUI4Y2hDdjQ5ejZLajVSbFdyZ1pXWWJmaF9zVTR4eDk3OGduWEllcE1vNTZUVTNqZk9JTXR0UERJVTA0c0hHZ3hxRmhfV3lqdTcwdUY1cjNhMHJlc1ltelVkRHE1dw?oc=5",
+            "source": "The Motley Fool"
+          }
+        ]
+      },
+      {
+        "symbol": "AVGO",
+        "name": "브로드컴",
+        "close": 398.38,
+        "change": -1.27,
+        "change_pct": -0.32,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/AVGO",
+        "news": [
+          {
+            "title": "브로드컴 혹 탄 CEO, 1,721만 달러 주식 처분…AI 반도체 랠리 속 지분 축...",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=855064",
+            "source": "jemin.com"
+          }
+        ]
+      }
+    ],
+    "semiconductors": [
+      {
+        "symbol": "MU",
+        "name": "마이크론",
+        "close": 760.19,
+        "change": -10.84,
+        "change_pct": -1.41,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/MU",
+        "news": [
+          {
+            "title": "Micron Stock: The Market Is Pricing In An Earnings Collapse (NASDAQ:MU) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWjJMc2xlb2lhVW1kc0w0NVp3SGRXTlpJU3UxWHU1cF91T3g3QjJqNDF3bUxxMEkzMnpCRTBtN3FiS20yWmFfeGV4OC14cTZfbVM5aktfSTloRlVwYll5MWhfSlRFQXRnM1ZvMHBjZlR1M2E3SEpuMHU5VGc2S1d2dHJEWXNYYlNwNktSRExQY3ZCbDZfa25GWEJuMjNOVkk2?oc=5",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "Micron Stock (MU) Slips in Overnight Trading Despite Securing 9.6% Stake in Wolfspeed - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUjI5bHVSS1pkS0h0NW9NSnhxVGRzaDg5amFtUzZURWkyMTJzNUhudlpTNEpkNEhsM2VmOXA2QXM2M05ySS1kUFlKeGNmS1BDQXVoQ0tfbzRMbnA3a0FGWlVjSDZoRHRaMXNtUXM3Yks3MjB0MlpaUXdPSy1RTW5aaS10WTEzZlNFa0R4VTRBVXhVdlFNR2NRTThuMU14eVJxd2IwV3lKMEdpNlFibmhOckhR?oc=5",
+            "source": "TipRanks"
+          }
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "name": "TSMC",
+        "close": 348.11,
+        "change": -1.74,
+        "change_pct": -0.5,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/TSM",
+        "news": [
+          {
+            "title": "엔비디아·브로드컴 경쟁 속 진짜 승자는 TSMC …AI 칩 전쟁 핵심 수혜주",
+            "url": "https://www.g-enews.com/view.php?ud=202612250717132445e250e8e188_1",
+            "source": "g-enews.com"
+          },
+          {
+            "title": "TSMC 리스크에…대만, ‘방파제’ 증안기금 한국 4배로 늘린다",
+            "url": "https://n.news.naver.com/mnews/article/011/0004696499?sid=104",
+            "source": "sedaily.com"
+          }
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "close": 481.1,
+        "change": -6.52,
+        "change_pct": -1.34,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/AMD",
+        "news": [
+          {
+            "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver? - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHJOWFFiblRZb1ppQWxIaEYtcDcwQ1MtWVlyV01NcU53TnhzRWxRYjBYdkhFSjM5YjFEQ1FnQjM4cFZJeDdzQTNTam1pVkJDbDBaYzRYNVVpQWtMc1NUVlp3MU5GMTVkSDliM2JaMUlaMElyeHZSYUVwa2dadTFtc2pnYXBCVHpGcU5WdEFSRi1aNS1VY3VQVG9B?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTFZ2TFJuckxCUlg3eUtDM29DSmk4R1FadkNDaXRvMjVna3VjSDN1Z1JvSWg2T2NWSW1qbmNHaExRWGU0Y2dqSGFGeHdEcUk2eEpYcmlkS25zTmhzSGdScFV5UnpSSWxrTlpna2dMVFBMT0taUWdDVDl6al9oa0ZGc18xZnBlSnpodWFqSkM5OG82anpPbHQ1aEFxTC1sN20wZUltNklUSXpZSG5vRUFHM2FiZ0NaajZKcWJYZjdfSzBfaVlwaFdETENyYUl3azFDcGlKWlJhbDhubEEwYU0zNWhZc0hwWmZDRUZn?oc=5",
+            "source": "24/7 Wall St."
+          }
+        ]
+      },
+      {
+        "symbol": "ASML",
+        "name": "ASML",
+        "close": 1344.54,
+        "change": -20.47,
+        "change_pct": -1.5,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/ASML",
+        "news": [
+          {
+            "title": "[2027 해외 유망주] ASML ② 초미세 공정 독점 앞세워 86% 뛴다",
+            "url": "https://www.newspim.com/news/view/20261224000602",
+            "source": "newspim.com"
+          },
+          {
+            "title": "[2027 해외 유망주] ASML ① 2030년까지 주문 줄섰다 'AI 승자'",
+            "url": "https://www.newspim.com/news/view/20261224000601",
+            "source": "newspim.com"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "symbol": "PLTR",
+        "name": "팔란티어",
+        "close": 208.16,
+        "change": 0.33,
+        "change_pct": 0.16,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/PLTR",
+        "news": [
+          {
+            "title": "What Palantir Technologies (PLTR) Doubters Overlooked - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM1FkVU1PTG5ucVlGNjFtS0Fpd0VnSkRta0J0b25rSm95UDA1TWYxTklBVk9GZDY3VTlwckNJRHpGM0QzZXVVc2owcjJvemphYTFoTF9SNW5pcGxCYmREVHFwaDU0RHA0Q0VQTlg0ZnJ1cGNFbElTZFRHZU13alhnX1d0blZMdlBDd0JrVzkzVU1hbkt0RXdHY21hODJiMWUtVVZLeGNBMW12ZjI2VFlzbg?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Palantir: Taking The Frontier Labs Head-On With 2x Y/Y Revenue Growth (NASDAQ:PLTR) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUxOMi1DWjhtM2hQM1BMTEdqXzFJMk9lTDRkMXBJYmhtUmhGcF9tQlhJR3FlQ2FsendaLVNDQUZ6R240QndYamEzbFFETGdPM19DeFY2TzdKc24tTGE4Vm52U3BwWjdJbjBpakdFbDg1dWJ5SlY3SzEwR0FRRFFVRTFUbS04TkZFTDR0QW5ZSmtWMjFJM3haMl9iS28waEVyVW1kZktCMnY1V0JU?oc=5",
+            "source": "Seeking Alpha"
+          }
+        ]
+      },
+      {
+        "symbol": "NFLX",
+        "name": "넷플릭스",
+        "close": 65.59,
+        "change": 0.84,
+        "change_pct": 1.3,
+        "trade_date": "2026-12-24",
+        "url": "https://finance.yahoo.com/quote/NFLX",
+        "news": [
+          {
+            "title": "넷플릭스 , '케데헌' 굿즈로 라이선싱 사업 키운다…소비재 새 수익원",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=854799",
+            "source": "jemin.com"
+          }
+        ]
+      }
+    ]
   },
   "sectors": {
     "captured_at": null,
@@ -54,38 +470,38 @@
   },
   "key_news": [
     {
-      "headline": "미·중 무역휴전 연장과 산타 랠리에 뉴욕증시 상승…반도체는 약세",
-      "summary": "미·중 무역휴전 6개월 연장 호재와 산타 랠리 기대감으로 다우(0.86%), S&P500(0.71%), 나스닥(0.63%) 지수가 동반 상승 마감했다. 연말 기술주 저가 매수세가 유입된 반면 대중국 수출 규제 우려가 작용한 반도체 업종은 나홀로 약세를 보이며 주가 차별화가 나타났다.",
+      "headline": "뉴욕증시, 산타 랠리 기대감과 미중 무역 휴전 연장에 일제히 상승",
+      "summary": "미·중 무역휴전 6개월 연장 소식과 연말 산타 랠리 기대감이 맞물려 뉴욕증시 3대 지수가 일제히 상승 마감했습니다. S&P500 지수와 나스닥 지수가 동반 강세를 보인 가운데 투자 심리가 개선되며 위험자산 선호 현상이 뚜렷하게 나타났습니다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕증시 , 일제히 상승 마감‥ 반도체 주 상승폭 반납",
-      "url": "https://n.news.naver.com/mnews/article/214/0001544413?sid=104",
-      "press": "imnews.imbc.com",
-      "published_at": "2026-12-25T07:31:00+09:00",
+      "source_title": "‘산타랠리 기대감’ 뉴욕 증시 , 일제히 상승…엔트로픽 종가 사상 최대...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741613?sid=104",
+      "press": "biz.heraldcorp.com",
+      "published_at": "2026-12-25T08:18:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 나스닥100 편입 후 반등…국내 AI·데이터센터 수혜 기대",
-      "summary": "나스닥100 편입 직후 급락했던 앤트로픽이 AI 사업 성장 기대감에 힘입어 반등에 성공했다. 시장 내 주식 공급 부담에도 불구하고 AI 기술 성장에 따른 기대감이 재부각되며 국내 증시의 AI 반도체, 데이터센터, 클라우드 기업들에 대한 간접 수혜 전망이 제기된다.",
+      "headline": "트럼프 대중 반도체 수출통제법 서명 예고에 반도체주 약세",
+      "summary": "트럼프 대통령이 대중국 첨단 AI 반도체 유출 방지를 위한 수출통제 법안에 서명할 방침을 밝히면서 반도체 업종이 하락세를 기록했습니다. 전체 증시가 산타 랠리로 상승한 것과 대조적으로 반도체 섹터는 규제 경계감에 발목이 잡혔습니다.",
+      "impact_tag": "반도체",
+      "source_title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
+      "url": "https://www.etoday.co.kr/news/view/2665343",
+      "press": "etoday.co.kr",
+      "published_at": "2026-12-25T08:30:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "앤트로픽 상장 후 최고가 경신…스페이스X 시총 턱밑 추격",
+      "summary": "AI 기업 앤트로픽이 주요 기술주 강세와 성장 기대감에 힘입어 전 거래일 대비 상승하며 상장 이후 최고가를 경신했습니다. 스페이스X의 시가총액을 바짝 추격하며 나스닥 시장 내 핵심 AI 종목으로서의 존재감이 한층 부각되었습니다.",
       "impact_tag": "특징주",
-      "source_title": "나스닥100 편입 후 급락 딛고 반등…앤트로픽의 질주 어디까지",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517877",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2026-12-25T07:12:00+09:00",
+      "source_title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
+      "url": "https://n.news.naver.com/mnews/article/052/0002451748?sid=104",
+      "press": "ytn.co.kr",
+      "published_at": "2026-12-25T08:14:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "미·중 무역휴전 연장 여파에 MP머티리얼스 등 희토류주 장전 급락",
-      "summary": "미·중 무역휴전 6개월 연장 소식에 주가지수 선물은 상승한 반면 희토류 관련 종목은 급락세를 나타냈다. 개장 전 거래에서 MP머티리얼스가 5% 이상, USA레어어스가 9% 넘게 떨어졌으며 크리티컬메탈스와 니오코프도 3~4%대 하락하며 약세를 보였다.",
-      "impact_tag": "원자재",
-      "source_title": "뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상...",
-      "url": "https://www.newspim.com/news/view/20261224001086",
-      "press": "newspim.com",
-      "published_at": "2026-12-24T21:56:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "美 근원 PCE 3.4%에 금리 동결 확률 하락…기술·성장주 부담 가중",
-      "summary": "미국 상무부가 발표한 근원 PCE 물가지수가 3.4%를 기록하면서 연준의 금리 동결 확률이 11%로 급감했다. 인플레이션 우려에 따른 금리 부담이 이자 변화에 민감한 기술주 및 성장주의 밸류에이션 상단을 제한하는 요소로 부각되고 있다.",
+      "headline": "미국 11월 근원 PCE 3.4% 기록…금리 동결 확률 하락",
+      "summary": "미국 상무부가 발표한 근원 PCE가 3.4%를 기록하면서 금리 동결 확률이 하루 만에 큰 폭으로 하락했습니다. 금리 인상 및 긴축 우려가 재부각됨에 따라 이자 부담에 민감한 기술·성장주의 밸류에이션 경계감이 커지고 있습니다.",
       "impact_tag": "거시경제",
       "source_title": "[ 금리 ·물가 예측] 근원 PCE 3.4%에 ‘동결’ 확률 11%…하루 새 4%p 밀렸...",
       "url": "http://coinreaders.com/281037",
@@ -94,13 +510,13 @@
       "session": "장전"
     },
     {
-      "headline": "BOJ 10월 의사록서 추가 긴축 시사…연준 내년 PCE 전망 상향",
-      "summary": "일본은행이 공개한 10월 의사록을 통해 추가 금리 인상 등 긴축 가능성을 시사하며 환율과 중동 정세를 주시하고 있다. 한편 미 연준 역시 내년 근원 PCE 전망치를 2.5%에서 2.7%로 상향 조정하며 글로벌 통화정책 긴축 기조 유지 우려를 높였다.",
-      "impact_tag": "정책",
-      "source_title": "BOJ, 23일 공개한 10월 의사록서 추가 긴축 시사 [투자 노하우]",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551301?sid=101",
-      "press": "biz.sbs.co.kr",
-      "published_at": "2026-12-24T16:56:00+09:00",
+      "headline": "미중 무역 휴전 연장 속 희토류 관련 종목 일제히 급락",
+      "summary": "미·중 무역 휴전이 6개월 연장되었다는 소식과 함께 개장 전 거래에서 MP머티리얼스와 USA레어어스 등 희토류 관련 종목들이 큰 폭으로 하락했습니다. 무역 갈등 완화 국면에 따라 공급망 관련 테마주의 수급 변동성이 확대되는 모습입니다.",
+      "impact_tag": "원자재",
+      "source_title": "뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상...",
+      "url": "https://www.newspim.com/news/view/20261224001086",
+      "press": "newspim.com",
+      "published_at": "2026-12-24T21:56:00+09:00",
       "session": "장전"
     }
   ],
@@ -435,6 +851,201 @@
         "stage_badge": "장전",
         "ai_summary": "미중 무역 긴장 완화와 산타 랠리 기대감이 작용하며 엔비디아 등 주요 미국 AI 기술주 주가가 회복세를 보였다. 투자자들은 무역 우려 해소에 따른 대형 AI 관련 종목 중심의 투자 심리 개선에 주목하고 있다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "etoday.co.kr",
+        "title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
+        "description": "‘엔비디아 젠슨 황 스캔들’ 이후 중국에 첨단 AI 반도체 유출에 대한 경계심이 극도로 고조됨에 따라... 장 막판 전해진 트럼프 대통령의 법안 서명 방침에 뉴욕증시 3대 지수가 상승 마감했음에도 반도체 주는...",
+        "url": "https://www.etoday.co.kr/news/view/2665343",
+        "original_url": "https://www.etoday.co.kr/news/view/2665343",
+        "published_at": "2026-12-25T08:30:00+09:00",
+        "id": "url:d7e6db5d0c5049298195",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "트럼프 대통령이 대중 첨단 AI 반도체 유출을 막기 위한 수출통제 법안에 서명할 방침을 밝히며 거부권을 행사하지 않겠다고 명시했습니다. 장 막판 전해진 이 방침으로 뉴욕증시 3대 지수는 상승 마감했으나 규제 경계감에 반도체 주는 약세를 보였습니다. 시장은 AI 반도체 안보 경계감과 증시 상승세의 대립에 주목하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[ 뉴욕 마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼...",
+        "description": "이 법안은 중국 등 우려국에 대한 첨단 인공지능( AI ) 반도체 수출 허가 요건을 강화하고 우회 수출을... 필라델피아 반도체 지수는 0.90% 하락했다. 뉴욕증시 는 이날 크리스마스 연휴를 앞두고 오후 1시 조기 마감했다....",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451318",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451318",
+        "published_at": "2026-12-25T08:28:00+09:00",
+        "id": "url:899efff2598c018deb81",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "크리스마스 연휴를 앞두고 조기 마감한 뉴욕증시에서 미·중 갈등 불안감이 재부각되며 산타랠리 첫날 필라델피아 반도체 지수가 0.90% 하락했습니다. 중국 등 우려국에 대한 첨단 AI 반도체 수출 허가 요건 강화 및 우회 수출 차단 법안이 반도체 섹터에 부담으로 작용했습니다. 전체 증시는 상승하고 달러는 약세를 보이는 등 시장 내 혼조세가 나타났습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[ 뉴욕증시 ] 3대 지수 동반 상승에도 반도체 지수만 0.90% 뒷걸음",
+        "description": "기대에 뉴욕증시 3대 지수가 성탄 이브 단축장에서 2거래일 연속 올랐지만, 반도체 지수만 홀로... 오라클(ORCL)이 1.88% 오른 120.04달러, AI 클라우드 업체 코어위브(CRWV)가 2.35% 오른 57.05달러로 마감했고...",
+        "url": "http://coinreaders.com/281105",
+        "original_url": "http://coinreaders.com/281105",
+        "published_at": "2026-12-25T08:26:00+09:00",
+        "id": "url:36a422861a8ea97a225a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "성탄절 이브 단축 거래일에서 뉴욕증시 3대 지수가 2거래일 연속 상승했으나 필라델피아 반도체 지수는 0.90% 하락하며 홀로 약세를 나타냈습니다. 반면 종목별로는 AI 클라우드 및 소프트웨어 수요 기대감 속에 오라클(ORCL)이 1.88% 오른 120.04달러, 코어위브(CRWV)가 2.35% 오른 57.05달러로 장을 마감했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "스페이스X 주가 155.15달러 마감 …스타십 성과·AI 성장 기대에 이틀째 ...",
+        "description": "다우존스 산업평균지수는 0.86% 오른 5만 539.15를 기록했으며, 스탠더드앤드푸어스500 지수와 나스닥 종합지수는 각각 0.71%, 0.63% 상승했다. 미국 증시 가 25일 크리스마스를 맞아 휴장하는 가운데 스페이스X의 연말 주가...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855061",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=855061",
+        "published_at": "2026-12-25T08:24:00+09:00",
+        "id": "url:31bb31ca52d8e50ff06c",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "성탄절 휴장을 앞둔 미국 증시에서 다우지수가 0.86% 오른 5만 539.15를 기록하고 S&P500과 나스닥도 각각 0.71%, 0.63% 상승했습니다. 특히 스타십 성과와 AI 성장 기대감에 힘입어 스페이스X 주가는 155.15달러로 마감하며 이틀 연속 상승세를 이어갔습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.heraldcorp.com",
+        "title": "‘산타랠리 기대감’ 뉴욕 증시 , 일제히 상승…엔트로픽 종가 사상 최대...",
+        "description": "24일(이하 현지시간) 미국 뉴욕 증시 는 ‘산타 랠리’ 기대감 속에 일제히 상승 마감 했다. 이날... 스탠더드앤드푸어스(S&P) 500지수는 전 거래일보다 52.49포인트(0.71%) 오른 7,430.93에, 기술주 중심의 나스닥 지수는...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002741613?sid=104",
+        "original_url": "https://biz.heraldcorp.com/article/10980199?ref=naver",
+        "published_at": "2026-12-25T08:18:00+09:00",
+        "id": "url:a8e200306e2dca944330",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "12월 24일 뉴욕증시가 산타 랠리 기대감 속에 일제히 상승 마감했습니다. S&P 500지수는 전 거래일 대비 52.49포인트(0.71%) 오른 7,430.93을 기록했으며 기술주 중심의 나스닥 지수도 강세를 보였습니다. 주요 종목 중에서는 AI 기업 앤트로픽이 상장 이후 종가 기준 사상 최고치를 경신하며 상승 흐름을 끌어올렸습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "gokorea.kr",
+        "title": "뉴욕 증시 , 일제히 상승 마감 …'산타랠리' 기대에 다우 0.86%↑",
+        "description": "미국 뉴욕 증시 가 24일(현지시간) '산타 랠리' 기대감 속에 일제히 상승 마감 했다. 이날 다우존스30... 스탠더드앤드푸어스(S&P) 500지수는 전 거래일보다 52.49포인트(0.71%) 오른 7천430.93에, 기술주 중심의 나스닥 ...",
+        "url": "https://www.gokorea.kr/news/articleView.html?idxno=890536",
+        "original_url": "https://www.gokorea.kr/news/articleView.html?idxno=890536",
+        "published_at": "2026-12-25T08:14:00+09:00",
+        "id": "url:c3f05ae3746108ceb233",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕증시가 24일 현지시간 산타 랠리 기대감에 힘입어 일제히 상승세로 장을 마감했습니다. 다우존스30 지수가 0.86% 오른 가운데 S&P 500지수는 전 거래일 대비 52.49포인트(0.71%) 상승한 7,430.93을 기록했습니다. 연말 연휴를 앞두고 기술주와 주요 지수 전반에 강한 매수세가 유입되는 모습입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ytn.co.kr",
+        "title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
+        "description": "인공지능, AI 기업 앤트로픽이 나스닥 100지수 편입 직후의 급락을 딛고 상장 이후 최고가를 기록하며 스페이스X의 시가총액을 바짝 뒤쫓았습니다. 앤트로픽은 뉴욕 증시 에서 전 거래일보다 2.7% 오른 157.05달러...",
+        "url": "https://n.news.naver.com/mnews/article/052/0002451748?sid=104",
+        "original_url": "https://www.ytn.co.kr/_ln/0104_202612250814366984",
+        "published_at": "2026-12-25T08:14:00+09:00",
+        "id": "url:0b9f87ebed0c88eed9f5",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "AI 기업 앤트로픽이 나스닥 100 지수 편입 직후의 하락세를 딛고 전 거래일 대비 2.7% 오른 157.05달러로 상장 이후 최고가를 경신했습니다. 이로써 앤트로픽은 시가총액 기준 스페이스X를 턱밑까지 추격하게 되었습니다. 나스닥 시장 내 핵심 AI 종목으로서의 존재감이 한층 고조되고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "tfmedia.co.kr",
+        "title": "앤트로픽 나스닥 상장후 최고가…스페이스X 시총 턱밑 추격",
+        "description": "24일(현지시간) 연합뉴스에 따르면 앤트로픽은 이날 뉴욕증시 에서 전 거래일보다 2.7% 오른 157.05달러... 대중국 반도체 수출통제 법안의 하원 통과에 따른 AI 관련주 동반 약세가 하락 요인으로 작용했다. 분위기는...",
+        "url": "https://www.tfmedia.co.kr/news/article.html?no=210107",
+        "original_url": "https://www.tfmedia.co.kr/news/article.html?no=210107",
+        "published_at": "2026-12-25T08:06:00+09:00",
+        "id": "url:27eeb7d7353d78192ce0",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "앤트로픽 주가가 대중국 반도체 수출통제 법안의 하원 통과 여파로 인한 AI주 동반 약세를 극복하고 2.7% 상승한 157.05달러를 기록했습니다. 이는 상장 이후 최고가 수준으로 시가총액 면에서 스페이스X를 바짝 추격하고 있습니다. 시장 규제 우려 속에서도 독자적인 성장성을 증명하고 있다는 평가입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "cbci.co.kr",
+        "title": "[속보] MS 466.63·애플 345.67·앤트로픽 157.05달러…美 빅테크· 반도체 ...",
+        "description": "빅테크· AI 관련주는 올랐고, 브로드컴·AMD·마이크론 등 반도체 주는 장 막판 약세로 돌아섰다. 연휴를 앞둔 미국 뉴욕증시 에서 주요 일부 반도체 주는 하락했다는 점을 인지해야 한다. 시장의 상황을 분석하는...",
+        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639180",
+        "original_url": "https://www.cbci.co.kr/news/articleView.html?idxno=639180",
+        "published_at": "2026-12-25T08:04:00+09:00",
+        "id": "url:8db18ceb05f1122b7227",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "성탄 연휴를 앞둔 뉴욕증시에서 마이크로소프트(466.63달러), 애플(345.67달러), 앤트로픽(157.05달러) 등 주요 빅테크 및 AI 관련주는 상승세를 유지했습니다. 반면 브로드컴, AMD, 마이크론 등 주요 반도체 주는 장 막판 약세로 돌아서는 차별화 장세가 나타났습니다. 투자자들은 미·중 규제 이슈로 인한 반도체 섹터의 단기 변동성에 유의할 필요가 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "chosun.com",
+        "title": "‘산타 랠리’ 첫날 다우 0.86% 상승… 트럼프 수출 규제법 서명 예고에...",
+        "description": "시각) 미국 뉴욕 증시 의 3대 지수가 일제히 올랐다. 미국 과 중국이 무역 휴전을 6개월 연장하기로 하면서... 중심의 나스닥 지수는 158.19포인트(0.63%) 오른 2만5187.15에 마감 했다. 성탄절을 앞두고 이날 뉴욕 증시 는...",
+        "url": "https://n.news.naver.com/mnews/article/023/0004017495?sid=101",
+        "original_url": "https://www.chosun.com/economy/int_economy/2026/12/25/2TL7GTVA3VHD3DYHUOUKIXACCM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "published_at": "2026-12-25T07:56:00+09:00",
+        "id": "url:106412fa62e6a55f8612",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "산타 랠리 첫날 미·중 무역 휴전 6개월 연장 소식 속에 다우지수가 0.86%, 나스닥 지수가 158.19포인트(0.63%) 오른 2만 5187.15에 마감했습니다. 성탄절 전 단축 거래일이었으나 증시 전반은 강세를 보였습니다. 다만 트럼프 대통령의 대중 반도체 수출 규제법 서명 예고가 반도체 업계에 잠재적 변수로 부각되었습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "topstarnews.net",
+        "title": "미국증시 산타랠리 첫날 상승…트럼프 반도체 규제에 SK하이닉스 ADR·마...",
+        "description": "국내 증시 는 지난 24일 코스피가 0.44% 상승한 5,246.43에 마감 했지만 코스닥은 0.45% 하락한 737.23을 기록했다. 원·달러 환율은 제공된 24일 집계 기준 전일보다 4.5원 내린 1,334원을 나타냈다. 미국증시 의 전반적인...",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309049",
+        "original_url": "https://www.topstarnews.net/news/articleView.html?idxno=16309049",
+        "published_at": "2026-12-25T07:42:00+09:00",
+        "id": "url:8165723dce912251ed48",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시가 산타 랠리 첫날 상승세를 나타낸 가운데 트럼프의 반도체 규제 여파로 SK하이닉스 ADR과 마이크론 등 관련주가 영향권에 들어섰습니다. 국내 증시는 코스피가 0.44% 상승한 5,246.43, 코스닥은 0.45% 하락한 737.23으로 혼조 마감했습니다. 원·달러 환율은 전일 대비 4.5원 내린 1,334원을 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "한국경제",
+        "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우] - 한국경제",
+        "description": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우] 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QUHQ1WUpocUNmNW96M1pRRmhFdzJPS0Z6QlU3RlBldTdCSG5acVc1RTVmTXUwMTRScnU2VU9PLUVCTXFRWkdPZWdmZ2IwdFpWdV9HS0gwUWEyZw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QUHQ1WUpocUNmNW96M1pRRmhFdzJPS0Z6QlU3RlBldTdCSG5acVc1RTVmTXUwMTRScnU2VU9PLUVCTXFRWkdPZWdmZ2IwdFpWdV9HS0gwUWEyZw?oc=5",
+        "published_at": "2026-12-25T07:41:21+09:00",
+        "id": "url:246c487dafe29e7c57d1",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "트럼프 대통령이 대중 반도체 수출통제법에 서명하겠다는 방침을 밝히면서 반도체 종목들의 주가가 주춤하는 모습을 보였습니다. 그러나 연말 산타 랠리에 대한 시장의 기대감은 유효하게 작용하며 뉴욕증시 주요 지수의 상승 흐름을 지탱했습니다. 규제 악재와 계절적 호재가 동시에 작용하는 국면입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "The Motley Fool",
+        "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Motley Fool",
+        "description": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk1HMEhqZENnS2RwWks2V3Y2Tm8zNjh1dFdLS1M2ZFlkcXViTnZ0ckNjb00yYnRWS19CcERZZXI3OUpUVEJ2QjhLMGlLSU4wVTE0RTkxUXFoekhGZm1oekc2TkExbXJWeXI2cEFtM1FXWE9IUjFUNWpMUG9xZ3kzVkRtakIxaEJGSVBTQTdMOFpwbk9BWWtiOHZ6OFdwUkVidkRJTW5ZVGZiREFBWDExaGZzZEpYTFdr?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk1HMEhqZENnS2RwWks2V3Y2Tm8zNjh1dFdLS1M2ZFlkcXViTnZ0ckNjb00yYnRWS19CcERZZXI3OUpUVEJ2QjhLMGlLSU4wVTE0RTkxUXFoekhGZm1oekc2TkExbXJWeXI2cEFtM1FXWE9IUjFUNWpMUG9xZ3kzVkRtakIxaEJGSVBTQTdMOFpwbk9BWWtiOHZ6OFdwUkVidkRJTW5ZVGZiREFBWDExaGZzZEpYTFdr?oc=5",
+        "published_at": "2026-12-25T06:00:02+09:00",
+        "id": "url:e5ae0298b5326241539a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "엔비디아나 브로드컴이 아닌 AI 칩 전쟁의 승패와 관계없이 안정적인 수익을 창출하는 독점적 구조의 종목에 대한 투자 매력을 다루고 있습니다. AI 반도체 시장의 경쟁 심화 속에서 리스크를 최소화하며 수혜를 누릴 수 있는 대안적 투자처로 주목받고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -443,7 +1054,25 @@
     "final_diff": []
   },
   "sources": {
-    "pre_market": [],
+    "pre_market": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "【미국 증시 오늘의 요약】 산타 랠리 첫날, 미 증시 상승…트럼프, 반도체 수출 규제안 서명 예고 - 2026/12/24",
+        "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app #미국주식 #비트코인 #해외선물 #암호화폐 ----------------------------------------------------------------------------------------------------------------------",
+        "transcript_used": false,
+        "url": "https://www.youtube.com/watch?v=COPtdXP1Z9o",
+        "published_at": "2026-12-25T08:00:03+09:00",
+        "id": "yt:COPtdXP1Z9o",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "2026년 12월 24일 산타 랠리 첫날을 맞아 미국 증시가 상승세를 나타낸 가운데, 트럼프의 반도체 수출 규제안 서명 예고 소식이 전달되었습니다. 영상에서는 당일 미 증시의 주요 상승 흐름과 반도체 수출 규제 관련 이슈를 다룹니다.",
+        "overview_summary": "2026년 12월 24일 산타 랠리 첫날을 맞아 미국 증시가 상승세를 나타낸 가운데, 트럼프의 반도체 수출 규제안 서명 예고 소식이 전달되었습니다. 영상에서는 당일 미 증시의 주요 상승 흐름과 반도체 수출 규제 관련 이슈를 다룹니다.",
+        "detailed_summary": "### 핵심 주제별 정리\n- 산타 랠리 첫날 미국 증시 상승세 기록\n- 트럼프의 반도체 수출 규제안 서명 예고에 따른 시장 영향\n\n### 언급 종목 · 섹터\n- 반도체 섹터 (수출 규제안 서명 예고 관련 언급)\n\n### 주요 근거 · 수치\n- 일시: 2026년 12월 24일\n\n### 결론 및 대응 전략\n- 산타 랠리 진입에 따른 증시 상승 흐름 속에서 향후 발표될 반도체 수출 규제안의 세부 내용 및 파급 효과 주시 필요",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "midday": [],
     "regular_close": [],
     "after_market_diff": [],

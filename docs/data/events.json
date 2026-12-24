@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T21:33:52+09:00",
-  "count": 152,
+  "updated_at": "2026-12-25T08:33:08+09:00",
+  "count": 154,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1228,6 +1228,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-31-dc1b881ba428",
+      "date": "2026-12-31",
+      "time": "",
+      "title": "국내 증시 연말 휴장 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "국내 증시 연말 휴장 국내 증시 연말 휴장 휴장일 휴장일",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2026-12-31?d=2026-12-31",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-31-757464baa0fc",
       "date": "2026-12-31",
       "time": "",
@@ -1235,6 +1246,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "브랜드501(닥터멜락신) 인수 거래종결 예정 시장 전체 출처: 매일경제",
+      "url": "https://www.ant.wiki/schedule/event/user_d354b602cb485c66a4aba1d3894bdcfc?d=2026-12-31",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-31-4704c5334da6",
+      "date": "2026-12-31",
+      "time": "",
+      "title": "브랜드501(닥터멜락신) 인수 거래종결 예정 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "브랜드501(닥터멜락신) 인수 거래종결 예정 브랜드501(닥터멜락신) 인수 거래종결 예정 합병·인수·공개매수 합병·인수·공개매수",
       "url": "https://www.ant.wiki/schedule/event/user_d354b602cb485c66a4aba1d3894bdcfc?d=2026-12-31",
       "origin": "antwiki"
     },
