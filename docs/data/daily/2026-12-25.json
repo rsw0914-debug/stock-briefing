@@ -1,10 +1,10 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T08:37:33+09:00",
+  "updated_at": "2026-12-25T08:56:01+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
-      "updated_at": "2026-12-25T08:31:02+09:00"
+      "updated_at": "2026-12-25T08:55:14+09:00"
     },
     "midday": {
       "completed": false,
@@ -38,7 +38,7 @@
       "change_pct": -0.22,
       "regular_close": 796.75,
       "observed_at": "2026-12-25T06:00:01+09:00",
-      "captured_at": "2026-12-25T08:31:05+09:00",
+      "captured_at": "2026-12-25T08:55:17+09:00",
       "source": "hangon",
       "url": "https://hangon.co.kr/kospi-night-futures"
     },
@@ -137,8 +137,8 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1332.99,
-        "change": -3.34,
+        "close": 1332.98,
+        "change": -3.35,
         "change_pct": -0.25,
         "trade_date": "2026-12-24"
       },
@@ -176,10 +176,10 @@
         "trade_date": "2026-12-24"
       }
     ],
-    "updated_at": "2026-12-25T08:31:05+09:00"
+    "updated_at": "2026-12-25T08:55:17+09:00"
   },
   "us_stocks": {
-    "captured_at": "2026-12-25T08:31:05+09:00",
+    "captured_at": "2026-12-25T08:55:17+09:00",
     "m8": [
       {
         "symbol": "AAPL",
@@ -226,7 +226,18 @@
         "change_pct": 0.72,
         "trade_date": "2026-12-24",
         "url": "https://finance.yahoo.com/quote/NVDA",
-        "news": []
+        "news": [
+          {
+            "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3BidW9TR3ZXNk02eEptam5hUmFsaG1MTElTeHVOQjFwRHh1cjJmelF1Y3I4RmtSV0JyeWg0anRwYnZ0Mkd4aEw0QVJmcWJWMUhjY1JPa3VkYnRlYUVRV2l5dGpJUkI5YjVvdkdDVl9Xd1ZFQkhnNVk3YzNEUk55WHpvY05NZmlxUGJGVXI3TkV3REY1WnVlYkJNZnJuM0hoektaZTJkNUdtN3VMMF9YSUtKYw?oc=5",
+            "source": "The Motley Fool"
+          },
+          {
+            "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
       },
       {
         "symbol": "AMZN",
@@ -470,18 +481,18 @@
   },
   "key_news": [
     {
-      "headline": "미·중 무역휴전 6개월 연장에 산타랠리…뉴욕 3대 지수 일제히 상승",
-      "summary": "성탄절 이브 단축 거래일에서 미·중 무역휴전 6개월 연장 안도감과 연말 기술주 매수세에 힘입어 뉴욕증시 3대 지수가 일제히 상승했습니다. S&P500 지수는 0.71% 오른 7,430.93, 나스닥 지수는 0.63% 상승 마감하며 연말 위험자산 선호 심리가 한층 강화되었습니다.",
+      "headline": "뉴욕증시, 산타 랠리 기대감과 미·중 무역휴전 연장에 3대 지수 동반 상승",
+      "summary": "크리스마스이브 단축 거래일에서 뉴욕증시 3대 지수는 미·중 무역휴전 6개월 연장 안도감과 연말 산타 랠리 기대감에 힘입어 일제히 상승 마감했다. 다우지수는 0.86% 올랐고 S&P500과 나스닥도 동반 강세를 보이며 위험자산 선호 심리를 견인했다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , 미·중 무역휴전 연장에 상승⋯산타 랠리 기대 [종합]",
-      "url": "https://www.etoday.co.kr/news/view/2665337",
-      "press": "etoday.co.kr",
-      "published_at": "2026-12-25T07:26:00+09:00",
+      "source_title": "뉴욕 증시 , 일제히 상승 마감 …'산타랠리' 기대에 다우 0.86%↑",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=890536",
+      "press": "gokorea.kr",
+      "published_at": "2026-12-25T08:14:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "트럼프 대중 반도체 수출통제법 서명 방침…필라델피아 반도체지수 약세",
-      "summary": "트럼프 대통령이 대중 첨단 AI 반도체 유출 차단을 위한 수출통제 법안에 서명할 방침을 밝히면서 반도체 섹터 전반에 규제 경계감이 형성되었습니다. 증시 전반의 상승세에도 불구하고 필라델피아 반도체 지수는 0.90% 하락하며 홀로 약세를 보이는 업종 차별화가 나타났습니다.",
+      "headline": "트럼프 대중 반도체 수출통제법 서명 방침에 반도체주 홀로 약세",
+      "summary": "트럼프 대통령이 대중국 첨단 AI 반도체 수출통제 법안에 서명할 방침을 밝히면서 필라델피아 반도체지수가 하락하는 등 업종별 차별화가 나타났다. 전체 증시가 산타 랠리로 상승한 것과 달리 반도체 섹터는 규제 경계감에 발목이 잡혔다.",
       "impact_tag": "반도체",
       "source_title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
       "url": "https://www.etoday.co.kr/news/view/2665343",
@@ -490,8 +501,8 @@
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 사상 최고가 경신…스페이스X 시가총액 턱밑까지 바짝 추격",
-      "summary": "AI 기업 앤트로픽이 나스닥100 지수 편입 후 급락세를 딛고 2.7% 상승한 157.05달러로 종가 기준 사상 최고치를 경신했습니다. 독자적인 AI 성장성을 증명하며 시가총액 면에서 스페이스X를 턱밑까지 추격하는 등 나스닥 내 핵심 AI 종목으로 존재감을 과시했습니다.",
+      "headline": "앤트로픽 상장 후 최고가 경신… 빅테크·AI 소프트웨어 강세",
+      "summary": "AI 모델 클로드 개발사인 앤트로픽이 나스닥 100 편입 직후의 조정을 딛고 2.7% 상승하며 상장 이후 최고가를 기록했다. 스페이스X 시가총액을 바짝 추격하며 AI 소프트웨어 및 클라우드 중심의 종목 장세를 주도했다.",
       "impact_tag": "특징주",
       "source_title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
       "url": "https://n.news.naver.com/mnews/article/052/0002451748?sid=104",
@@ -500,23 +511,23 @@
       "session": "장전"
     },
     {
-      "headline": "미·중 무역휴전 연장에 희토류 관련주 급락…MP머티리얼스 5%대 하락",
-      "summary": "미·중 무역 휴전 6개월 연장 소식으로 지수 선물은 강세를 보였으나 무역 갈등 완화에 따라 희토류 관련 종목들은 일제히 약세를 나타냈습니다. 개장 전 거래에서 MP머티리얼스가 5% 이상, USA레어어스(USAR)가 9% 넘게 급락하는 등 희토류 섹터의 낙폭이 두드러졌습니다.",
-      "impact_tag": "원자재",
-      "source_title": "뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상...",
-      "url": "https://www.newspim.com/news/view/20261224001086",
-      "press": "newspim.com",
-      "published_at": "2026-12-24T21:56:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "근원 PCE 3.4% 기록에 금리 동결 확률 밀려…기술·성장주 밸류 부담",
-      "summary": "미국 근원 PCE 물가지수가 3.4%를 기록함에 따라 연준의 금리 동결 확률이 하루 만에 11%로 밀려났습니다. 금리 인상 우려가 재부각되면서 이자 부담에 민감한 기술·성장주의 밸류에이션 부담이 커지고 있으며 향후 금리 향방과 수급 변화에 시장 관심이 쏠립니다.",
+      "headline": "미국 11월 근원 PCE 3.4% 기록… 금리 동결 확률 하락",
+      "summary": "미국 상무부가 발표한 근원 PCE 물가지수가 3.4%를 기록하면서 향후 통화정책과 금리 동결 확률에 영향을 미치고 있다. 인플레이션 압력에 따른 금리 인상 우려가 부각되며 이자 부담에 민감한 기술·성장주의 밸류에이션 부담이 커졌다.",
       "impact_tag": "거시경제",
       "source_title": "[ 금리 ·물가 예측] 근원 PCE 3.4%에 ‘동결’ 확률 11%…하루 새 4%p 밀렸...",
       "url": "http://coinreaders.com/281037",
       "press": "coinreaders.com",
       "published_at": "2026-12-24T19:26:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "미·중 무역 휴전 속 희토류 관련주 급락… 공급망 변수 부각",
+      "summary": "미·중 무역 휴전 연장 소식에도 불구하고 개장 전 거래에서 MP머티리얼스와 USA레어어스 등 주요 희토류 및 핵심 광물 관련 종목들이 큰 폭으로 하락했다. 공급망 재편 및 규제 우려가 개별 원자재 관련주들의 주가 변동성을 키우는 모습이다.",
+      "impact_tag": "원자재",
+      "source_title": "뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상...",
+      "url": "https://www.newspim.com/news/view/20261224001086",
+      "press": "newspim.com",
+      "published_at": "2026-12-24T21:56:00+09:00",
       "session": "장전"
     }
   ],
@@ -1090,6 +1101,51 @@
         "stage": "pre_market",
         "stage_badge": "장전",
         "ai_summary": "블룸버그는 S&P 500 지수가 인공지능(AI) 관련주의 회복세에 힘입어 2주 연속 주간 상승세를 기록할 것으로 전망했습니다. AI 섹터의 반등이 증시 전반의 상승 동력을 제공하는 양상입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "it.chosun.com",
+        "title": "산타랠리 첫날 나스닥 0.6% 상승… 반도체주 약세",
+        "description": "대형 기술주 중심의 나스닥 100지수는 138.47(0.5%) 상승한 2만8003.51를 기록했다. 뉴욕 증시 는 미중 무역휴전 연장과 연말 산타랠리 기대감에 상승했다. 전날 미국 과 중국은 당초 내년 1월 만료될 예정이었던 무역휴전을...",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004191",
+        "original_url": "https://it.chosun.com/news/articleView.html?idxno=3000000004191",
+        "published_at": "2026-12-25T08:52:00+09:00",
+        "id": "url:23ad1dcdf38102a71d66",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "산타랠리 첫날 나스닥 100지수는 미중 무역휴전 연장과 연말 기대감에 힘입어 0.5% 상승 마감했다. 다만 대형 기술주 중심의 상승세 속에서도 반도체주는 약세를 기록하며 업종별 차별화 양상을 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "SK하이닉스 미국 ADR 124.43달러 마감 …HBM 호황에도 나스닥 서 2.40% 하락",
+        "description": "사진=하이닉스 SK하이닉스의 미국 예탁증서(ADR)가 크리스마스 연휴를 앞둔 나스닥 시장에서 2% 넘게... 미국 증시 가 크리스마스이브를 맞아 조기 폐장하면서 거래 시간도 평소보다 짧았다. 최근 주가 흐름은 약세가...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855068",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=855068",
+        "published_at": "2026-12-25T08:40:00+09:00",
+        "id": "url:b4f7077df8ec1c791658",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "SK하이닉스의 미국 예탁증서(ADR)가 HBM 호황에도 불구하고 나스닥 시장에서 2.40% 하락한 124.43달러로 마감했다. 크리스마스이브 조기 폐장으로 거래가 단축된 가운데 최근 미국 증시 내 반도체 관련 주가 흐름은 약세를 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "megaeconomy.co.kr",
+        "title": "앤트로픽 시총 2조달러·다우 5만 500선↑… 뉴욕증시 , 3년 멈췄던 ‘산타...",
+        "description": "‘2조달러 클럽’ 앤트로픽·빅테크 강세… AI 소프트웨어 웃고 반도체 장비 울었다 이날 뉴욕증시 의 가장 뜨거운 주인공은 AI 모델 ‘클로드’ 개발사 앤트로픽이었다. ▲앤트로픽은 전날 10%대 급등에 이어...",
+        "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569629193201",
+        "original_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569629193201",
+        "published_at": "2026-12-25T08:40:00+09:00",
+        "id": "url:0b9907b478886fa6f9ed",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시에서 AI 모델 '클로드' 개발사인 앤트로픽이 시가총액 2조 달러를 돌파하며 빅테크 강세를 주도했다. 반면 반도체 장비주는 부진한 모습을 보이며 AI 소프트웨어와 하드웨어 간 희비가 엇갈렸다.",
         "summary_mode": "gemini_batch"
       }
     ],
