@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T08:32:23+09:00",
+  "updated_at": "2026-12-25T08:37:33+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -470,18 +470,18 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 산타 랠리 기대감과 미중 무역 휴전 연장에 일제히 상승",
-      "summary": "미·중 무역휴전 6개월 연장 소식과 연말 산타 랠리 기대감이 맞물려 뉴욕증시 3대 지수가 일제히 상승 마감했습니다. S&P500 지수와 나스닥 지수가 동반 강세를 보인 가운데 투자 심리가 개선되며 위험자산 선호 현상이 뚜렷하게 나타났습니다.",
+      "headline": "미·중 무역휴전 6개월 연장에 산타랠리…뉴욕 3대 지수 일제히 상승",
+      "summary": "성탄절 이브 단축 거래일에서 미·중 무역휴전 6개월 연장 안도감과 연말 기술주 매수세에 힘입어 뉴욕증시 3대 지수가 일제히 상승했습니다. S&P500 지수는 0.71% 오른 7,430.93, 나스닥 지수는 0.63% 상승 마감하며 연말 위험자산 선호 심리가 한층 강화되었습니다.",
       "impact_tag": "미국증시",
-      "source_title": "‘산타랠리 기대감’ 뉴욕 증시 , 일제히 상승…엔트로픽 종가 사상 최대...",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741613?sid=104",
-      "press": "biz.heraldcorp.com",
-      "published_at": "2026-12-25T08:18:00+09:00",
+      "source_title": "뉴욕 증시 , 미·중 무역휴전 연장에 상승⋯산타 랠리 기대 [종합]",
+      "url": "https://www.etoday.co.kr/news/view/2665337",
+      "press": "etoday.co.kr",
+      "published_at": "2026-12-25T07:26:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "트럼프 대중 반도체 수출통제법 서명 예고에 반도체주 약세",
-      "summary": "트럼프 대통령이 대중국 첨단 AI 반도체 유출 방지를 위한 수출통제 법안에 서명할 방침을 밝히면서 반도체 업종이 하락세를 기록했습니다. 전체 증시가 산타 랠리로 상승한 것과 대조적으로 반도체 섹터는 규제 경계감에 발목이 잡혔습니다.",
+      "headline": "트럼프 대중 반도체 수출통제법 서명 방침…필라델피아 반도체지수 약세",
+      "summary": "트럼프 대통령이 대중 첨단 AI 반도체 유출 차단을 위한 수출통제 법안에 서명할 방침을 밝히면서 반도체 섹터 전반에 규제 경계감이 형성되었습니다. 증시 전반의 상승세에도 불구하고 필라델피아 반도체 지수는 0.90% 하락하며 홀로 약세를 보이는 업종 차별화가 나타났습니다.",
       "impact_tag": "반도체",
       "source_title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
       "url": "https://www.etoday.co.kr/news/view/2665343",
@@ -490,8 +490,8 @@
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 상장 후 최고가 경신…스페이스X 시총 턱밑 추격",
-      "summary": "AI 기업 앤트로픽이 주요 기술주 강세와 성장 기대감에 힘입어 전 거래일 대비 상승하며 상장 이후 최고가를 경신했습니다. 스페이스X의 시가총액을 바짝 추격하며 나스닥 시장 내 핵심 AI 종목으로서의 존재감이 한층 부각되었습니다.",
+      "headline": "앤트로픽 사상 최고가 경신…스페이스X 시가총액 턱밑까지 바짝 추격",
+      "summary": "AI 기업 앤트로픽이 나스닥100 지수 편입 후 급락세를 딛고 2.7% 상승한 157.05달러로 종가 기준 사상 최고치를 경신했습니다. 독자적인 AI 성장성을 증명하며 시가총액 면에서 스페이스X를 턱밑까지 추격하는 등 나스닥 내 핵심 AI 종목으로 존재감을 과시했습니다.",
       "impact_tag": "특징주",
       "source_title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
       "url": "https://n.news.naver.com/mnews/article/052/0002451748?sid=104",
@@ -500,23 +500,23 @@
       "session": "장전"
     },
     {
-      "headline": "미국 11월 근원 PCE 3.4% 기록…금리 동결 확률 하락",
-      "summary": "미국 상무부가 발표한 근원 PCE가 3.4%를 기록하면서 금리 동결 확률이 하루 만에 큰 폭으로 하락했습니다. 금리 인상 및 긴축 우려가 재부각됨에 따라 이자 부담에 민감한 기술·성장주의 밸류에이션 경계감이 커지고 있습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "[ 금리 ·물가 예측] 근원 PCE 3.4%에 ‘동결’ 확률 11%…하루 새 4%p 밀렸...",
-      "url": "http://coinreaders.com/281037",
-      "press": "coinreaders.com",
-      "published_at": "2026-12-24T19:26:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "미중 무역 휴전 연장 속 희토류 관련 종목 일제히 급락",
-      "summary": "미·중 무역 휴전이 6개월 연장되었다는 소식과 함께 개장 전 거래에서 MP머티리얼스와 USA레어어스 등 희토류 관련 종목들이 큰 폭으로 하락했습니다. 무역 갈등 완화 국면에 따라 공급망 관련 테마주의 수급 변동성이 확대되는 모습입니다.",
+      "headline": "미·중 무역휴전 연장에 희토류 관련주 급락…MP머티리얼스 5%대 하락",
+      "summary": "미·중 무역 휴전 6개월 연장 소식으로 지수 선물은 강세를 보였으나 무역 갈등 완화에 따라 희토류 관련 종목들은 일제히 약세를 나타냈습니다. 개장 전 거래에서 MP머티리얼스가 5% 이상, USA레어어스(USAR)가 9% 넘게 급락하는 등 희토류 섹터의 낙폭이 두드러졌습니다.",
       "impact_tag": "원자재",
       "source_title": "뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상...",
       "url": "https://www.newspim.com/news/view/20261224001086",
       "press": "newspim.com",
       "published_at": "2026-12-24T21:56:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "근원 PCE 3.4% 기록에 금리 동결 확률 밀려…기술·성장주 밸류 부담",
+      "summary": "미국 근원 PCE 물가지수가 3.4%를 기록함에 따라 연준의 금리 동결 확률이 하루 만에 11%로 밀려났습니다. 금리 인상 우려가 재부각되면서 이자 부담에 민감한 기술·성장주의 밸류에이션 부담이 커지고 있으며 향후 금리 향방과 수급 변화에 시장 관심이 쏠립니다.",
+      "impact_tag": "거시경제",
+      "source_title": "[ 금리 ·물가 예측] 근원 PCE 3.4%에 ‘동결’ 확률 11%…하루 새 4%p 밀렸...",
+      "url": "http://coinreaders.com/281037",
+      "press": "coinreaders.com",
+      "published_at": "2026-12-24T19:26:00+09:00",
       "session": "장전"
     }
   ],
@@ -1046,6 +1046,51 @@
         "stage_badge": "장전",
         "ai_summary": "엔비디아나 브로드컴이 아닌 AI 칩 전쟁의 승패와 관계없이 안정적인 수익을 창출하는 독점적 구조의 종목에 대한 투자 매력을 다루고 있습니다. AI 반도체 시장의 경쟁 심화 속에서 리스크를 최소화하며 수혜를 누릴 수 있는 대안적 투자처로 주목받고 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "The Motley Fool",
+        "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It) - The Motley Fool",
+        "description": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It) The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXN6d05HQnNBT1dlSFB5eW9ISWxhcnVyQkxEQ2dsa1VXZzFVdG1VczM4SUNKbTBXbUFVbHRWazB0eEN3NXVZaS1hX3RvSEl0VXNta3dSUXNVeWltMWVoMGI0d1paTXpMbVgtaWdyS1ZqX0lMdTYtbUNWWWtiT3lGMEF1eEI2RUI5cU1SLU9VOWhXOUx2QW83Z3RPTG9Fb2k0YTd0YndmUHYyaFJDWnFjdEJ1UklUOVZOS3ZGTHE3VQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXN6d05HQnNBT1dlSFB5eW9ISWxhcnVyQkxEQ2dsa1VXZzFVdG1VczM4SUNKbTBXbUFVbHRWazB0eEN3NXVZaS1hX3RvSEl0VXNta3dSUXNVeWltMWVoMGI0d1paTXpMbVgtaWdyS1ZqX0lMdTYtbUNWWWtiT3lGMEF1eEI2RUI5cU1SLU9VOWhXOUx2QW83Z3RPTG9Fb2k0YTd0YndmUHYyaFJDWnFjdEJ1UklUOVZOS3ZGTHE3VQ?oc=5",
+        "published_at": "2026-12-24T16:45:01+09:00",
+        "id": "url:5be4393b6f7f56e0db69",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "모틀 풀은 S&P 500 지수가 2027년 말 도달할 수준을 예측하며, 인공지능(AI) 관련 주식이 향후 지수의 향방을 결정할 핵심 요인이 될 것이라고 분석했습니다. AI 산업의 성장세가 전체 증시의 장기 전망을 좌우할 것으로 보입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "TradingView",
+        "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus - TradingView",
+        "description": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus TradingView",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQX2lZaWRPY0pvdWZGRGR6VHNHc0psNE5BZ1YwRXhvcjExVzRPMGlEbjV6QjZfejUtQmVLQzV3WjJzYnpXbVBrYlBsNVZ1QzVjUkpWQzc0ZmFaczhYSnZBOFhTUmVEd29QN2VSUXpwQW1aZHpSTkY4RUdib2FTTFZCakZrMFFERWNqMXFWVXF1Wkx0S3RhV3NHYURZQkRrdUZURjB3bXlaTEVkZEMzWUtiY2hSWnNXYmpIQVJhZmdJa2I1QTNRai1DS3BLN0ZyZnpHbkstVDVmaFd6OFZyampLeDltLXlRa1ZRbENtMW5kWG4tWVY5VGo3cnVtX0l3WlByQ3JMbk04OUpiYV9EdWJyUzA3SlZkdFZDVy1laXZ3?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQX2lZaWRPY0pvdWZGRGR6VHNHc0psNE5BZ1YwRXhvcjExVzRPMGlEbjV6QjZfejUtQmVLQzV3WjJzYnpXbVBrYlBsNVZ1QzVjUkpWQzc0ZmFaczhYSnZBOFhTUmVEd29QN2VSUXpwQW1aZHpSTkY4RUdib2FTTFZCakZrMFFERWNqMXFWVXF1Wkx0S3RhV3NHYURZQkRrdUZURjB3bXlaTEVkZEMzWUtiY2hSWnNXYmpIQVJhZmdJa2I1QTNRai1DS3BLN0ZyZnpHbkstVDVmaFd6OFZyampLeDltLXlRa1ZRbENtMW5kWG4tWVY5VGo3cnVtX0l3WlByQ3JMbk04OUpiYV9EdWJyUzA3SlZkdFZDVy1laXZ3?oc=5",
+        "published_at": "2026-12-24T12:01:00+09:00",
+        "id": "url:96a06e929c070651e3c1",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "크리스마스 연휴를 앞두고 미·중 무역 휴전 소식이 전해진 가운데, 다우와 S&P 500 선물은 상승한 반면 나스닥 선물은 야간 거래에서 하락했습니다. 시장에서는 USAR, MP, DIS, NUAI 등의 종목들이 주목받고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Bloomberg.com",
+        "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+        "description": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+        "published_at": "2026-12-24T07:23:07+09:00",
+        "id": "url:1f4813afaab82d336aab",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "블룸버그는 S&P 500 지수가 인공지능(AI) 관련주의 회복세에 힘입어 2주 연속 주간 상승세를 기록할 것으로 전망했습니다. AI 섹터의 반등이 증시 전반의 상승 동력을 제공하는 양상입니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -1078,5 +1123,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-25T07:38:31+09:00"
+  "news_synced_at": "2026-12-25T08:37:33+09:00"
 }
