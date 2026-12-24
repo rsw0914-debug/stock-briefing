@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T08:55:11+09:00",
-  "count": 148,
+  "updated_at": "2026-12-24T21:03:57+09:00",
+  "count": 152,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -986,6 +986,28 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2026-12-28-35cf3f49e8f4",
+      "date": "2026-12-28",
+      "time": "",
+      "title": "쿠콘 2026년 3분기 실적 발표 내용 보기",
+      "category": "실적발표",
+      "importance": "high",
+      "description": "쿠콘 2026년 3분기 실적 발표 실적발표 일정 실적발표 일정",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3A457e5fd5c15f1221f96afd7fc128e9446bec7c96a8aa25e5774887349c10679d?d=2026-12-28&t=294570",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-28-cd6ae2660125",
+      "date": "2026-12-28",
+      "time": "",
+      "title": "엔키화이트햇 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "엔키화이트햇 락업해제 락업해제 36만 주 · 발행주식 3.44% 36만 주 · 발행주식 3.44%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_b1a49d3ae740903ebb7d07a0cc0d47fea0792c23eaa0e6d76ebf0c6cd219bad1?d=2026-12-28&t=0091L0",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-29-6e8f87bec41a",
       "date": "2026-12-29",
       "time": "",
@@ -1071,6 +1093,17 @@
       "importance": "medium",
       "description": "카카오게임즈 오딘Q 지역별 사전예약 시작 오딘Q 지역별 사전예약 시작 서비스/제품 출시 서비스/제품 출시",
       "url": "https://www.ant.wiki/schedule/event/schedevt_117d438f34a14adcd3e74ca1?d=2026-12-29&t=293490",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-29-76562fbbd7c9",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "티앤이코리아 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "티앤이코리아 락업해제 락업해제 147만 주 · 발행주식 12.97% 147만 주 · 발행주식 12.97%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_0dead66dba335eecb8f9f5b638b36c89d9a550adb92ea1dc293c4f4ea2983d90?d=2026-12-29&t=0053F0",
       "origin": "antwiki"
     },
     {
@@ -1170,6 +1203,17 @@
       "importance": "medium",
       "description": "유캐스트 락업해제 락업해제 47만 주 · 발행주식 7.96% 47만 주 · 발행주식 7.96%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_009b9a58be44b8b76701d0dd608dcfe9cc4312343d778cdae852943ab8a1b9b7?d=2026-12-30&t=0175C0",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-30-9f3e64b76ca0",
+      "date": "2026-12-30",
+      "time": "",
+      "title": "크리에이츠 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "크리에이츠 락업해제 락업해제 72만 주 · 발행주식 5.50% 72만 주 · 발행주식 5.50%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_5a626423f6ec157236f45531685dae83f2b3ee7a9e31569781c82c4d1a0c28b3?d=2026-12-30&t=439270",
       "origin": "antwiki"
     },
     {
@@ -1553,7 +1597,7 @@
       "title": "엔비디아(NVDA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: NVDA · EPS 컨센서스: $2.87 · 매출 컨센서스: $130.27B",
+      "description": "티커: NVDA · EPS 컨센서스: $2.87 · 매출 컨센서스: $130.45B",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "origin": "yfinance_earnings"
     },
