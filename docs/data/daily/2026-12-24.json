@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T21:03:17+09:00",
+  "updated_at": "2026-12-24T21:33:20+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -20,7 +20,7 @@
     },
     "final_close": {
       "completed": true,
-      "updated_at": "2026-12-24T21:01:02+09:00"
+      "updated_at": "2026-12-24T21:31:13+09:00"
     }
   },
   "market_status": {
@@ -49,9 +49,9 @@
         "symbol": "NQ=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 28245.25,
-        "change": 102.75,
-        "change_pct": 0.37,
+        "close": 28220.25,
+        "change": 77.75,
+        "change_pct": 0.28,
         "trade_date": "2026-12-24"
       },
       {
@@ -60,9 +60,9 @@
         "symbol": "ES=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 7461.75,
-        "change": 20.25,
-        "change_pct": 0.27,
+        "close": 7459.25,
+        "change": 17.75,
+        "change_pct": 0.24,
         "trade_date": "2026-12-24"
       },
       {
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1333.76,
-        "change": -2.57,
-        "change_pct": -0.19,
+        "close": 1334.58,
+        "change": -1.75,
+        "change_pct": -0.13,
         "trade_date": "2026-12-24"
       },
       {
@@ -148,9 +148,9 @@
         "symbol": "DX-Y.NYB",
         "market": "FX",
         "unit": "pt",
-        "close": 106.24,
-        "change": -0.13,
-        "change_pct": -0.12,
+        "close": 106.21,
+        "change": -0.16,
+        "change_pct": -0.15,
         "trade_date": "2026-12-24"
       },
       {
@@ -159,9 +159,9 @@
         "symbol": "CL=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 81.12,
-        "change": -0.17,
-        "change_pct": -0.21,
+        "close": 80.78,
+        "change": -0.51,
+        "change_pct": -0.63,
         "trade_date": "2026-12-24"
       },
       {
@@ -170,13 +170,13 @@
         "symbol": "GC=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 3659.4,
-        "change": 40.8,
-        "change_pct": 1.13,
+        "close": 3654.3,
+        "change": 35.7,
+        "change_pct": 0.99,
         "trade_date": "2026-12-24"
       }
     ],
-    "updated_at": "2026-12-24T21:01:05+09:00"
+    "updated_at": "2026-12-24T21:31:15+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-24T08:54:46+09:00",
@@ -472,14 +472,14 @@
     ]
   },
   "sectors": {
-    "captured_at": "2026-12-24T21:02:54+09:00",
+    "captured_at": "2026-12-24T21:32:44+09:00",
     "min_trading_value_eok": 300,
     "score_log_exponent": 2.0,
     "items": [
       {
         "rank": 1,
         "theme_no": null,
-        "name": "신규상장·AI플랫폼",
+        "name": "신규상장·AI",
         "change_pct": 203.13,
         "filtered_avg_change_pct": 203.13,
         "filtered_trading_value": 16342.4,
@@ -491,7 +491,7 @@
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/0158J0/total",
-        "ai_summary": "AI 챗봇 및 딥페이크 관련 기술력을 바탕으로 코스피 상장 첫날 공모가 대비 급등세를 기록함.",
+        "ai_summary": "코스닥 상장 첫날 실적 기반 AI 경쟁력과 AI 챗봇 테마 부각에 급등세를 기록했다.",
         "stocks": [
           {
             "code": "0158J0",
@@ -514,17 +514,17 @@
             "is_carryover": false
           },
           {
-            "title": "[N2 증시 풍향계] 자동차·보안·지주사 테마 강세…올해 마지막 IPO 제논...",
-            "url": "https://www.news2day.co.kr/article/20261224500102",
-            "published_at": "2026-12-24T10:20:00+09:00",
-            "source": "news2day.co.kr",
-            "is_carryover": false
-          },
-          {
             "title": "제논 , 24일 코스닥 시장 상장…\"실적 기반 AI 경쟁력으로 플랫폼 사업 확...",
             "url": "https://www.the-stock.kr/news/articleView.html?idxno=34177",
             "published_at": "2026-12-24T17:24:00+09:00",
             "source": "the-stock.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "[마켓H] 제논 , 상장 첫날 공모가 2.9배…AI 투자심리 살렸다",
+            "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898303",
+            "published_at": "2026-12-24T17:24:00+09:00",
+            "source": "hansbiz.co.kr",
             "is_carryover": false
           }
         ]
@@ -532,7 +532,7 @@
       {
         "rank": 2,
         "theme_no": null,
-        "name": "창투·스페이스X",
+        "name": "스페이스X·창투",
         "change_pct": 12.38,
         "filtered_avg_change_pct": 12.38,
         "filtered_trading_value": 5685.8,
@@ -544,7 +544,7 @@
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/027360/total",
-        "ai_summary": "스페이스X 스타십 발사 성공에 따른 투자 수익 기대감과 야놀자 상장 모멘텀이 작용하며 강세를 보임.",
+        "ai_summary": "스페이스X 스타십 성공에 따른 투자 수익 기대감과 해외 펀드 확대 호재에 관련주가 동반 강세를 보였다.",
         "stocks": [
           {
             "code": "027360",
@@ -604,7 +604,7 @@
       {
         "rank": 3,
         "theme_no": null,
-        "name": "보안·AI보안",
+        "name": "사이버보안·AI규제",
         "change_pct": 11.87,
         "filtered_avg_change_pct": 11.87,
         "filtered_trading_value": 2306.2,
@@ -616,7 +616,7 @@
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/263860/total",
-        "ai_summary": "글로벌 AI 규제기구 신설 논의와 보안 운영 AI 시제품 개발 호재 속에 보안 솔루션주로 매수세가 집중됨.",
+        "ai_summary": "AI 규제기구 현실화 논의와 보안 운영 AI 개발 소식에 보안 솔루션 관련주에 매수세가 집중되었다.",
         "stocks": [
           {
             "code": "263860",
@@ -656,10 +656,10 @@
             "is_carryover": false
           },
           {
-            "title": "코스닥 '하락'...알테오젠·에코프로 '뚝', 지니언스는 '껑충'",
-            "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174330",
-            "published_at": "2026-12-24T16:24:00+09:00",
-            "source": "choicenews.co.kr",
+            "title": "이글루 12.04% 올라 1만3310원…보안 운영 AI 시제품 개발",
+            "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247853",
+            "published_at": "2026-12-24T15:44:00+09:00",
+            "source": "job-post.co.kr",
             "is_carryover": false
           }
         ]
@@ -667,19 +667,19 @@
       {
         "rank": 4,
         "theme_no": null,
-        "name": "피지컬 AI·로봇",
-        "change_pct": 7.28,
-        "filtered_avg_change_pct": 7.28,
-        "filtered_trading_value": 13699.4,
-        "composite_score": 124.578,
+        "name": "피지컬 AI·로봇부품",
+        "change_pct": 8.93,
+        "filtered_avg_change_pct": 8.93,
+        "filtered_trading_value": 3819.4,
+        "composite_score": 114.578,
         "min_trading_value_eok": 300,
-        "filtered_stock_count": 8,
-        "total_count": 8,
-        "rise_count": 8,
+        "filtered_stock_count": 4,
+        "total_count": 4,
+        "rise_count": 4,
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/090460/total",
-        "ai_summary": "CES 2027을 앞두고 휴머노이드 로봇 및 피지컬 AI 부품·소프트웨어 공급 확대 기대감이 유입됨.",
+        "ai_summary": "CES를 앞두고 휴머노이드 공개 기대감과 로봇 관절 모듈 등 부각으로 로봇·피지컬 AI 관련주가 상승했다.",
         "stocks": [
           {
             "code": "090460",
@@ -690,26 +690,6 @@
             "trading_value_eok": 1249.4,
             "market_cap_eok": 6614.2,
             "url": "https://stock.naver.com/domestic/stock/090460/total"
-          },
-          {
-            "code": "307950",
-            "name": "현대오토에버",
-            "market": "KOSPI",
-            "price": 498500,
-            "change_pct": 8.84,
-            "trading_value_eok": 1156.5,
-            "market_cap_eok": 136708.5,
-            "url": "https://stock.naver.com/domestic/stock/307950/total"
-          },
-          {
-            "code": "064400",
-            "name": "LG씨엔에스",
-            "market": "KOSPI",
-            "price": 104700,
-            "change_pct": 6.95,
-            "trading_value_eok": 2795.4,
-            "market_cap_eok": 101439.6,
-            "url": "https://stock.naver.com/domestic/stock/064400/total"
           },
           {
             "code": "125490",
@@ -732,26 +712,6 @@
             "url": "https://stock.naver.com/domestic/stock/066570/total"
           },
           {
-            "code": "012330",
-            "name": "현대모비스",
-            "market": "KOSPI",
-            "price": 461000,
-            "change_pct": 3.71,
-            "trading_value_eok": 1697.6,
-            "market_cap_eok": 414072.9,
-            "url": "https://stock.naver.com/domestic/stock/012330/total"
-          },
-          {
-            "code": "005380",
-            "name": "현대차",
-            "market": "KOSPI",
-            "price": 326000,
-            "change_pct": 3.0,
-            "trading_value_eok": 4230.5,
-            "market_cap_eok": 663300.8,
-            "url": "https://stock.naver.com/domestic/stock/005380/total"
-          },
-          {
             "code": "437730",
             "name": "삼현",
             "market": "KOSDAQ",
@@ -764,16 +724,81 @@
         ],
         "related_news": [
           {
-            "title": "[특징주] LG씨엔에스 , CES 앞두고 로봇·피지컬 AI 기대에 7% 급등",
-            "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10030",
-            "published_at": "2026-12-24T17:12:00+09:00",
+            "title": "[특징주] 비에이치 , 로봇 부품 공급 확대 기대에 22% 급등…사업 다각화...",
+            "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10027",
+            "published_at": "2026-12-24T16:44:00+09:00",
             "source": "moneystorm.kr",
             "is_carryover": false
           },
           {
-            "title": "[특징주] 비에이치 , 로봇 부품 공급 확대 기대에 22% 급등…사업 다각화...",
-            "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10027",
-            "published_at": "2026-12-24T16:44:00+09:00",
+            "title": "[ 특징주 ] LG전자, CES 휴머노이드 기대.. 전자제품주 '강세'",
+            "url": "https://www.g-enews.com/view.php?ud=20261224095436417544093b5d4e_1",
+            "published_at": "2026-12-24T10:06:00+09:00",
+            "source": "g-enews.com",
+            "is_carryover": false
+          },
+          {
+            "title": "[오늘의 주목주] 'CES 휴머노이드 공개 기대' LG전자 주가 5%대 올라, 코...",
+            "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455307",
+            "published_at": "2026-12-24T16:42:00+09:00",
+            "source": "businesspost.co.kr",
+            "is_carryover": false
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "theme_no": null,
+        "name": "AI데이터센터·IT서비스",
+        "change_pct": 7.04,
+        "filtered_avg_change_pct": 7.04,
+        "filtered_trading_value": 6142.1,
+        "composite_score": 101.033,
+        "min_trading_value_eok": 300,
+        "filtered_stock_count": 3,
+        "total_count": 3,
+        "rise_count": 3,
+        "fall_count": 0,
+        "steady_count": 0,
+        "url": "https://stock.naver.com/domestic/stock/307950/total",
+        "ai_summary": "새만금 AI 데이터센터 허가 호재와 CES 2027 피지컬 AI 기대감 속에 IT 서비스주가 강세를 나타냈다.",
+        "stocks": [
+          {
+            "code": "307950",
+            "name": "현대오토에버",
+            "market": "KOSPI",
+            "price": 498500,
+            "change_pct": 8.84,
+            "trading_value_eok": 1156.5,
+            "market_cap_eok": 136708.5,
+            "url": "https://stock.naver.com/domestic/stock/307950/total"
+          },
+          {
+            "code": "064400",
+            "name": "LG씨엔에스",
+            "market": "KOSPI",
+            "price": 104700,
+            "change_pct": 6.95,
+            "trading_value_eok": 2795.4,
+            "market_cap_eok": 101439.6,
+            "url": "https://stock.naver.com/domestic/stock/064400/total"
+          },
+          {
+            "code": "018260",
+            "name": "삼성에스디에스",
+            "market": "KOSPI",
+            "price": 305500,
+            "change_pct": 5.34,
+            "trading_value_eok": 2190.2,
+            "market_cap_eok": 236304.8,
+            "url": "https://stock.naver.com/domestic/stock/018260/total"
+          }
+        ],
+        "related_news": [
+          {
+            "title": "[특징주] LG씨엔에스 , CES 앞두고 로봇·피지컬 AI 기대에 7% 급등",
+            "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10030",
+            "published_at": "2026-12-24T17:12:00+09:00",
             "source": "moneystorm.kr",
             "is_carryover": false
           },
@@ -783,13 +808,20 @@
             "published_at": "2026-12-24T11:08:00+09:00",
             "source": "widedaily.com",
             "is_carryover": false
+          },
+          {
+            "title": "외국인 닷새 동안 삼성전자 가장 많이 팔고 LG씨엔에스 가장 많이 샀다",
+            "url": "https://www.tokenpost.kr/news/economy/460174",
+            "published_at": "2026-12-24T20:42:00+09:00",
+            "source": "tokenpost.kr",
+            "is_carryover": false
           }
         ]
       },
       {
-        "rank": 5,
+        "rank": 6,
         "theme_no": null,
-        "name": "자동차부품·개별실적",
+        "name": "자동차부품·실적급등",
         "change_pct": 10.22,
         "filtered_avg_change_pct": 10.22,
         "filtered_trading_value": 1049.5,
@@ -801,7 +833,7 @@
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/126640/total",
-        "ai_summary": "로봇 부문 외 상품 매출 호조로 영업이익이 전년 대비 226% 급증했다는 소식에 주가가 급등함.",
+        "ai_summary": "영업이익 급증 등 돋보이는 실적 호조와 자동차 부품주 전반의 수급 유입에 힘입어 강세를 기록했다.",
         "stocks": [
           {
             "code": "126640",
@@ -846,8 +878,8 @@
   "kr_stocks": {
     "midday_captured_at": "2026-12-24T12:11:11+09:00",
     "regular_captured_at": "2026-12-24T16:53:03+09:00",
-    "after_market_captured_at": "2026-12-24T21:01:02+09:00",
-    "final_captured_at": "2026-12-24T21:01:02+09:00",
+    "after_market_captured_at": "2026-12-24T21:31:13+09:00",
+    "final_captured_at": "2026-12-24T21:31:13+09:00",
     "strong_pool": [
       {
         "code": "0158J0",
@@ -2539,38 +2571,8 @@
   },
   "key_news": [
     {
-      "headline": "기관 1.5조 순매수 속 코스피 5246선 상승 마감",
-      "summary": "코스피는 기관의 1조 5,424억 원 규모의 대규모 순매수에 힘입어 전일 대비 0.44% 오른 5246.43으로 마감했습니다. 미·중 무역휴전 연장 소식이 투자심리를 지지했으나, 외국인의 지속된 매도세로 인해 지수 상승폭은 제한적인 모습을 보였습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "[위클리오늘] 코스피 0.44% 오른 5246.43 마감··· 기관 1조5424억 순매수",
-      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806903",
-      "press": "weeklytoday.com",
-      "published_at": "2026-12-24T17:58:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "CES 휴머노이드 기대감 속 LG전자 5%대 상승",
-      "summary": "LG전자가 CES에서 휴머노이드 로봇을 공개할 것이라는 기대감이 유입되며 주가가 5%대 상승세를 기록했습니다. 피지컬 AI와 로봇 관련 테마 전반에 대한 투자 심리가 자극되며 수급이 집중되는 양상을 보였습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[오늘의 주목주] 'CES 휴머노이드 공개 기대' LG전자 주가 5%대 올라, 코...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455307",
-      "press": "businesspost.co.kr",
-      "published_at": "2026-12-24T16:42:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "보안 솔루션주 강세… 엔키화이트햇 4.3% 상승",
-      "summary": "글로벌 AI 규제기구 신설 논의와 보안 운영 AI 시제품 개발 호재에 힘입어 보안주가 주목받았습니다. 특히 엔키화이트햇이 4.3% 오르는 등 관련 섹터로 매수세가 유입되며 차별화된 흐름을 나타냈습니다.",
-      "impact_tag": "특징주",
-      "source_title": "\"반도체 산타 왔다?\"… 외국인 '하루 만의 변심'에 반쪽 선물 그친 코스...",
-      "url": "https://www.etoday.co.kr/news/view/2665257",
-      "press": "etoday.co.kr",
-      "published_at": "2026-12-24T17:02:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "미·중 무역휴전 연장 호재, 원/달러 환율 3.5원 하락",
-      "summary": "미·중 무역휴전 6개월 연장 합의 소식이 전해지며 위험자산 선호 심리가 개선되었습니다. 이 영향으로 서울 외환시장에서 원/달러 환율은 전 거래일 대비 3.5원 내린 1335.4원에 거래를 마쳤습니다.",
+      "headline": "기관 1.5조 순매수에 코스피 5246선 상승…미·중 휴전 연장 호재",
+      "summary": "성탄절 연휴를 앞두고 미·중 무역휴전 6개월 연장 소식에 투자심리가 개선되며 코스피가 0.44% 상승한 5246.43으로 마감했습니다. 외국인 순매도 지속에도 기관이 1조 5000억 원을 순매수하며 지수를 방어했고 원/달러 환율은 3.5원 내린 1335.4원에 마감했습니다.",
       "impact_tag": "거시경제",
       "source_title": "코스피, 미·중 무역휴전 연장에 0.44% 상승…환율은 3.5원 내린 1천335.4...",
       "url": "https://www.youthdaily.co.kr/news/article.html?no=231667",
@@ -2579,8 +2581,38 @@
       "session": "본장"
     },
     {
-      "headline": "연말 대형주 수급 변동성… 배당 자금 유입 촉각",
-      "summary": "SK하이닉스의 대규모 배당 자금 유입과 삼성전자의 배당락을 앞두고 연말 대형주 수급 변화가 가속화되고 있습니다. 고액 투자자의 양도세 회피 매물 우려와 기관의 연초 리밸런싱 수요가 맞물려 증시 변동성 확대 요인으로 작용하고 있습니다.",
+      "headline": "美 반도체 규제 여파 속 삼성전자·SK하이닉스 공매도 급감",
+      "summary": "미국의 반도체 규제 여파와 수급 변동성 속에서 삼성전자와 SK하이닉스의 공매도 거래대금이 6818억 원으로 급감했습니다. 연말 증시에서 기관의 배당 관련 매수와 외국인의 파생상품 헤지 수요가 맞물리는 가운데, 성탄절 이후 외국인 수급 복귀 여부가 주요 변수로 꼽힙니다.",
+      "impact_tag": "반도체",
+      "source_title": "삼성전자·SK하이닉스 흔든 美 규제…반도체주 반등 가능할까",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517809",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2026-12-24T16:22:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "CES 휴머노이드 공개 기대감에 LG전자 등 피지컬 AI·로봇주 강세",
+      "summary": "CES를 앞두고 LG전자가 휴머노이드 로봇을 공개할 것이라는 기대감에 주가가 5%대 상승했습니다. 로봇 관절 모듈 등 피지컬 AI 관련 기술력이 부각되면서 차세대 로봇부품 및 IT 서비스 관련 섹터 전반에 저점 매수세가 강하게 유입되었습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[오늘의 주목주] 'CES 휴머노이드 공개 기대' LG전자 주가 5%대 올라, 코...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455307",
+      "press": "businesspost.co.kr",
+      "published_at": "2026-12-24T16:42:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "AI 규제기구 신설 논의에 사이버보안·보안 솔루션 관련주 매수세",
+      "summary": "AI 규제기구 신설 논의 및 5대 원칙 제안 소식에 사이버보안 솔루션 관련주로 매수세가 집중되었습니다. 대표 보안주인 엔키화이트햇이 4.3% 상승했으며, 보안 운영 AI 개발과 규제 현실화 모멘텀이 맞물려 보안 관련주가 시장에서 강세를 나타냈습니다.",
+      "impact_tag": "정책",
+      "source_title": "\"반도체 산타 왔다?\"… 외국인 '하루 만의 변심'에 반쪽 선물 그친 코스...",
+      "url": "https://www.etoday.co.kr/news/view/2665257",
+      "press": "etoday.co.kr",
+      "published_at": "2026-12-24T17:02:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "SK하이닉스 14조 배당금 유입 및 삼성전자 배당락…연말 수급 격변",
+      "summary": "SK하이닉스의 14조 원 규모 대규모 배당 자금 유입과 삼성전자의 배당락을 앞두고 연말 대형주 수급 변화가 가시화되고 있습니다. 39조 원 규모 미래대응기금 운용 개시와 더불어 코스닥 추종 ETF 신규 설정 여부가 연말 연초 증시 자금 이동의 관전 포인트입니다.",
       "impact_tag": "수급",
       "source_title": "하이닉스 배당 14조 풀리고 삼성전자는 배당락…연말 증시 자금, 코스닥...",
       "url": "https://n.news.naver.com/mnews/article/022/0004185693?sid=101",
