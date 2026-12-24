@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:03:17+09:00",
+  "updated_at": "2026-12-24T22:35:06+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -7688,6 +7688,18 @@
     "yt:OjMM6vwhr9Q": {
       "seen_at": "2026-12-24T21:03:17+09:00",
       "stage": "final_close"
+    },
+    "url:bdeda737e9288c136a66": {
+      "seen_at": "2026-12-24T22:35:06+09:00",
+      "stage": "news_sync"
+    },
+    "url:4adc891fa38caa4d1bd8": {
+      "seen_at": "2026-12-24T22:35:06+09:00",
+      "stage": "news_sync"
+    },
+    "url:1f154e3da49b279c14e4": {
+      "seen_at": "2026-12-24T22:35:06+09:00",
+      "stage": "news_sync"
     }
   }
 }

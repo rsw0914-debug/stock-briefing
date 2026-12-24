@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T21:33:20+09:00",
+  "updated_at": "2026-12-24T22:35:06+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2571,9 +2571,19 @@
   },
   "key_news": [
     {
-      "headline": "기관 1.5조 순매수에 코스피 5246선 상승…미·중 휴전 연장 호재",
-      "summary": "성탄절 연휴를 앞두고 미·중 무역휴전 6개월 연장 소식에 투자심리가 개선되며 코스피가 0.44% 상승한 5246.43으로 마감했습니다. 외국인 순매도 지속에도 기관이 1조 5000억 원을 순매수하며 지수를 방어했고 원/달러 환율은 3.5원 내린 1335.4원에 마감했습니다.",
-      "impact_tag": "거시경제",
+      "headline": "미·중 무역휴전 연장 소식에 미 3대 지수 선물 일제히 상승",
+      "summary": "미국과 중국의 무역 휴전 연장 소식이 전해지면서 다우, S&P 500, 나스닥 등 미국 주요 지수 선물이 상승세를 나타냈습니다. 양국 간 무역 갈등 완화에 대한 기대감이 증시 전반의 투자 심리를 크게 개선시켰으며 지정학적 리스크 완화 여부가 향후 지수 방향성의 핵심 변수로 부각되었습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
+      "press": "Benzinga",
+      "published_at": "2026-12-24T19:39:14+09:00",
+      "session": "장후"
+    },
+    {
+      "headline": "기관 1.5조 순매수 속 코스피 0.44% 상승… 환율은 1,335.4원 내려",
+      "summary": "미·중 무역휴전 연장 호재와 기관의 1.5조 원 규모 순매수에 힘입어 코스피가 전일 대비 0.44% 오른 5,246.43으로 마감했습니다. 외국인 매도세로 상승폭은 다소 제한되었으나 원/달러 환율이 3.5원 내린 1,335.4원을 기록하며 지수 하방을 지지했습니다.",
+      "impact_tag": "수급",
       "source_title": "코스피, 미·중 무역휴전 연장에 0.44% 상승…환율은 3.5원 내린 1천335.4...",
       "url": "https://www.youthdaily.co.kr/news/article.html?no=231667",
       "press": "youthdaily.co.kr",
@@ -2581,18 +2591,8 @@
       "session": "본장"
     },
     {
-      "headline": "美 반도체 규제 여파 속 삼성전자·SK하이닉스 공매도 급감",
-      "summary": "미국의 반도체 규제 여파와 수급 변동성 속에서 삼성전자와 SK하이닉스의 공매도 거래대금이 6818억 원으로 급감했습니다. 연말 증시에서 기관의 배당 관련 매수와 외국인의 파생상품 헤지 수요가 맞물리는 가운데, 성탄절 이후 외국인 수급 복귀 여부가 주요 변수로 꼽힙니다.",
-      "impact_tag": "반도체",
-      "source_title": "삼성전자·SK하이닉스 흔든 美 규제…반도체주 반등 가능할까",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517809",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2026-12-24T16:22:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "CES 휴머노이드 공개 기대감에 LG전자 등 피지컬 AI·로봇주 강세",
-      "summary": "CES를 앞두고 LG전자가 휴머노이드 로봇을 공개할 것이라는 기대감에 주가가 5%대 상승했습니다. 로봇 관절 모듈 등 피지컬 AI 관련 기술력이 부각되면서 차세대 로봇부품 및 IT 서비스 관련 섹터 전반에 저점 매수세가 강하게 유입되었습니다.",
+      "headline": "CES 휴머노이드 공개 기대감에 LG전자 5%대 급등… 로봇주 강세",
+      "summary": "CES 이벤트를 앞두고 휴머노이드 로봇 공개 기대감이 확산되면서 LG전자가 5%대 강세를 나타냈습니다. 이에 따라 로봇 관절 모듈 등 피지컬 AI 및 로봇 부품 관련주 전반에 매수세가 유입되며 강세 섹터를 형성했습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[오늘의 주목주] 'CES 휴머노이드 공개 기대' LG전자 주가 5%대 올라, 코...",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455307",
@@ -2601,9 +2601,9 @@
       "session": "본장"
     },
     {
-      "headline": "AI 규제기구 신설 논의에 사이버보안·보안 솔루션 관련주 매수세",
-      "summary": "AI 규제기구 신설 논의 및 5대 원칙 제안 소식에 사이버보안 솔루션 관련주로 매수세가 집중되었습니다. 대표 보안주인 엔키화이트햇이 4.3% 상승했으며, 보안 운영 AI 개발과 규제 현실화 모멘텀이 맞물려 보안 관련주가 시장에서 강세를 나타냈습니다.",
-      "impact_tag": "정책",
+      "headline": "AI 규제기구 논의 및 보안 운영 AI 개발 소식에 사이버보안주 부각",
+      "summary": "AI 규제 기관 신설 및 5대 원칙 제안 소식이 전해지며 사이버보안 및 AI 규제 수혜주에 시장 관심이 쏠렸습니다. 보안 솔루션 기업인 엔키화이트햇이 4.3% 상승하는 등 보안 운영 AI 관련 테마주를 중심으로 매수세가 집중되었습니다.",
+      "impact_tag": "강세섹터",
       "source_title": "\"반도체 산타 왔다?\"… 외국인 '하루 만의 변심'에 반쪽 선물 그친 코스...",
       "url": "https://www.etoday.co.kr/news/view/2665257",
       "press": "etoday.co.kr",
@@ -2611,13 +2611,13 @@
       "session": "본장"
     },
     {
-      "headline": "SK하이닉스 14조 배당금 유입 및 삼성전자 배당락…연말 수급 격변",
-      "summary": "SK하이닉스의 14조 원 규모 대규모 배당 자금 유입과 삼성전자의 배당락을 앞두고 연말 대형주 수급 변화가 가시화되고 있습니다. 39조 원 규모 미래대응기금 운용 개시와 더불어 코스닥 추종 ETF 신규 설정 여부가 연말 연초 증시 자금 이동의 관전 포인트입니다.",
-      "impact_tag": "수급",
-      "source_title": "하이닉스 배당 14조 풀리고 삼성전자는 배당락…연말 증시 자금, 코스닥...",
-      "url": "https://n.news.naver.com/mnews/article/022/0004185693?sid=101",
-      "press": "segye.com",
-      "published_at": "2026-12-24T18:02:00+09:00",
+      "headline": "미 반도체 규제 여파 속 삼성전자·SK하이닉스 공매도 거래액 급감",
+      "summary": "미국의 반도체 규제 이슈가 지속되는 가운데 삼성전자와 SK하이닉스의 공매도 거래대금이 6,818억 원을 기록하며 크게 줄었습니다. 연휴 이후 미 반도체 수출통제법 처리 방향과 외국인 현물 수급 복귀 여부가 향후 주가 회복의 주요 변수로 떠올랐습니다.",
+      "impact_tag": "반도체",
+      "source_title": "삼성전자·SK하이닉스 공매도 급감… 기관 1조원 매수에도 다른 회복력",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308753",
+      "press": "topstarnews.net",
+      "published_at": "2026-12-24T17:26:00+09:00",
       "session": "본장"
     }
   ],
@@ -5165,7 +5165,53 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Bloomberg.com",
+        "title": "US Premarket Movers for December 24, 2026 - Bloomberg.com",
+        "description": "US Premarket Movers for December 24, 2026 Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHd6bm1BUjNHY0FWU2RVal9qUFRhZlNya3JWRHA5YXNHMXFISS1TZTdXd1pGUXQwVVJiQ1N0LVhCbkFiQ01GckN1aDVQS05DaU41WWZSNk5pVXNfLW5jY0pqRWJRR3NuckhvaVZBLXRkbHRXd3IwTFNhUkZzNVE4dkhwazk3ZkJiLTVOR055MUc2dmVoTTg1UzhYZXVjcWxEV2RSdzdSNzBNT3J1T2Jj?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHd6bm1BUjNHY0FWU2RVal9qUFRhZlNya3JWRHA5YXNHMXFISS1TZTdXd1pGUXQwVVJiQ1N0LVhCbkFiQ01GckN1aDVQS05DaU41WWZSNk5pVXNfLW5jY0pqRWJRR3NuckhvaVZBLXRkbHRXd3IwTFNhUkZzNVE4dkhwazk3ZkJiLTVOR055MUc2dmVoTTg1UzhYZXVjcWxEV2RSdzdSNzBNT3J1T2Jj?oc=5",
+        "published_at": "2026-12-24T21:44:06+09:00",
+        "id": "url:bdeda737e9288c136a66",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "2026년 12월 24일 미국 증시 개장 전 주요 변동 종목(Premarket Movers) 현황을 다룬 블룸버그 기사입니다. 상세한 개별 종목명이나 주가 변동 수치는 원문에서 제시되지 않았습니다. 투자자는 장 시작 전 시장 흐름을 유의하여 관망할 필요가 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Benzinga",
+        "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
+        "description": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
+        "published_at": "2026-12-24T19:39:14+09:00",
+        "id": "url:4adc891fa38caa4d1bd8",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국과 중국의 무역 휴전 연장 소식이 전해지면서 다우, S&P 500, 나스닥 등 미국 주요 지수 선물이 일제히 상승했습니다. 양국 간 무역 갈등 완화에 대한 기대감이 증시 전반의 투자 심리를 개선했습니다. 시장에서는 BLIN, SPCX, 씨티그룹(C) 등의 종목이 주요 관전 포인트로 주목받고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "The Globe and Mail",
+        "title": "Premarket: U.S. stock futures edge higher after U.S.-China trade truce lifts sentiment - The Globe and Mail",
+        "description": "Premarket: U.S. stock futures edge higher after U.S.-China trade truce lifts sentiment The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOUNpdGpYbEhwVDRHb2wyOHYwdHlfZXdJMWszcHZMNWpOVDV2TGJCbllCdHpCZVlNSDQtcm10cWZORGdQdXI4bXIwcnQ2cGotLUpRenppMFVGeHJUYUtBcDV4UE5PR3hxeTdZaGU2SFdaNThSdEtGak9WY1F0d2thQ3dNVF84OW16a0pfRThIaXhGZjF0SEt2QXM3Vm9sSmVJUVRrRGR6MUVnYzZ4MFVJRFNvcTkwTVY2UTJBU2Q1YXFDSFRCUFlmUl92SUpTcDd6X2ptUkxyUy16S2pvbGRuUw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOUNpdGpYbEhwVDRHb2wyOHYwdHlfZXdJMWszcHZMNWpOVDV2TGJCbllCdHpCZVlNSDQtcm10cWZORGdQdXI4bXIwcnQ2cGotLUpRenppMFVGeHJUYUtBcDV4UE5PR3hxeTdZaGU2SFdaNThSdEtGak9WY1F0d2thQ3dNVF84OW16a0pfRThIaXhGZjF0SEt2QXM3Vm9sSmVJUVRrRGR6MUVnYzZ4MFVJRFNvcTkwTVY2UTJBU2Q1YXFDSFRCUFlmUl92SUpTcDd6X2ptUkxyUy16S2pvbGRuUw?oc=5",
+        "published_at": "2026-12-24T19:15:55+09:00",
+        "id": "url:1f154e3da49b279c14e4",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미·중 무역 휴전에 따른 투자 심리 회복에 힘입어 미국 주식 선물 지수가 소폭 상승세를 나타냈습니다. 개장 전 시장에서는 양국 무역 협상에 대한 긍정적 기류가 주요 호재로 작용했습니다. 지정학적 리스크 완화 여부가 향후 장중 지수 방향성에 영향을 미칠 것으로 보입니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "sources": {
     "pre_market": [
@@ -5228,5 +5274,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-24T18:20:01+09:00"
+  "news_synced_at": "2026-12-24T22:35:06+09:00"
 }
