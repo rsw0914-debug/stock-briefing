@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T08:56:01+09:00",
+  "updated_at": "2026-12-25T09:53:24+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -481,18 +481,18 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 산타 랠리 기대감과 미·중 무역휴전 연장에 3대 지수 동반 상승",
-      "summary": "크리스마스이브 단축 거래일에서 뉴욕증시 3대 지수는 미·중 무역휴전 6개월 연장 안도감과 연말 산타 랠리 기대감에 힘입어 일제히 상승 마감했다. 다우지수는 0.86% 올랐고 S&P500과 나스닥도 동반 강세를 보이며 위험자산 선호 심리를 견인했다.",
+      "headline": "뉴욕증시 산타랠리 기대감 속 상승…미·중 무역휴전 연장",
+      "summary": "크리스마스이브 조기 폐장으로 운영된 뉴욕증시는 미·중 무역휴전 6개월 연장 소식과 산타랠리 기대감에 힘입어 3대 지수가 일제히 상승 마감했다. S&P500과 나스닥 등 주요 지수가 동반 강세를 보이며 연말 위험자산 선호 심리가 확산됐다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , 일제히 상승 마감 …'산타랠리' 기대에 다우 0.86%↑",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=890536",
-      "press": "gokorea.kr",
-      "published_at": "2026-12-25T08:14:00+09:00",
+      "source_title": "뉴욕 증시 , 미·중 무역휴전 연장에 상승⋯산타 랠리 기대 [종합]",
+      "url": "https://www.etoday.co.kr/news/view/2665337",
+      "press": "etoday.co.kr",
+      "published_at": "2026-12-25T07:26:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "트럼프 대중 반도체 수출통제법 서명 방침에 반도체주 홀로 약세",
-      "summary": "트럼프 대통령이 대중국 첨단 AI 반도체 수출통제 법안에 서명할 방침을 밝히면서 필라델피아 반도체지수가 하락하는 등 업종별 차별화가 나타났다. 전체 증시가 산타 랠리로 상승한 것과 달리 반도체 섹터는 규제 경계감에 발목이 잡혔다.",
+      "headline": "트럼프 대중 반도체 수출통제법 서명 방침…반도체주 약세",
+      "summary": "트럼프 대통령이 대중국 첨단 AI 반도체 유출을 막기 위한 수출통제 법안에 서명할 방침을 밝히면서 반도체 종목들이 약세를 기록했다. 전체 증시가 산타랠리 기대감으로 상승한 반면, 규제 리스크가 부각된 반도체 업종은 하락세를 면치 못했다.",
       "impact_tag": "반도체",
       "source_title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
       "url": "https://www.etoday.co.kr/news/view/2665343",
@@ -501,8 +501,8 @@
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 상장 후 최고가 경신… 빅테크·AI 소프트웨어 강세",
-      "summary": "AI 모델 클로드 개발사인 앤트로픽이 나스닥 100 편입 직후의 조정을 딛고 2.7% 상승하며 상장 이후 최고가를 기록했다. 스페이스X 시가총액을 바짝 추격하며 AI 소프트웨어 및 클라우드 중심의 종목 장세를 주도했다.",
+      "headline": "앤트로픽 상장 후 최고가 경신…스페이스X 시총 추격",
+      "summary": "AI 기업 앤트로픽이 전일 대비 2.7% 오른 157.05달러를 기록하며 상장 이후 최고가를 경신했다. 소프트웨어 및 반도체 설계 분야의 진전 호재에 힘입어 시가총액 기준 스페이스X를 바짝 추격하며 빅테크 강세를 주도했다.",
       "impact_tag": "특징주",
       "source_title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
       "url": "https://n.news.naver.com/mnews/article/052/0002451748?sid=104",
@@ -511,8 +511,8 @@
       "session": "장전"
     },
     {
-      "headline": "미국 11월 근원 PCE 3.4% 기록… 금리 동결 확률 하락",
-      "summary": "미국 상무부가 발표한 근원 PCE 물가지수가 3.4%를 기록하면서 향후 통화정책과 금리 동결 확률에 영향을 미치고 있다. 인플레이션 압력에 따른 금리 인상 우려가 부각되며 이자 부담에 민감한 기술·성장주의 밸류에이션 부담이 커졌다.",
+      "headline": "미국 근원 PCE 3.4% 기록…금리 인상 및 밸류에이션 부담",
+      "summary": "미국 상무부가 발표한 근원 PCE가 3.4%를 기록하면서 금리 동결 확률이 하락하고 긴축 우려가 재부각됐다. 이자 부담에 민감한 기술 및 성장주의 밸류에이션 부담이 커지며 향후 통화정책 경로에 시장의 이목이 집중되고 있다.",
       "impact_tag": "거시경제",
       "source_title": "[ 금리 ·물가 예측] 근원 PCE 3.4%에 ‘동결’ 확률 11%…하루 새 4%p 밀렸...",
       "url": "http://coinreaders.com/281037",
@@ -521,13 +521,13 @@
       "session": "장전"
     },
     {
-      "headline": "미·중 무역 휴전 속 희토류 관련주 급락… 공급망 변수 부각",
-      "summary": "미·중 무역 휴전 연장 소식에도 불구하고 개장 전 거래에서 MP머티리얼스와 USA레어어스 등 주요 희토류 및 핵심 광물 관련 종목들이 큰 폭으로 하락했다. 공급망 재편 및 규제 우려가 개별 원자재 관련주들의 주가 변동성을 키우는 모습이다.",
-      "impact_tag": "원자재",
-      "source_title": "뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상...",
-      "url": "https://www.newspim.com/news/view/20261224001086",
-      "press": "newspim.com",
-      "published_at": "2026-12-24T21:56:00+09:00",
+      "headline": "일본은행(BOJ) 10월 의사록 추가 긴축 시사 및 환율 주시",
+      "summary": "일본은행이 10월 의사록을 통해 추가 긴축 가능성을 시사한 가운데, 우에다 총재는 환율과 중동 정세를 면밀히 주시하고 있다. 글로벌 주요 중앙은행의 통화정책 기조 변화와 환율 변동성이 글로벌 증시의 주요 변수로 작용하고 있다.",
+      "impact_tag": "거시경제",
+      "source_title": "BOJ, 23일 공개한 10월 의사록서 추가 긴축 시사 [투자 노하우]",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551301?sid=101",
+      "press": "biz.sbs.co.kr",
+      "published_at": "2026-12-24T16:56:00+09:00",
       "session": "장전"
     }
   ],
@@ -1147,6 +1147,111 @@
         "stage_badge": "장전",
         "ai_summary": "뉴욕증시에서 AI 모델 '클로드' 개발사인 앤트로픽이 시가총액 2조 달러를 돌파하며 빅테크 강세를 주도했다. 반면 반도체 장비주는 부진한 모습을 보이며 AI 소프트웨어와 하드웨어 간 희비가 엇갈렸다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "topstarnews.net",
+        "title": "2027년 미국 증시 전망 극과 극… AI 성장에도 반도체 주 불안한 이유",
+        "description": "중심인 뉴욕 증권거래소. (사진=연합뉴스) 2027년 미국 증시 전망이 크게 엇갈렸다. 미국 증시 의 새 변수는 AI ... 반면 AI 산업의 성장 과정에서 대표적인 수혜 업종으로 평가받아 온 반도체 주는 최근 약세를 나타냈다. 이...",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309139",
+        "original_url": "https://www.topstarnews.net/news/articleView.html?idxno=16309139",
+        "published_at": "2026-12-25T09:50:00+09:00",
+        "id": "url:f8e2a3248528f96fbc77",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "2027년 미국 증시 전망이 엇갈리는 가운데, AI 산업의 핵심 수혜주로 꼽히던 반도체 주는 최근 약세 흐름을 보이고 있다. AI 성장의 지속성에도 불구하고 반도체 업종의 불안감이 커지는 양상이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pointe.co.kr",
+        "title": "[오늘 일본은] 혼다, 닛산에 자본 제휴 제안…토요타까지 가세한 자동차...",
+        "description": "93, 나스닥 지수는 0.63% 상승한 2만5187.15로 마감 했다. 한국 코스피(KOSPI) 지수는 전 거래일보다 22.99포인트(0.44%) 오른 5246.43으로 거래를 마치며 2거래일 연속 상승했다. 미·중 무역 휴전 6개월 연장 소식과 전날 미국 증시 ...",
+        "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89787",
+        "original_url": "https://www.pointe.co.kr/news/articleView.html?idxno=89787",
+        "published_at": "2026-12-25T09:30:00+09:00",
+        "id": "url:dae56e74eb609319c4a1",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "혼다가 닛산에 자본 제휴를 제안하고 토요타까지 가세하며 일본 자동차 산업에 지각변화가 예고되고 있다. 미·중 무역 휴전 6개월 연장 소식에 힘입어 코스피는 0.44% 오른 5246.43으로 마감했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[서학개미 레이더] 단축장에도 다우 432포인트 올랐다…25일 휴장",
+        "description": "15로 마감 했다. 전일 종가 50,106.46보다 432.69포인트, 0.86% 높은 수준이다.스탠더드앤드푸어스(S&P)500지수와 나스닥 종합지수도 함께 올랐다. 로이터는 미국 과 중국의 무역휴전 연장 소식과 대형 기술주 강세를 상승...",
+        "url": "http://coinreaders.com/281133",
+        "original_url": "http://coinreaders.com/281133",
+        "published_at": "2026-12-25T09:26:00+09:00",
+        "id": "url:56399816f64354f63bec",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "크리스마스 휴장을 앞둔 단축 장세에서 다우지수가 0.86% 상승하는 등 뉴욕증시 3대 지수가 일제히 올랐다. 미·중 무역휴전 연장 소식과 대형 기술주의 강세가 지수 상승을 견인했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yonhapnewstv.co.kr",
+        "title": "뉴욕 증시 3대 지수 상승 마감 …'산타랠리' 기대감",
+        "description": "93에, 기술주 중심의 나스닥 지수는 0.63% 오른 25,187.15에 마감 했습니다. 뉴욕 증시 는 크리스마스이브를 맞아 동부시간 기준 오후 1시에 조기 폐장했고, 25일 성탄절에는 장을 열지 않습니다. # 미국 # 증시 #산타랠리",
+        "url": "https://n.news.naver.com/mnews/article/422/0000939672?sid=104",
+        "original_url": "http://www.yonhapnewstv.co.kr/news/MYH20261225092146vqf",
+        "published_at": "2026-12-25T09:22:00+09:00",
+        "id": "url:dd2a27aaf712f3cb74af",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "크리스마스이브 조기 폐장으로 운영된 뉴욕증시는 미·중 무역휴전 연장과 산타랠리 기대감에 힘입어 3대 지수 모두 상승 마감했다. 나스닥 지수는 0.63% 오른 25,187.15를 기록했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "etoday.co.kr",
+        "title": "트럼프, 반도체 수출통제법 서명 결정⋯中은 ‘단호한 대응’ 경고 [종...",
+        "description": "‘엔비디아 젠슨 황 스캔들’ 이후 중국에 첨단 AI 반도체 유출에 대한 경계심이 극도로 고조됨에 따라... 뉴욕증시 3대 지수는 이날 상승 마감했지만 장 막판 전해진 트럼프 대통령의 법안 서명 방침에 반도체 주는...",
+        "url": "https://www.etoday.co.kr/news/view/2665345",
+        "original_url": "https://www.etoday.co.kr/news/view/2665345",
+        "published_at": "2026-12-25T09:10:00+09:00",
+        "id": "url:ba6f53b779a4e3edd9cb",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "트럼프 대통령의 반도체 수출통제법 서명 결정 소식이 전해지며 중국의 단호한 대응 경고가 나왔다. 첨단 AI 반도체 유출 경계심이 고조된 가운데, 뉴욕증시 상승 마감에도 반도체 주는 약세를 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "opinionnews.co.kr",
+        "title": "앤트로픽, 상장 후 최고가...스페이스X 바짝 추격",
+        "description": "24일(현지시간) 앤트로픽은 뉴욕증시 에서 전일대비 2.7% 오른 157.05달러로 거래를 마쳐 종전 최고 종가... 제프리스는 AI 모델 '클로드'가 소프트웨어 개발과 반도체 설계에서 진전을 보였다며 앤트로픽을...",
+        "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148887",
+        "original_url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148887",
+        "published_at": "2026-12-25T08:56:00+09:00",
+        "id": "url:a98d61331cb182705131",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "앤트로픽 주가가 전일 대비 2.7% 오른 157.05달러를 기록하며 상장 후 최고가를 경신했다. AI 모델 '클로드'의 소프트웨어 및 반도체 설계 분야 진전이 호재로 작용했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "디지털데일리",
+        "title": "산타랠리 시작?…뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승 - 디지털데일리",
+        "description": "산타랠리 시작?…뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승 디지털데일리",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14TUNjR2FxbWZycm1HbUlkTTZOb3JvSDhLdmsydEtENFAtSEtvMHItMl9FMnRtREpvMHFZaEZTeTdFRXBWNVFLNVQyZGZjNmlqbWE3SnlCWVpLc0ZybDdvek5hb24?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14TUNjR2FxbWZycm1HbUlkTTZOb3JvSDhLdmsydEtENFAtSEtvMHItMl9FMnRtREpvMHFZaEZTeTdFRXBWNVFLNVQyZGZjNmlqbWE3SnlCWVpLc0ZybDdvek5hb24?oc=5",
+        "published_at": "2026-12-25T05:45:59+09:00",
+        "id": "url:bfa6d77a700a6049a571",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미·중 무역 휴전 연장 소식에 힘입어 뉴욕증시가 이틀 연속 상승하며 산타랠리에 대한 기대감을 높였다. 투자심리가 개선되면서 주요 지수들이 안정적인 우상향 흐름을 보였다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -1179,5 +1284,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-25T08:37:33+09:00"
+  "news_synced_at": "2026-12-25T09:53:24+09:00"
 }
