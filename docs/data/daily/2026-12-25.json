@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T16:01:17+09:00",
+  "updated_at": "2026-12-25T16:54:26+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -12,7 +12,7 @@
     },
     "regular_close": {
       "completed": true,
-      "updated_at": "2026-12-25T16:01:05+09:00"
+      "updated_at": "2026-12-25T16:54:10+09:00"
     },
     "after_market": {
       "completed": false,
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1337.53,
-        "change": 1.28,
-        "change_pct": 0.1,
+        "close": 1338.01,
+        "change": 1.76,
+        "change_pct": 0.13,
         "trade_date": "2026-12-25"
       },
       {
@@ -176,7 +176,7 @@
         "trade_date": "2026-12-24"
       }
     ],
-    "updated_at": "2026-12-25T16:01:07+09:00"
+    "updated_at": "2026-12-25T16:54:13+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-25T08:55:17+09:00",
@@ -481,53 +481,53 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 산타랠리 기대감에 일제히 상승…반도체는 규제 악재에 약세",
-      "summary": "미·중 무역휴전 6개월 연장과 연말 산타랠리 기대감에 힘입어 뉴욕증시 3대 지수가 일제히 상승 마감했다. 반면, 트럼프 대통령의 대중국 반도체 수출통제법 서명 방침이 전해지며 반도체 업종은 나홀로 하락세를 보이며 시장 내 차별화된 흐름을 나타냈다.",
-      "impact_tag": "미국증시|정책|반도체",
-      "source_title": "뉴욕 증시 , ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214007?sid=104",
-      "press": "biz.chosun.com",
-      "published_at": "2026-12-25T07:29:00+09:00",
+      "headline": "뉴욕증시 산타 랠리 첫날 상승…반도체는 규제에 약세",
+      "summary": "크리스마스이브 조기 폐장한 뉴욕증시에서 미·중 무역휴전 연장과 기술주 매수세에 힘입어 3대 지수가 일제히 상승했다. 반면 트럼프 대통령의 대중 반도체 수출통제법 서명 방침 여파로 반도체주는 약세를 기록하며 업종별 차별화가 나타났다.",
+      "impact_tag": "미국증시",
+      "source_title": "산타 랠리 첫날 다우 0.86% 상승… 반도체 는 트럼프 발언에 하락",
+      "url": "https://www.tjb.co.kr/news05/bodo/view/id/107666",
+      "press": "tjb.co.kr",
+      "published_at": "2026-12-25T10:38:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "트럼프, 대중 반도체 수출통제법 서명 방침…규제 경계감 고조",
-      "summary": "트럼프 대통령이 대중국 첨단 AI 반도체 수출통제 강화 법안에 대해 거부권을 행사하지 않고 서명하겠다는 방침을 밝혔다. 이에 따라 고성능 반도체 수출 제한에 따른 업계 파장과 미·중 무역 갈등 재점화 우려가 시장의 주요 변수로 부각되고 있다.",
-      "impact_tag": "정책|반도체|거시경제",
-      "source_title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
-      "url": "https://www.etoday.co.kr/news/view/2665343",
-      "press": "etoday.co.kr",
-      "published_at": "2026-12-25T08:30:00+09:00",
-      "session": "장전"
+      "headline": "기관 연속 순매수 속 코스피 6조 장바구니…수급 개선 기대",
+      "summary": "외국인의 매도세 속에서도 기관 투자자들이 9거래일 연속 코스피를 순매수하며 총 6조 원 규모의 자금을 유입시켰다. 증권시장안정펀드와 미래대응기금의 본격 운용이 연말 국내 증시의 하방 경직성을 강화하고 수급에 긍정적 영향을 미치고 있다.",
+      "impact_tag": "수급",
+      "source_title": "9일 연속 코스피 쓸어담은 기관 …‘6조’ 장바구니 들여다보니 [마켓시...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696590?sid=101",
+      "press": "sedaily.com",
+      "published_at": "2026-12-25T16:01:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "앤트로픽, 상장 후 최고가 경신…스페이스X 시총 턱밑 추격",
-      "summary": "AI 기업 앤트로픽이 나스닥100 지수 편입 이후의 하락세를 딛고 상장 후 최고가를 경신하며 스페이스X의 시가총액을 바짝 추격하고 있다. AI 소프트웨어 및 모델 성장성에 대한 기대감이 반영되며 빅테크 내 핵심 종목으로 존재감을 키우고 있다.",
-      "impact_tag": "특징주|강세섹터",
-      "source_title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
-      "url": "https://n.news.naver.com/mnews/article/052/0002451748?sid=104",
-      "press": "ytn.co.kr",
-      "published_at": "2026-12-25T08:14:00+09:00",
+      "headline": "앤트로픽 상장 후 최고가 경신…스페이스X 시총 턱밑 추격",
+      "summary": "AI 기업 앤트로픽이 지수 편입 이슈와 규제 우려를 딛고 2.7% 상승한 157.05달러로 마감하며 상장 후 최고가를 기록했다. AI 모델 클로드의 성장 기대감에 힘입어 스페이스X의 시가총액을 바짝 추격하며 글로벌 AI 섹터의 핵심 테마로 부상했다.",
+      "impact_tag": "특징주",
+      "source_title": "‘산타랠리 기대감’ 뉴욕 증시 , 일제히 상승…엔트로픽 종가 사상 최대...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741613?sid=104",
+      "press": "biz.heraldcorp.com",
+      "published_at": "2026-12-25T08:18:00+09:00",
       "session": "장전"
-    },
-    {
-      "headline": "국내 증시, 피지컬 AI 테마 부상…기관 순매수에 코스피 상승",
-      "summary": "국내 증시에서 생성형 AI가 로봇과 자율주행으로 확장되는 '피지컬 AI'가 새해 핵심 테마로 떠오르고 있다. 반도체 레버리지 대신 보안 및 로봇 관련주가 주목받는 가운데, 기관 투자자의 1조 5442억 원 규모 순매수에 힘입어 코스피는 0.44% 상승했다.",
-      "impact_tag": "강세섹터|수급",
-      "source_title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
-      "press": "megaeconomy.co.kr",
-      "published_at": "2026-12-25T11:46:00+09:00",
-      "session": "장중"
     },
     {
       "headline": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망",
-      "summary": "스페이스X가 내년 엔비디아 칩을 2500억 달러 규모로 구매하며 최대 고객으로 부상할 것이라는 전망이 나왔다. 이는 AI 인프라 확장에 따른 반도체 수요의 견고함을 시사하며, 관련 공급망 및 기술주 전반의 수급에 영향을 미칠 것으로 보인다.",
-      "impact_tag": "반도체|수급",
+      "summary": "스페이스X가 내년에 엔비디아 칩을 2500억 달러어치 구매하며 최대 고객으로 부상할 전망이다. AI 인프라 확충에 대한 강력한 수요가 확인되면서 관련 밸류체인과 빅테크 투자의 지속성에 대한 시장의 관심이 집중되고 있다.",
+      "impact_tag": "반도체",
       "source_title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
       "url": "https://n.news.naver.com/mnews/article/011/0004696548?sid=101",
       "press": "sedaily.com",
       "published_at": "2026-12-25T11:01:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "생성형 AI 확장 '피지컬 AI' 새해 핵심 테마로 부상",
+      "summary": "국내 증시에서 생성형 AI가 로봇과 자율주행으로 확장되는 피지컬 AI가 새해 핵심 테마로 주목받고 있다. 전통적인 반도체 레버리지 외에도 앤트로픽 관련주와 보안, 로봇 테마로 수급이 다변화되면서 투자 포트폴리오 변화를 이끌고 있다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
+      "press": "megaeconomy.co.kr",
+      "published_at": "2026-12-25T11:46:00+09:00",
       "session": "장중"
     }
   ],
@@ -1556,7 +1556,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sedaily.com",
+        "title": "9일 연속 코스피 쓸어담은 기관 …‘6조’ 장바구니 들여다보니 [마켓시...",
+        "description": "외국인 의 거센 매도 공세에 시달리던 국내 증시 에서 기관 투자가가 9거래일 연속 ‘사자’에 나서며... 증권시장안정펀드(증안펀드)에 이어 미래대응기금도 본격적인 운용에 들어가면서 연말 증시 수급 에 미칠...",
+        "url": "https://n.news.naver.com/mnews/article/011/0004696590?sid=101",
+        "original_url": "https://www.sedaily.com/article/20131046?ref=naver",
+        "published_at": "2026-12-25T16:01:00+09:00",
+        "id": "url:11cb01477b85ac5b6327",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인의 거센 매도세 속에서 기관 투자자들이 9거래일 연속 코스피를 순매수하며 총 6조 원 규모의 자금을 담았다. 특히 증권시장안정펀드와 함께 미래대응기금이 본격적인 운용에 들어가면서 연말 증시 수급에 긍정적인 영향을 미칠 것으로 기대된다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
