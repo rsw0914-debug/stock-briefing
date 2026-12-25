@@ -1,15 +1,16 @@
 {
-  "updated_at": "2026-12-25T19:37:34+09:00",
+  "updated_at": "2026-12-25T21:01:19+09:00",
   "latest_date": "2026-12-25",
   "dates": [
     {
       "date": "2026-12-25",
-      "updated_at": "2026-12-25T19:37:34+09:00",
+      "updated_at": "2026-12-25T21:01:19+09:00",
       "completed_stages": [
         "pre_market",
         "midday",
         "regular_close",
-        "after_market"
+        "after_market",
+        "final_close"
       ],
       "kr_open": false
     },
