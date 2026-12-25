@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T11:31:02+09:00",
+  "updated_at": "2026-12-25T11:50:20+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -481,18 +481,8 @@
   },
   "key_news": [
     {
-      "headline": "트럼프, 반도체 수출통제법 서명 예고…반도체주 약세",
-      "summary": "도널드 트럼프 미국 대통령이 거부권 시사 입장을 바꿔 대중국 반도체 수출통제 현대화법에 서명하겠다고 밝히면서 관련 규제 우려가 부각됐다. 이 여파로 뉴욕증시 전반의 산타 랠리 속에서도 필라델피아 반도체 지수와 관련 종목들은 하락세를 기록하며 업종별 차별화 장세가 나타났다.",
-      "impact_tag": "미국증시",
-      "source_title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우] - 한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QUHQ1WUpocUNmNW96M1pRRmhFdzJPS0Z6QlU3RlBldTdCSG5acVc1RTVmTXUwMTRScnU2VU9PLUVCTXFRWkdPZWdmZ2IwdFpWdV9HS0gwUWEyZw?oc=5",
-      "press": "한국경제",
-      "published_at": "2026-12-25T07:41:21+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "뉴욕증시, 미중 무역휴전 연장·산타랠리 기대에 상승",
-      "summary": "크리스마스이브 조기 폐장으로 운영된 뉴욕증시에서 미·중 무역휴전 6개월 연장 소식과 연말 산타 랠리 기대감이 맞물려 3대 지수가 일제히 상승 마감했다. 나스닥 지수는 0.63% 오르는 등 위험자산 선호 심리가 강화되며 연말 증시의 우상향 흐름을 지탱했다.",
+      "headline": "뉴욕증시, 산타랠리 및 미·중 무역휴전 연장에 상승",
+      "summary": "크리스마스이브 조기 폐장으로 운영된 뉴욕증시는 미·중 무역휴전 6개월 연장 소식과 연말 산타 랠리 기대감에 힘입어 3대 지수 모두 상승 마감했다. 나스닥 지수는 0.63% 오른 25,187.15를 기록하며 증시 전반의 위험자산 선호 심리를 견인했다.",
       "impact_tag": "미국증시",
       "source_title": "뉴욕 증시 3대 지수 상승 마감 …'산타랠리' 기대감",
       "url": "https://n.news.naver.com/mnews/article/422/0000939672?sid=104",
@@ -501,8 +491,18 @@
       "session": "장전"
     },
     {
-      "headline": "앤트로픽, 지수 편입 충격 딛고 사상 최고가 경신",
-      "summary": "AI 기업 앤트로픽이 나스닥100 편입 직후의 하락세를 딛고 2.7% 상승한 157.05달러로 마감해 상장 이후 최고가를 경신했다. 시가총액이 2조 달러를 돌파하며 스페이스X를 턱밑까지 추격하는 등 AI 소프트웨어 및 클라우드 진영의 강세를 주도했다.",
+      "headline": "트럼프 대중 반도체 수출통제법 서명 방침…반도체 약세",
+      "summary": "도널드 트럼프 미국 대통령이 대중국 첨단 AI 반도체 수출통제 현대화법에 서명할 방침을 밝히며 거부권을 철회했다. 이로 인해 규제 리스크가 부각되면서 뉴욕증시 전반의 상승세 속에서도 반도체주는 약세를 기록했다.",
+      "impact_tag": "반도체",
+      "source_title": "트럼프, 대중 반도체 수출통제법 서명 방침⋯“거부권 행사 안하겠다”",
+      "url": "https://www.etoday.co.kr/news/view/2665343",
+      "press": "etoday.co.kr",
+      "published_at": "2026-12-25T08:30:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "앤트로픽 상장 후 최고가 경신…스페이스X 시총 추격",
+      "summary": "AI 기업 앤트로픽이 지수 편입 초기 충격을 딛고 전 거래일 대비 2.7% 오른 157.05달러로 상장 후 최고 종가를 기록했다. 시가총액 기준 스페이스X를 턱밑까지 추격하며 AI 소프트웨어 및 빅테크 강세를 주도했다.",
       "impact_tag": "특징주",
       "source_title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
       "url": "https://n.news.naver.com/mnews/article/052/0002451748?sid=104",
@@ -511,9 +511,9 @@
       "session": "장전"
     },
     {
-      "headline": "스페이스X, 내년 엔비디아 칩 대규모 구매 전망",
-      "summary": "스페이스X가 내년 엔비디아 칩을 2500억 달러어치 구매할 것으로 전망되며 최대 고객으로 부상할 예정인 가운데, 스타십 성과와 AI 성장 기대감이 맞물려 주가도 강세를 보였다. 이는 AI 인프라 투자 수요의 지속성을 증명하며 관련 하드웨어 생태계에 긍정적 요인으로 작용하고 있다.",
-      "impact_tag": "반도체",
+      "headline": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망",
+      "summary": "스페이스X가 내년에 엔비디아 칩을 2500억 달러어치 구매하며 최대 고객으로 부상할 전망이다. 국내 증시에서는 기관의 대규모 순매수 속에 삼성전자와 현대차 등이 강세를 보이며 수급이 엇갈리는 양상을 나타냈다.",
+      "impact_tag": "수급",
       "source_title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
       "url": "https://n.news.naver.com/mnews/article/011/0004696548?sid=101",
       "press": "sedaily.com",
@@ -521,14 +521,14 @@
       "session": "장중"
     },
     {
-      "headline": "혼다·닛산 자본 제휴 제안 속 코스피 5200선 안착",
-      "summary": "혼다의 닛산 자본 제휴 제안과 토요타 가세 등 일본 자동차 산업의 지각변화가 예고된 가운데, 국내 코스피는 미·중 무역휴전 연장 호재에 힘입어 상승 마감했다. 기관 수급이 유입된 국내 증시는 글로벌 대외 변수와 연말 수급 변화에 주목하며 혼조세를 소화하고 있다.",
-      "impact_tag": "거시경제",
-      "source_title": "[오늘 일본은] 혼다, 닛산에 자본 제휴 제안…토요타까지 가세한 자동차...",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89787",
-      "press": "pointe.co.kr",
-      "published_at": "2026-12-25T09:30:00+09:00",
-      "session": "장전"
+      "headline": "생성형 AI 확장 '피지컬 AI' 새해 핵심 테마 부상",
+      "summary": "국내 증시에서 생성형 AI가 로봇과 자율주행 등으로 확장되는 피지컬 AI가 새해 핵심 테마로 부상하고 있다. 반도체 레버리지 대신 앤트로픽, 보안, 로봇 관련 종목들이 주목받으며 연말 수급 변화에 영향을 미치고 있다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
+      "press": "megaeconomy.co.kr",
+      "published_at": "2026-12-25T11:46:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -1509,6 +1509,36 @@
         "stage_badge": "장중",
         "ai_summary": "중국의 희토류 수출통제 확대 가능성으로 상한가를 기록했던 LS에코에너지가 하루 만에 급락했다. 미국 증시에서도 희토류 관련주들이 장중 상승분을 반납하면서 국내 시장의 투자심리도 빠르게 식어버렸다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "megaeconomy.co.kr",
+        "title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
+        "description": "강세 국내 증시 내부에서는 생성형 AI가 물리적 세계의 로봇과 자율주행으로 확장되는 ‘피지컬 AI’가 새해 핵심 테마로 부상했다. 24일 코스피는 기관 의 1조 5442억원 순매수에 힘입어 전장보다 0.44% 오른 5246....",
+        "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
+        "original_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
+        "published_at": "2026-12-25T11:46:00+09:00",
+        "id": "url:309bc735e29a6b89715c",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시에서 생성형 AI가 로봇과 자율주행으로 확장되는 '피지컬 AI'가 새해 핵심 테마로 부상하고 있다. 반도체 레버리지 대신 앤트로픽, 보안, 로봇 관련 종목들이 주목받고 있으며, 코스피는 기관의 1조 5442억원 순매수에 힘입어 0.44% 상승했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "HK MoneyClub",
+        "title": "US Stock Futures Rise as Investors Eye Santa Claus Rally in Shortened Trading Week - HK MoneyClub",
+        "description": "US Stock Futures Rise as Investors Eye Santa Claus Rally in Shortened Trading Week HK MoneyClub",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0ZjY1ZVb2x6bzZCTmtnZmlGZEJ6aXhHdGNSR3dBMnRSenJvcFM4ZDhhNGQtUXdwVk1vR1h6MzFDZnlEWmhOemo5c2ZicFQ4RG8zS1pJYWVPY2piZ05ZcS1OOU9veTFJYkd0R2sxZGkwQXhSRThrdkRNWFVnRlVrdTBUZlB3cXp1NEJxLTNwdHVhRkhRMUdLaDRBSXBLX2pxWUVkMWsxMFJlNDJwcnNYRl9oZWxGV3o3aEp0MklzUXRaY1E?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0ZjY1ZVb2x6bzZCTmtnZmlGZEJ6aXhHdGNSR3dBMnRSenJvcFM4ZDhhNGQtUXdwVk1vR1h6MzFDZnlEWmhOemo5c2ZicFQ4RG8zS1pJYWVPY2piZ05ZcS1OOU9veTFJYkd0R2sxZGkwQXhSRThrdkRNWFVnRlVrdTBUZlB3cXp1NEJxLTNwdHVhRkhRMUdLaDRBSXBLX2pxWUVkMWsxMFJlNDJwcnNYRl9oZWxGV3o3aEp0MklzUXRaY1E?oc=5",
+        "published_at": "2026-12-25T01:56:12+09:00",
+        "id": "url:e24a17bcef01e7805dbd",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "단축 거래 주간을 맞아 산타 랠리에 대한 투자자들의 기대감이 커지면서 미국 주식 선물 가격이 상승세를 보이고 있다. 연말 시장은 거래일이 짧은 가운데 투자 심리가 개선되는 양상을 나타내는 중이다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -1540,5 +1570,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-25T10:58:08+09:00"
+  "news_synced_at": "2026-12-25T11:50:20+09:00"
 }
