@@ -1299,42 +1299,81 @@
   }
 
   function formatInlineMarkdown(text) {
-    return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    return escapeHtml(text)
+      .replace(/`([^`]+)`/g, "<code>$1</code>")
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   }
 
   function renderSafeMarkdown(rawText) {
     const lines = String(rawText ?? "").replace(/\r\n/g, "\n").split("\n");
     const html = [];
-    let inList = false;
+    let listDepth = 0;
 
-    const closeList = () => {
-      if (inList) {
-        html.push("</ul>");
-        inList = false;
+    const closeListsTo = (targetDepth) => {
+      while (listDepth > targetDepth) {
+        if (listDepth > 1) {
+          html.push("</ul></li>");
+        } else {
+          html.push("</ul>");
+        }
+        listDepth--;
       }
     };
 
     for (const rawLine of lines) {
-      const line = rawLine.trim();
-      if (!line) {
-        closeList();
+      const trimmed = rawLine.trim();
+      if (!trimmed) {
+        closeListsTo(0);
         continue;
       }
-      if (/^#{1,4}\s+/.test(line)) {
-        closeList();
-        html.push(`<h3>${formatInlineMarkdown(line.replace(/^#{1,4}\s+/, ""))}</h3>`);
-      } else if (/^[-*•]\s+/.test(line)) {
-        if (!inList) {
-          html.push("<ul>");
-          inList = true;
-        }
-        html.push(`<li>${formatInlineMarkdown(line.replace(/^[-*•]\s+/, ""))}</li>`);
-      } else {
-        closeList();
-        html.push(`<p>${formatInlineMarkdown(line)}</p>`);
+
+      if (/^#{1,4}\s+/.test(trimmed)) {
+        closeListsTo(0);
+        html.push(`<h3>${formatInlineMarkdown(trimmed.replace(/^#{1,4}\s+/, ""))}</h3>`);
+        continue;
       }
+
+      const bulletMatch = rawLine.match(/^([ \t]*)(?:[-*•]|\d+\.)\s+(.*)$/);
+      if (bulletMatch) {
+        const rawIndent = bulletMatch[1].replace(/\t/g, "  ").length;
+        const nextDepth = rawIndent >= 2 ? 2 : 1;
+        const bodyHtml = formatInlineMarkdown(bulletMatch[2].trim());
+
+        if (nextDepth === 1) {
+          if (listDepth === 2) {
+            html.push("</ul></li>");
+            listDepth = 1;
+          } else if (listDepth === 0) {
+            html.push('<ul class="md-list">');
+            listDepth = 1;
+          } else {
+            html.push("</li>");
+          }
+          html.push(`<li>${bodyHtml}`);
+        } else {
+          if (listDepth === 0) {
+            html.push('<ul class="md-list"><li>');
+            listDepth = 1;
+          }
+          if (listDepth === 1) {
+            html.push('<ul class="md-sublist">');
+            listDepth = 2;
+          } else {
+            html.push("</li>");
+          }
+          html.push(`<li>${bodyHtml}`);
+        }
+        continue;
+      }
+
+      closeListsTo(0);
+      html.push(`<p>${formatInlineMarkdown(trimmed)}</p>`);
     }
-    closeList();
+
+    if (listDepth > 0) {
+      html.push("</li>");
+      closeListsTo(0);
+    }
     return html.join("");
   }
 
@@ -1603,16 +1642,27 @@
     const timeStr = formatIsoTime(item.published_at);
     const href = safeUrl(item.url);
 
+    const isTranscriptMissing =
+      item.transcript_unavailable === true ||
+      (item.kind === "youtube" && item.transcript_used === false);
+
     $("source-detail-meta").innerHTML = `
       <span class="platform-badge platform-${escapeHtml(kindCss)}">${escapeHtml(kindLabel)}</span>
       ${item.source ? `<strong class="source-channel-name">${escapeHtml(item.source)}</strong>` : ""}
       ${timeStr ? `<span class="source-datetime num">${escapeHtml(timeStr)}</span>` : ""}
+      ${
+        isTranscriptMissing
+          ? `<span class="transcript-warn-badge">자막 미확보 · 설명란 기반</span>`
+          : ""
+      }
     `;
     $("source-detail-title").textContent = item.title || "";
     const subParts = [];
     if (item.stage_badge) subParts.push(item.stage_badge);
     if (item.kind === "youtube") {
-      subParts.push(item.transcript_used ? "유튜브 자막 기반 심층 요약" : "영상 설명글 기반 요약");
+      subParts.push(isTranscriptMissing ? "영상 설명란 요약" : "유튜브 자막 기반 심층 노트");
+    } else if (item.kind === "naver_blog") {
+      subParts.push("블로그 본문 기반 심층 노트");
     }
     $("source-detail-submeta").textContent = subParts.join(" · ");
 

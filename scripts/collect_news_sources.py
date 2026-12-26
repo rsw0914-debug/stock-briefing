@@ -38,6 +38,7 @@ from scripts.utils import (
 logger = get_logger("collect_news_sources")
 
 SEEN_NEWS_PATH = DATA_DIR / "seen_news.json"
+SOURCE_RAW_TEXT_MAX_CHARS = 35000
 
 STAGE_BADGE_MAP = {
     "pre_market": "장전",
@@ -419,7 +420,8 @@ def fetch_youtube_sources(
                     continue
 
                 transcript = _extract_youtube_transcript(vid)
-                raw_text = transcript if transcript else f"{title}\n{desc}".strip()
+                has_transcript = bool(transcript)
+                raw_text = transcript if has_transcript else f"{title}\n{desc}".strip()
                 items.append(
                     {
                         "kind": "youtube",
@@ -427,8 +429,9 @@ def fetch_youtube_sources(
                         "source": ch_name,
                         "title": title,
                         "description": desc[:400],
-                        "raw_text": raw_text[:12000],
-                        "transcript_used": bool(transcript),
+                        "raw_text": raw_text[:SOURCE_RAW_TEXT_MAX_CHARS],
+                        "transcript_used": has_transcript,
+                        "transcript_unavailable": not has_transcript,
                         "url": link,
                         "published_at": pub_dt.astimezone(KST).isoformat(timespec="seconds"),
                         "_pub_dt": pub_dt,
@@ -460,7 +463,8 @@ def _extract_naver_blog_mobile_body(session, blog_id: str, post_url: str) -> str
         for selector in (".se-main-container", "#viewTypeSelector", ".post_ct", "#postViewArea"):
             el = soup.select_one(selector)
             if el:
-                text = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+                raw_lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in el.get_text("\n", strip=True).splitlines()]
+                text = "\n".join(ln for ln in raw_lines if ln).strip()
                 if len(text) > 20:
                     return text
     except Exception as exc:
@@ -522,7 +526,7 @@ def fetch_naver_blog_sources(
                         "source": name,
                         "title": title,
                         "description": (body or rss_desc)[:350],
-                        "raw_text": raw_text[:12000],
+                        "raw_text": raw_text[:SOURCE_RAW_TEXT_MAX_CHARS],
                         "url": link,
                         "published_at": pub_dt.isoformat(timespec="seconds") if pub_dt else "",
                         "_pub_dt": pub_dt,
@@ -595,7 +599,7 @@ def fetch_telegram_sources(
                         "source": name,
                         "title": title,
                         "description": text[:350],
-                        "raw_text": text[:12000],
+                        "raw_text": text[:SOURCE_RAW_TEXT_MAX_CHARS],
                         "url": post_url,
                         "published_at": pub_dt.isoformat(timespec="seconds") if pub_dt else "",
                         "_pub_dt": pub_dt,
@@ -690,7 +694,8 @@ def refresh_pending_youtube_sources(
 
             refreshed = dict(item)
             refreshed["transcript_used"] = True
-            refreshed["raw_text"] = transcript[:12000]
+            refreshed["transcript_unavailable"] = False
+            refreshed["raw_text"] = transcript[:SOURCE_RAW_TEXT_MAX_CHARS]
             refreshed["overview_summary"] = ""
             refreshed["detailed_summary"] = ""
             refreshed["ai_summary"] = ""

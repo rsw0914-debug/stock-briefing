@@ -21,6 +21,10 @@ from scripts.utils import get_logger, load_config, load_env
 
 logger = get_logger("summarize_ai")
 
+SOURCE_INPUT_MAX_CHARS = 35000
+SOURCE_DETAIL_MAX_OUTPUT_TOKENS = 8192
+SUBSCRIPTION_KINDS = {"youtube", "naver_blog", "telegram"}
+
 
 def get_gemini_client() -> genai.Client | None:
     """Create a Gemini API client if GEMINI_API_KEY is available."""
@@ -32,30 +36,69 @@ def get_gemini_client() -> genai.Client | None:
     return genai.Client(api_key=api_key)
 
 
+def _salvage_source_summary_fields(raw_text: str) -> dict[str, str] | None:
+    """Recover overview_summary and detailed_summary strings if a long JSON output was truncated or had unescaped breaks."""
+    text = (raw_text or "").strip()
+    if not text:
+        return None
+
+    def _unescape_json_fragment(s: str) -> str:
+        return (
+            s.replace("\\n", "\n")
+            .replace("\\r", "")
+            .replace("\\t", "  ")
+            .replace('\\"', '"')
+            .replace("\\\\", "\\")
+            .strip()
+        )
+
+    ov = ""
+    dt = ""
+    m_ov = re.search(r'"overview_summary"\s*:\s*"((?:\\.|[^"\\])*)"', text, re.DOTALL)
+    if m_ov:
+        ov = _unescape_json_fragment(m_ov.group(1))
+    m_dt = re.search(r'"detailed_summary"\s*:\s*"((?:\\.|[^"\\])*)"', text, re.DOTALL)
+    if m_dt:
+        dt = _unescape_json_fragment(m_dt.group(1))
+    else:
+        # Handle truncated closing quote near max_output_tokens limit
+        m_dt_partial = re.search(r'"detailed_summary"\s*:\s*"(.*)$', text, re.DOTALL)
+        if m_dt_partial:
+            frag = re.sub(r'"\s*\}\s*```?\s*$', "", m_dt_partial.group(1))
+            dt = _unescape_json_fragment(frag)
+
+    if ov or dt:
+        return {"overview_summary": ov, "detailed_summary": dt}
+    return None
+
+
 def _extract_json_payload(raw_text: str) -> Any:
-    """Parse JSON safely even if wrapped in markdown code fences."""
+    """Parse JSON safely even if wrapped in markdown code fences or containing raw control breaks."""
     text = (raw_text or "").strip()
     if not text:
         return None
     if text.startswith("```"):
         text = re.sub(r"^```(?:json)?\s*", "", text)
         text = re.sub(r"\s*```$", "", text)
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError:
-        match = re.search(r"(\{.*\}|\[.*\])", text, re.DOTALL)
-        if match:
+    for candidate in (
+        text,
+        (re.search(r"(\{.*\}|\[.*\])", text, re.DOTALL).group(1) if re.search(r"(\{.*\}|\[.*\])", text, re.DOTALL) else ""),
+    ):
+        if not candidate:
+            continue
+        for strict_flag in (True, False):
             try:
-                return json.loads(match.group(1))
+                return json.loads(candidate, strict=strict_flag)
             except json.JSONDecodeError:
-                return None
-    return None
+                pass
+    return _salvage_source_summary_fields(text)
 
 
 def call_gemini_json(
     client: genai.Client | None,
     prompt: str,
     config: dict[str, Any] | None = None,
+    max_output_tokens: int | None = None,
 ) -> Any:
     """Invoke Gemini with JSON response mode and automatic model fallback."""
     if client is None:
@@ -68,26 +111,34 @@ def call_gemini_json(
     model_candidates = list(dict.fromkeys([primary, *fallbacks]))
 
     for model_name in model_candidates:
-        try:
-            resp = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.2,
-                ),
-            )
-            parsed = _extract_json_payload(getattr(resp, "text", "") or "")
-            if parsed is not None:
-                return parsed
-            logger.warning("Gemini model %s returned non-JSON output.", model_name)
-        except Exception as exc:
-            logger.warning("Gemini call failed on %s: %s", model_name, exc)
+        token_budgets = [max_output_tokens, 4096] if (max_output_tokens and max_output_tokens > 4096) else [max_output_tokens]
+        for tok in token_budgets:
+            try:
+                gen_kwargs: dict[str, Any] = {
+                    "response_mime_type": "application/json",
+                    "temperature": 0.2,
+                }
+                if tok:
+                    gen_kwargs["max_output_tokens"] = int(tok)
+                resp = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(**gen_kwargs),
+                )
+                parsed = _extract_json_payload(getattr(resp, "text", "") or "")
+                if parsed is not None:
+                    return parsed
+                logger.warning("Gemini model %s returned non-JSON output.", model_name)
+                break
+            except Exception as exc:
+                msg = str(exc)
+                if tok and tok > 4096 and ("max_output_tokens" in msg or "INVALID_ARGUMENT" in msg or "400" in msg):
+                    logger.info("Retrying %s with max_output_tokens=4096 after error: %s", model_name, msg[:120])
+                    continue
+                logger.warning("Gemini call failed on %s: %s", model_name, exc)
+                break
 
     return None
-
-
-SUBSCRIPTION_KINDS = {"youtube", "naver_blog", "telegram"}
 
 
 def _fallback_summary(item: dict[str, Any]) -> str:
@@ -189,67 +240,74 @@ def _summarize_source_chunks(
     batch_size: int,
     cfg: dict[str, Any],
 ) -> None:
-    """Batch-summarize subscription sources into 2-stage overview_summary and detailed_summary."""
-    source_batch_size = min(batch_size, 4)
-    for start in range(0, len(indices), source_batch_size):
-        chunk_indices = indices[start : start + source_batch_size]
-        payload_items = []
-        for idx in chunk_indices:
-            it = items[idx]
-            content = (it.get("raw_text") or it.get("description") or "").strip()
-            if len(content) > 7500:
-                content = content[:7500] + "..."
-            payload_items.append(
-                {
-                    "id": str(idx),
-                    "kind": it.get("kind", "youtube"),
-                    "source": it.get("source", ""),
-                    "title": it.get("title", ""),
-                    "content": content,
-                }
-            )
+    """Summarize each subscription source individually with high input/output budget for deep notes."""
+    del batch_size  # Individual 1-call-per-source prevents output truncation across multiple sources
+    for idx in indices:
+        it = items[idx]
+        content = (it.get("raw_text") or it.get("description") or "").strip()
+        if len(content) > SOURCE_INPUT_MAX_CHARS:
+            content = content[:SOURCE_INPUT_MAX_CHARS] + "..."
+
+        payload_item = {
+            "kind": it.get("kind", "youtube"),
+            "source": it.get("source", ""),
+            "title": it.get("title", ""),
+            "transcript_unavailable": bool(it.get("transcript_unavailable", False)),
+            "content": content,
+        }
 
         prompt = (
-            "너는 주식·거시경제 전문 시황 애널리스트다. 아래 구독 소스(유튜브·네이버 블로그·텔레그램)의 제목과 원문/자막을 읽고 "
-            "목록 카드용 개요(overview_summary)와 상세 보기 모달용 심층 정리(detailed_summary)를 각각 작성하라.\n"
+            "너는 기관급 주식·거시경제 리서치 노트 작성자다. 아래 구독 소스 1건(유튜브·네이버 블로그·텔레그램)의 제목과 전체 원문/자막을 읽고, "
+            "목록 카드용 짧은 개요(overview_summary)와 상세 모달용 심층 시황 노트(detailed_summary)를 JSON으로 작성하라.\n"
             "- 원문에 없는 수치·종목·사실을 절대 지어내지 말라.\n"
-            "- 반드시 아래 JSON 형식으로만 응답하라:\n"
-            '{"summaries": [{"id": "인덱스문자열", "overview_summary": "목록용 2~3줄 개요", "detailed_summary": "상세 모달용 구조화 마크다운"}]}\n\n'
-            "[작성 지침]\n"
-            "1. overview_summary: 세부 수치를 억지로 압축해 넣기보다 '이 영상/글이 전체적으로 어떤 주제와 흐름을 다루는지' 직관적으로 파악되는 2~3문장(약 100~180자).\n"
-            "2. detailed_summary: 시황 정리 및 투자 아이디어가 누락되지 않도록 마크다운 소제목(`###`)과 불릿(`-`)을 사용해 아래 항목으로 체계적으로 정리하라(원문에 해당 내용이 전혀 없으면 해당 섹션은 간략히 생략):\n"
-            "### 핵심 주제별 정리\n- 다뤄진 주요 시장 흐름과 논점\n"
-            "### 언급 종목 · 섹터\n- 언급된 종목명, 업종/섹터, 수급 또는 주가 반응\n"
-            "### 주요 근거 · 수치\n- 거시지표, 실적, 금리, 환율, 목표가 등 핵심 숫자\n"
-            "### 결론 및 대응 전략\n- 핵심 결론 및 향후 체크포인트\n\n"
-            f"입력 데이터:\n{json.dumps(payload_items, ensure_ascii=False)}"
+            '- 반드시 JSON 객체 1개 형식으로만 응답하라: {"overview_summary": "...", "detailed_summary": "..."}\n'
+            "- JSON 문자열 안의 줄바꿈은 반드시 \\n 이스케이프로 표기해 JSON 파싱이 깨지지 않게 하라.\n\n"
+            "[1] overview_summary 작성 규칙:\n"
+            "- 목록 카드에 보여줄 간결한 2~3문장(100~180자)으로, 이 글/영상이 전체적으로 어떤 핵심 주제와 시장 흐름을 다루는지 직관적으로 요약하라.\n\n"
+            "[2] detailed_summary 작성 규칙 (압축 요약 금지 — 원문의 핵심 논리와 데이터를 빠짐없이 복원하는 상세 시황 노트):\n"
+            "- 아래 4개 소제목 중 원문에 실제 내용이 있는 항목만 순서대로 포함하라(해당 내용이 전혀 없는 소제목과 '언급 없음' 문구는 생성하지 말 것):\n"
+            "### 1. 시장·거시 흐름\n"
+            "(지수, 수급, 환율·금리, 미국장·외신 이슈 등 구체적 수치 유지)\n"
+            "### 2. 언급 섹터·종목 및 상세 근거\n"
+            "(원문에 나온 섹터·종목명, 상승/하락/주의 이유, 실적·가격·밸류에이션 수치를 종목·주제별 불릿(`- `)과 하위 불릿(`  - `)으로 누락 없이 정리)\n"
+            "### 3. 주요 일정·체크포인트·리스크\n"
+            "(언급된 날짜, 이벤트, 하방 변수)\n"
+            "### 4. 작성자/채널 핵심 뷰 및 대응 전략\n"
+            "(결론, 비중·매매 관점)\n"
+            "- 필수 제약:\n"
+            "  1) 원문에 나온 종목명, 구체적 수치(%, 금액, 날짜, 배수), 인과관계를 생략하거나 '등 여러 종목', '다양한 요인'처럼 뭉뚱그리지 말라.\n"
+            "  2) 원문이 긴 시황 영상·글일수록 항목당 불릿(`- `)과 하위 불릿(`  - `)을 충분히 늘려 세부 논리까지 충실히 복원하라(임의로 3~5줄로 줄이지 말 것).\n"
+            "  3) 미사여구·서론 없이 정보 밀도가 높은 간결한 개조식 문장(`- ...`)으로 작성하고, 핵심 종목명·수치는 `**굵게**` 강조할 수 있다.\n\n"
+            f"입력 데이터:\n{json.dumps(payload_item, ensure_ascii=False)}"
         )
 
-        result = call_gemini_json(client, prompt, config=cfg)
-        summary_map: dict[str, tuple[str, str]] = {}
-        if isinstance(result, dict):
-            for entry in result.get("summaries", []):
-                eid = str(entry.get("id", "")).strip()
-                if not eid.isdigit():
-                    continue
-                idx_num = int(eid)
-                if not (0 <= idx_num < len(items)):
-                    continue
-                ov = str(entry.get("overview_summary") or entry.get("summary") or "").strip()
-                dt = str(entry.get("detailed_summary") or "").strip()
-                if ov or dt:
-                    summary_map[eid] = (ov or _fallback_summary(items[idx_num]), dt or ov)
+        result = call_gemini_json(
+            client,
+            prompt,
+            config=cfg,
+            max_output_tokens=SOURCE_DETAIL_MAX_OUTPUT_TOKENS,
+        )
 
-        for idx in chunk_indices:
-            sid = str(idx)
-            if sid in summary_map:
-                ov, dt = summary_map[sid]
-                items[idx]["overview_summary"] = ov
-                items[idx]["detailed_summary"] = dt
-                items[idx]["ai_summary"] = ov
-                items[idx]["summary_mode"] = "gemini_batch"
-            else:
-                _apply_item_fallback(items[idx], "fallback_partial")
+        ov = ""
+        dt = ""
+        if isinstance(result, dict):
+            target = result
+            if isinstance(result.get("summaries"), list) and result["summaries"]:
+                first = result["summaries"][0]
+                if isinstance(first, dict):
+                    target = first
+            ov = str(target.get("overview_summary") or target.get("summary") or "").strip()
+            dt = str(target.get("detailed_summary") or "").strip()
+
+        if ov or dt:
+            ov_final = ov or _fallback_summary(it)
+            dt_final = dt or ov_final
+            items[idx]["overview_summary"] = ov_final
+            items[idx]["detailed_summary"] = dt_final
+            items[idx]["ai_summary"] = ov_final
+            items[idx]["summary_mode"] = "gemini_single_deep"
+        else:
+            _apply_item_fallback(it, "fallback_partial")
 
 
 def summarize_items_batch(
