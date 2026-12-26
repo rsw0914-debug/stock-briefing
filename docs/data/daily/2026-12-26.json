@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T09:54:35+09:00",
+  "updated_at": "2026-12-26T10:54:03+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,39 +54,39 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시 산타랠리 기대감 속 3대 지수 동반 상승 마감",
-      "summary": "크리스마스이브를 맞이한 뉴욕증시에서 S&P500과 다우 지수가 11월 13일 이후 최고치로 마감하며 연말 산타랠리 기대감을 높였다. 미·중 무역 휴전 연장 호재와 투자심리 개선이 맞물리며 지수 전반의 상승세를 이끌었다.",
-      "impact_tag": "미국증시",
-      "source_title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연...",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=855255",
-      "press": "jemin.com",
-      "published_at": "2026-12-26T08:02:00+09:00",
+      "headline": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views - Livemint",
+      "summary": "연말 산타 랠리가 진행되는 가운데 미국 증시에서는 엔비디아, 브로드컴, AMD 등 주요 AI 반도체 종목 및 앤트로픽에 대한 전문가들의 매수 의견이 주목받고 있습니다. AI 칩 시장 내 종목별 투자 가치 비교와 함께 연말 상승장 속 유망 수혜주 선택에 대한 투자자들의 관심이 집중되고 있습니다.",
+      "impact_tag": "시장주요",
+      "source_title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1FvNFltNkRDTGZOSEVVYjMybHdGZzJxT1dkU05ZTWxCYzFKcmFIUWROTHRNN1Z3RG5pYWNtUWtzRHNYQ3hRekF1Y291SHExZUJIVzMwclZPWDZucHAzSGFTYWNkUjk0WVMzZldCMklLcUU4WkdiaUlCUDFXeWg0c3ljTDU2ZVFBZzA3SV9wUldGTjd5WERmNl9KTWRYQVlYcmtwVUFUa1ZMQ3VVT1ZNVG1pVzZWTE1aSEZIRHgwYWpsOW8yTjNhSFFpYzlUZUNmQmplWjhnUXJ0d0Y3b1B6U3RMZ2Jpc0Q1aTR4Y0d2TTlfTHJKOWowaWVDRXhleV9VM2I1UEhEOW84ajJWT1c5TtIBlgJBVV95cUxNc1MzaXVLaDhrUWdjUXVpQkZ6WTJPTi00d1laRUZ1OTV6Ymp2Y21tZ1lpeUdjRTdhdHhyOHUzazljSWY0Sm1yTUpzaDlaM01mRFYwcnhNSlF4Q2syclpnLWlWNFZhaUs4VjhWTGlmZ0RjOFNQbHpWbWhBLURzVVZQZjQ0cnE1bzdXbVdmMjh6akh2OFBKWTl2Tl9nRmJNc0Z4RFlOaFJueENHMUZKZ1hTWmYxbFRGN0ZZTVBGT05nY0NQcTYtTW1YdENHSzd0MmlaSjNjMUpaczJKY1JpQU9qeUlEWFQ0Uzh0ZERXRUZwVEM1ZTVlVDZ5MUNCZjc0SDJrMXROYlgxN2NkUXctcmtHUU1CdVdFdw?oc=5",
+      "press": "Livemint",
+      "published_at": "2026-12-26T10:00:19+09:00",
       "session": "장전"
     },
     {
-      "headline": "트럼프 대중국 반도체 수출통제 예고…반도체주만 주춤",
-      "summary": "뉴욕증시 주요 지수가 산타랠리 기대감으로 상승했으나, 도널드 트럼프 대통령의 첨단 AI 반도체 대중국 수출통제법 서명 예고로 반도체 업종은 약세를 기록했다. 이 규제 리스크로 인해 나스닥 지수의 상승폭이 일부 제한되며 섹터별 차별화가 뚜렷해졌다.",
-      "impact_tag": "반도체",
-      "source_title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕...",
-      "url": "https://n.news.naver.com/mnews/article/024/0000110592?sid=101",
-      "press": "mk.co.kr",
-      "published_at": "2026-12-25T12:33:00+09:00",
+      "headline": "[서학개미 레이더] 비트코인 5만 달러 턱밑…28일 한·미 증시 재개 변수",
+      "summary": "뉴욕증시가 24일 조기 마감한 가운데, 필라델피아 반도체 지수(SOX)는 0.90% 내린 9,743.25로 밀리며 주간 4.43% 하락했다. 반면 AI 기업 앤트로픽(+2.71%), 코어위브(+2.35%), 오라클 등 클라우드 및 AI 소프트웨어 종목은 상승세를 나타냈다. 오는 28일 한·미 증시 재개와 29일 배당락일을 앞두고 시장 변동성에 대한 주의가 요구된다.",
+      "impact_tag": "시장주요",
+      "source_title": "[서학개미 레이더] 비트코인 5만 달러 턱밑…28일 한·미 증시 재개 변수",
+      "url": "http://coinreaders.com/281276",
+      "press": "coinreaders.com",
+      "published_at": "2026-12-26T08:58:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 상장 후 최고가 경신…서학개미 3천억 순매수",
-      "summary": "AI 기업 앤트로픽이 대중국 규제 우려를 딛고 상장 후 최고가를 경신하며 강세를 보였다. 이에 자극받은 서학개미들이 한 주 동안 나스닥 100 및 S&P500 관련 ETF를 포함해 약 3,000억 원어치를 대거 순매수했다.",
-      "impact_tag": "수급",
-      "source_title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
-      "url": "https://n.news.naver.com/mnews/article/001/0016520723?sid=101",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-26T08:00:00+09:00",
+      "headline": "[서학개미 생존공식] 엔비디아 주가, 서버주에 밀렸다…SOXL 개미 -11.7%",
+      "summary": "24일 조기 마감한 뉴욕증시에서 AI 클라우드 업체 코어위브(+2.35%)와 오라클(+1.88%) 등 소프트웨어 종목이 강세를 보였다. 반면 필라델피아 반도체 지수(SOX)는 0.90% 하락한 9,743.25로 마감하며 반도체주와 서버·클라우드주 간 뚜렷한 흐름 차이를 나타냈다. 서학개미들의 SOXL 투자 손실률이 -11.7%를 기록하는 등 반도체 변동성이 확대되고 있다.",
+      "impact_tag": "시장주요",
+      "source_title": "[서학개미 생존공식] 엔비디아 주가, 서버주에 밀렸다…SOXL 개미 -11.7%",
+      "url": "http://coinreaders.com/281275",
+      "press": "coinreaders.com",
+      "published_at": "2026-12-26T08:58:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "국내 증시 삼성전자 거래대금 1위 탈환…반도체 수출 호조",
-      "summary": "SK하이닉스의 거래대금이 감소한 사이 삼성전자가 거래대금 1위 자리를 탈환하며 반도체 투심을 지탱했다. 미국 기술주 혼조세 속에서도 국내 반도체 수출 호조와 CES 2027 피지컬 AI 기대감이 국내 증시에 긍정적 요인으로 작용하고 있다.",
-      "impact_tag": "강세섹터",
+      "headline": "삼성전자 거래대금 1위 탈환…SK하이닉스 49.2%↓",
+      "summary": "SK하이닉스의 거래대금이 49.2% 감소한 가운데 삼성전자가 거래대금 1위 자리를 탈환했다. 미국 기술주 강세와 국내 반도체 수출 호조가 투자심리에 호재로 작용한 것으로 분석된다. 아울러 내년 1월 개최되는 CES 2027을 앞두고 피지컬 AI 관련 기대감도 증시에 긍정적 영향을 미치고 있다.",
+      "impact_tag": "시장주요",
       "source_title": "삼성전자 거래대금 1위 탈환…SK하이닉스 49.2%↓",
       "url": "http://www.kjdaily.com/article.php?aid=1798243031696348276",
       "press": "kjdaily.com",
@@ -94,13 +94,13 @@
       "session": "장전"
     },
     {
-      "headline": "국제 금값 30% 급락 후 연내 혼조…환율 및 금리 변수",
-      "summary": "국제 금값이 올해 30% 추락한 가운데 연준 FOMC의 금리 인하 지연 전망과 원-달러 환율 하락에 따른 원화 강세가 맞물려 국내 금 투자자들의 부담이 가중되고 있다. 연말 연휴 이후 글로벌 안전자산과 통화정책 경로에 대한 주의가 요구된다.",
-      "impact_tag": "거시경제",
-      "source_title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
-      "url": "https://n.news.naver.com/mnews/article/020/0003772606?sid=101",
-      "press": "donga.com",
-      "published_at": "2026-12-26T01:44:00+09:00",
+      "headline": "서학개미, 한주간 3천억 쓸어담았다...'무슨 종목이길래'",
+      "summary": "서학개미들이 한 주 동안 약 3천억 원 규모를 순매수한 가운데, AI 관련주인 앤트로픽은 24일 2.7% 오른 157.05달러에 장을 마감했다. 서학개미의 자금은 '미국 나스닥 100'(1,244억 원), 'TIGER 미국 S&P500'(1,028억 원), 'KODEX MSCI KreaTR'(907억 원) 등에 집중 유입됐다.",
+      "impact_tag": "시장주요",
+      "source_title": "서학개미, 한주간 3천억 쓸어담았다...'무슨 종목이길래'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277546?sid=101",
+      "press": "wowtv.co.kr",
+      "published_at": "2026-12-26T08:52:00+09:00",
       "session": "장전"
     }
   ],
@@ -690,6 +690,36 @@
         "stage_badge": "장전",
         "ai_summary": "미국 S&P 500 지수가 연말 랠리에 대한 기대감 속에 2주 연속 상승세를 기록했다. 시장에서는 SPCX, MRNA, ANT, BE, VKTX 등의 주요 종목이 집중 조명을 받고 있다. 투자자들이 연말 랠리를 준비함에 따라 해당 주요 주목 종목들의 향후 주가 향방이 시장의 관심사로 떠올랐다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Livemint",
+        "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views - Livemint",
+        "description": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views Livemint",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1FvNFltNkRDTGZOSEVVYjMybHdGZzJxT1dkU05ZTWxCYzFKcmFIUWROTHRNN1Z3RG5pYWNtUWtzRHNYQ3hRekF1Y291SHExZUJIVzMwclZPWDZucHAzSGFTYWNkUjk0WVMzZldCMklLcUU4WkdiaUlCUDFXeWg0c3ljTDU2ZVFBZzA3SV9wUldGTjd5WERmNl9KTWRYQVlYcmtwVUFUa1ZMQ3VVT1ZNVG1pVzZWTE1aSEZIRHgwYWpsOW8yTjNhSFFpYzlUZUNmQmplWjhnUXJ0d0Y3b1B6U3RMZ2Jpc0Q1aTR4Y0d2TTlfTHJKOWowaWVDRXhleV9VM2I1UEhEOW84ajJWT1c5TtIBlgJBVV95cUxNc1MzaXVLaDhrUWdjUXVpQkZ6WTJPTi00d1laRUZ1OTV6Ymp2Y21tZ1lpeUdjRTdhdHhyOHUzazljSWY0Sm1yTUpzaDlaM01mRFYwcnhNSlF4Q2syclpnLWlWNFZhaUs4VjhWTGlmZ0RjOFNQbHpWbWhBLURzVVZQZjQ0cnE1bzdXbVdmMjh6akh2OFBKWTl2Tl9nRmJNc0Z4RFlOaFJueENHMUZKZ1hTWmYxbFRGN0ZZTVBGT05nY0NQcTYtTW1YdENHSzd0MmlaSjNjMUpaczJKY1JpQU9qeUlEWFQ0Uzh0ZERXRUZwVEM1ZTVlVDZ5MUNCZjc0SDJrMXROYlgxN2NkUXctcmtHUU1CdVdFdw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1FvNFltNkRDTGZOSEVVYjMybHdGZzJxT1dkU05ZTWxCYzFKcmFIUWROTHRNN1Z3RG5pYWNtUWtzRHNYQ3hRekF1Y291SHExZUJIVzMwclZPWDZucHAzSGFTYWNkUjk0WVMzZldCMklLcUU4WkdiaUlCUDFXeWg0c3ljTDU2ZVFBZzA3SV9wUldGTjd5WERmNl9KTWRYQVlYcmtwVUFUa1ZMQ3VVT1ZNVG1pVzZWTE1aSEZIRHgwYWpsOW8yTjNhSFFpYzlUZUNmQmplWjhnUXJ0d0Y3b1B6U3RMZ2Jpc0Q1aTR4Y0d2TTlfTHJKOWowaWVDRXhleV9VM2I1UEhEOW84ajJWT1c5TtIBlgJBVV95cUxNc1MzaXVLaDhrUWdjUXVpQkZ6WTJPTi00d1laRUZ1OTV6Ymp2Y21tZ1lpeUdjRTdhdHhyOHUzazljSWY0Sm1yTUpzaDlaM01mRFYwcnhNSlF4Q2syclpnLWlWNFZhaUs4VjhWTGlmZ0RjOFNQbHpWbWhBLURzVVZQZjQ0cnE1bzdXbVdmMjh6akh2OFBKWTl2Tl9nRmJNc0Z4RFlOaFJueENHMUZKZ1hTWmYxbFRGN0ZZTVBGT05nY0NQcTYtTW1YdENHSzd0MmlaSjNjMUpaczJKY1JpQU9qeUlEWFQ0Uzh0ZERXRUZwVEM1ZTVlVDZ5MUNCZjc0SDJrMXROYlgxN2NkUXctcmtHUU1CdVdFdw?oc=5",
+        "published_at": "2026-12-26T10:00:19+09:00",
+        "id": "url:c72e9e2ee34ae9285149",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연말 산타 랠리가 진행되는 가운데 미국 증시에서는 엔비디아, 브로드컴, AMD 등 주요 AI 반도체 종목 및 앤트로픽에 대한 전문가들의 매수 의견이 주목받고 있습니다. AI 칩 시장 내 종목별 투자 가치 비교와 함께 연말 상승장 속 유망 수혜주 선택에 대한 투자자들의 관심이 집중되고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "서울신문",
+        "title": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화 - 서울신문",
+        "description": "[서울데이터랩]미국 증시, 성탄 전 거래일 일제히 상승 마감…반도체는 차별화 서울신문",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vbElORzBzVmhSSmZJOWRSblhDV3Jrc0Jna3RtSHpkdmM3RW5LRjZhSkRsRTJYa0Q1VFpvMTRhSnpFbE9zcnd1Njc1WVBkREsxMEtOTmtKcw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vbElORzBzVmhSSmZJOWRSblhDV3Jrc0Jna3RtSHpkdmM3RW5LRjZhSkRsRTJYa0Q1VFpvMTRhSnpFbE9zcnd1Njc1WVBkREsxMEtOTmtKcw?oc=5",
+        "published_at": "2026-12-26T06:28:09+09:00",
+        "id": "url:7aeab4ab56977c0017f3",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "성탄절 전 마지막 거래일에 미국 증시가 일제히 상승 마감했으나, 반도체 업종 내에서는 종목별로 주가 흐름이 갈리는 차별화 양상이 나타났습니다. 지수의 전반적인 온기 속에서도 개별 기업의 모멘텀과 시장 평가에 따라 종목 간 희비가 엇갈린 장세였습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -704,5 +734,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-26T09:54:35+09:00"
+  "news_synced_at": "2026-12-26T10:54:03+09:00"
 }
