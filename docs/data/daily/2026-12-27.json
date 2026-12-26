@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T07:35:04+09:00",
+  "updated_at": "2026-12-27T08:07:30+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,19 +54,39 @@
   },
   "key_news": [
     {
-      "headline": "미·중 무역휴전 연장 속 반도체 갈등 재점화…증시 변수 부각",
-      "summary": "미·중 무역휴전 6개월 연합 합의로 뉴욕증시 3대 지수가 상승했으나 미국의 대중 반도체 규제 여파로 반도체주가 약세를 나타냈습니다. 미·중 갈등 재점화로 필라델피아 반도체 지수 등 관련 종목 변동성이 확대되었습니다. 이에 따라 연말 코스피 랠리 지속 여부에도 영향이 불가피할 전망입니다.",
-      "impact_tag": "반도체",
-      "source_title": "미·중 반도체 갈등 재점화…코스피 연말 랠리 시험대",
-      "url": "https://www.kbmaeil.com/article/20261227500048",
-      "press": "kbmaeil.com",
-      "published_at": "2026-12-27T06:12:00+09:00",
+      "headline": "미·중 무역휴전 연장 및 산타랠리 기대에 뉴욕증시 3대 지수 상승",
+      "summary": "미국과 중국이 무역휴전 기간을 6개월 연장하기로 합의한 가운데, 크리스마스 이브 조기 폐장일 뉴욕증시 3대 지수가 일제히 상승하며 2주 연속 주간 상승세를 기록했다. 산타랠리 기대감 속에서 시장은 연말 폐장 앞두고 추가 상승 여부와 변동성 관리에 주목하고 있다.",
+      "impact_tag": "미국증시",
+      "source_title": "산타랠리냐 차익실현이냐…폐장 앞둔 증시 향방은 [ 증시 레이더]",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253382?sid=101",
+      "press": "ddaily.co.kr",
+      "published_at": "2026-12-27T06:01:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "연말 FOMC 의사록 공개 임박…연준 1월 금리 향방과 환율 주목",
-      "summary": "공개되는 12월 FOMC 의사록을 통해 연준의 내년 1월 통화정책 향방과 긴축 여부가 가늠될 예정입니다. 연말 원/달러 환율이 1,330원대에 무게를 두는 가운데 외국인 배당금 지급과 배당락 수급이 핵심 변수로 꼽힙니다. 이는 향후 금융시장의 낙폭 제한 및 변동성을 결정할 요인으로 작용하고 있습니다.",
+      "headline": "미·중 반도체 갈등 재점화… 국내 코스피 연말 랠리 시험대",
+      "summary": "미국의 첨단 AI 반도체 대중 수출 규제 여파로 필라델피아 반도체 지수가 약세를 보이는 등 미·중 반도체 갈등이 재점화됐다. 뉴욕증시의 지수 상승세와 대비되며 국내 코스피 시장에도 하방 압력과 연말 수급 불확실성 요인으로 작용하고 있다.",
+      "impact_tag": "반도체",
+      "source_title": "美 증시 엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696752?sid=101",
+      "press": "sedaily.com",
+      "published_at": "2026-12-27T07:01:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "연말 배당락 및 12월 FOMC 의사록 공개 앞둔 국내 증시 수급 변동성",
+      "summary": "코스피가 배당락과 수급 공백 등 연말 주요 일정을 앞둔 가운데, 오는 30일 공개될 12월 FOMC 의사록에 시장의 이목이 집중되고 있다. 이번 의사록을 통해 연준의 내년 추가 금리 인상 가능성과 긴축 기조의 세부 내용을 가늠할 수 있을 전망이다.",
       "impact_tag": "거시경제",
+      "source_title": "올해 증시 남은 사흘…코스피, 배당락에 '수급 시험대'",
+      "url": "https://n.news.naver.com/mnews/article/421/0009365872?sid=101",
+      "press": "news1.kr",
+      "published_at": "2026-12-27T06:00:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "원·달러 환율 1330원대 등락… SK하이닉스 외국인 배당 변수",
+      "summary": "원·달러 환율이 1330원대에 안착한 가운데, SK하이닉스의 외국인 배당금 7조원 지급이 주요 외환 시장의 수급 변수로 부각되고 있다. 연준의 통화정책 경계감이 환율 하단을 지지하는 가운데 연말 외환시장 변동성에 영향을 미치고 있다.",
+      "impact_tag": "수급",
       "source_title": "연말 환율 1330원대 무게…하이닉스 외국인 배당 7조원 변수[주간외환전...",
       "url": "https://n.news.naver.com/mnews/article/018/0006431088?sid=101",
       "press": "edaily.co.kr",
@@ -74,33 +94,13 @@
       "session": "장전"
     },
     {
-      "headline": "미 뉴욕증시 성탄절 조기 폐장 속 3대 지수 2주 연속 주간 상승",
-      "summary": "미국 뉴욕 증시가 성탄절 연휴를 앞둔 조기 폐장 거래에서 3대 주가지수가 일제히 오르며 2주 연속 상승세를 기록했습니다. 연말 산타클로스 랠리 지속 여부에 관심이 쏠리는 가운데 다우 및 나스닥 지수가 견조한 흐름을 유지했습니다. 시장 투자자들은 아마존 등 주요 대형 종목 향방에 집중하고 있습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 산타랠리 시동…아마존·스페이스X·비자 주목",
-      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98923",
-      "press": "thefairnews.co.kr",
-      "published_at": "2026-12-27T00:00:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "외국인 12월 11조원 순매도…미국 지수 ETF로의 자금 유입 지속",
-      "summary": "외국인 투자자가 12월 들어 국내 증시에서 11조 원을 순매도하면서 새해 증시 반등 여부에 관심이 높아졌습니다. 반면 TIGER 미국나스닥100과 S&P500 등 미국 대표 지수 추종 ETF로는 자금 유입이 잇따르고 있습니다. 증시 주변 자금도 소폭 늘어난 가운데 수급 향방에 주목하고 있습니다.",
-      "impact_tag": "수급",
-      "source_title": "외국인 12월에만 11조원 팔았다…새해 증시 반등 변수는?",
-      "url": "https://www.econovill.com/news/articleView.html?idxno=762285",
-      "press": "econovill.com",
-      "published_at": "2026-12-26T18:16:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "엔비디아 독주 속 차세대 AI 반도체 종목 투자 논의 확대",
-      "summary": "AI 반도체 시장을 독주해온 엔비디아 이외에 다른 차세대 AI 반도체 종목으로 투자 눈높이를 넓혀야 할지 논의가 이뤄지고 있습니다. 서학개미 매수 상위에 오른 경쟁 기업들의 가치 및 AI 칩 경쟁 지형 변화가 부각되고 있습니다. 시장에서는 차세대 대체 투자처의 성장에 주목하는 모양새입니다.",
+      "headline": "서학개미, 앤트로픽 및 AI 반도체 레버리지(SOXL) 집중 매수",
+      "summary": "서학개미들이 앤트로픽과 세레브라스 등 AI 관련 종목을 집중 매수한 가운데, 반도체 3배 레버리지 상품인 SOXL에도 높은 관심이 이어지고 있다. 다만 대외 갈등과 변동성 장세 속에서 고위험 상품에 대한 투자 경고등도 함께 제기되고 있다.",
       "impact_tag": "특징주",
-      "source_title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXd2eU00UGNyT0M0eEVGMGcyQkRwQWMyOWs4UGVWYUF1ZDN2aDRsU2gyT0VlNHl0amRVeGlRdkc1WmxNbGo0TGhYd2xRdjhkLUJxalY1WXV3WXk0Y1FIaUZSOUNEOHpvb3QwY2t3SFE4TGRXVmVpcVBya0F0SElscEVIV3lZYzkzRTBfSjN2c0tzLUFk?oc=5",
-      "press": "Yahoo Finance",
-      "published_at": "2026-12-26T19:22:01+09:00",
+      "source_title": "서학개미, 앤트로픽 순매수 1위…속슬 2위",
+      "url": "http://www.kjdaily.com/article.php?aid=1798297558696369276",
+      "press": "kjdaily.com",
+      "published_at": "2026-12-27T00:08:00+09:00",
       "session": "장전"
     }
   ],
@@ -405,6 +405,36 @@
         "stage_badge": "장전",
         "ai_summary": "경기 성장세가 꺾이더라도 미 연준이 1월 기준금리 인상을 추진할 가능성이 높아지면서 한국은행의 통화정책 셈법이 복잡해지고 있다. 다만 원·달러 환율이 비교적 안정을 유지하고 있어 급박한 금리 인상 압력은 낮아진 상태이며, 31일 공개되는 12월 FOMC 의사록을 통해 연준의 구체적 의도가 확인될 예정이다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsclaim.co.kr",
+        "title": "[ 증시 전망]코스피 5246 마감 연말 마지막 3거래일…29일 배당락·31일 F...",
+        "description": "23에 마감 했다. 원/달러 환율은 서울 외환시장에서 3.5원 내린 1335.4원으로 거래를 마쳤다. 미국 증시 는 24일(현지시간) 조기 폐장했다. S&P500은 0.71% 오른 7430.93, 나스닥 은 0.63% 오른 25187.15, 다우지수는 0.86% 오른...",
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088582",
+        "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088582",
+        "published_at": "2026-12-27T07:48:00+09:00",
+        "id": "url:41efaec65aad36f8c998",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "원/달러 환율이 3.5원 내린 1335.4원에 마감한 가운데 성탄절 연휴 전 미국 증시는 S&P500(0.71%), 나스닥(0.63%), 다우(0.86%) 모두 상승하며 조기 폐장했다. 연말 증시는 29일 배당락과 31일 휴장 등 주요 일정을 앞두고 있어 막판 변동성 관리가 필요한 시점이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wowtv.co.kr",
+        "title": "美中 반도체 갈등에 발목 잡힌 코스피…연말 증시 '살얼음판'",
+        "description": "코스닥 지수는 전주 대비 9.69포인트(1.30%) 하락한 737.23으로 한 주를 마감 했다. '한국형 공포지수'로 불리는 코스피200 변동성 지수는 3.17포인트(7.18%) 내린 41.00을 기록했다. 미국 뉴욕 증시 는 성탄절 연휴를 앞두고...",
+        "url": "https://n.news.naver.com/mnews/article/215/0001277585?sid=101",
+        "original_url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270005&t=NN",
+        "published_at": "2026-12-27T07:46:00+09:00",
+        "id": "url:2295a0165dc96e35cb66",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미·중 반도체 갈등 여파로 연말 증시 불확실성이 커진 가운데 코스닥 지수는 전주 대비 1.30% 하락한 737.23으로 장을 마감했다. 코스피200 변동성 지수(VKOSPI)는 7.18% 내린 41.00을 기록했으나, 성탄절 연휴를 앞두고 대외 악재에 따른 살얼음판 장세가 이어지고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -419,5 +449,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-27T07:35:04+09:00"
+  "news_synced_at": "2026-12-27T08:07:30+09:00"
 }
