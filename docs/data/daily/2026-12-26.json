@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T08:33:05+09:00",
+  "updated_at": "2026-12-26T09:54:35+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,8 +54,8 @@
   },
   "key_news": [
     {
-      "headline": "미·중 무역휴전 연장 호재 속 美 증시 산타랠리…주요 지수 일제히 상승",
-      "summary": "미국 증시가 산타랠리 첫날 S&P500 및 다우 지수 상승세를 기록하며 11월 13일 이후 최고치로 마감했습니다. 미중 무역휴전 연장 소식이 호재로 작용하면서 연휴를 앞둔 뉴욕증시 전반에 위험자산 투자 심리가 회복되는 모습을 보였습니다.",
+      "headline": "뉴욕증시 산타랠리 기대감 속 3대 지수 동반 상승 마감",
+      "summary": "크리스마스이브를 맞이한 뉴욕증시에서 S&P500과 다우 지수가 11월 13일 이후 최고치로 마감하며 연말 산타랠리 기대감을 높였다. 미·중 무역 휴전 연장 호재와 투자심리 개선이 맞물리며 지수 전반의 상승세를 이끌었다.",
       "impact_tag": "미국증시",
       "source_title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연...",
       "url": "https://www.jemin.com/news/articleView.html?idxno=855255",
@@ -64,39 +64,39 @@
       "session": "장전"
     },
     {
-      "headline": "트럼프 대중국 AI 반도체 수출통제 서명 예고…반도체 업종 일제히 약세",
-      "summary": "도널드 트럼프 미국 대통령이 중국의 첨단 AI 반도체 확보를 제한하는 수출통제 법안 서명을 예고했습니다. 이에 중국 측이 강력한 대응을 시사하면서 대중 규제 리스크와 AI 버블 경계감이 겹쳐 주요 반도체 종목과 관련 지수가 약세를 나타냈습니다.",
+      "headline": "트럼프 대중국 반도체 수출통제 예고…반도체주만 주춤",
+      "summary": "뉴욕증시 주요 지수가 산타랠리 기대감으로 상승했으나, 도널드 트럼프 대통령의 첨단 AI 반도체 대중국 수출통제법 서명 예고로 반도체 업종은 약세를 기록했다. 이 규제 리스크로 인해 나스닥 지수의 상승폭이 일부 제한되며 섹터별 차별화가 뚜렷해졌다.",
       "impact_tag": "반도체",
-      "source_title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”",
-      "url": "https://n.news.naver.com/mnews/article/138/0002253359?sid=105",
-      "press": "ddaily.co.kr",
-      "published_at": "2026-12-26T04:58:00+09:00",
+      "source_title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕...",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110592?sid=101",
+      "press": "mk.co.kr",
+      "published_at": "2026-12-25T12:33:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 주가 157달러 돌파하며 신고가…스페이스X 시총 바짝 추격",
-      "summary": "인공지능 기업 앤트로픽 주가가 2.7% 상승한 157.05달러로 종가 기준 상장 후 최고가를 경신했습니다. 대중국 반도체 규제 악재 속에서도 신형 클로드 활성화 기대감과 서학개미의 순매수가 몰리며 스페이스X와의 시총 격차를 80억 달러로 줄였습니다.",
-      "impact_tag": "특징주",
-      "source_title": "앤트로픽 상장 후 최고가 157달러… 스페이스X와 시총 격차 80억달러",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3460728",
-      "press": "newscj.com",
-      "published_at": "2026-12-25T23:24:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "외국인 14조 원 순매도에 국내 증시 산타랠리 소멸…美 증시와 상반",
-      "summary": "외국인 투자자의 14조 원 규모 순매도 여파로 국내 증시의 연말 산타랠리가 소멸하며 뉴욕증시 상승세와 상반된 흐름을 보였습니다. 하반기 AI 인프라와 반도체 주가 조정이 지속된 가운데 시장 일각에서는 저평가 영역 진입에 따른 반등 가능성이 제기됩니다.",
+      "headline": "앤트로픽 상장 후 최고가 경신…서학개미 3천억 순매수",
+      "summary": "AI 기업 앤트로픽이 대중국 규제 우려를 딛고 상장 후 최고가를 경신하며 강세를 보였다. 이에 자극받은 서학개미들이 한 주 동안 나스닥 100 및 S&P500 관련 ETF를 포함해 약 3,000억 원어치를 대거 순매수했다.",
       "impact_tag": "수급",
-      "source_title": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
-      "url": "https://n.news.naver.com/mnews/article/020/0003772571?sid=101",
-      "press": "donga.com",
-      "published_at": "2026-12-26T01:42:00+09:00",
+      "source_title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
+      "url": "https://n.news.naver.com/mnews/article/001/0016520723?sid=101",
+      "press": "yna.co.kr",
+      "published_at": "2026-12-26T08:00:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "국제 금값 올해 30% 급락…연준 금리 인하 지연 및 원화 강세 여파",
-      "summary": "국제 금값이 올해 30% 급락한 가운데 연준 FOMC 점도표에서 금리 인하 시점이 2028년으로 지연 제시되어 내년 전망이 엇갈리고 있습니다. 국내 투자자들에게는 원·달러 환율 하락에 따른 원화 강세 흐름도 수익률 부담 요인으로 작용하고 있습니다.",
-      "impact_tag": "원자재",
+      "headline": "국내 증시 삼성전자 거래대금 1위 탈환…반도체 수출 호조",
+      "summary": "SK하이닉스의 거래대금이 감소한 사이 삼성전자가 거래대금 1위 자리를 탈환하며 반도체 투심을 지탱했다. 미국 기술주 혼조세 속에서도 국내 반도체 수출 호조와 CES 2027 피지컬 AI 기대감이 국내 증시에 긍정적 요인으로 작용하고 있다.",
+      "impact_tag": "강세섹터",
+      "source_title": "삼성전자 거래대금 1위 탈환…SK하이닉스 49.2%↓",
+      "url": "http://www.kjdaily.com/article.php?aid=1798243031696348276",
+      "press": "kjdaily.com",
+      "published_at": "2026-12-26T08:58:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "국제 금값 30% 급락 후 연내 혼조…환율 및 금리 변수",
+      "summary": "국제 금값이 올해 30% 추락한 가운데 연준 FOMC의 금리 인하 지연 전망과 원-달러 환율 하락에 따른 원화 강세가 맞물려 국내 금 투자자들의 부담이 가중되고 있다. 연말 연휴 이후 글로벌 안전자산과 통화정책 경로에 대한 주의가 요구된다.",
+      "impact_tag": "거시경제",
       "source_title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
       "url": "https://n.news.naver.com/mnews/article/020/0003772606?sid=101",
       "press": "donga.com",
@@ -615,6 +615,81 @@
         "stage_badge": "장전",
         "ai_summary": "앤트로픽 주가가 24일 2.7% 오른 157.05달러를 기록하는 등 강세를 보이자 서학개미들이 한 주간 3,000억 원 규모를 순매수했다. 이에 더해 나스닥 100(1,244억 원)과 TIGER 미국 S&P500(1,028억 원) ETF 등 주요 지수형 상품에도 대규모 자금이 유입되었다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[서학개미 레이더] 비트코인 5만 달러 턱밑…28일 한·미 증시 재개 변수",
+        "description": "배당락일은 29일이다. 뉴욕증시 는 24일 조기 마감했다. 필라델피아 반도체 지수(SOX)는 0.90% 내린 9,743.25로 마쳐 주간 하락률이 4.43%에 달했고, AI 기업 앤트로픽(+2.71%)과 AI 클라우드 업체 코어위브(+2.35%), 오라클...",
+        "url": "http://coinreaders.com/281276",
+        "original_url": "http://coinreaders.com/281276",
+        "published_at": "2026-12-26T08:58:00+09:00",
+        "id": "url:1a7bf6e88e056fbad7a8",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시가 24일 조기 마감한 가운데, 필라델피아 반도체 지수(SOX)는 0.90% 내린 9,743.25로 밀리며 주간 4.43% 하락했다. 반면 AI 기업 앤트로픽(+2.71%), 코어위브(+2.35%), 오라클 등 클라우드 및 AI 소프트웨어 종목은 상승세를 나타냈다. 오는 28일 한·미 증시 재개와 29일 배당락일을 앞두고 시장 변동성에 대한 주의가 요구된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[서학개미 생존공식] 엔비디아 주가, 서버주에 밀렸다…SOXL 개미 -11.7%",
+        "description": "24일 조기 마감한 뉴욕증시 에서도 흐름이 갈렸다. AI 클라우드 업체 코어위브(+2.35%)와 오라클(+1.88%) 등 소프트웨어·클라우드 종목은 올랐다. 필라델피아 반도체 지수(SOX)는 0.90% 내린 9,743.25로 밀렸고, 주간...",
+        "url": "http://coinreaders.com/281275",
+        "original_url": "http://coinreaders.com/281275",
+        "published_at": "2026-12-26T08:58:00+09:00",
+        "id": "url:2f2d5cf4b6bee253fed4",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "24일 조기 마감한 뉴욕증시에서 AI 클라우드 업체 코어위브(+2.35%)와 오라클(+1.88%) 등 소프트웨어 종목이 강세를 보였다. 반면 필라델피아 반도체 지수(SOX)는 0.90% 하락한 9,743.25로 마감하며 반도체주와 서버·클라우드주 간 뚜렷한 흐름 차이를 나타냈다. 서학개미들의 SOXL 투자 손실률이 -11.7%를 기록하는 등 반도체 변동성이 확대되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kjdaily.com",
+        "title": "삼성전자 거래대금 1위 탈환…SK하이닉스 49.2%↓",
+        "description": "내년 1월 세계 최대 가전·정보기술(IT) 전시회인 CES 2027을 앞두고 피지컬 AI 관련 기대감이... 미국 뉴욕증시 의 기술주 강세와 국내 반도체 수출 호조 등이 투자심리에 긍정적으로 작용한 것으로 풀이된다....",
+        "url": "http://www.kjdaily.com/article.php?aid=1798243031696348276",
+        "original_url": "http://www.kjdaily.com/article.php?aid=1798243031696348276",
+        "published_at": "2026-12-26T08:58:00+09:00",
+        "id": "url:f7902e628be3d2d4d440",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "SK하이닉스의 거래대금이 49.2% 감소한 가운데 삼성전자가 거래대금 1위 자리를 탈환했다. 미국 기술주 강세와 국내 반도체 수출 호조가 투자심리에 호재로 작용한 것으로 분석된다. 아울러 내년 1월 개최되는 CES 2027을 앞두고 피지컬 AI 관련 기대감도 증시에 긍정적 영향을 미치고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wowtv.co.kr",
+        "title": "서학개미, 한주간 3천억 쓸어담았다...'무슨 종목이길래'",
+        "description": "뉴욕 증시 에서 앤트로픽은 24일(현지시간) 전 거래일보다 2.7% 오른 157.05달러 마감 했다. 종가 기준... 미국 나스닥 100'(1천244억원), 'TIGER 미국 S&P500'(1천28억원), 'KODEX MSCI KreaTR'(907억원) 등 순이다. 증시 ...",
+        "url": "https://n.news.naver.com/mnews/article/215/0001277546?sid=101",
+        "original_url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260009&t=NN",
+        "published_at": "2026-12-26T08:52:00+09:00",
+        "id": "url:c313b3737f4e5ce6887d",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "서학개미들이 한 주 동안 약 3천억 원 규모를 순매수한 가운데, AI 관련주인 앤트로픽은 24일 2.7% 오른 157.05달러에 장을 마감했다. 서학개미의 자금은 '미국 나스닥 100'(1,244억 원), 'TIGER 미국 S&P500'(1,028억 원), 'KODEX MSCI KreaTR'(907억 원) 등에 집중 유입됐다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Yahoo Finance",
+        "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+        "description": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFFIUFhyQ3RRUnpkbTNIYWNYMDlMbEVKZDF3UUxkdVJ2MHBRakdtMnVlQlBxaU9obmhLb2hVNFdMaGdwdTFDbDR6NlRLOU9wR1Z6b1oyVzk5eHBCZFAtTzgwbTRxbFUwNkNlMGp6c0phQ3RLcjdUd0tTSGNnTHlOSTF0MFVFSzgxWXBVa0o2eWpiSHNGbHJR?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFFIUFhyQ3RRUnpkbTNIYWNYMDlMbEVKZDF3UUxkdVJ2MHBRakdtMnVlQlBxaU9obmhLb2hVNFdMaGdwdTFDbDR6NlRLOU9wR1Z6b1oyVzk5eHBCZFAtTzgwbTRxbFUwNkNlMGp6c0phQ3RLcjdUd0tTSGNnTHlOSTF0MFVFSzgxWXBVa0o2eWpiSHNGbHJR?oc=5",
+        "published_at": "2026-12-25T08:48:01+09:00",
+        "id": "url:a87c15b419ece484be01",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 S&P 500 지수가 연말 랠리에 대한 기대감 속에 2주 연속 상승세를 기록했다. 시장에서는 SPCX, MRNA, ANT, BE, VKTX 등의 주요 종목이 집중 조명을 받고 있다. 투자자들이 연말 랠리를 준비함에 따라 해당 주요 주목 종목들의 향후 주가 향방이 시장의 관심사로 떠올랐다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -629,5 +704,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-26T08:33:05+09:00"
+  "news_synced_at": "2026-12-26T09:54:35+09:00"
 }
