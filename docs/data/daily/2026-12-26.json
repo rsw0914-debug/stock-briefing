@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T11:44:21+09:00",
+  "updated_at": "2026-12-26T15:49:51+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,9 +54,19 @@
   },
   "key_news": [
     {
-      "headline": "美 산타랠리 속 트럼프 대중 칩 규제 서명 예고에 반도체주 약세",
-      "summary": "뉴욕증시 3대 지수가 연말 산타랠리 기대감에 힘입어 일제히 상승 마감했다. 그러나 도널드 트럼프 미국 대통령의 첨단 AI 반도체 대중국 수출통제 법안 서명 예고 악재가 겹치면서 주요 반도체 관련 종목들은 지수 상승세와 달리 약세를 나타냈다.",
+      "headline": "뉴욕증시 산타랠리 기대감과 지수 상승",
+      "summary": "성탄절 전 거래일 뉴욕증시는 미·중 무역 휴전 연장 호재와 연말 산타랠리 기대감에 힘입어 S&P500과 다우지수 등 주요 지수가 상승 마감했다. 나스닥 지수도 상승세를 기록하며 투자 심리를 개선시켰으나, 연휴 앞두고 92시간의 거래 공백에 진입했다.",
       "impact_tag": "미국증시",
+      "source_title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연...",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=855255",
+      "press": "jemin.com",
+      "published_at": "2026-12-26T08:02:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "트럼프 반도체 수출통제법 서명 예고와 반도체주 약세",
+      "summary": "도널드 트럼프 미국 대통령이 첨단 AI 반도체의 대중국 수출 제한 법안에 서명할 것이라는 소식이 전해지며 뉴욕증시에서 반도체 종목들이 약세를 보였다. 이 악재로 인해 나스닥100 지수의 상승폭이 제한되었으며 국내 반도체주에도 경계감이 커지고 있다.",
+      "impact_tag": "반도체",
       "source_title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕...",
       "url": "https://n.news.naver.com/mnews/article/024/0000110592?sid=101",
       "press": "mk.co.kr",
@@ -64,43 +74,33 @@
       "session": "장전"
     },
     {
-      "headline": "앤트로픽 신형 AI 기대감에 상장 후 최고가…스페이스X 시총 추격",
-      "summary": "생성형 AI 클로드 신형 모델 활성화 기대감으로 앤트로픽 주가가 157.05달러로 오르며 상장 이후 최고가를 경신했다. 미 하원의 반도체 규제 통과 악재에도 불구하고 AI 소프트웨어 수요 모멘텀이 이어지며 스페이스X와의 시총 격차를 축소했다.",
-      "impact_tag": "강세섹터",
-      "source_title": "앤트로픽 상장 후 최고가 157달러… 스페이스X와 시총 격차 80억달러",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3460728",
-      "press": "newscj.com",
-      "published_at": "2026-12-25T23:24:00+09:00",
+      "headline": "앤트로픽 상장 후 최고가 경신과 서학개미 매수",
+      "summary": "AI 기업 앤트로픽이 대중국 반도체 규제에 따른 업종 약세를 딛고 2.7% 올라 상장 후 최고가를 기록했다. 클로드 신형 모델 활성화 기대감으로 시총이 급증한 가운데 서학개미들이 관련 기술주와 지수형 상품을 대거 순매수했다.",
+      "impact_tag": "특징주",
+      "source_title": "앤트로픽 주가 11.1% 급락 딛고 상장 후 최고가…스페이스X와 시총 격차...",
+      "url": "https://www.wikitree.co.kr/articles/1186470",
+      "press": "wikitree.co.kr",
+      "published_at": "2026-12-26T01:40:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "미래대응기금 첫날 기관 매수세 유입되며 코스피 0.97% 상승",
-      "summary": "미래대응기금 운용 첫날 자금 투입 효과에 힘입어 기관 매수세가 유입되며 코스피가 0.97% 상승했다. 미 증시의 반도체주 하락 악재 속에서도 기관 수급이 증시 하방을 받쳤으나 외국인의 대규모 매도 기조 지속은 여전히 부담 요인이다.",
-      "impact_tag": "수급",
-      "source_title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=333205",
-      "press": "thepublic.kr",
-      "published_at": "2026-12-26T07:48:00+09:00",
+      "headline": "내년 코스피 전망치 하향 및 외국인 수급 공백",
+      "summary": "증권가가 내년 코스피 전망치를 4300~9000선으로 낮추며 기대치를 조정했다. 외국인의 대규모 순매도와 연말 수급 공백 속에서 기관의 매수세가 하방을 지지했으나, 향후 외국인 수급 회복이 증시 향방을 결정할 핵심 변수로 꼽힌다.",
+      "impact_tag": "거시경제",
+      "source_title": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, 반도체·외국인 수급이 관건 - 잡포스트",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MSlNsaHRvbTlPQ1dVWUlScGJIZG5JX2xGbnVlUTBoRV9lMEZtSHpsQVZiWmJTVGw0TUs1NjVjODNUUk5hZ2g3dmhOcGpBRVB0OW50SjYxb011andHaHZZbFo0THh4WFpacVAxQ2JR0gFyQVVfeXFMTmw5cGtZVUdCeWpGXzkwRnAzT2JUZ0FyaGE3Y2tpd1g2TEhONEhDWVVsWjI4Ry1kWWgxRFlnWnotWTQwMGJCejR1bko2dExQOHdjdWFKc3RTd01zRHFrX3pBS3BKblBvb1BjLUhST1pfbGpB?oc=5",
+      "press": "잡포스트",
+      "published_at": "2026-12-26T14:54:29+09:00",
       "session": "장중"
     },
     {
-      "headline": "美 연준 금리 인상에 달러인덱스 상승…원화는 7.2% 평가절상",
-      "summary": "미 연준이 기준금리를 연 4.00~4.25%로 인상함에 따라 미 달러인덱스가 올해 7.9% 상승했다. 반면 원/달러 환율은 1,335.4원으로 작년 말 대비 103.6원 하락하며 글로벌 강달러 기조 속에서도 원화 가치가 상승하는 차별화 양상을 보였다.",
+      "headline": "파생상품 옵션 만기 종료와 비트코인 5만 달러 돌파",
+      "summary": "미국 증시의 파생상품 옵션 만기가 종료되면서 비트코인 시세가 5만 달러를 돌파하며 가상자산 시장이 반등했다. 미 10년물 국채금리 향방과 함께 연말 연휴 이후 위험자산의 가격 변동성에 시장의 이목이 집중되고 있다.",
       "impact_tag": "거시경제",
-      "source_title": "美 달러인덱스 올해 7.9% 상승…글로벌 강달러 속 원화 가치 7.8% 올라",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751664",
-      "press": "polinews.co.kr",
-      "published_at": "2026-12-25T13:32:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "앤트로픽 급등 속 서학개미 3천억 순매수…미 지수형 ETF에 집중",
-      "summary": "앤트로픽 주가 강세에 힘입어 서학개미들이 한 주 동안 약 3,000억 원 규모를 순매수했다. 개별 기술주뿐만 아니라 나스닥100과 S&P500 지수를 추종하는 주요 지수형 ETF 상품에도 대규모 자금이 지속 유입되는 모습을 보였다.",
-      "impact_tag": "수급",
-      "source_title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
-      "url": "https://n.news.naver.com/mnews/article/001/0016520723?sid=101",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-26T08:00:00+09:00",
+      "source_title": "[야간 브리핑] 옵션 만기 끝나자 비트코인 5만 달러 뚫었다",
+      "url": "http://coinreaders.com/281223",
+      "press": "coinreaders.com",
+      "published_at": "2026-12-25T20:56:00+09:00",
       "session": "장전"
     }
   ],
@@ -842,6 +842,36 @@
         "stage_badge": "장중",
         "ai_summary": "단일 종목 레버리지 ETF와 수급 주체 변화가 코스피의 하락 속도를 키운 원인으로 지목되었다. 상승장에서 개인 자금이 대거 유입된 반면 외국인은 대규모 매도세를 보였고 기관 매수세마저 줄어들며 시장 하방 압력이 가중되었다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "job-post.co.kr",
+        "title": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, ...",
+        "description": "■ 국민연금 국내 주식 허용범위 ±4%p… 기관 수급 에도 관심 집중 외국인 자금 이탈이 지속되는 가운데 국내 증시 의 주요 기관 투자자인 국민연금의 자산배분 정책 변화도 내년도 증시 의 변수로 떠오르고 있다....",
+        "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247905",
+        "original_url": "https://www.job-post.co.kr/news/articleView.html?idxno=247905",
+        "published_at": "2026-12-26T14:56:00+09:00",
+        "id": "url:ec3c89a9981fa6f3e258",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "증권가가 내년 코스피 목표치를 4,300~9,000선으로 제시하며 '1만피'에 대한 기대를 하향 조정했다. 지속적인 외국인 자금 이탈 속에서 국내 주식 허용범위를 ±4%p로 둔 국민연금의 자산배분 정책 변화가 증시의 핵심 변수로 부각되고 있다. 향후 기관 수급의 향방이 국내 증시 흐름을 좌우할 중요한 요소가 될 전망이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "잡포스트",
+        "title": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, 반도체·외국인 수급이 관건 - 잡포스트",
+        "description": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, 반도체·외국인 수급이 관건 잡포스트",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MSlNsaHRvbTlPQ1dVWUlScGJIZG5JX2xGbnVlUTBoRV9lMEZtSHpsQVZiWmJTVGw0TUs1NjVjODNUUk5hZ2g3dmhOcGpBRVB0OW50SjYxb011andHaHZZbFo0THh4WFpacVAxQ2JR0gFyQVVfeXFMTmw5cGtZVUdCeWpGXzkwRnAzT2JUZ0FyaGE3Y2tpd1g2TEhONEhDWVVsWjI4Ry1kWWgxRFlnWnotWTQwMGJCejR1bko2dExQOHdjdWFKc3RTd01zRHFrX3pBS3BKblBvb1BjLUhST1pfbGpB?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MSlNsaHRvbTlPQ1dVWUlScGJIZG5JX2xGbnVlUTBoRV9lMEZtSHpsQVZiWmJTVGw0TUs1NjVjODNUUk5hZ2g3dmhOcGpBRVB0OW50SjYxb011andHaHZZbFo0THh4WFpacVAxQ2JR0gFyQVVfeXFMTmw5cGtZVUdCeWpGXzkwRnAzT2JUZ0FyaGE3Y2tpd1g2TEhONEhDWVVsWjI4Ry1kWWgxRFlnWnotWTQwMGJCejR1bko2dExQOHdjdWFKc3RTd01zRHFrX3pBS3BKblBvb1BjLUhST1pfbGpB?oc=5",
+        "published_at": "2026-12-26T14:54:29+09:00",
+        "id": "url:87b9128d61c7eb8968a2",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "증권가는 내년 코스피 예상 범위를 4,300~9,000선으로 낮춰 잡으며 시장 기대치를 조정했다. 이번 증시 전망에서는 반도체 업황의 회복세와 외국인 수급 여건이 내년 증시 향방을 가를 핵심 관건으로 꼽혔다. 투자자 관점에서는 외국인 매수세 유입 및 반도체 주요 종목의 실적 모멘텀을 주시해야 한다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -855,5 +885,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-26T11:44:21+09:00"
+  "news_synced_at": "2026-12-26T15:49:51+09:00"
 }
