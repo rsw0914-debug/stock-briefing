@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T09:57:15+09:00",
+  "updated_at": "2026-12-27T10:55:31+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,28 +54,18 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시 3대 지수 상승 마감…연말 산타랠리 기대감",
-      "summary": "크리스마스 이브 조기 폐장 속에서 뉴욕증시 3대 지수가 일제히 상승하며 2주 연속 주간 상승세를 기록했다. 다우지수와 S&P500 등 주요 지수가 오름세를 보인 가운데, 거래량이 감소하는 연말 장세 속에서 산타랠리 지속 여부에 시장의 이목이 집중되고 있다.",
-      "impact_tag": "미국증시",
-      "source_title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
-      "url": "http://www.kjdaily.com/article.php?aid=1798329009696379276",
-      "press": "kjdaily.com",
-      "published_at": "2026-12-27T08:52:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "미·중 반도체 패권 경쟁 및 수출 규제 재점화 우려",
-      "summary": "미국 의회의 대중국 첨단 AI 반도체 수출통제 강화 추진으로 미·중 반도체 갈등이 재점화되었다. 글로벌 반도체 공급망 불확실성이 커지면서 국내 코스피 시장의 연말 랠리와 반도체 업종 주가에 큰 부담 요인으로 작용하고 있다.",
+      "headline": "미·중 반도체 규제 강화 속 삼성·SK 중국 공장 라이선스 만료 임박",
+      "summary": "미 상무부의 삼성전자·SK하이닉스 중국 공장 연간 라이선스 만료가 31일로 다가온 가운데 대중국 AI 칩 수출 통제 우려가 확산되고 있다. 반도체주 약세와 필라델피아 반도체 지수 하락이 코스피 연말 랠리의 걸림돌로 작용할 전망이다.",
       "impact_tag": "반도체",
-      "source_title": "미·중 반도체 갈등 재점화…코스피 연말 랠리 시험대",
-      "url": "https://www.kbmaeil.com/article/20261227500048",
-      "press": "kbmaeil.com",
-      "published_at": "2026-12-27T06:12:00+09:00",
+      "source_title": "삼성·SK 중국 공장, 법안 예외에도 31일 허가 만료",
+      "url": "http://coinreaders.com/281418",
+      "press": "coinreaders.com",
+      "published_at": "2026-12-27T10:28:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "12월 FOMC 의사록 공개 앞두고 금리·환율 변동성 확대",
-      "summary": "미 10년물 국채 금리가 5%대 진입하고 추가 금리 인상 확률이 반영된 가운데, 연준의 12월 FOMC 의사록 공개가 핵심 시험대로 부상했다. 원/달러 환율은 1,330원대에서 등락을 거듭하며 거시경제 변동성을 키우고 있다.",
+      "headline": "美 연준 FOMC 의사록 공개 앞두고 국채 금리 5%대 및 환율 변동성 주목",
+      "summary": "미 국채 10년물 금리가 5%대에 진입한 가운데 31일 연준의 12월 FOMC 의사록 공개가 연말 금융시장의 최대 변수로 떠올랐다. 금리 향방과 원·달러 환율 1,330원대 추이가 향후 국내외 증시와 통화정책 흐름을 결정할 전망이다.",
       "impact_tag": "거시경제",
       "source_title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대… FOMC 의사록이 시험대",
       "url": "http://coinreaders.com/281411",
@@ -84,18 +74,28 @@
       "session": "장전"
     },
     {
-      "headline": "코스피, 연말 배당락과 수급 공백 속 마지막 거래일 맞이",
-      "summary": "29일 배당락과 연말 폐장을 앞두고 국내 증시는 한산한 장세 속 수급 공백과 변동성 관리에 직면했다. 외국인의 12월 대규모 순매도 기조 속에서 배당과 관련된 수급 변화와 새해 반등 모멘텀에 투자자들의 관심이 쏠리고 있다.",
-      "impact_tag": "수급",
-      "source_title": "[ 증시 전망] 29일 배당락·30일 폐장...연말 수급 개선 기대",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502",
-      "press": "digitaltoday.co.kr",
-      "published_at": "2026-12-27T08:44:00+09:00",
+      "headline": "뉴욕증시 3대 지수 2주 연속 상승… 연말 산타랠리 기대감 고조",
+      "summary": "성탄절 연휴 전 단축 거래에서 다우, S&P500, 나스닥 등 뉴욕 3대 지수가 일제히 오르며 2주 연속 주간 상승세를 기록했다. 연말 산타랠리 기대감이 이어지는 가운데 아마존, 스페이스X 등 대형주 흐름에 관심이 쏠리고 있다.",
+      "impact_tag": "미국증시",
+      "source_title": "뉴욕 증시 산타랠리 시동…아마존·스페이스X·비자 주목",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98923",
+      "press": "thefairnews.co.kr",
+      "published_at": "2026-12-27T00:00:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "서학개미, SOXL 등 고변동성 반도체 레버리지 집중 매수",
-      "summary": "서학개미들이 반도체 3배 레버리지 ETF인 SOXL에 막대한 자금을 집중했으나 거시 불확실성과 하락세로 부진한 수익률을 기록했다. 대외 통상 압박과 금리 리스크 속에서 고변동성 상품 투자에 대한 경고등이 켜진 상태다.",
+      "headline": "사흘 남은 올해 증시… 29일 배당락 앞두고 외국인 수급 향방에 촉각",
+      "summary": "29일 배당락과 30일 증시 폐장을 앞두고 연말 외국인 매매 동향이 증시의 향방을 가를 핵심 관전 포인트로 떠올랐다. 환율 1,340원 하회 여부와 삼성전자 및 SK하이닉스에 대한 외국인 순매도세 완화가 연말 수급 개선의 관건이다.",
+      "impact_tag": "수급",
+      "source_title": "사흘 남은 올해 증시… 배당락 앞두고 외국인 수급에 쏠리는 눈",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214124?sid=101",
+      "press": "biz.chosun.com",
+      "published_at": "2026-12-27T09:57:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "서학개미 SOXL 31억 달러 매수에도 -11.7% 손실… 고변동성 경고",
+      "summary": "서학개미들이 반도체 3배 레버리지 ETF인 SOXL을 집중 매수했으나 -11.7%의 부진한 수익률을 기록했다. 미 10년물 국채 금리 상승과 반도체 규제 변수 속에 고변동성 상품에 투자한 서학개미들의 리스크 관리가 필요하다.",
       "impact_tag": "특징주",
       "source_title": "[서학개미 생존공식] SOXL에 31억 달러 쏠린 서학개미…수익률은 -11.7%",
       "url": "http://coinreaders.com/281412",
@@ -570,6 +570,36 @@
         "stage_badge": "장전",
         "ai_summary": "금리 인상 확률 83% 반영과 10년물 국채 금리 5%대 진입 속에서 FOMC 의사록 공개가 시장의 핵심 시험대로 부상했다. 서학개미들은 향후 5%대 금리와 1,300원대 환율의 향방을 결정할 이번 의사록 일정에 주목하고 있다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "삼성·SK 중국 공장, 법안 예외에도 31일 허가 만료",
+        "description": "SK하이닉스가 7월 나스닥 상장 때 미국 증권거래위원회(SEC)에 낸 투자설명서에 따르면, 미 상무부... 미국 증시 는 28일 성탄 연휴 뒤 첫 정규장을 열고, 31일에는 두 회사 중국 공장의 연간 라이선스가 만료된다. 법정...",
+        "url": "http://coinreaders.com/281418",
+        "original_url": "http://coinreaders.com/281418",
+        "published_at": "2026-12-27T10:28:00+09:00",
+        "id": "url:dc539a41aa09d8021781",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "삼성전자와 SK하이닉스 중국 공장에 대한 미 상무부의 연간 라이선스 허가가 오는 31일 만료를 앞두고 있다. SK하이닉스가 7월 미 SEC에 제출한 투자설명서 등 규제 이슈가 부각된 가운데, 성탄 연휴 이후 개장하는 미국 증시 일정과 맞물려 법안 예외 연장 여부에 투자자들의 관심이 집중되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.chosun.com",
+        "title": "사흘 남은 올해 증시… 배당락 앞두고 외국인 수급에 쏠리는 눈",
+        "description": "연방공개시장위원회( FOMC ) 의사록을 내놓는다. 이달 기준 금리 를 올린 양국 중앙은행이 추가 인상에 얼마나... 이경민 대신증권 연구원은 달러 대비 원화 환율 이 1340원 아래로 떨어지고 외국인의 삼성전자 매도세가...",
+        "url": "https://n.news.naver.com/mnews/article/366/0001214124?sid=101",
+        "original_url": "https://biz.chosun.com/stock/market_trend/2026/12/27/UIPN44KB3JFUHCBXUUA7RVDQJI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "published_at": "2026-12-27T09:57:00+09:00",
+        "id": "url:24cc59dc9a1767ed0287",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "올해 증시 마감을 사흘 앞두고 배당락과 미 연방공개시장위원회(FOMC) 의사록 발표를 앞둔 가운데 외국인 수급 향방에 눈길이 쏠리고 있다. 대신증권은 달러 대비 원화 환율의 1,340원 하회 여부와 외국인의 삼성전자 매도세 추이가 향후 증시 흐름의 핵심 변수가 될 것으로 분석했다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -584,5 +614,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-27T09:57:15+09:00"
+  "news_synced_at": "2026-12-27T10:55:31+09:00"
 }
