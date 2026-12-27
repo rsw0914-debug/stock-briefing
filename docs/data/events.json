@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T21:26:56+09:00",
-  "count": 154,
+  "updated_at": "2026-12-28T08:54:40+09:00",
+  "count": 163,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -986,6 +986,16 @@
       "origin": "antwiki"
     },
     {
+      "date": "2026-12-28",
+      "title": "미국 11월 상품 무역수지 및 도매재고 발표",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "미국의 11월 상품 무역수지와 도매재고 등 주요 경제지표가 발표된다.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551432?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-28-1b9c4fbf3938"
+    },
+    {
       "id": "ant-2026-12-28-35cf3f49e8f4",
       "date": "2026-12-28",
       "time": "",
@@ -1008,6 +1018,27 @@
       "origin": "antwiki"
     },
     {
+      "date": "2026-12-29",
+      "title": "미국 10월 대도시 주택가격지수 발표",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "미국의 10월 대도시 주택가격지수가 공개된다.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551432?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-29-cac1fd4b45c1"
+    },
+    {
+      "id": "ant-2026-12-29-478774afa463",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "글로벌테크놀로지 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "글로벌테크놀로지 락업해제 락업해제 10만 주 · 발행주식 0.51% 10만 주 · 발행주식 0.51%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_e95517542ebe1963aaf73cde0d4b81cf6d79e7947f29501f366e20f4b8581420?d=2026-12-29&t=486510",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2026-12-29-6e8f87bec41a",
       "date": "2026-12-29",
       "time": "",
@@ -1027,6 +1058,17 @@
       "importance": "medium",
       "description": "빅웨이브로보틱스 락업해제 락업해제 96만 주 · 발행주식 9.33% 96만 주 · 발행주식 9.33%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_bbb1e59933a4a8d49a85f1b9fa1a02df6c83b77608390b4c298489c17a60ade7?d=2026-12-29&t=0035S0",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2026-12-29-4984f792c13e",
+      "date": "2026-12-29",
+      "time": "",
+      "title": "세미파이브 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "세미파이브 락업해제 락업해제 313만 주 · 발행주식 9.20% 313만 주 · 발행주식 9.20%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_e320d148602deb456d3505c9fa310c6a3e6bf6db513cf4f2d07cad070e3383d8?d=2026-12-29&t=490470",
       "origin": "antwiki"
     },
     {
@@ -1105,6 +1147,16 @@
       "description": "티앤이코리아 락업해제 락업해제 147만 주 · 발행주식 12.97% 147만 주 · 발행주식 12.97%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_0dead66dba335eecb8f9f5b638b36c89d9a550adb92ea1dc293c4f4ea2983d90?d=2026-12-29&t=0053F0",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "미국 12월 FOMC 의사록 공개",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국 연방준비제도(Fed)의 12월 FOMC 회의 의사록이 공개되어 통화정책 향방을 가늠한다.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-30-fd9e2aa3b3c1"
     },
     {
       "id": "ant-2026-12-30-9e7f287a2d23",
@@ -1217,6 +1269,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "macro-2026-12-31-8d83aaa5af18",
+      "date": "2026-12-31",
+      "time": "04:00 KST",
+      "title": "미국 FOMC 의사록 공개",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "발표시각: 04:00 KST",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
       "id": "ant-2026-12-31-cd8a63a9f5c3",
       "date": "2026-12-31",
       "time": "",
@@ -1272,6 +1335,17 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2027-01-01-ba3a3ad22c31",
+      "date": "2027-01-01",
+      "time": "",
+      "title": "EU, 러시아산 LNG 기존 장기계약 수입금지 시행 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "EU, 러시아산 LNG 기존 장기계약 수입금지 시행 EU, 러시아산 LNG 기존 장기계약 수입금지 시행 정책/규제 이벤트 정책/규제 이벤트",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_d3642fb24e5478d6bccd5114?d=2027-01-01",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2027-01-01-8c4aab4fba67",
       "date": "2027-01-01",
       "time": "",
@@ -1279,6 +1353,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "국내 증시 휴장 · 신정 시장 전체 출처: 한국거래소 코스피·코스닥 정규장이 열리지 않습니다. 다음 거래일은 2027년 1월 4일(월)입니다.",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2027-01-01?d=2027-01-01",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-01-86450bf1c859",
+      "date": "2027-01-01",
+      "time": "",
+      "title": "국내 증시 휴장 · 신정 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "국내 증시 휴장 · 신정 국내 증시 휴장 · 신정 휴장일 휴장일",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_holiday_2027-01-01?d=2027-01-01",
       "origin": "antwiki"
     },
@@ -1294,13 +1379,24 @@
       "origin": "antwiki"
     },
     {
-      "id": "ant-2027-01-01-2c2835c16a82",
+      "id": "ant-2027-01-01-6e5b578cf711",
       "date": "2027-01-01",
       "time": "",
-      "title": "삼성전기, 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약",
+      "title": "미국, 캐나다산 자동차·부품·철강 50% 관세 인상 시행 내용 보기",
       "category": "주요 이벤트",
       "importance": "medium",
-      "description": "삼성전기 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 출처: hedgehara 삼성전기가 글로벌 클라우드 고객사와 AI 서버용 소형·고용량 MLCC 공급계약(4,540억원, 2027년 1년간) 체결",
+      "description": "미국, 캐나다산 자동차·부품·철강 50% 관세 인상 시행 미국, 캐나다산 자동차·부품·철강 50% 관세 인상 시행 정책/규제 이벤트 정책/규제 이벤트",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_92106a62924fd230660a3466?d=2027-01-01",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-01-1c7f59d30551",
+      "date": "2027-01-01",
+      "time": "",
+      "title": "삼성전기, 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "삼성전기 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 서비스/제품 출시 서비스/제품 출시",
       "url": "https://www.ant.wiki/schedule/event/schedevt_1c9f7c57644741849d15cdd3?d=2027-01-01&t=009150",
       "origin": "antwiki"
     },
