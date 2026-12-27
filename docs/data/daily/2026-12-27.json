@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T09:00:49+09:00",
+  "updated_at": "2026-12-27T09:57:15+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,53 +54,53 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 연준 의사록·대중 AI 규제 촉각…연말 랠리 시험대",
-      "summary": "뉴욕증시는 산타 랠리 기대감으로 2주 연속 상승했으나, 31일 공개될 FOMC 의사록과 미·중 반도체 수출 규제라는 대외 변수에 직면했다. 연말 거래량 감소 속에서 해당 이슈들이 향후 증시 방향성을 결정할 핵심 시험대가 될 전망이다.",
-      "impact_tag": "미국증시|거시경제|반도",
-      "source_title": "뉴욕증시 , 연준 의사록·대중 AI 칩 규제 촉각…연말 랠리 시험대",
-      "url": "https://www.betanews.net/article/view/beta202612270004",
-      "press": "betanews.net",
-      "published_at": "2026-12-27T08:16:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "코스피, 배당락 앞두고 수급 시험대…연말 변동성 관리 필요",
-      "summary": "29일 배당락과 30일 폐장을 앞둔 코스피는 외국인의 매도세 완화와 환율 안정세 속에서도 대외 악재로 인해 살얼음판 장세를 보이고 있다. 연말 수급 공백과 배당락에 따른 변동성 확대에 대비한 투자 전략이 요구된다.",
-      "impact_tag": "수급|정책|특징주",
-      "source_title": "올해 증시 남은 사흘…코스피, 배당락에 '수급 시험대'",
-      "url": "https://n.news.naver.com/mnews/article/421/0009365872?sid=101",
-      "press": "news1.kr",
-      "published_at": "2026-12-27T06:00:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "미·중 반도체 패권 경쟁 심화…국내 반도체주 투자 심리 위축",
-      "summary": "미 의회의 대중국 첨단 AI 반도체 수출통제 강화 움직임이 국내 증시의 핵심 변수로 부상했다. 삼성전자와 SK하이닉스 등 주요 반도체주에 대한 외국인 매도세가 이어지는 가운데, 글로벌 공급망 재편에 따른 불확실성이 커지고 있다.",
-      "impact_tag": "반도체|특징주|수급",
-      "source_title": "외국인은 삼성전자·SK하이닉스 팔았다…새해 코스피 반등 가를 중국의...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518050",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2026-12-27T08:34:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "연준 1월 금리 인상 가능성 시사…한국은행 통화정책 셈법 복잡",
-      "summary": "미 연준이 경기 둔화 우려에도 1월 추가 금리 인상을 추진할 가능성이 높아지며 한국은행의 통화정책 대응이 주목받고 있다. 31일 공개되는 FOMC 의사록을 통해 연준의 긴축 강도가 확인되면 국내 금리 및 환율 시장에 직접적인 영향을 미칠 것으로 보인다.",
-      "impact_tag": "거시경제|정책",
-      "source_title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431017?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-26T11:20:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "서학개미, 앤트로픽 등 AI 반도체 종목 집중 매수",
-      "summary": "미국 증시 내 AI 산업 성장성에 주목한 서학개미들이 앤트로픽과 세레브라스 시스템스 등 AI 반도체 관련주를 대거 순매수하고 있다. 다만 SOXL 등 고변동성 레버리지 상품에 대한 경고등이 켜지며 투자자들의 주의가 요구된다.",
-      "impact_tag": "미국증시|반도체|수급",
-      "source_title": "서학개미, 앤트로픽 순매수 1위…속슬 2위",
-      "url": "http://www.kjdaily.com/article.php?aid=1798297558696369276",
+      "headline": "뉴욕증시 3대 지수 상승 마감…연말 산타랠리 기대감",
+      "summary": "크리스마스 이브 조기 폐장 속에서 뉴욕증시 3대 지수가 일제히 상승하며 2주 연속 주간 상승세를 기록했다. 다우지수와 S&P500 등 주요 지수가 오름세를 보인 가운데, 거래량이 감소하는 연말 장세 속에서 산타랠리 지속 여부에 시장의 이목이 집중되고 있다.",
+      "impact_tag": "미국증시",
+      "source_title": "[이번주 증시 전망]연말 수급·반도체 규제 촉각",
+      "url": "http://www.kjdaily.com/article.php?aid=1798329009696379276",
       "press": "kjdaily.com",
-      "published_at": "2026-12-27T00:08:00+09:00",
+      "published_at": "2026-12-27T08:52:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "미·중 반도체 패권 경쟁 및 수출 규제 재점화 우려",
+      "summary": "미국 의회의 대중국 첨단 AI 반도체 수출통제 강화 추진으로 미·중 반도체 갈등이 재점화되었다. 글로벌 반도체 공급망 불확실성이 커지면서 국내 코스피 시장의 연말 랠리와 반도체 업종 주가에 큰 부담 요인으로 작용하고 있다.",
+      "impact_tag": "반도체",
+      "source_title": "미·중 반도체 갈등 재점화…코스피 연말 랠리 시험대",
+      "url": "https://www.kbmaeil.com/article/20261227500048",
+      "press": "kbmaeil.com",
+      "published_at": "2026-12-27T06:12:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "12월 FOMC 의사록 공개 앞두고 금리·환율 변동성 확대",
+      "summary": "미 10년물 국채 금리가 5%대 진입하고 추가 금리 인상 확률이 반영된 가운데, 연준의 12월 FOMC 의사록 공개가 핵심 시험대로 부상했다. 원/달러 환율은 1,330원대에서 등락을 거듭하며 거시경제 변동성을 키우고 있다.",
+      "impact_tag": "거시경제",
+      "source_title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대… FOMC 의사록이 시험대",
+      "url": "http://coinreaders.com/281411",
+      "press": "coinreaders.com",
+      "published_at": "2026-12-27T09:28:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "코스피, 연말 배당락과 수급 공백 속 마지막 거래일 맞이",
+      "summary": "29일 배당락과 연말 폐장을 앞두고 국내 증시는 한산한 장세 속 수급 공백과 변동성 관리에 직면했다. 외국인의 12월 대규모 순매도 기조 속에서 배당과 관련된 수급 변화와 새해 반등 모멘텀에 투자자들의 관심이 쏠리고 있다.",
+      "impact_tag": "수급",
+      "source_title": "[ 증시 전망] 29일 배당락·30일 폐장...연말 수급 개선 기대",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502",
+      "press": "digitaltoday.co.kr",
+      "published_at": "2026-12-27T08:44:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "서학개미, SOXL 등 고변동성 반도체 레버리지 집중 매수",
+      "summary": "서학개미들이 반도체 3배 레버리지 ETF인 SOXL에 막대한 자금을 집중했으나 거시 불확실성과 하락세로 부진한 수익률을 기록했다. 대외 통상 압박과 금리 리스크 속에서 고변동성 상품 투자에 대한 경고등이 켜진 상태다.",
+      "impact_tag": "특징주",
+      "source_title": "[서학개미 생존공식] SOXL에 31억 달러 쏠린 서학개미…수익률은 -11.7%",
+      "url": "http://coinreaders.com/281412",
+      "press": "coinreaders.com",
+      "published_at": "2026-12-27T09:28:00+09:00",
       "session": "장전"
     }
   ],
@@ -540,6 +540,36 @@
         "stage_badge": "장전",
         "ai_summary": "연방준비제도(Fed)가 주식 시장 투자자들에게 드문 경고 메시지를 전달했다. 역사적 데이터에 기반할 때 이러한 연준의 경고는 향후 2027년 시장에 특정한 영향을 미칠 수 있다는 분석이 제기된다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[서학개미 생존공식] SOXL에 31억 달러 쏠린 서학개미…수익률은 -11.7%",
+        "description": "환경이다. 금리 경로도 변수다. 연준은 12월 9일 연방공개시장위원회( FOMC )에서 12 대 0 만장일치로... 10년물 미 국채 금리 는 24일 5.04%, 원/달러 환율 은 1,333.29원이었다.미 증시는 주말 휴장이지만 24시간...",
+        "url": "http://coinreaders.com/281412",
+        "original_url": "http://coinreaders.com/281412",
+        "published_at": "2026-12-27T09:28:00+09:00",
+        "id": "url:5a64aefc89dfe4cf1baa",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "서학개미들이 반도체 레버리지 ETF인 SOXL에 31억 달러를 집중 매수했으나, -11.7%의 부진한 수익률을 기록했다. 미 10년물 국채 금리가 5.04%를 기록하고 원/달러 환율이 1,333원대를 나타내는 등 거시경제 변동성이 확대되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[서학개미 레이더] 인상 확률 83%·10년물 5%대… FOMC 의사록이 시험대",
+        "description": "연방공개시장위원회( FOMC ) 의사록이 떠올랐다. 애드미럴마켓(Admiral Markets) 등 해외 금융 매체의 주간... 해외 주식에 투자하는 서학개미에게 의사록은 5%대 금리 와 1,300원대 환율 의 방향을 가를 변수다.일정은...",
+        "url": "http://coinreaders.com/281411",
+        "original_url": "http://coinreaders.com/281411",
+        "published_at": "2026-12-27T09:28:00+09:00",
+        "id": "url:114b0fb635ed9e6ae49c",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "금리 인상 확률 83% 반영과 10년물 국채 금리 5%대 진입 속에서 FOMC 의사록 공개가 시장의 핵심 시험대로 부상했다. 서학개미들은 향후 5%대 금리와 1,300원대 환율의 향방을 결정할 이번 의사록 일정에 주목하고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -554,5 +584,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-27T09:00:49+09:00"
+  "news_synced_at": "2026-12-27T09:57:15+09:00"
 }
