@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T00:16:13+09:00",
+  "stages": {
+    "pre_market": {
+      "completed": false,
+      "updated_at": null
+    },
+    "midday": {
+      "completed": false,
+      "updated_at": null
+    },
+    "regular_close": {
+      "completed": false,
+      "updated_at": null
+    },
+    "after_market": {
+      "completed": false,
+      "updated_at": null
+    },
+    "final_close": {
+      "completed": false,
+      "updated_at": null
+    }
+  },
+  "market_status": {
+    "kr_open": true,
+    "kr_last_trading_date": "2026-12-28",
+    "holiday_notice": ""
+  },
+  "indices": {
+    "kospi200_night_futures": null,
+    "snapshots": [],
+    "updated_at": null
+  },
+  "us_stocks": {
+    "captured_at": null,
+    "m8": [],
+    "semiconductors": [],
+    "watchlist": []
+  },
+  "sectors": {
+    "captured_at": null,
+    "items": []
+  },
+  "kr_stocks": {
+    "midday_captured_at": null,
+    "regular_captured_at": null,
+    "after_market_captured_at": null,
+    "final_captured_at": null,
+    "strong_pool": [],
+    "top_value_pool": [],
+    "nxt_after_market": []
+  },
+  "key_news": [
+    {
+      "headline": "미국의 대중국 반도체 수출 규제 강화… 관련주 하방 압력",
+      "summary": "미국의 대중국 반도체 수출 규제 강화 여파로 어플라이드머티리얼즈 주가가 급락하는 등 반도체 장비 기업들에 실적 부담이 가중되고 있습니다. 이러한 미·중 반도체 갈등은 필라델피아 반도체 지수 및 국내 관련주의 주가 향방에 주요 하방 압력으로 작용하고 있습니다.",
+      "impact_tag": "반도체",
+      "source_title": "美 반도체 수출 규제 강화…어플라이드머티리얼즈 주가 9% 급락",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98980",
+      "press": "thefairnews.co.kr",
+      "published_at": "2026-12-28T00:00:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "12월 FOMC 의사록 공개 앞두고 통화정책 방향성에 촉각",
+      "summary": "뉴욕증시와 국내 금융시장은 연준의 추가 금리 인상 경로를 가늠할 12월 FOMC 의사록 공개를 주시하고 있습니다. 연준 위원들의 긴축 의지가 재확인될 경우 글로벌 증시와 환율 시장의 변동성이 확대될 가능성이 큽니다.",
+      "impact_tag": "거시경제",
+      "source_title": "[ 뉴욕증시 주간전망] 연준 의사록 31일 새벽 공개…지난주 외국인 1조9,...",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963",
+      "press": "thefairnews.co.kr",
+      "published_at": "2026-12-27T15:30:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "AI 주도 산타 랠리 지속 여부… 국내 수혜주 선별 접근 필요",
+      "summary": "미국 증시에서 AI 관련주가 산타 랠리를 주도하는 가운데, 새해에도 이러한 흐름이 이어질지 관심이 집중됩니다. 다만 일부 종목의 대규모 보호예수 해제와 불확실성 속에서 국내 반도체 및 전력기기 수혜주에 대한 선별적 접근이 요구됩니다.",
+      "impact_tag": "미국증시",
+      "source_title": "AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체·전력기기 수혜주...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2026-12-28T00:00:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "연말 외환시장, 14조 원 배당 및 신규 환율 기준 주목",
+      "summary": "원·달러 환율이 하락세를 보이는 가운데 연말 대규모 배당금 역송금과 14조 원 규모의 배당 이슈가 외환시장의 주요 변수로 작용하고 있습니다. 특히 올해 마지막 날에는 새로운 매매기준율인 시간가중평균 환율이 산출되며 외환시장에 새로운 변화를 가져올 전망입니다.",
+      "impact_tag": "수급",
+      "source_title": "[외환-주간] 송구영신(送舊迎新)…14조원 배당과 새 환율 의 기준",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451372",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-27T13:02:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "월가, AI 데이터센터 관련주를 내년 핵심 주도주로 주목",
+      "summary": "뉴욕 월가는 AI 투자 규모의 변동과 무관하게 수익 창출이 가능한 초대형 AI 데이터센터 관련 기업을 내년 주도주로 평가하고 있습니다. 이는 기존 M7과 반도체주를 대체할 핵심 대안으로 떠오르며 증시 자금 흐름에 큰 영향을 미칠 전망입니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "\" AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370098?sid=104",
+      "press": "hankyung.com",
+      "published_at": "2026-12-27T13:37:00+09:00",
+      "session": "장전"
+    }
+  ],
+  "news": {
+    "pre_market": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pinpointnews.co.kr",
+        "title": "AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체·전력기기 수혜주...",
+        "description": "지난주 다우존스30산업평균지수와 S&P500지수, 나스닥 지수는 모두 상승했다. 성탄절 전야까지 이틀 연속... 미국 증시 에 상장한 앤트로픽은 최근 사상 최고 종가를 기록했지만, 내년 1월 초 대규모 보호예수 해제를 앞두고...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055",
+        "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055",
+        "published_at": "2026-12-28T00:00:00+09:00",
+        "id": "url:6bda0f5ac8e1c89305b4",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시가 산타 랠리를 이어가는 가운데, AI 관련주가 시장을 주도하고 있습니다. 다만 앤트로픽 등 일부 종목의 대규모 보호예수 해제가 변수로 작용할 수 있어, 국내 반도체 및 전력기기 수혜주에 대한 선별적 접근이 필요합니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thefairnews.co.kr",
+        "title": "美 반도체 수출 규제 강화…어플라이드머티리얼즈 주가 9% 급락",
+        "description": "뉴욕증시 에서 전 거래일 대비 1.52% 하락한 297.52달러에 거래를 마쳤다. 지난 18일 종가와 비교하면 9.36% 하락했다. ◇ 중국 매출 93억달러…수출 규제 부담 확대 이번 수출 통제 법안에는 미국의 동맹국에도 반도체 ...",
+        "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98980",
+        "original_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98980",
+        "published_at": "2026-12-28T00:00:00+09:00",
+        "id": "url:d5ae60cd681fc6c8dc34",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 대중국 반도체 수출 규제 강화 여파로 어플라이드머티리얼즈 주가가 최근 9% 이상 급락했습니다. 동맹국까지 포함된 이번 통제 법안은 중국 매출 비중이 높은 반도체 장비 기업들에 상당한 실적 부담으로 작용할 전망입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thefairnews.co.kr",
+        "title": "알파벳, 엔비디아 대항마 TPU 공급 확대…2027년 성장동력 확보",
+        "description": "인공지능( AI ) 반도체 와 클라우드를 앞세워 2027년 성장 확대에 나선다. 26일(현지시간) 미국 금융매체 바차트와 로이터통신 등에 따르면 알파벳(GOOGL)은 지난 24일 뉴욕증시 에서 292.91달러에 거래를 마쳤다. 52주...",
+        "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98960",
+        "original_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98960",
+        "published_at": "2026-12-28T00:00:00+09:00",
+        "id": "url:e6963255036c904982a3",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "알파벳이 엔비디아의 대항마로 자체 AI 반도체인 TPU 공급을 확대하며 2027년까지의 성장 동력을 확보하고 있습니다. 클라우드 사업과 연계된 AI 인프라 강화 전략이 향후 주가 상승의 핵심 동력이 될 것으로 보입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thefairnews.co.kr",
+        "title": "마이크론, AI 메모리 공급 부족 2028년까지 전망…목표주가 1287달러",
+        "description": "최근 인공지능( AI ) 관련주 매도세로 52주 최고가 대비 약 39% 하락했지만, 메모리 반도체 수요 확대와 실적 개선에 힘입어 높은 연간 상승률을 유지하고 있다. 마이크론은 지난 24일 뉴욕증시 에서 전 거래일보다 1.41...",
+        "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98959",
+        "original_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98959",
+        "published_at": "2026-12-28T00:00:00+09:00",
+        "id": "url:e293d513f7445d890a0e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "마이크론은 AI 메모리 수요 급증으로 2028년까지 공급 부족이 지속될 것으로 전망했습니다. 최근 AI 관련주 조정으로 주가가 52주 최고가 대비 39% 하락했으나, 실적 개선 기대감에 힘입어 높은 목표주가를 유지하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[서학개미 레이더] 연말 4거래일 63% 올랐지만…최근 10년은 4승 6패",
+        "description": "86%), 나스닥 은 25,187.15(+0.63%)를 기록했다. 필라델피아 반도체지수는 9,743.25로 0.90% 내렸다. 미 10년물... 미국 증시 는 31일 목요일 16:00 ET에 정상 마감 하고, 채권시장은 14:00 ET 조기 마감 이 권고된 뒤 1월 1일...",
+        "url": "http://coinreaders.com/281462",
+        "original_url": "http://coinreaders.com/281462",
+        "published_at": "2026-12-27T20:58:00+09:00",
+        "id": "url:f44d962ca48cbf277bb2",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시가 연말 상승세를 보이고 있으나, 최근 10년간 연말 수익률은 4승 6패로 혼조세를 기록했습니다. 필라델피아 반도체 지수의 약세와 함께 연말 시장 마감 일정 및 채권 시장 변동성을 주의 깊게 살펴야 합니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "opinionnews.co.kr",
+        "title": "[이번주 환율 ] 1330원대로 내려온 환율 …연말 네고·배당금 역송금 주목",
+        "description": "사진=연합뉴스 지난주 달러·원 환율 은 미국의 추가 금리 인상 전망에 따른 강달러 기조에도 반도체 수출... 오는 30일 공개되는 미국 연방공개시장위원회( FOMC ) 의사록에서 연준의 연속 금리 인상 의지가 확인될 경우...",
+        "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148898",
+        "original_url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148898",
+        "published_at": "2026-12-27T19:06:00+09:00",
+        "id": "url:cbc82e3079c6073a6415",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "달러·원 환율이 1330원대로 하락했으나, 미국의 강달러 기조와 금리 인상 전망이 여전히 상존합니다. 오는 30일 공개될 FOMC 의사록에서 연준의 긴축 의지가 재확인될 경우 환율 변동성이 확대될 가능성이 큽니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "산경투데이",
+        "title": "뉴욕증시, 산타 랠리 지속될까…FOMC 의사록·AI 규제 변수 - 산경투데이",
+        "description": "뉴욕증시, 산타 랠리 지속될까…FOMC 의사록·AI 규제 변수 산경투데이",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkdlU2RV9HTy1IblJzQS1PNHh4NGdkQlg2b0tyVDNOR0QwbUlOeW5nR2t4WWRFeUVrRnEzZWlXTkZXT2MxSW9iRnc4U1pKaTFXYWZIQlJZZU13VHJkUElnazJCN1NiaVhqZ1ROVEJuZHDSAXRBVV95cUxNYzNJSE9ydEZ5aEpNM3NsWHRPdm1WTFhrcDE3V1g5Y09CbkZIMUE3eTZ3UHJickRkNF9TZTRUU1hTTFBiNktQZW1kanNLdXpaWWczZ3ZQNU9HYUtaSnhpNEc3eDlmN29rTnhKTEhna1QtNWlWLQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkdlU2RV9HTy1IblJzQS1PNHh4NGdkQlg2b0tyVDNOR0QwbUlOeW5nR2t4WWRFeUVrRnEzZWlXTkZXT2MxSW9iRnc4U1pKaTFXYWZIQlJZZU13VHJkUElnazJCN1NiaVhqZ1ROVEJuZHDSAXRBVV95cUxNYzNJSE9ydEZ5aEpNM3NsWHRPdm1WTFhrcDE3V1g5Y09CbkZIMUE3eTZ3UHJickRkNF9TZTRUU1hTTFBiNktQZW1kanNLdXpaWWczZ3ZQNU9HYUtaSnhpNEc3eDlmN29rTnhKTEhna1QtNWlWLQ?oc=5",
+        "published_at": "2026-12-27T18:56:42+09:00",
+        "id": "url:9233dc3ed100ac2bf042",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시의 산타 랠리 지속 여부가 시장의 주요 관심사입니다. 향후 FOMC 의사록 공개에 따른 통화정책 방향성과 미·중 간 AI 반도체 규제 이슈가 증시 향방을 결정할 핵심 변수로 작용할 전망입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "seoulfn.com",
+        "title": "[주간 환율 전망] 연말 수급에 갇힌 원화···美긴축·반도체 갈등 변수",
+        "description": "등으로 환율 이 1330원대 중후반까지 다시 올라온 상태다. 이번주 핵심 이벤트는 오는 30일(현지시간) 공개되는 연방공개시장위원회( FOMC ) 의사록이다. 이달 FOMC 에서 연방준비제도(Fed·연준)는 기준 금리 를 인상한 데 이어...",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=646901",
+        "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=646901",
+        "published_at": "2026-12-27T17:00:00+09:00",
+        "id": "url:cda1b20827c314591bab",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "원화 가치가 연말 수급 요인에 갇힌 가운데, 미국의 긴축 기조와 반도체 갈등이 환율의 주요 변수로 부상했습니다. 30일 공개되는 FOMC 의사록을 통해 연준의 향후 금리 인상 경로를 확인하는 것이 투자 전략 수립에 필수적입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[뉴욕환시-주간] 연말 모드 속 中에 촉각…반도체 보복하면 강달러 관측",
+        "description": "달러-엔 환율 일간 차트.출처: 연합인포맥스. 유로는 달러에 대해 10주 만에 처음으로 강해졌다. 다만... 12월 FOMC 점도표에서 내년 금리 전망치 18개 중 17개는 금리 인상을 점쳤다. 두 번은 9명, 세 번은 8명으로...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451377",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451377",
+        "published_at": "2026-12-27T16:22:00+09:00",
+        "id": "url:78fb46e344662721c968",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연말 시장은 중국의 반도체 보복 가능성과 강달러 기조에 촉각을 곤두세우고 있습니다. 12월 FOMC 점도표에서 다수의 위원이 추가 금리 인상을 시사한 만큼, 긴축 장기화 우려가 외환 시장의 변동성을 키울 것으로 보입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsian.co.kr",
+        "title": "[이번주 증시 ] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목'",
+        "description": "미국의 대중국 반도체 수출통제도 주요 변수다. 미국 의회가 중국의 첨단 인공지능( AI ) 반도체 접근을... 뉴욕증시 는 이날 주요 지수가 상승했지만, 반도체 주가 약세를 보이며 필라델피아 반도체 지수는 0.9% 하락했다....",
+        "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103911",
+        "original_url": "https://www.newsian.co.kr/news/articleView.html?idxno=103911",
+        "published_at": "2026-12-27T15:52:00+09:00",
+        "id": "url:cc34c9d0fe5e1c06f76c",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "올해 마지막 거래일을 앞두고 미·중 반도체 갈등과 배당락 이슈가 시장의 주요 변수로 떠올랐습니다. 특히 미국의 대중국 AI 반도체 수출 통제 강화가 필라델피아 반도체 지수 등 관련주에 하방 압력을 가하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thefairnews.co.kr",
+        "title": "[ 뉴욕증시 주간전망] 연준 의사록 31일 새벽 공개…지난주 외국인 1조9,...",
+        "description": "이번 주(12월 28일~1월 1일, 현지시간) 뉴욕증시 는 30일 공개되는 연방준비제도(연준)의 12월... 지난주 3대 지수는 반도체 수출 규제 법안과 높은 물가 지표에도 2주 연속 올랐다. S&P다우존스지수·나스닥 공식...",
+        "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963",
+        "original_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98963",
+        "published_at": "2026-12-27T15:30:00+09:00",
+        "id": "url:689411990a3bd0ba1f32",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시는 반도체 규제와 물가 지표에도 불구하고 2주 연속 상승세를 보였습니다. 이번 주는 30일 공개되는 12월 FOMC 의사록이 시장의 방향성을 결정할 핵심 이벤트가 될 것이며, 외국인 수급 변화에도 주목해야 합니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "coinreaders.com",
+        "title": "[서학개미 레이더] 中 11월 공업이익 4.9% ‘급제동’…컴퓨터·통신만 ...",
+        "description": "미 10년물 국채 금리 5.04%, 브렌트유 90.80달러, 원/달러 환율 1,333.29원(24일 기준) 속에 현지 시각 30일 공개되는 연방공개시장위원회( FOMC ) 의사록은 한국 시각 31일 오전 4시에 나온다.*면책 조항: 이 기사는 투자...",
+        "url": "http://coinreaders.com/281443",
+        "original_url": "http://coinreaders.com/281443",
+        "published_at": "2026-12-27T14:28:00+09:00",
+        "id": "url:fb1d0e21863aae358ed0",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "중국의 11월 공업이익이 4.9% 급감하며 경기 둔화 우려가 커진 가운데, 컴퓨터와 통신 분야만이 성장세를 유지했습니다. 31일 공개될 FOMC 의사록은 글로벌 금리 및 환율 시장에 큰 영향을 미칠 것으로 예상됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hankyung.com",
+        "title": "\" AI 투자 늘어도 줄어도 돈 번다\"…월가가 꼽은 내년 주도주",
+        "description": "뉴욕 월가에서 내년 증시 를 이끌 주도주로 초대형 인공지능( AI ) 데이터센터 업체를 뜻하는... 수년 전 미국 증시 를 주도한 ‘매그니피센트7(M7)’과 올해 초 폭발적인 상승세를 보이다가 기세가 꺾인 반도체 주를 대신할...",
+        "url": "https://n.news.naver.com/mnews/article/015/0005370098?sid=104",
+        "original_url": "https://www.hankyung.com/article/202612273876i",
+        "published_at": "2026-12-27T13:37:00+09:00",
+        "id": "url:918b1de565cb71a2f293",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕 월가가 내년 증시를 이끌 주도주로 초대형 인공지능(AI) 데이터센터 관련 기업을 주목하고 있다. 이는 과거 시장을 이끌던 '매그니피센트7(M7)'과 최근 기세가 꺾인 반도체주를 대체할 핵심 대안으로 평가받는다. AI 투자 규모의 변동과 무관하게 수익 창출이 가능하다는 점이 강점으로 꼽힌다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "m.skyedaily.com",
+        "title": "연말 금융시장, 美 추가긴축 가능성·韓 경기 회복세 주목",
+        "description": "미국 연방공개시장위원회( FOMC ) 의사록과 국내 주요 경제지표를 통해 새해 금융시장의 향방을 가늠할 수... 조정이 맞물리면서 경제 여건의 변화와 무관하게 주가와 금리 , 환율 의 변동성이 확대될 가능성도 있다.",
+        "url": "https://m.skyedaily.com/news_view.html?ID=316791",
+        "original_url": "https://m.skyedaily.com/news_view.html?ID=316791",
+        "published_at": "2026-12-27T13:30:00+09:00",
+        "id": "url:b8fda2c20bc5232fc20d",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연말 금융시장이 미 연방공개시장위원회(FOMC) 의사록과 국내 주요 경제지표 발표를 앞두고 향방을 모색하고 있다. 시장에서는 미국의 추가 긴축 가능성과 한국의 경기 회복세를 핵심 관전 포인트로 꼽는다. 포트폴리오 조정 시기와 맞물리면서 주가·금리·환율의 변동성이 확대될 수 있어 주의가 요구된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[외환-주간] 송구영신(送舊迎新)…14조원 배당과 새 환율 의 기준",
+        "description": "올해 마지막 날에는 새로운 매매기준율인 시간가중평균 환율 (TWAP)이 산출된다. 미국 연방공개시장위원회( FOMC ) 의사록과 국내 소비자물가도 공개돼 한미 중앙은행의 내년 추가 금리 인상 경로를 가늠할 수 있다. 지난...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451372",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451372",
+        "published_at": "2026-12-27T13:02:00+09:00",
+        "id": "url:d65025cae09d06d0250c",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "올해 마지막 날 새로운 매매기준율인 시간가중평균 환율(TWAP)이 산출되며 외환시장의 새로운 기준이 마련된다. 이와 함께 미 FOMC 의사록 및 국내 소비자물가지수가 공개되어 한미 중앙은행의 내년 추가 금리 인상 경로를 가늠하게 한다. 약 14조 원 규모의 배당 이슈도 환율 향방의 주요 변수다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "머스크, 추가 신청 아동에도 스페이스X 주식 2주씩…'가능한 한 빨리'",
+        "description": "나스닥 상장 종목 'SPCX'는 24일 155.15달러에 마감 해 두 주 가치가 310.30달러였으며, 미국 증시 는 28일 재개장한다. 포춘은 이 같은 규모를 21일 주가로 환산해 집계했다. 2026년 12월 31일까지 태어난 어린이가 2028년 말까지...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855455",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=855455",
+        "published_at": "2026-12-27T12:00:00+09:00",
+        "id": "url:9894e3658a7bd3b85c2a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "일론 머스크가 추가 신청 아동을 대상으로 스페이스X 주식 2주씩을 조속히 지급할 계획이다. 나스닥 상장 종목 'SPCX'의 24일 종가는 155.15달러로 2주 가치는 310.30달러에 달한다. 해당 지급안은 2026년 12월 31일까지 태어난 어린이를 대상으로 2028년 말까지 추진된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "chosun.com",
+        "title": "인간 감정에도 영향 받는 주가⋯ 올해 산타랠리 찾아올까?",
+        "description": "뉴욕 증시 의 경우 완전히 맑은 날의 연환산 수익률은 24.8%, 완전히 흐린 날은 8.7%였다. 뉴욕 의 하늘이 맑다고... 물론 AI · 반도체 에 대한 기대, 특정 종목 쏠림, 외국인 자금 이탈 등 여러 요인이 복합적으로 작용한 결과다....",
+        "url": "https://n.news.naver.com/mnews/article/023/0004017715?sid=101",
+        "original_url": "https://www.chosun.com/economy/weeklybiz/2026/12/21/KSP5RJY3RNHRJCIWFFD4F4HRII/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "published_at": "2026-12-27T11:57:00+09:00",
+        "id": "url:f3a526615ced04588ee0",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "주가가 날씨와 인간의 감정 등 심리적 요인에도 영향을 받으면서 올해 연말 산타랠리 성사 여부에 관심이 쏠린다. 뉴욕 증시 분석 결과 완전히 맑은 날의 연환산 수익률은 24.8%로 흐린 날(8.7%)을 크게 앞질렀다. 다만 실제 주가는 AI·반도체 기대감, 종목 쏠림, 외국인 자금 이탈 등 복합적 요인이 작용한 결과다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
+    "midday": [],
+    "regular_close": [],
+    "after_market_diff": [],
+    "final_diff": []
+  },
+  "sources": {
+    "pre_market": [],
+    "midday": [],
+    "regular_close": [],
+    "after_market_diff": [],
+    "final_diff": []
+  },
+  "news_synced_at": "2026-12-28T00:16:13+09:00"
+}
