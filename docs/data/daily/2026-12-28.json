@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T23:00:52+09:00",
+  "updated_at": "2026-12-28T23:57:08+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2966,18 +2966,18 @@
   },
   "key_news": [
     {
-      "headline": "미 반도체 규제 우려와 개인 매도에 코스피 2% 급락",
-      "summary": "미국의 대중국 반도체 수출통제 강화 우려와 개인투자자의 2조원대 대규모 순매도가 겹치며 코스피가 2.05% 하락한 5139.09로 마감했다. 삼성전자와 SK하이닉스 등 반도체 투톱이 동반 약세를 보인 반면, 코스닥은 강보합세로 장을 마쳤다.",
+      "headline": "미 반도체 수출통제 우려와 코스피 2%대 급락",
+      "summary": "미국의 대중국 반도체 수출통제 강화 우려와 개인의 대규모 순매도가 겹치며 코스피가 2.05% 급락해 5139선을 기록했습니다. 반도체 투톱인 삼성전자와 SK하이닉스가 동반 약세를 보인 반면, 코스닥은 강보합세로 마감하며 대조를 보였습니다.",
       "impact_tag": "반도체",
-      "source_title": "[ 마감시황 ] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
-      "press": "businesskorea.co.kr",
-      "published_at": "2026-12-28T17:54:00+09:00",
+      "source_title": "[ 마감시황 ] 코스피 2.05% 급락 5139.09···美반도체 수출통제 우려에 반...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751806",
+      "press": "polinews.co.kr",
+      "published_at": "2026-12-28T17:29:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "미군 쿠바 공격 발표에 다우·S&P500 선물 하락",
-      "summary": "도널드 트럼프의 미군 쿠바 공격 발표 여파로 미국 다우존스와 S&P 500 선물 지수가 일제히 하락했다. 지정학적 불안감이 고조되면서 미국 증시 전반의 투자 심리가 위축되고 변동성이 확대되는 모습이다.",
+      "headline": "미국의 쿠바 공습 발표에 따른 글로벌 증시 선물 하락",
+      "summary": "도널드 트럼프의 미군 쿠바 공격 발표로 지정학적 리스크가 고조되면서 다우존스와 S&P 500 선물 지수가 일제히 하락했습니다. 돌발적인 지정학적 불안감 확산이 글로벌 금융시장 전반의 투자 심리를 급격히 냉각시켰습니다.",
       "impact_tag": "미국증시",
       "source_title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaHo2NmxYdzdobjJXZDduLUhzS0RoMW9YYTltTXpfa2cxRlV4b0tBNWVraFY3Rm5VZXdfTHh0ZWRaWkU1STZ4SVlxTEM5M1NOeWgyWDNPMFZjeklKdm96cVBUYWdmMWd2aXdYQmxIYnpoT0lqcFdtZHVCeEprZ2pkdmI5SEc5RVhjbUlEcVBXS09VeC1mUDFqZWo4aWNBbkQwU0dQdHpXSzdrY2VfN19uUDFONlVKVThuUlRsQi1hUXFyOVctemRXX2lkbWNvOF9CVkFFT3FqMXVMMHRsWF9XLTJDdW02NUhqRUNWSFprLUJhZmtYeEVQNVpteGhGQQ?oc=5",
@@ -2986,8 +2986,8 @@
       "session": "장후"
     },
     {
-      "headline": "미·중 반도체 갈등 재점화에 희토류 관련주 급등",
-      "summary": "미·중 갈등과 미국의 대중 반도체 규제 우려가 재부각되면서 희토류 관련주가 강세 섹터로 부상하며 급등세를 나타냈다. 정책 뉴스에 따라 단기 변동성이 확대되는 양상을 보이고 있다.",
+      "headline": "미중 갈등 재점화에 따른 희토류 관련주 급등",
+      "summary": "미·중 갈등이 재점화되면서 희토류 및 핵심광물 관련주가 다시 한번 강한 급등세를 나타냈습니다. 향후 주가는 중국의 실제 수출제한 조치 여부와 미국의 반도체 통제법 발효에 따른 양국 대응에 따라 변동성이 클 전망입니다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 미중 갈등 재점화에 희토류 株 또 급등…정책 뉴스에 롤러코스...",
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10104",
@@ -2996,23 +2996,23 @@
       "session": "본장"
     },
     {
-      "headline": "미래대응기금 운용 개시…국내 증시 수급 버팀목 부상",
-      "summary": "미래대응기금의 여유자금 위탁운용이 개시되면서 국내 증시의 새로운 수급 버팀목으로 자리 잡았다. 외국인의 매도세 속에서도 기관이 자금을 받아내며 증시 하방 방어에 기여했다.",
+      "headline": "코스닥 시총 6위로 도약한 보안주와 개별 강세",
+      "summary": "잇따른 해킹 사고와 보안 수요 확대 기대감에 힘입어 안랩 등 사이버보안 및 양자암호 관련주가 급등하며 지수를 방어했습니다. 대형주 약세 속에서도 신사업 모멘텀이 부각된 종목들로 매수세가 강하게 유입되었습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 마감시황 ] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+      "press": "businesskorea.co.kr",
+      "published_at": "2026-12-28T17:54:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "기관·외국인 수급 유입 속 연말 수급 변동성 주의",
+      "summary": "외국인 매도세 속에서 기관이 대규모 자금을 받아내며 증시 하방을 방어했으나, 배당락일을 앞두고 차익거래 청산 매물 출회 가능성이 커졌습니다. 연말 폐장을 앞두고 수급 변동성 확대에 유의할 필요가 있습니다.",
       "impact_tag": "수급",
       "source_title": "“숨 막히는 코스피에 숨통” 외국인 팔 때 2.5조 사며 받아냈다…미래...",
       "url": "https://n.news.naver.com/mnews/article/016/0002742459?sid=101",
       "press": "biz.heraldcorp.com",
       "published_at": "2026-12-28T17:40:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "해킹 사고 여파 및 현대차 주가 4%대 하락 마감",
-      "summary": "차익실현 매물과 4분기 실적 우려가 겹치며 현대차 주가가 4%대 하락한 반면, 잇따른 해킹 사고 등의 이슈로 사이버보안 및 관련 보안주에는 매수세가 유입되었다. 연말 배당락을 앞두고 업종별 차별화 장세가 전개됐다.",
-      "impact_tag": "특징주",
-      "source_title": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455439",
-      "press": "businesspost.co.kr",
-      "published_at": "2026-12-28T16:32:00+09:00",
       "session": "본장"
     }
   ],
@@ -5470,6 +5470,21 @@
         "stage_badge": "장후 신규",
         "ai_summary": "반도체 대장주인 엔비디아와 마이크론이 프리마켓에서 하락하며 기술주 전반에 약세 압력을 가하고 있습니다. 반면, USA Rare Earth는 상승세를 기록하며 희토류 관련 섹터에 대한 시장의 차별화된 관심을 반영하고 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "CBS News",
+        "title": "Stock futures sink after U.S. airstrikes against Cuba - CBS News",
+        "description": "Stock futures sink after U.S. airstrikes against Cuba CBS News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+        "published_at": "2026-12-28T22:50:03+09:00",
+        "id": "url:0befd98480b6e83d4cf2",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국의 쿠바 공습 여파로 주식 선물 지수가 급락세를 보였습니다. 지정학적 리스크가 갑작스럽게 고조되면서 금융 시장 전반의 투자 심리가 급격히 냉각된 영향입니다. 당분간 지정학적 정세 불안에 따른 증시 변동성 확대에 주의가 필요합니다.",
+        "summary_mode": "gemini_batch"
       }
     ]
   },
@@ -5537,5 +5552,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-28T23:00:52+09:00"
+  "news_synced_at": "2026-12-28T23:57:08+09:00"
 }
