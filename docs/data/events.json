@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T21:07:28+09:00",
-  "count": 164,
+  "updated_at": "2026-12-28T21:39:29+09:00",
+  "count": 165,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1000,7 +1000,7 @@
       "title": "미국 11월 상품 무역수지 및 도매재고 발표",
       "category": "거시지표",
       "importance": "medium",
-      "description": "미국의 11월 상품 무역수지와 도매재고 등 주요 경제지표가 발표된다.",
+      "description": "미국의 11월 상품 무역수지 속보치 및 도·소매 재고 지표 발표",
       "url": "https://n.news.naver.com/mnews/article/374/0000551432?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-28-1b9c4fbf3938"
@@ -1026,6 +1026,16 @@
       "description": "엔키화이트햇 락업해제 락업해제 36만 주 · 발행주식 3.44% 36만 주 · 발행주식 3.44%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_b1a49d3ae740903ebb7d07a0cc0d47fea0792c23eaa0e6d76ebf0c6cd219bad1?d=2026-12-28&t=0091L0",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "한국 대주주 양도세 기준일",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "국내 주식 시장 대주주 양도소득세 과세 기준일 도래",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551432?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-28-471f9314ee3c"
     },
     {
       "date": "2026-12-29",
@@ -1163,7 +1173,7 @@
       "title": "미국 12월 FOMC 의사록 공개",
       "category": "거시지표",
       "importance": "high",
-      "description": "미국 연방준비제도(Fed)의 12월 FOMC 정례회의 의사록이 공개된다.",
+      "description": "연방준비제도(Fed)의 12월 FOMC 회의 의사록 공개",
       "url": "https://n.news.naver.com/mnews/article/374/0000551707?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-30-fd9e2aa3b3c1"

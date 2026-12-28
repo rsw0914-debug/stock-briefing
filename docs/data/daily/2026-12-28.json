@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T21:06:53+09:00",
+  "updated_at": "2026-12-28T21:39:22+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -20,7 +20,7 @@
     },
     "final_close": {
       "completed": true,
-      "updated_at": "2026-12-28T21:01:11+09:00"
+      "updated_at": "2026-12-28T21:35:05+09:00"
     }
   },
   "market_status": {
@@ -49,9 +49,9 @@
         "symbol": "NQ=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 27980.25,
-        "change": -292.25,
-        "change_pct": -1.03,
+        "close": 27963.0,
+        "change": -309.5,
+        "change_pct": -1.09,
         "trade_date": "2026-12-28"
       },
       {
@@ -60,9 +60,9 @@
         "symbol": "ES=F",
         "market": "US_FUT",
         "unit": "pt",
-        "close": 7453.0,
-        "change": -41.25,
-        "change_pct": -0.55,
+        "close": 7449.25,
+        "change": -45.0,
+        "change_pct": -0.6,
         "trade_date": "2026-12-28"
       },
       {
@@ -137,8 +137,8 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1339.76,
-        "change": 3.51,
+        "close": 1339.74,
+        "change": 3.49,
         "change_pct": 0.26,
         "trade_date": "2026-12-28"
       },
@@ -148,9 +148,9 @@
         "symbol": "DX-Y.NYB",
         "market": "FX",
         "unit": "pt",
-        "close": 106.39,
-        "change": 0.33,
-        "change_pct": 0.31,
+        "close": 106.41,
+        "change": 0.35,
+        "change_pct": 0.33,
         "trade_date": "2026-12-28"
       },
       {
@@ -159,9 +159,9 @@
         "symbol": "CL=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 81.24,
-        "change": 0.31,
-        "change_pct": 0.38,
+        "close": 81.05,
+        "change": 0.12,
+        "change_pct": 0.15,
         "trade_date": "2026-12-28"
       },
       {
@@ -170,13 +170,13 @@
         "symbol": "GC=F",
         "market": "CMDTY",
         "unit": "$",
-        "close": 3612.7,
-        "change": -34.0,
-        "change_pct": -0.93,
+        "close": 3609.7,
+        "change": -37.0,
+        "change_pct": -1.01,
         "trade_date": "2026-12-28"
       }
     ],
-    "updated_at": "2026-12-28T21:01:13+09:00"
+    "updated_at": "2026-12-28T21:35:07+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-28T08:52:41+09:00",
@@ -472,27 +472,37 @@
     ]
   },
   "sectors": {
-    "captured_at": "2026-12-28T21:03:45+09:00",
+    "captured_at": "2026-12-28T21:36:37+09:00",
     "min_trading_value_eok": 300,
     "score_log_exponent": 2.0,
     "items": [
       {
         "rank": 1,
         "theme_no": null,
-        "name": "보안·양자내성암호",
-        "change_pct": 12.17,
-        "filtered_avg_change_pct": 12.17,
-        "filtered_trading_value": 13561.6,
-        "composite_score": 207.815,
+        "name": "사이버보안·양자암호",
+        "change_pct": 14.71,
+        "filtered_avg_change_pct": 14.71,
+        "filtered_trading_value": 15934.1,
+        "composite_score": 259.772,
         "min_trading_value_eok": 300,
-        "filtered_stock_count": 6,
-        "total_count": 6,
-        "rise_count": 6,
+        "filtered_stock_count": 7,
+        "total_count": 7,
+        "rise_count": 7,
         "fall_count": 0,
         "steady_count": 0,
-        "url": "https://stock.naver.com/domestic/stock/0015S0/total",
-        "ai_summary": "해킹 위협 증가에 따른 보안 수요 확대와 양자내성암호 신사업 기대감이 맞물리며 관련주가 동반 강세임.",
+        "url": "https://stock.naver.com/domestic/stock/0158J0/total",
+        "ai_summary": "AI 플랫폼 도입 및 양자내성암호 적용 등 신사업 추진과 보안 수요 확대 기대감에 급등했다.",
         "stocks": [
+          {
+            "code": "0158J0",
+            "name": "제논",
+            "market": "KOSDAQ",
+            "price": 29700,
+            "change_pct": 29.98,
+            "trading_value_eok": 2372.5,
+            "market_cap_eok": 4127.4,
+            "url": "https://stock.naver.com/domestic/stock/0158J0/total"
+          },
           {
             "code": "0015S0",
             "name": "페스카로",
@@ -563,17 +573,17 @@
             "is_carryover": false
           },
           {
+            "title": "[주식마감] '양자내성암호 기반 신사업 기대' 제논 상한가… 한국첨단솔...",
+            "url": "https://www.ggilbo.com/news/articleView.html?idxno=1202054",
+            "published_at": "2026-12-28T19:40:00+09:00",
+            "source": "ggilbo.com",
+            "is_carryover": false
+          },
+          {
             "title": "안랩 주가 38만원대 급등, 12월 116% 상승 이유…보안 수요 확대·안철수...",
             "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311801",
             "published_at": "2026-12-28T13:26:00+09:00",
             "source": "topstarnews.net",
-            "is_carryover": false
-          },
-          {
-            "title": "잇단 해킹에 몸값 3배 뛴 안랩 …코스닥 시총 6위로 '껑충'[stock&톡]",
-            "url": "https://www.newsway.co.kr/news/view?ud=2026122816084400467",
-            "published_at": "2026-12-28T17:40:00+09:00",
-            "source": "newsway.co.kr",
             "is_carryover": false
           }
         ]
@@ -593,7 +603,7 @@
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/229640/total",
-        "ai_summary": "미·중 반도체 및 희토류 갈등 우려가 재점화되면서 관련 공급망 및 희귀금속 테마주가 급등세를 보임.",
+        "ai_summary": "미국의 대중 반도체 규제와 중국의 희토류 보복 우려가 재부각되며 수혜 기대감에 상승했다.",
         "stocks": [
           {
             "code": "229640",
@@ -626,17 +636,17 @@
             "is_carryover": false
           },
           {
-            "title": "[특징주] 외국인 'KBI동양철관·나노엔텍', 기관 'LS에코에너지·쓰리빌...",
-            "url": "https://www.newstnt.com/news/articleView.html?idxno=735963",
-            "published_at": "2026-12-28T11:40:00+09:00",
-            "source": "newstnt.com",
-            "is_carryover": false
-          },
-          {
             "title": "유니온 23.3%·LS에코에너지 19.3%↑…희토류주 강세",
             "url": "http://www.kjdaily.com/article.php?aid=1798429125696501276",
             "published_at": "2026-12-28T12:56:00+09:00",
             "source": "kjdaily.com",
+            "is_carryover": false
+          },
+          {
+            "title": "[특징주] 외국인 'KBI동양철관·나노엔텍', 기관 'LS에코에너지·쓰리빌...",
+            "url": "https://www.newstnt.com/news/articleView.html?idxno=735963",
+            "published_at": "2026-12-28T11:40:00+09:00",
+            "source": "newstnt.com",
             "is_carryover": false
           }
         ]
@@ -644,91 +654,19 @@
       {
         "rank": 3,
         "theme_no": null,
-        "name": "신규상장·제조AI",
-        "change_pct": 14.41,
-        "filtered_avg_change_pct": 14.41,
-        "filtered_trading_value": 5247.9,
-        "composite_score": 199.41,
+        "name": "유전체 분석·암백신",
+        "change_pct": 20.88,
+        "filtered_avg_change_pct": 20.88,
+        "filtered_trading_value": 979.5,
+        "composite_score": 186.795,
         "min_trading_value_eok": 300,
-        "filtered_stock_count": 3,
-        "total_count": 3,
-        "rise_count": 3,
-        "fall_count": 0,
-        "steady_count": 0,
-        "url": "https://stock.naver.com/domestic/stock/0158J0/total",
-        "ai_summary": "2026년 하반기 신규상장 종목군과 제조 AI 솔루션 기술을 보유한 기업들에 매수세가 유입되며 강세를 기록함.",
-        "stocks": [
-          {
-            "code": "0158J0",
-            "name": "제논",
-            "market": "KOSDAQ",
-            "price": 29700,
-            "change_pct": 29.98,
-            "trading_value_eok": 2372.5,
-            "market_cap_eok": 4127.4,
-            "url": "https://stock.naver.com/domestic/stock/0158J0/total"
-          },
-          {
-            "code": "480200",
-            "name": "인터엑스",
-            "market": "KOSDAQ",
-            "price": 11550,
-            "change_pct": 6.94,
-            "trading_value_eok": 1743.7,
-            "market_cap_eok": 1612.2,
-            "url": "https://stock.naver.com/domestic/stock/480200/total"
-          },
-          {
-            "code": "0012G0",
-            "name": "다비오",
-            "market": "KOSDAQ",
-            "price": 14310,
-            "change_pct": 6.32,
-            "trading_value_eok": 1131.7,
-            "market_cap_eok": 1202.2,
-            "url": "https://stock.naver.com/domestic/stock/0012G0/total"
-          }
-        ],
-        "related_news": [
-          {
-            "title": "[특징주] 인터엑스 , 새내기주 매수세 유입에 급등…제조 AX 솔루션 기술...",
-            "url": "https://www.widedaily.com/news/articleView.html?idxno=306955",
-            "published_at": "2026-12-28T14:16:00+09:00",
-            "source": "widedaily.com",
-            "is_carryover": false
-          },
-          {
-            "title": "[주식마감] '양자내성암호 기반 신사업 기대' 제논 상한가… 한국첨단솔...",
-            "url": "https://www.ggilbo.com/news/articleView.html?idxno=1202054",
-            "published_at": "2026-12-28T19:40:00+09:00",
-            "source": "ggilbo.com",
-            "is_carryover": false
-          },
-          {
-            "title": "제논 상장 후 주가 상승…FI 투자금 회수 '청신호'",
-            "url": "https://www.topdaily.kr/articles/113669",
-            "published_at": "2026-12-28T17:04:00+09:00",
-            "source": "topdaily.kr",
-            "is_carryover": false
-          }
-        ]
-      },
-      {
-        "rank": 4,
-        "theme_no": null,
-        "name": "바이오·의료AI",
-        "change_pct": 11.31,
-        "filtered_avg_change_pct": 11.31,
-        "filtered_trading_value": 6458.3,
-        "composite_score": 164.187,
-        "min_trading_value_eok": 300,
-        "filtered_stock_count": 9,
-        "total_count": 9,
-        "rise_count": 9,
+        "filtered_stock_count": 2,
+        "total_count": 2,
+        "rise_count": 2,
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/038290/total",
-        "ai_summary": "모더나 암백신 협력 기대감 및 이집트 유방암 검진사업 수주 등 바이오 섹터 전반의 호재가 주가를 견인함.",
+        "ai_summary": "미국 모더나의 암백신 상용화 수혜 기대감과 세포 분석 전처리 장비 사업 모멘텀에 급등했다.",
         "stocks": [
           {
             "code": "038290",
@@ -749,7 +687,50 @@
             "trading_value_eok": 335.6,
             "market_cap_eok": 11105.6,
             "url": "https://stock.naver.com/domestic/stock/445680/total"
+          }
+        ],
+        "group_size_tag": "small",
+        "related_news": [
+          {
+            "title": "[ 특징주 ] 마크로젠, 美 모더나 암백신 상용화 기대감에 27% 급등",
+            "url": "https://www.ajunews.com/view/20261228144316045",
+            "published_at": "2026-12-28T14:50:00+09:00",
+            "source": "ajunews.com",
+            "is_carryover": false
           },
+          {
+            "title": "마크로젠 주가 27% 급등·52주 신고가…소마젠 강세, 모더나 거래 관계 ...",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311866",
+            "published_at": "2026-12-28T14:32:00+09:00",
+            "source": "topstarnews.net",
+            "is_carryover": false
+          },
+          {
+            "title": "큐리옥스바이오시스템즈 6만6700원…세포 분석 전처리 장비 사업",
+            "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248132",
+            "published_at": "2026-12-28T14:30:00+09:00",
+            "source": "job-post.co.kr",
+            "is_carryover": false
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "theme_no": null,
+        "name": "의료 AI·디지털 헬스케어",
+        "change_pct": 11.2,
+        "filtered_avg_change_pct": 11.2,
+        "filtered_trading_value": 1872.2,
+        "composite_score": 119.933,
+        "min_trading_value_eok": 300,
+        "filtered_stock_count": 3,
+        "total_count": 3,
+        "rise_count": 3,
+        "fall_count": 0,
+        "steady_count": 0,
+        "url": "https://stock.naver.com/domestic/stock/0088M0/total",
+        "ai_summary": "해외 국가 검진 사업 수주와 의료 AI 솔루션 유료화, 웨어러블 환자감시장치 실증 소식에 강세다.",
+        "stocks": [
           {
             "code": "0088M0",
             "name": "메쥬",
@@ -759,16 +740,6 @@
             "trading_value_eok": 375.2,
             "market_cap_eok": 1848.5,
             "url": "https://stock.naver.com/domestic/stock/0088M0/total"
-          },
-          {
-            "code": "468530",
-            "name": "프로티나",
-            "market": "KOSDAQ",
-            "price": 106800,
-            "change_pct": 11.95,
-            "trading_value_eok": 727.0,
-            "market_cap_eok": 11860.3,
-            "url": "https://stock.naver.com/domestic/stock/468530/total"
           },
           {
             "code": "032620",
@@ -789,46 +760,9 @@
             "trading_value_eok": 459.9,
             "market_cap_eok": 11124.0,
             "url": "https://stock.naver.com/domestic/stock/328130/total"
-          },
-          {
-            "code": "0126Z0",
-            "name": "삼성에피스홀딩스",
-            "market": "KOSPI",
-            "price": 444000,
-            "change_pct": 7.9,
-            "trading_value_eok": 843.2,
-            "market_cap_eok": 110480.7,
-            "url": "https://stock.naver.com/domestic/stock/0126Z0/total"
-          },
-          {
-            "code": "068270",
-            "name": "셀트리온",
-            "market": "KOSPI",
-            "price": 219500,
-            "change_pct": 3.54,
-            "trading_value_eok": 1694.8,
-            "market_cap_eok": 509523.6,
-            "url": "https://stock.naver.com/domestic/stock/068270/total"
-          },
-          {
-            "code": "000250",
-            "name": "삼천당제약",
-            "market": "KOSDAQ",
-            "price": 192300,
-            "change_pct": 3.0,
-            "trading_value_eok": 341.6,
-            "market_cap_eok": 45108.7,
-            "url": "https://stock.naver.com/domestic/stock/000250/total"
           }
         ],
         "related_news": [
-          {
-            "title": "[ 특징주 ] 마크로젠, 美 모더나 암백신 상용화 기대감에 27% 급등",
-            "url": "https://www.ajunews.com/view/20261228144316045",
-            "published_at": "2026-12-28T14:50:00+09:00",
-            "source": "ajunews.com",
-            "is_carryover": false
-          },
           {
             "title": "[특징주] 루닛, 이집트 국가 유방암 검진사업 수주 소식에 10%대 급등",
             "url": "https://www.widedaily.com/news/articleView.html?idxno=306956",
@@ -837,10 +771,17 @@
             "is_carryover": false
           },
           {
-            "title": "[ 특징주 ] 마크로젠, 생명과학도구 테마 매수세 유입에 급등…유전체 분...",
-            "url": "https://www.widedaily.com/news/articleView.html?idxno=306944",
-            "published_at": "2026-12-28T10:24:00+09:00",
-            "source": "widedaily.com",
+            "title": "GC메디아이 주가 14% 급등·52주 신고가…거래량 52배, 의사랑 AI 유료화...",
+            "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311898",
+            "published_at": "2026-12-28T15:16:00+09:00",
+            "source": "topstarnews.net",
+            "is_carryover": false
+          },
+          {
+            "title": "이집트 여성 2800만 명 대상 유방암 검진사업에 국산 AI… 루닛 , 공급사 ...",
+            "url": "https://www.aitimes.kr/news/articleView.html?idxno=43453",
+            "published_at": "2026-12-28T17:52:00+09:00",
+            "source": "aitimes.kr",
             "is_carryover": false
           }
         ]
@@ -848,7 +789,7 @@
       {
         "rank": 5,
         "theme_no": null,
-        "name": "로봇·피지컬AI",
+        "name": "지능형 로봇·휴머노이드",
         "change_pct": 8.6,
         "filtered_avg_change_pct": 8.6,
         "filtered_trading_value": 3519.3,
@@ -860,7 +801,7 @@
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/060720/total",
-        "ai_summary": "CES 2027 휴머노이드 기대감과 피지컬 AI 기술 적용 확산에 따라 로봇 관련주로 매수세가 집중됨.",
+        "ai_summary": "CES 2027을 앞두고 휴머노이드 및 피지컬 AI 시장 성장에 대한 기대감이 부각되며 급등했다.",
         "stocks": [
           {
             "code": "060720",
@@ -902,17 +843,17 @@
             "is_carryover": false
           },
           {
-            "title": "코스닥 '강보합'...삼천당제약·로보티즈·안랩·KH바텍 '급등'",
-            "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174383",
-            "published_at": "2026-12-28T16:34:00+09:00",
-            "source": "choicenews.co.kr",
-            "is_carryover": false
-          },
-          {
             "title": "CES 2027 앞두고 로봇 주 강세…KH바텍 21% 급등[핫종목]",
             "url": "https://n.news.naver.com/mnews/article/421/0009367349?sid=101",
             "published_at": "2026-12-28T10:01:00+09:00",
             "source": "news1.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "[코스닥 기관] 로보티즈·레인보우로보틱스 폭풍 매수…로봇주에 베팅",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518424",
+            "published_at": "2026-12-28T16:08:00+09:00",
+            "source": "pinpointnews.co.kr",
             "is_carryover": false
           }
         ]
@@ -920,19 +861,72 @@
       {
         "rank": 6,
         "theme_no": null,
-        "name": "에너지·화학",
-        "change_pct": 9.96,
-        "filtered_avg_change_pct": 9.96,
-        "filtered_trading_value": 1495.9,
-        "composite_score": 100.397,
+        "name": "항체 분석·개별 바이오",
+        "change_pct": 11.95,
+        "filtered_avg_change_pct": 11.95,
+        "filtered_trading_value": 727.0,
+        "composite_score": 97.851,
         "min_trading_value_eok": 300,
-        "filtered_stock_count": 3,
-        "total_count": 3,
-        "rise_count": 3,
+        "filtered_stock_count": 1,
+        "total_count": 1,
+        "rise_count": 1,
+        "fall_count": 0,
+        "steady_count": 0,
+        "url": "https://stock.naver.com/domestic/stock/468530/total",
+        "ai_summary": "AI 설계 항체 검증 사업 첫 계약 체결 등 독자적 기술 모멘텀이 부각되며 매수세가 유입됐다.",
+        "stocks": [
+          {
+            "code": "468530",
+            "name": "프로티나",
+            "market": "KOSDAQ",
+            "price": 106800,
+            "change_pct": 11.95,
+            "trading_value_eok": 727.0,
+            "market_cap_eok": 11860.3,
+            "url": "https://stock.naver.com/domestic/stock/468530/total"
+          }
+        ],
+        "group_size_tag": "single",
+        "related_news": [
+          {
+            "title": "프로티나 10만9300원…AI 설계 항체 검증 사업 첫 계약",
+            "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248092",
+            "published_at": "2026-12-28T14:10:00+09:00",
+            "source": "job-post.co.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "[더벨] 프로티나 임원진, 52억 블록딜…내년 3배 스톡옵션 만기",
+            "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612241432480880104588",
+            "published_at": "2026-12-28T07:02:00+09:00",
+            "source": "thebell.co.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "반도체 다음 AI 병목은 '여기'라는데 [B급기자의 B급리포트]",
+            "url": "https://n.news.naver.com/mnews/article/215/0001277747?sid=101",
+            "published_at": "2026-12-28T17:32:00+09:00",
+            "source": "wowtv.co.kr",
+            "is_carryover": false
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "theme_no": null,
+        "name": "석유 유통·에너지",
+        "change_pct": 11.75,
+        "filtered_avg_change_pct": 11.75,
+        "filtered_trading_value": 570.8,
+        "composite_score": 89.279,
+        "min_trading_value_eok": 300,
+        "filtered_stock_count": 1,
+        "total_count": 1,
+        "rise_count": 1,
         "fall_count": 0,
         "steady_count": 0,
         "url": "https://stock.naver.com/domestic/stock/024060/total",
-        "ai_summary": "유가 변동성 확대 및 화학 업종의 연말 반등 시동과 함께 탄소나노튜브 등 신사업 기대감이 주가에 반영됨.",
+        "ai_summary": "장후 시간외 거래 급등과 에너지 자원 모멘텀 부각으로 수급이 쏠리며 급등세를 기록했다.",
         "stocks": [
           {
             "code": "024060",
@@ -943,28 +937,9 @@
             "trading_value_eok": 570.8,
             "market_cap_eok": 1584.0,
             "url": "https://stock.naver.com/domestic/stock/024060/total"
-          },
-          {
-            "code": "121600",
-            "name": "나노신소재",
-            "market": "KOSDAQ",
-            "price": 87500,
-            "change_pct": 10.62,
-            "trading_value_eok": 321.2,
-            "market_cap_eok": 10598.2,
-            "url": "https://stock.naver.com/domestic/stock/121600/total"
-          },
-          {
-            "code": "010060",
-            "name": "OCI홀딩스",
-            "market": "KOSPI",
-            "price": 197300,
-            "change_pct": 7.52,
-            "trading_value_eok": 603.9,
-            "market_cap_eok": 36690.1,
-            "url": "https://stock.naver.com/domestic/stock/010060/total"
           }
         ],
+        "group_size_tag": "single",
         "related_news": [
           {
             "title": "[속보] 흥구석유 주가, 장후 애프터마켓서 17% 급등…VI 잇따라 발동",
@@ -974,17 +949,99 @@
             "is_carryover": false
           },
           {
-            "title": "화학株 연말 반등 시동…나노신소재· OCI홀딩스 에 매수세 몰린 이유",
-            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518365",
-            "published_at": "2026-12-28T14:54:00+09:00",
-            "source": "pinpointnews.co.kr",
+            "title": "[주식마감] '양자내성암호 기반 신사업 기대' 제논 상한가… 한국첨단솔...",
+            "url": "https://www.ggilbo.com/news/articleView.html?idxno=1202054",
+            "published_at": "2026-12-28T19:40:00+09:00",
+            "source": "ggilbo.com",
             "is_carryover": false
           },
           {
-            "title": "나노신소재 8만8100원…탄소나노튜브 도전재 공급 사업",
-            "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248144",
-            "published_at": "2026-12-28T14:34:00+09:00",
-            "source": "job-post.co.kr",
+            "title": "미국 쿠바 공습에 환율 1340원 위협…금융시장 긴장 고조",
+            "url": "https://www.econovill.com/news/articleView.html?idxno=762501",
+            "published_at": "2026-12-28T18:38:00+09:00",
+            "source": "econovill.com",
+            "is_carryover": false
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "theme_no": null,
+        "name": "바이오시밀러·제약",
+        "change_pct": 4.24,
+        "filtered_avg_change_pct": 4.24,
+        "filtered_trading_value": 3627.3,
+        "composite_score": 53.723,
+        "min_trading_value_eok": 300,
+        "filtered_stock_count": 4,
+        "total_count": 4,
+        "rise_count": 4,
+        "fall_count": 0,
+        "steady_count": 0,
+        "url": "https://stock.naver.com/domestic/stock/0126Z0/total",
+        "ai_summary": "노사 임단협 잠정합의와 일본 항암제 시장 확장 소식 속에 제약·바이오 순환매 영향으로 상승했다.",
+        "stocks": [
+          {
+            "code": "0126Z0",
+            "name": "삼성에피스홀딩스",
+            "market": "KOSPI",
+            "price": 444000,
+            "change_pct": 7.9,
+            "trading_value_eok": 843.2,
+            "market_cap_eok": 110480.7,
+            "url": "https://stock.naver.com/domestic/stock/0126Z0/total"
+          },
+          {
+            "code": "068270",
+            "name": "셀트리온",
+            "market": "KOSPI",
+            "price": 219500,
+            "change_pct": 3.54,
+            "trading_value_eok": 1694.8,
+            "market_cap_eok": 509523.6,
+            "url": "https://stock.naver.com/domestic/stock/068270/total"
+          },
+          {
+            "code": "000250",
+            "name": "삼천당제약",
+            "market": "KOSDAQ",
+            "price": 192300,
+            "change_pct": 3.0,
+            "trading_value_eok": 341.6,
+            "market_cap_eok": 45108.7,
+            "url": "https://stock.naver.com/domestic/stock/000250/total"
+          },
+          {
+            "code": "207940",
+            "name": "삼성바이오로직스",
+            "market": "KOSPI",
+            "price": 1462000,
+            "change_pct": 2.52,
+            "trading_value_eok": 747.7,
+            "market_cap_eok": 709961.1,
+            "url": "https://stock.naver.com/domestic/stock/207940/total"
+          }
+        ],
+        "related_news": [
+          {
+            "title": "코스피, 2% 낙폭에 5200선 밑으로... 셀트리온 , 삼성바이오로직스 등 상승",
+            "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449324",
+            "published_at": "2026-12-28T21:30:00+09:00",
+            "source": "econonews.co.kr",
+            "is_carryover": false
+          },
+          {
+            "title": "삼성바이오로직스 노사, 교섭 1년 만에 임단협 잠정합의",
+            "url": "https://n.news.naver.com/mnews/article/031/0001087631?sid=101",
+            "published_at": "2026-12-28T20:26:00+09:00",
+            "source": "inews24.com",
+            "is_carryover": false
+          },
+          {
+            "title": "고형암에 혈액암까지… 셀트리온 , 日 항암제시장 확장",
+            "url": "https://n.news.naver.com/mnews/article/011/0004697271?sid=101",
+            "published_at": "2026-12-28T17:56:00+09:00",
+            "source": "sedaily.com",
             "is_carryover": false
           }
         ]
@@ -996,8 +1053,8 @@
   "kr_stocks": {
     "midday_captured_at": "2026-12-28T12:11:18+09:00",
     "regular_captured_at": "2026-12-28T17:16:32+09:00",
-    "after_market_captured_at": "2026-12-28T21:01:11+09:00",
-    "final_captured_at": "2026-12-28T21:01:11+09:00",
+    "after_market_captured_at": "2026-12-28T21:35:05+09:00",
+    "final_captured_at": "2026-12-28T21:35:05+09:00",
     "strong_pool": [
       {
         "code": "0158J0",
@@ -2909,9 +2966,9 @@
   },
   "key_news": [
     {
-      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB - Benzinga",
-      "summary": "도널드 트럼프의 미군 쿠바 공격 발표 여파로 다우존스와 S&P 500 선물 지수가 일제히 하락했습니다. 지정학적 불안감이 고조되며 미국 증시 전반의 투자 심리가 위축된 모습입니다. 이러한 시장 변동성 속에서 수퍼마이크로컴퓨터(SMCI)와 로켓랩(RKLB) 등 주요 종목들이 투자자들의 주목을 받고 있습니다.",
-      "impact_tag": "시장주요",
+      "headline": "트럼프 쿠바 공격 발표에 美 증시 선물 하락… 지정학적 리스크 부각",
+      "summary": "도널드 트럼프 미국 대통령의 쿠바 공격 발표로 다우 및 S&P 500 선물 지수가 하락하며 지정학적 불안감이 고조되었습니다. 시장 전반의 투자심리가 위축된 가운데 수퍼마이크로컴퓨터와 로켓랩 등 주요 지정학 및 변동성 관련 종목들이 주목받고 있습니다.",
+      "impact_tag": "미국증시",
       "source_title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaHo2NmxYdzdobjJXZDduLUhzS0RoMW9YYTltTXpfa2cxRlV4b0tBNWVraFY3Rm5VZXdfTHh0ZWRaWkU1STZ4SVlxTEM5M1NOeWgyWDNPMFZjeklKdm96cVBUYWdmMWd2aXdYQmxIYnpoT0lqcFdtZHVCeEprZ2pkdmI5SEc5RVhjbUlEcVBXS09VeC1mUDFqZWo4aWNBbkQwU0dQdHpXSzdrY2VfN19uUDFONlVKVThuUlRsQi1hUXFyOVctemRXX2lkbWNvOF9CVkFFT3FqMXVMMHRsWF9XLTJDdW02NUhqRUNWSFprLUJhZmtYeEVQNVpteGhGQQ?oc=5",
       "press": "Benzinga",
@@ -2919,43 +2976,43 @@
       "session": "장후"
     },
     {
-      "headline": "[ 마감시황 ] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
-      "summary": "미·중 반도체 전운과 개인의 2조 원대 순매도 영향으로 코스피가 2% 급락하며 마감했다. 반면 안랩은 14.53% 급등해 코스닥 시총 6위로 올라섰다.",
-      "impact_tag": "시장주요",
-      "source_title": "[ 마감시황 ] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
-      "press": "businesskorea.co.kr",
-      "published_at": "2026-12-28T17:54:00+09:00",
+      "headline": "美 대중 반도체 규제 강화 우려에 코스피 2.05% 급락… 5130선 후퇴",
+      "summary": "미국의 대중국 반도체 수출 통제 강화 법안 추진 소식에 삼성전자와 SK하이닉스 등 대형 반도체주가 약세를 보였습니다. 이에 따라 코스피 지수는 전 거래일 대비 2.05% 내린 5139.09로 하락 마감했으며 반도체 투자심리가 크게 위축되었습니다.",
+      "impact_tag": "반도체",
+      "source_title": "[KDF 시황 ] 코스피 , 美 대중 반도체 수출통제 강화법 우려에 2.05% 하락…...",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192837",
+      "press": "kdfnews.com",
+      "published_at": "2026-12-28T16:58:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "美·中 반도체 갈등에 코스피 2% '급락'…환율도 1천335원대로 '상승'",
-      "summary": "미·중 반도체 갈등과 개인의 3거래일 연속 대규모 순매도(2조 1,699억 원)로 코스피가 급락하고 환율은 1,335원대로 상승했다. 외국인과 기관은 각각 5,692억 원, 1조 7,03억 원을 순매수했다.",
-      "impact_tag": "시장주요",
-      "source_title": "美·中 반도체 갈등에 코스피 2% '급락'…환율도 1천335원대로 '상승'",
-      "url": "https://www.youthdaily.co.kr/news/article.html?no=231740",
-      "press": "youthdaily.co.kr",
-      "published_at": "2026-12-28T17:52:00+09:00",
+      "headline": "연말 배당락 앞두고 개인 2.2조 원 매도 폭탄… 국내 증시 수급 부담",
+      "summary": "배당락일을 앞두고 개인 투자자들이 코스피 시장에서 2.2조 원 규모의 순매도를 기록하며 지수 하락을 부추겼습니다. 외국인과 기관의 매수세에도 불구하고 대규모 매도 물량이 출회되었으며 배당락 이후 차익거래 청산 가능성에 따른 수급 주의가 요구됩니다.",
+      "impact_tag": "수급",
+      "source_title": "코스피, 개인 2.2조원 매도에 2%대 급락…5130선 후퇴",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294910",
+      "press": "goodkyung.com",
+      "published_at": "2026-12-28T17:06:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "“숨 막히는 코스피에 숨통” 외국인 팔 때 2.5조 사며 받아냈다…미래...",
-      "summary": "미래대응기금의 여유자금 위탁운용이 개시되면서 국내 증시의 새로운 수급 버팀목으로 부상했다. 외국인 매도세 속에서 기관이 자금을 받아내며 증시 하방을 방어했다.",
-      "impact_tag": "시장주요",
-      "source_title": "“숨 막히는 코스피에 숨통” 외국인 팔 때 2.5조 사며 받아냈다…미래...",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742459?sid=101",
-      "press": "biz.heraldcorp.com",
-      "published_at": "2026-12-28T17:40:00+09:00",
+      "headline": "미·중 갈등 재점화에 희토류 관련주 급등… 정책 변화 따라 변동성 확대",
+      "summary": "미·중 반도체 규제 및 갈등이 재점화되면서 중국의 자원 보복 우려로 희토류 및 핵심광물 관련주로 매수세가 쏠렸습니다. 향후 중국의 실제 수출 제한 조치 여부와 미국의 반도체 통제법 발효 경과에 따라 관련 종목의 주가 변동성이 지속될 전망입니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 미중 갈등 재점화에 희토류 株 또 급등…정책 뉴스에 롤러코스...",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10104",
+      "press": "moneystorm.kr",
+      "published_at": "2026-12-28T16:13:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "'14조' SK하닉 배당금, 外人·SK스퀘어가 10조 받는다",
-      "summary": "SK하이닉스의 14조 원 규모 배당금 중 약 10조 원이 외국인과 SK스퀘어에 돌아갈 예정이며, 나머지는 기관과 개인 투자자 등에게 지급된다. 이는 외국인 자금 흐름과 지주사의 주주환원에 영향을 미친다.",
-      "impact_tag": "시장주요",
-      "source_title": "'14조' SK하닉 배당금, 外人·SK스퀘어가 10조 받는다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005625543?sid=101",
-      "press": "fnnews.com",
-      "published_at": "2026-12-28T17:40:00+09:00",
+      "headline": "해킹 사고 발생 및 보안 수요 확대에 안랩 등 사이버보안 관련주 강세",
+      "summary": "최근 잇따른 해킹 사고 소식과 AI 플랫폼 도입에 따른 보안 수요 확대 기대감이 부각되며 사이버보안 테마로 자금이 유입되었습니다. 안랩이 급등세를 나타내는 등 코스닥 시장에서 보안 및 헬스케어 관련 중소형주가 코스피와 대조적인 강세를 보였습니다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455439",
+      "press": "businesspost.co.kr",
+      "published_at": "2026-12-28T16:32:00+09:00",
       "session": "본장"
     }
   ],
@@ -5414,7 +5471,26 @@
         "summary_mode": "gemini_single_deep"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "[생방송] 트럼프, '쿠바 정밀 타격' ｜트럼프, 반도체 수출 규제안 서명 없이 법제화 시사 ｜2, 5년물 국채경매 ｜ - 오선의 미국 증시 라이브",
+        "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+        "transcript_used": false,
+        "transcript_unavailable": true,
+        "url": "https://www.youtube.com/watch?v=66JP1GzAXYA",
+        "published_at": "2026-12-28T20:57:23+09:00",
+        "id": "yt:66JP1GzAXYA",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "본 방송은 트럼프의 쿠바 정밀 타격 발언 및 반도체 수출 규제안의 서명 없는 법제화 시사 이슈와 함께 2년물·5년물 미국 국채 경매 소식을 다룹니다. 더불어 투자 속보와 경제지표 캘린더 등을 제공하는 무료 투자 플랫폼 'SAVE' 출시 소식을 안내합니다.",
+        "overview_summary": "본 방송은 트럼프의 쿠바 정밀 타격 발언 및 반도체 수출 규제안의 서명 없는 법제화 시사 이슈와 함께 2년물·5년물 미국 국채 경매 소식을 다룹니다. 더불어 투자 속보와 경제지표 캘린더 등을 제공하는 무료 투자 플랫폼 'SAVE' 출시 소식을 안내합니다.",
+        "detailed_summary": "### 1. 시장·거시 흐름\n- 트럼프의 '쿠바 정밀 타격' 언급 및 반도체 수출 규제안 관련 미정부/통상 정책 이슈 다룸\n- **2년물** 및 **5년물** 미국 국채 경매 일정 및 시장 흐름 언급\n\n### 2. 언급 섹터·종목 및 상세 근거\n- **반도체** 섹터\n  - 트럼프, 반도체 수출 규제안 서명 없이 법제화 시사\n\n### 3. 주요 일정·체크포인트·리스크\n- **2년물**, **5년물** 미국 국채 경매 진행 및 일정\n- 트럼프의 지정학적 발언(쿠바 타격) 및 반도체 수출 규제 법제화 리스크\n\n### 4. 작성자/채널 핵심 뷰 및 대응 전략\n- 빠른 투자 속보, 맞춤 알림, 경제지표 캘린더를 한곳에서 확인할 수 있는 100% 무료 투자 웹/앱 '**SAVE**' 활용 권장",
+        "summary_mode": "gemini_single_deep"
+      }
+    ]
   },
   "news_synced_at": "2026-12-28T20:48:24+09:00"
 }
