@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T08:54:04+09:00",
+  "updated_at": "2026-12-28T09:06:29+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -486,53 +486,53 @@
   },
   "key_news": [
     {
-      "headline": "美 증시 연말 산타랠리에 3대 지수 상승…반도체주는 규제 우려에 약세",
-      "summary": "미·중 무역 휴전 연장 호재 속에 다우, S&P500, 나스닥 등 뉴욕 3대 지수는 일제히 상승 마감했습니다. 반면 대중국 반도체 규제 강화 우려가 악재로 작용하며 필라델피아 반도체지수는 0.90% 하락한 9743.25를 기록하는 등 업종별 엇갈린 흐름을 보였습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "[굿모닝! 글로벌 뉴욕 증시 ] 무역 휴전은 연장, 반도체 규제는 강화…엇...",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307781",
-      "press": "newsquest.co.kr",
-      "published_at": "2026-12-28T08:16:00+09:00",
+      "headline": "VIX 2개월래 최저·'산타 랠리' 기대 속… 美 증시 가로막은 '근원 PCE 3....",
+      "summary": "미국 증시가 3대 지수의 4년 연속 상승 대기록을 앞둔 상황에서 VIX 지수가 2개월래 최저치를 기록하며 산타 랠리 기대감이 형성됐다. 그러나 근원 PCE 지표 부담과 함께 미 의회의 'AI 칩 수출통제법' 만장일치 통과 및 트럼프 서명 예고 악재가 겹치며 반도체 지수가 주간 4%대 급락했다. 이에 연말 주식 시장의 향방에 투자자들의 관심이 집중되고 있다.",
+      "impact_tag": "시장주요",
+      "source_title": "VIX 2개월래 최저·'산타 랠리' 기대 속… 美 증시 가로막은 '근원 PCE 3....",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100549",
+      "press": "eroun.net",
+      "published_at": "2026-12-28T08:56:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "트럼프, 대중 반도체 수출통제법 서명 없이 발효 허용…규제 불확실성 지속",
-      "summary": "도널드 트럼프 미국 대통령이 의회를 통과한 대중국 반도체 수출통제 강화법에 직접 서명하지 않은 채 발효를 허용하겠다고 밝혔습니다. 이번 법안은 첨단 AI 칩을 겨냥하고 있어 반도체 장비 및 제조 기업들의 실적 부담과 연말 투자 심리 악화 요인으로 작용하고 있습니다.",
-      "impact_tag": "반도체",
-      "source_title": "트럼프 “ 반도체 법 서명 않고 발효 허용”…산타랠리 안착 주목[뉴스새...",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431416?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-28T08:20:00+09:00",
+      "headline": "코스피 프리마켓, 반도체 대형주 하락 출발…삼성전자·SK하이닉스 약세",
+      "summary": "코스피 프리마켓에서 삼성전자와 SK하이닉스 등 대표 반도체 대형주가 약세를 보이며 하락 출발했다. 장전 개별 종목 등락률과 9시 개장 후 지수 움직임의 차이를 유의해야 하는 가운데, 차세대 메모리 개발 및 공급 경쟁이 실적 전망에 직결되는 핵심 변수로 떠올랐다. 시장 참여자들은 두 공룡 기업의 기술 경쟁력과 장중 수급 변화에 주목하고 있다.",
+      "impact_tag": "시장주요",
+      "source_title": "코스피 프리마켓, 반도체 대형주 하락 출발…삼성전자·SK하이닉스 약세",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=855667",
+      "press": "jemin.com",
+      "published_at": "2026-12-28T08:56:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "美 연준 12월 FOMC 의사록 공개 앞두고 긴축 경계감…10년물 금리 5.03%",
-      "summary": "미 연준의 12월 FOMC 의사록 발표를 앞두고 금융시장의 고금리 장기화 및 긴축 경계감이 이어지고 있습니다. 미국 10년물 국채 금리는 5bp 오른 5.03%를 기록했으며 연준의 향후 통화정책 방향성이 새해 증시 및 환율 시장의 핵심 변수로 부상하고 있습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "[국제금융 브리핑] 연준 12월 의사록 공개 앞두고 긴축 주목...미 10년물...",
-      "url": "https://www.tokenpost.kr/news/economy/461032",
-      "press": "tokenpost.kr",
-      "published_at": "2026-12-28T08:32:00+09:00",
+      "headline": "'인상' 뺀 한은, 속내는 '매파'…내년 상반기 3.50~3.75% 열어둬",
+      "summary": "한국은행이 기준금리 결정 회의에서 '인상' 문구를 삭제했으나 내년 상반기 3.50~3.75% 가능성을 열어두며 매파적 기조를 나타냈다. 미 연준의 FOMC 발표와 더불어 한은의 행간 분석이 연초 국내 증시, 채권, 환율 시장 및 기업들의 투자 방향을 가를 핵심 시험대가 될 전망이다.",
+      "impact_tag": "시장주요",
+      "source_title": "'인상' 뺀 한은, 속내는 '매파'…내년 상반기 3.50~3.75% 열어둬",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308983",
+      "press": "financialpost.co.kr",
+      "published_at": "2026-12-28T08:48:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "연말 배당락 및 반도체 악재에 외인 순매도 89% 삼성전자·SK하이닉스 집중",
-      "summary": "최근 국내 증시에서 외국인 순매도 물량의 89%가 삼성전자와 SK하이닉스 등 반도체 대형주에 집중된 것으로 나타났습니다. 미 증시 내 필라델피아 반도체지수 약세와 연말 배당락에 따른 수급 불안이 중첩되면서 국내 반도체 주가에 하방 압력을 더하고 있습니다.",
-      "impact_tag": "수급",
-      "source_title": "지난주 외인 순매도 89%가 삼성전자·SK하이닉스",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95808",
-      "press": "the-today.com",
-      "published_at": "2026-12-28T07:04:00+09:00",
+      "headline": "트럼프 서명 거부의 역설… 반도체 규제 내년 발효",
+      "summary": "연말 산타랠리 기대감에 따른 추격 매수는 위험하며 업종별 차별화 전략이 요구된다. 투자자들은 28~29일 국채 입찰과 30일 FOMC 의사록 결과를 확인한 뒤 반도체 및 AI 관련 비중을 조절하는 대응이 유리하다.",
+      "impact_tag": "시장주요",
+      "source_title": "트럼프 서명 거부의 역설… 반도체 규제 내년 발효",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49991",
+      "press": "newstopkorea.com",
+      "published_at": "2026-12-28T08:42:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "마이크론 \"AI 메모리 공급 부족 2028년까지 지속\"…목표주가 1287달러 유지",
-      "summary": "마이크론은 인공지능(AI) 수요 급증으로 인해 AI 메모리 공급 부족 현상이 2028년까지 지속될 것으로 전망했습니다. 최근 AI 관련주 조정에도 불구하고 견조한 업황과 실적 개선 기대감을 바탕으로 높은 목표주가인 1287달러를 유지했습니다.",
-      "impact_tag": "특징주",
-      "source_title": "마이크론, AI 메모리 공급 부족 2028년까지 전망…목표주가 1287달러",
-      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98959",
-      "press": "thefairnews.co.kr",
-      "published_at": "2026-12-28T00:00:00+09:00",
+      "headline": "오늘의뉴스 - 연말 배당주 매수 마감에서 트럼프 반도체 수출통제법까지",
+      "summary": "미국 연준의 12월 FOMC 의사록 공개를 앞두고 내년 금리 향방에 시장의 관심이 쏠리고 있다. 미 금리 전망의 변화는 원·달러 환율과 국내 외국인 투자자금 흐름, 성장주 밸류에이션에 직접적인 영향을 미칠 수 있다.",
+      "impact_tag": "시장주요",
+      "source_title": "오늘의뉴스 - 연말 배당주 매수 마감에서 트럼프 반도체 수출통제법까지",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16311591",
+      "press": "topstarnews.net",
+      "published_at": "2026-12-28T08:40:00+09:00",
       "session": "장전"
     }
   ],
@@ -1302,6 +1302,36 @@
         "stage_badge": "장전",
         "ai_summary": "2026년 마지막 거래 주간을 앞두고 미국 주식 선물 지수는 뚜렷한 움직임 없이 보합권에 머물렀다. 시장 투자자들은 연말 거래 마감을 앞두고 관망세를 유지하는 모습이다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "eroun.net",
+        "title": "VIX 2개월래 최저·'산타 랠리' 기대 속… 美 증시 가로막은 '근원 PCE 3....",
+        "description": "의회 ' AI 칩 수출통제법' 만장일치 통과·트럼프 서명 예고… 반도체 지수 주간 4%대 급락 미국 뉴욕 증시 가 2026년 마지막 거래 주간을 앞두고 3대 지수 4년 연속 상승이라는 대기록에 도전하고 있다. 월가의...",
+        "url": "https://www.eroun.net/news/articleView.html?idxno=100549",
+        "original_url": "https://www.eroun.net/news/articleView.html?idxno=100549",
+        "published_at": "2026-12-28T08:56:00+09:00",
+        "id": "url:81728f8e631156662760",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시가 3대 지수의 4년 연속 상승 대기록을 앞둔 상황에서 VIX 지수가 2개월래 최저치를 기록하며 산타 랠리 기대감이 형성됐다. 그러나 근원 PCE 지표 부담과 함께 미 의회의 'AI 칩 수출통제법' 만장일치 통과 및 트럼프 서명 예고 악재가 겹치며 반도체 지수가 주간 4%대 급락했다. 이에 연말 주식 시장의 향방에 투자자들의 관심이 집중되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "코스피 프리마켓, 반도체 대형주 하락 출발…삼성전자·SK하이닉스 약세",
+        "description": "실적 전망 에 영향을 미치는 요소다. 삼성전자와 SK하이닉스의 차세대 메모리 개발 및 공급 경쟁도 시장의... 9시 개장 이후 산출되기 때문에 개별 종목의 장전 등락률과 코스피 지수의 움직임은 구분해야 한다. 장전 ...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855667",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=855667",
+        "published_at": "2026-12-28T08:56:00+09:00",
+        "id": "url:60517619e418db5c439d",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "코스피 프리마켓에서 삼성전자와 SK하이닉스 등 대표 반도체 대형주가 약세를 보이며 하락 출발했다. 장전 개별 종목 등락률과 9시 개장 후 지수 움직임의 차이를 유의해야 하는 가운데, 차세대 메모리 개발 및 공급 경쟁이 실적 전망에 직결되는 핵심 변수로 떠올랐다. 시장 참여자들은 두 공룡 기업의 기술 경쟁력과 장중 수급 변화에 주목하고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -1316,5 +1346,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-28T08:31:53+09:00"
+  "news_synced_at": "2026-12-28T09:06:29+09:00"
 }
