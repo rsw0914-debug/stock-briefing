@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T08:31:29+09:00",
+  "updated_at": "2026-12-29T08:38:42+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -422,8 +422,8 @@
   },
   "key_news": [
     {
-      "headline": "쿠바 공습·반도체 규제 겹악재에 뉴욕증시 일제히 하락",
-      "summary": "미국의 쿠바 공습이라는 지정학적 리스크와 대중국 반도체 수출 통제법 발효 등 정책적 악재가 겹치면서 뉴욕증시 3대 지수가 일제히 하락했다. 기술주 중심의 나스닥 지수가 0.38% 하락하는 등 연말 산타랠리가 주춤하며 투자 심리가 위축됐다.",
+      "headline": "美 쿠바 공습·대중 반도체 규제 여파에 뉴욕증시 하락…나스닥 0.38%↓",
+      "summary": "미국의 쿠바 기습 공습과 대중국 첨단 AI 반도체 수출통제 법안 발효 우려가 겹치며 뉴욕증시 주요 지수가 일제히 하락 마감했습니다. 지정학적 불확실성과 기술주 약세로 투자 심리가 위축된 가운데 S&P500은 0.16%, 나스닥 지수는 0.38% 떨어졌습니다.",
       "impact_tag": "미국증시",
       "source_title": "쿠바 공습·반도체 규제에 산타랠리 주춤... 나스닥 0.38%↓ [뉴욕 증시 ]",
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2036067",
@@ -432,8 +432,18 @@
       "session": "장전"
     },
     {
-      "headline": "환율 1340원 돌파·10년물 금리 5%대…긴축 경계감 고조",
-      "summary": "미국의 쿠바 공습에 따른 위험회피 심리와 국채 입찰 부진 여파로 미 국채 10년물 금리가 5%를 상회하고 달러화가 강세를 보였다. 원/달러 환율이 1340원을 돌파한 가운데 12월 FOMC 의사록 공개를 앞두고 추가 금리 인상 경계감이 커졌다.",
+      "headline": "美, 中 창신메모리 제재 일부 완화…D램·메모리 업계 긴장감 고조",
+      "summary": "미국 정부가 중국 최대 DRAM 업체인 창신메모리(CXMT) 제재를 일부 완화함에 따라 메모리 반도체 시장의 공급 부담과 경쟁 심화 우려가 제기되고 있습니다. 이에 뉴욕증시에서 마이크론이 1.8% 하락하고 SK하이닉스 ADR도 2.4% 내리는 등 반도체주 전반에 하방 압력으로 작용했습니다.",
+      "impact_tag": "반도체",
+      "source_title": "美, 中 창신메모리 제재 일부 풀어...D램 업계 '초긴장'",
+      "url": "https://n.news.naver.com/mnews/article/014/0005625758?sid=101",
+      "press": "fnnews.com",
+      "published_at": "2026-12-29T08:31:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "美 국채 10년물 금리 5% 돌파·환율 상승…FOMC 의사록 공개 대기",
+      "summary": "미국의 무역적자 사상 최대 기록과 국채 입찰 부진으로 미 10년물 국채 금리가 5.04% 수준까지 올라서며 강달러 현상이 재점화되었습니다. 원·달러 환율이 1340원대를 돌파한 가운데 금융시장은 연준의 추가 금리 인상 가능성을 가늠하기 위해 FOMC 의사록 공개를 주목하고 있습니다.",
       "impact_tag": "거시경제",
       "source_title": "[체크포인트] 쿠바 공습·칩 규제 '겹악재'…1월 금리 인상 확률 80%",
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309196",
@@ -442,19 +452,9 @@
       "session": "장전"
     },
     {
-      "headline": "대중 AI 칩 수출 통제 강화…반도체 주가 하방 압력",
-      "summary": "미국 정부가 중국의 첨단 AI 반도체 접근을 제한하는 수출통제법안 발효를 허용하면서 마이크론 등 반도체 주가가 약세를 보였다. 미·중 반도체 전운이 고조되며 국내 코스피 시장의 반도체 업종에도 부담으로 작용하고 있다.",
-      "impact_tag": "반도체",
-      "source_title": "[서학개미 레이더] 마이크론 주가 2.25% 털렸다… AI 칩 규제 우려",
-      "url": "http://coinreaders.com/281714",
-      "press": "coinreaders.com",
-      "published_at": "2026-12-29T08:28:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "엔비디아 지고 전력 인프라 부각…AI 투자 다변화",
-      "summary": "AI 경쟁력의 중심이 반도체 성능을 넘어 안정적인 전력 공급으로 확장되면서 전력 인프라 시장의 중요성이 커지고 있다. 엔비디아 중심의 쏠림에서 벗어나 전기 부품 및 관련 장비 업종으로 자금이 유입되는 흐름이 나타나고 있다.",
-      "impact_tag": "강세섹터",
+      "headline": "AI 데이터센터 전력 수요 급증에 '전력 인프라' 업종 자금 유입",
+      "summary": "인공지능(AI) 경쟁력이 반도체 성능을 넘어 안정적인 전력 공급 능력으로 확장되면서 전력 인프라 시장의 중요성이 커지고 있습니다. 엔비디아 등 단일 AI 칩 중심 투자에서 벗어나 전기 부품 및 전력 장비 업종으로 자금이 유입되는 흐름이 나타나고 있습니다.",
+      "impact_tag": "특징주",
       "source_title": "엔비디아만 봤다간 놓친다… AI 시대 돈 몰리는 전력 인프라",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518593",
       "press": "pinpointnews.co.kr",
@@ -462,13 +462,13 @@
       "session": "장전"
     },
     {
-      "headline": "쿠바 공습 여파 속 코스피, 배당락 맞아 하락 출발",
-      "summary": "미 증시의 약세 마감과 쿠바 공습에 따른 지정학적 긴장감이 국내 증시에도 하방 압력으로 작용했다. 특히 코스피는 대외 악재와 함께 배당락일의 영향이 겹치며 경계 매물이 출회되어 하락 출발했다.",
-      "impact_tag": "거시경제",
-      "source_title": "[오늘의 증시 ]쿠바 공습 속 美 증시 약세…코스피, 배당락에 하락 출발...",
-      "url": "https://n.news.naver.com/mnews/article/003/0014411160?sid=101",
-      "press": "newsis.com",
-      "published_at": "2026-12-29T07:25:00+09:00",
+      "headline": "서학개미, 반도체 3배 레버리지 SOXL 쏠림에 '음의 복리' 경고",
+      "summary": "대중국 반도체 수출 통제 우려와 미 국채 금리 상승 등 대외 악재 속에서도 서학개미들이 SOXL에 대규모 자금을 집중시키고 있습니다. 고금리와 변동성장세 속에서 레버리지 상품의 '음의 복리' 효과에 따른 손실 위험에 대한 경고가 제기되고 있습니다.",
+      "impact_tag": "수급",
+      "source_title": "[서학개미 생존공식] SOXL에 4.8조 쏠린 서학개미…‘음의 복리’ 경고",
+      "url": "http://coinreaders.com/281717",
+      "press": "coinreaders.com",
+      "published_at": "2026-12-29T08:28:00+09:00",
       "session": "장전"
     }
   ],
@@ -1133,6 +1133,156 @@
         "stage_badge": "장전",
         "ai_summary": "무역 이슈와 반도체 섹터의 영향 속에서 S&P500 지수는 홀리데이 주간 동안 1.78% 상승을 기록했습니다. 연말 휴일 분위기 속에서도 주요 경제 현안들이 증시 흐름을 좌우했습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "美, 中 창신메모리 제재 일부 풀어...D램 업계 '초긴장'",
+        "description": "CXMT는 매출 기준 중국 최대 D램 제조업체로 중국이 자체 인공지능( AI ) 반도체 공급망을 구축하는 데... 28일 뉴욕증시 에서 마이크론 주가는 1.8% 내렸고, SK하이닉스 미국주식예탁증서(ADR)는 2.4% 하락 마감했다.",
+        "url": "https://n.news.naver.com/mnews/article/014/0005625758?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612290751580144",
+        "published_at": "2026-12-29T08:31:00+09:00",
+        "id": "url:2cb7baf795b6ccc311be",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국이 중국 최대 DRAM 업체인 창신메모리(CXMT) 제재를 일부 완화하며 국내외 반도체 업계에 긴장감이 감돌고 있다. 중국의 자체 AI 반도체 공급망 구축 우려 속에 뉴욕증시에서 마이크론은 1.8% 내렸고 SK하이닉스 ADR도 2.4% 하락 마감했다. 중국 메모리 업체들의 입지 확대가 주요 반도체 기업 주가에 하방 압력으로 작용하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "dt.co.kr",
+        "title": "美 쿠바공습에도…프리마켓 SK하닉 2% 강세·삼전 강보합",
+        "description": "92에 마감 했다. 스탠더드앤드푸어스(S&P)500지수는 전 거래일보다 11.96포인트(0.16%) 하락한 7418.97에, 기술주 중심의 나스닥 지수는 96.52포인트(0.38%) 떨어진 2만5090.63에 거래를 마쳤다. 이날 미국 이 쿠바의 드론·미사일...",
+        "url": "https://n.news.naver.com/mnews/article/029/0003066714?sid=101",
+        "original_url": "https://www.dt.co.kr/article/12102863?ref=naver",
+        "published_at": "2026-12-29T08:30:00+09:00",
+        "id": "url:5793418d10613f711eb5",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 쿠바 공습 여파로 S&P500 지수가 0.16% 하락한 7418.97, 나스닥 지수는 0.38% 내린 2만5090.63으로 장을 마쳤다. 글로벌 지정학적 불확실성이 증시를 눌렀으나, 프리마켓에서 SK하이닉스가 2% 강세를 보이고 삼성전자가 강보합을 나타내는 등 국내 핵심 반도체주는 상대적으로 견조한 흐름을 유지했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "더팩트",
+        "title": "뉴욕증시, 쿠바 공습에 하락 마감…나스닥 0.38%↓ - 더팩트",
+        "description": "뉴욕증시, 쿠바 공습에 하락 마감…나스닥 0.38%↓ 더팩트",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ITDhJYzdIRkFiSEZBR3NCdzBGVFRSNzlMOGFkMFVHT283V0ZyNFhLclR0RXNRZENHNlM0Ujg1bVVSbFhVTkplbEpxejJ1RkNXa3RyakFZSdIBUkFVX3lxTE40VHNkdzNqZUpzOGFqOHNIT2JiT2VvUXdvWjZONkhJT29FMldLSzdCdWo5QVIyMmlSS3JBblBYb3ZISjZ3QTQ1U2hRTEc2bkpRc0E?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ITDhJYzdIRkFiSEZBR3NCdzBGVFRSNzlMOGFkMFVHT283V0ZyNFhLclR0RXNRZENHNlM0Ujg1bVVSbFhVTkplbEpxejJ1RkNXa3RyakFZSdIBUkFVX3lxTE40VHNkdzNqZUpzOGFqOHNIT2JiT2VvUXdvWjZONkhJT29FMldLSzdCdWo5QVIyMmlSS3JBblBYb3ZISjZ3QTQ1U2hRTEc2bkpRc0E?oc=5",
+        "published_at": "2026-12-29T07:31:33+09:00",
+        "id": "url:493c8357c10777405e59",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시가 미국의 쿠바 공습이라는 뜻밖의 지정학적 리스크 발발로 하락 마감했다. 군사적 긴장감 고조로 위험자산 선호 심리가 위축되면서 기술주 중심의 나스닥 지수는 0.38% 낙폭을 기록했다. 지정학적 악재에 따른 증시 변동성 확대 가능성에 주의가 요구된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "서울신문",
+        "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에도 나스닥·S＆P500 약세 - 서울신문",
+        "description": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에도 나스닥·S＆P500 약세 서울신문",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41bjRXczEyZjQzMVhBclRKUlMwRHNtdUVKZW9JbVA5RmpWTDNGdERMb1BRVXhfc25aMnl2S1NmMmhWMnNDNlVmeFBCMFR5TTR1TUNIOGlfbGVrNTA2NV9BVnpVTWZsY2czSXcxWDBOeExRM29YazRyY1N0Rmw1dw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41bjRXczEyZjQzMVhBclRKUlMwRHNtdUVKZW9JbVA5RmpWTDNGdERMb1BRVXhfc25aMnl2S1NmMmhWMnNDNlVmeFBCMFR5TTR1TUNIOGlfbGVrNTA2NV9BVnpVTWZsY2czSXcxWDBOeExRM29YazRyY1N0Rmw1dw?oc=5",
+        "published_at": "2026-12-29T06:19:06+09:00",
+        "id": "url:086ccd7f03acd0a1c7a9",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시가 반도체 섹터의 강세 흐름에도 불구하고 나스닥과 S&P500 지수가 모두 약세를 보이며 혼조세로 마감했다. 반도체주 선전이 증시 전반의 상승을 이끌기에는 동력이 부족했으며 섹터별 차별화 현상이 심화됐다. 투자자들은 개별 업종의 이슈와 지수 방향성의 이격에 주목하고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "The Motley Fool",
+        "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027 - The Motley Fool",
+        "description": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027 The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTIxRmc2Y0VFbTdLZkdOVi1yYld1LUZSYm5vLU1xbW45aGlWTTU2OEljZ1NMalVWZmFqNzZ6NmI1UnBJQWp4WFZYRXdMOWtvQ3RSRFRNcDU0QldmRXJOUU5XcllHMkxQaU1BQlB2OUdBUGczdFl1ZjJ4VGJPdUxvcGl3YWdoanZLUVNXRUxqV3ZvYXlJMTZvUndPOFV6dnI5VGV2anM4WEpEazBQTS12a2RWRG1FU0U?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTIxRmc2Y0VFbTdLZkdOVi1yYld1LUZSYm5vLU1xbW45aGlWTTU2OEljZ1NMalVWZmFqNzZ6NmI1UnBJQWp4WFZYRXdMOWtvQ3RSRFRNcDU0QldmRXJOUU5XcllHMkxQaU1BQlB2OUdBUGczdFl1ZjJ4VGJPdUxvcGl3YWdoanZLUVNXRUxqV3ZvYXlJMTZvUndPOFV6dnI5VGV2anM4WEpEazBQTS12a2RWRG1FU0U?oc=5",
+        "published_at": "2026-12-29T00:45:02+09:00",
+        "id": "url:c239a6c2664b87583285",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "2027년 인공지능(AI) 반도체 시장에서 최고 성과를 거둘 유망 종목에 대한 시장의 분석과 전망이 제시되었다. 빠르게 성장하는 글로벌 AI 공급망 내에서 장기적인 경쟁력과 수익성을 확보할 선도 기업을 향한 투자자들의 관심이 한층 고조되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "연합뉴스",
+        "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발 - 연합뉴스",
+        "description": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발 연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuU1QwZGFxMlh3VXlGcG9XS2s3Z205TEVFSkVPb2JEdVVnQlVPOXJiMGRTX2RTMWhPWjNZNmplVUpZaHcxRHVzY2dLTXB4OW5Lb1pmRFltSzhwVVnSAWBBVV95cUxNR3U3Z2FBM2ZVckFXZ01yWllEVW1YYUt6bXRDSk44c0tPMW16aE0zSHlvME9ZdGYzdTZvUENFQjlBOENPLVBObFhYa0M1QkVxOEtlYmR6TGFpcEtVSXNSQlo?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuU1QwZGFxMlh3VXlGcG9XS2s3Z205TEVFSkVPb2JEdVVnQlVPOXJiMGRTX2RTMWhPWjNZNmplVUpZaHcxRHVzY2dLTXB4OW5Lb1pmRFltSzhwVVnSAWBBVV95cUxNR3U3Z2FBM2ZVckFXZ01yWllEVW1YYUt6bXRDSk44c0tPMW16aE0zSHlvME9ZdGYzdTZvUENFQjlBOENPLVBObFhYa0M1QkVxOEtlYmR6TGFpcEtVSXNSQlo?oc=5",
+        "published_at": "2026-12-28T23:55:31+09:00",
+        "id": "url:b9f08a2047339c1657b3",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시가 미국의 쿠바 공격과 대중국 반도체 규제 강화 움직임이라는 악재가 겹치며 하락 출발했다. 지정학적 안보 불확실성과 반도체 공급망 통제 리스크가 동시에 작용해 시장의 투자 심리를 빠르게 냉각시키고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "뉴스핌",
+        "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...대중 반도체 수출 통제 우려에 '일제 하락' - 뉴스핌",
+        "description": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...대중 반도체 수출 통제 우려에 '일제 하락' 뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGRZNllneEl1MXM3SEc3NjlYbEt1czd0WkdnZVEtQnd2X0dFRkFiaDMzd2ZVVlIzb1R3dXZXdkQ4VmhrbWN5NERpT1hTQ2dEX3oydzRHUHk2UXlI?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGRZNllneEl1MXM3SEc3NjlYbEt1czd0WkdnZVEtQnd2X0dFRkFiaDMzd2ZVVlIzb1R3dXZXdkQ4VmhrbWN5NERpT1hTQ2dEX3oydzRHUHk2UXlI?oc=5",
+        "published_at": "2026-12-28T23:34:00+09:00",
+        "id": "url:aaaa6ba4ad30c95a46ac",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 대중 반도체 수출 통제 우려가 다시 수면 위로 오르며 뉴욕증시 반도체 종목들이 개장 전 거래에서 일제히 하락했다. 규제 강화로 인한 실적 타격 가능성이 제기되면서 반도체 섹터 전반에 걸쳐 투자 경계감이 짙어지는 양상이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "TradingView",
+        "title": "NVDA vs. AVGO: One AI Stock Could Outperform in 2027 - TradingView",
+        "description": "NVDA vs. AVGO: One AI Stock Could Outperform in 2027 TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOW9OUk1JTmU1NUFRZ2FCS19Ea0I5aEw0aEc2eEpUcWZUQ0t3dXJrU1BDQzZ2ZDhyVUdsVXFmSm1hQ1UxQVNYSGg1QWI1NUtJVThqVkhrbVotSGF4TVp0bjNsMjUzVXJGdzFzTTNzeFFSVW9mYnNsWlkxVlF1MWJZUlFPQkVQWXlYOURxcGJna3dVd3ZyWDRIVF9XbllyZFJTWDdvS2tsa2Rwdw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOW9OUk1JTmU1NUFRZ2FCS19Ea0I5aEw0aEc2eEpUcWZUQ0t3dXJrU1BDQzZ2ZDhyVUdsVXFmSm1hQ1UxQVNYSGg1QWI1NUtJVThqVkhrbVotSGF4TVp0bjNsMjUzVXJGdzFzTTNzeFFSVW9mYnNsWlkxVlF1MWJZUlFPQkVQWXlYOURxcGJna3dVd3ZyWDRIVF9XbllyZFJTWDdvS2tsa2Rwdw?oc=5",
+        "published_at": "2026-12-28T21:53:00+09:00",
+        "id": "url:c42bdf49fbc0f939e50e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "대표적 AI 반도체 기업인 엔비디아(NVDA)와 브로드컴(AVGO)을 비교 분석하며 2027년 유망 종목을 전망하는 논의가 이어졌다. 급증하는 AI 수요 속에서 두 공룡 기업의 기술력 경쟁과 장기 실적 차별화가 핵심 투자 포인트로 부각되고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Moneycontrol.com",
+        "title": "Nasdaq futures extend loss to over 1%, Dow, S&P 500 futures fall as US strikes Cuba, chip export... - Moneycontrol.com",
+        "description": "Nasdaq futures extend loss to over 1%, Dow, S&P 500 futures fall as US strikes Cuba, chip export... Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRTA0aGtjREo5c1lFb0JnQWJUWUZzMHRNSlNvM2h4NXZUS1FEM05ZT1NaaHZKTDdyZDVDWDRoRkJfOUdmbHVRVHg0MUJPa2dzNjNLdDQyWWsxa1dEVHpNdzdnX1hDNERUQVR2c0pyMk96RzlITEZ5UWVBMmV1TDZ4R1luOC1PSUtsZGZyQll4cU1UMWVFME1sX1kxUVdGN1JscGVWMzI0WlJGbjg2X1VVYm44Rkp1VjhMMWs5cnBsanN4R0RZaVJwTFdkdWtaalljUXM5c2ZOek5uVl8xMVdvVjdGVjdwOFE0Yng3SllILXZGaTduV0FSdHdVekpkOFQz0gGGAkFVX3lxTE5DakJQeVFJb0VtN3pwRFRKNWdCc0xtcnh0aUJ6SFpuX3FnQVd6YWpUZnBTWkdvLVoyTXNfQTBQTGRMZ3BDTjMxYUpZUnpDb3ZFZ1hWR2hMMDdLS1U2d3hoWlk2em4zN1MtbzZfa1l2eTFFS3A1ZlFyV1ZYanh6X3dydzJ1M041ZktsUzBZckR0UkFSOWFRTTQ3Y3V1STNwLXAwNUZZNzBzR3JycFZCRDdEaVY2Z2RENG9rVWduRGtrSUZkOHUwTHJpVHZDemhjN1RhNEJrTkJlMEhnUXRBZnVyeXJISjZEaXlmX3JEamdCdlgzeWx4Ymt1QjI2M01oVThxNEkxRkE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRTA0aGtjREo5c1lFb0JnQWJUWUZzMHRNSlNvM2h4NXZUS1FEM05ZT1NaaHZKTDdyZDVDWDRoRkJfOUdmbHVRVHg0MUJPa2dzNjNLdDQyWWsxa1dEVHpNdzdnX1hDNERUQVR2c0pyMk96RzlITEZ5UWVBMmV1TDZ4R1luOC1PSUtsZGZyQll4cU1UMWVFME1sX1kxUVdGN1JscGVWMzI0WlJGbjg2X1VVYm44Rkp1VjhMMWs5cnBsanN4R0RZaVJwTFdkdWtaalljUXM5c2ZOek5uVl8xMVdvVjdGVjdwOFE0Yng3SllILXZGaTduV0FSdHdVekpkOFQz0gGGAkFVX3lxTE5DakJQeVFJb0VtN3pwRFRKNWdCc0xtcnh0aUJ6SFpuX3FnQVd6YWpUZnBTWkdvLVoyTXNfQTBQTGRMZ3BDTjMxYUpZUnpDb3ZFZ1hWR2hMMDdLS1U2d3hoWlk2em4zN1MtbzZfa1l2eTFFS3A1ZlFyV1ZYanh6X3dydzJ1M041ZktsUzBZckR0UkFSOWFRTTQ3Y3V1STNwLXAwNUZZNzBzR3JycFZCRDdEaVY2Z2RENG9rVWduRGtrSUZkOHUwTHJpVHZDemhjN1RhNEJrTkJlMEhnUXRBZnVyeXJISjZEaXlmX3JEamdCdlgzeWx4Ymt1QjI2M01oVThxNEkxRkE?oc=5",
+        "published_at": "2026-12-28T16:53:08+09:00",
+        "id": "url:d1c2c0efb1a6c26a12fb",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 쿠바 공습과 반도체 수출 통제 악재가 중첩되며 나스닥 선물 지수가 1% 이상 폭락하고 다우와 S&P 500 선물도 동반 하락했다. 지정학적 군사 충돌과 무역 규제라는 이중 불확실성이 증시 선물 시장 전체에 강력한 하방 압력을 가했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "TradingView",
+        "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus - TradingView",
+        "description": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus TradingView",
+        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZzFMSWpURXUyMnlHUG1tOHhSQnhpWG9LRU1feHVqMVpLcURkTjZ3UmpSWng3ZURFOGVrWEd5N1RUaXRRTVlYZmhfcXoxa1d3bkJDTDBDbk1TSEhTMGx5bWFzYkcwR3F4M2xsRnZmYzNqZmJVTlN1bm5kcm04LUZleXRMWWlsQUlJMHV2UzNnbktYR285ZFVER0M3UTFNaXNCVXZUMkNMV096ZmpPaWw3R1pTN1locFZPb0JSQjBVcDg2azJlRnBmSEVUalJqZGhQMWxVeG5TOFR4ZkxRWVpueDBQN3JMTXZVd2h3akZRMHVfSkJ2UE4wcXJvLXN5OGotUkRrS0c1UDJfVWRMcGxUdFpRa1RROVN3UWJ6REpxYWF4dXliWERVc3ZESXZDNk9Ibndfc016X284VlZJeGMw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZzFMSWpURXUyMnlHUG1tOHhSQnhpWG9LRU1feHVqMVpLcURkTjZ3UmpSWng3ZURFOGVrWEd5N1RUaXRRTVlYZmhfcXoxa1d3bkJDTDBDbk1TSEhTMGx5bWFzYkcwR3F4M2xsRnZmYzNqZmJVTlN1bm5kcm04LUZleXRMWWlsQUlJMHV2UzNnbktYR285ZFVER0M3UTFNaXNCVXZUMkNMV096ZmpPaWw3R1pTN1locFZPb0JSQjBVcDg2azJlRnBmSEVUalJqZGhQMWxVeG5TOFR4ZkxRWVpueDBQN3JMTXZVd2h3akZRMHVfSkJ2UE4wcXJvLXN5OGotUkRrS0c1UDJfVWRMcGxUdFpRa1RROVN3UWJ6REpxYWF4dXliWERVc3ZESXZDNk9Ibndfc016X284VlZJeGMw?oc=5",
+        "published_at": "2026-12-28T12:26:00+09:00",
+        "id": "url:ca822d6fb3a32d2e6fab",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "트럼프가 서명 없이 더 강화된 대중 반도체 수출 통제안을 추진하도록 허용하면서 야간 거래에서 주요 지수 선물이 일제히 하락했다. 반도체 수출 통제 여파로 인텔(INTC)을 비롯해 USAR, ANT, IREN 등 관련 종목들에 시장의 관심이 집중되고 있다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -1166,5 +1316,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-29T07:44:55+09:00"
+  "news_synced_at": "2026-12-29T08:38:42+09:00"
 }
