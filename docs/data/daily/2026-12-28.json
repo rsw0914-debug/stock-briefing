@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T17:18:21+09:00",
+  "updated_at": "2026-12-28T18:01:07+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2514,28 +2514,28 @@
   },
   "key_news": [
     {
-      "headline": "코스피, 미 반도체 규제 및 개인 매도에 2%대 급락 마감",
-      "summary": "미국의 대중국 반도체 수출통제 강화 우려와 개인투자자의 대규모 순매도 여파로 코스피가 2.05% 급락하며 5130선으로 후퇴했다. 반면 코스닥 지수는 제약·바이오와 로봇주의 방어력에 힘입어 0.06% 소폭 상승하며 강보합세로 장을 마쳤다.",
-      "impact_tag": "미국증시",
-      "source_title": "[KDF 시황 ] 코스피 , 美 대중 반도체 수출통제 강화법 우려에 2.05% 하락…...",
-      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192837",
-      "press": "kdfnews.com",
-      "published_at": "2026-12-28T16:58:00+09:00",
+      "headline": "美 대중 반도체 규제 우려에 삼성전자·SK하이닉스 급락… 코스피 2%대 하락",
+      "summary": "미국의 대중국 반도체 수출통제 강화 법안 우려와 연말 양도세 회피 목적의 개인 2조 원대 순매도가 겹치며 코스피가 2.05% 급락했습니다. 삼성전자와 SK하이닉스 등 대형 반도체주가 2~3%대 하락률을 기록하며 지수 약세를 끌어올렸으나 코스닥은 강보합을 유지했습니다.",
+      "impact_tag": "반도체",
+      "source_title": "[특징주] 삼전닉스, 미중 반도체 전운에 2∼3%대 급락마감(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016523812?sid=101",
+      "press": "yna.co.kr",
+      "published_at": "2026-12-28T15:49:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "마크로젠, 모더나 암백신 기대감에 유전체분석·바이오주 급등",
-      "summary": "미국 모더나의 암백신 상용화 기대감과 유전체 분석 관련 모멘텀이 부각되면서 마크로젠을 비롯한 유전체분석·바이오 관련주가 25% 넘게 급등했다. 바이오 섹터 전반으로 투자 심리가 확산되며 관련 종목들이 강세를 나타냈다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 마크로젠, 美 모더나 암백신 상용화 기대감에 27% 급등",
-      "url": "https://www.ajunews.com/view/20261228144316045",
-      "press": "ajunews.com",
-      "published_at": "2026-12-28T14:50:00+09:00",
-      "session": "장중"
+      "headline": "연말 배당락 앞두고 기관·외국인 수급 방어… 미래대응기금 자금 집행",
+      "summary": "연말 증시에서 개인의 대규모 매도세가 이어진 가운데 미래대응기금 자금 유입 및 외국인·기관의 수급 방어가 이뤄졌습니다. 배당락일을 앞두고 차익거래 청산 매물 우려 등 수급 변동성이 예고되는 만큼 향후 수급 향방에 대한 주의가 필요합니다.",
+      "impact_tag": "수급",
+      "source_title": "“숨 막히는 코스피에 숨통” 외국인 팔 때 2.5조 사며 받아냈다…미래...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002742459?sid=101",
+      "press": "biz.heraldcorp.com",
+      "published_at": "2026-12-28T17:40:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "미·중 갈등 재점화 속 희토류·핵심광물 관련주 강세",
-      "summary": "미·중 반도체 통제 및 외교적 갈등 우려가 다시 부각되면서 비철금속 및 희귀금속 관련주 전반에 매수세가 유입되었다. 중국의 실제 수출 제한 조치 여부와 미국의 추가 규제 발표가 향후 테마의 주요 변수로 작용할 전망이다.",
+      "headline": "미·중 갈등 재점화 우려에 희토류 및 핵심광물 테마주 급등세",
+      "summary": "미국의 대중 반도체 통제 움직임과 중국의 희토류 수출 제한 우려가 재부각되면서 희토류 및 핵심광물 관련 테마주가 강세를 보였습니다. 다만 정책 뉴스 발표에 따라 변동성이 크게 나타나고 있어 향후 양국의 실제 대응 조치가 핵심 변수로 작용할 전망입니다.",
       "impact_tag": "원자재",
       "source_title": "[ 특징주 ] 미중 갈등 재점화에 희토류 株 또 급등…정책 뉴스에 롤러코스...",
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10104",
@@ -2544,24 +2544,24 @@
       "session": "본장"
     },
     {
-      "headline": "반도체 주춤 속 CES 앞둔 로봇·피지컬AI 테마주 강세",
-      "summary": "대형 반도체주가 글로벌 규제 우려로 숨고르기에 들어간 사이, 다가오는 CES 행사를 앞둔 피지컬 AI 및 휴머노이드 로봇 테마주로 매수세가 유입되었다. 외국인과 기관의 수급 순환매 속에서 관련 종목들이 새로운 투자 대안으로 부각됐다.",
+      "headline": "잇따른 해킹 사고와 보안 정책 모멘텀에 정보보안·양자암호주 강세",
+      "summary": "최근 잇따른 해킹 사고 발생과 AI 해킹 증가, 양자암호·보안 정책 전환 기대감이 부각되며 정보보안 관련주 전반에 강력한 매수세가 유입되었습니다. 안랩이 14% 이상 급등하는 등 코스닥 및 주요 보안 관련 종목들이 개별 상승 모멘텀을 형성했습니다.",
       "impact_tag": "강세섹터",
-      "source_title": "반도체 주춤하자 로봇주 강세…CES 앞두고 매수세",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=733524",
-      "press": "cstimes.com",
-      "published_at": "2026-12-28T14:22:00+09:00",
-      "session": "장중"
+      "source_title": "[ 마감시황 ] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+      "press": "businesskorea.co.kr",
+      "published_at": "2026-12-28T17:54:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "현대차증권, 내년 코스피 목표주가 7500으로 16.7% 하향",
-      "summary": "현대차증권은 대내외 증시 환경을 반영해 내년 코스피 목표주가를 기존 9000에서 7500으로 하향 조정했다. 다만 하반기로 갈수록 외국인 매수세에 힘입어 상승 탄력이 회복될 것으로 내다보며 중장기 수급 변화에 주목했다.",
-      "impact_tag": "거시경제",
-      "source_title": "9000→7500…현대차증권, 내년 코스피 목표 16.7% 낮췄다",
-      "url": "https://n.news.naver.com/mnews/article/629/0000565762?sid=101",
-      "press": "news.tf.co.kr",
-      "published_at": "2026-12-28T15:06:00+09:00",
-      "session": "장중"
+      "headline": "4분기 실적 우려 및 차익실현 매물 출회로 현대차 주가 4%대 약세",
+      "summary": "코스피 대형 자동차주인 현대차가 4분기 실적에 대한 우려와 최근 상승에 따른 차익실현 매물 압박이 겹치며 4%대 하락했습니다. 반도체 투톱의 급락과 더불어 대형 자동차주까지 약세를 나타내며 유가증권시장 전반의 하방 압력을 높였습니다.",
+      "impact_tag": "특징주",
+      "source_title": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455439",
+      "press": "businesspost.co.kr",
+      "published_at": "2026-12-28T16:32:00+09:00",
+      "session": "본장"
     }
   ],
   "news": {
@@ -4804,6 +4804,141 @@
         "stage_badge": "본장",
         "ai_summary": "28일 코스피는 미국의 대중국 반도체 수출통제 강화 우려로 전 거래일 대비 107.34포인트(2.05%) 내린 5139.09로 마감했다. 반면 코스닥 지수는 장중 등락을 거듭한 끝에 0.47포인트(0.06%) 상승한 737.70에 거래를 마쳤다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "businesskorea.co.kr",
+        "title": "[ 마감시황 ] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
+        "description": "28일 유가증권시장( 코스피 )은 외국인 및 기관의 동반 순매수 방어에도 불구하고 개인이 2조 원이 넘는... 안랩은 전 거래일 대비 5만 2,000원(+14.53%) 급등한 41만 원에 마감 하며 코스닥 시가총액 6위까지 올라섰다....",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+        "original_url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+        "published_at": "2026-12-28T17:54:00+09:00",
+        "id": "url:d25ed5b41b1acc607b5a",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미·중 반도체 전운과 개인의 2조 원대 순매도 영향으로 코스피가 2% 급락하며 마감했다. 반면 안랩은 14.53% 급등해 코스닥 시총 6위로 올라섰다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "youthdaily.co.kr",
+        "title": "美·中 반도체 갈등에 코스피 2% '급락'…환율도 1천335원대로 '상승'",
+        "description": "수급 측면에서는 개인의 매도세가 지수 하락을 키웠다. 이날 유가증권시장에서 개인은 2조1천699억원을 순매도했다. 지난 23일 이후 3거래일 연속 순매도다. 외국인 과 기관 은 각각 5천692억원, 1조7천3억원을...",
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=231740",
+        "original_url": "https://www.youthdaily.co.kr/news/article.html?no=231740",
+        "published_at": "2026-12-28T17:52:00+09:00",
+        "id": "url:43ec2b0ec3ea126418cb",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미·중 반도체 갈등과 개인의 3거래일 연속 대규모 순매도(2조 1,699억 원)로 코스피가 급락하고 환율은 1,335원대로 상승했다. 외국인과 기관은 각각 5,692억 원, 1조 7,03억 원을 순매수했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.heraldcorp.com",
+        "title": "“숨 막히는 코스피에 숨통” 외국인 팔 때 2.5조 사며 받아냈다…미래...",
+        "description": "미래대응기금이 국내 증시 의 새로운 수급 버팀목으로 떠올랐다. 외국인 의 매도세와 대규모 자사주 매입... 28일 한국거래소에 따르면 미래대응기금 여유자금 위탁운용이 개시된 지난 23일부터 이틀간 기관 은...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002742459?sid=101",
+        "original_url": "https://biz.heraldcorp.com/article/10981477?ref=naver",
+        "published_at": "2026-12-28T17:40:00+09:00",
+        "id": "url:3a2dee652411c37e4978",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미래대응기금의 여유자금 위탁운용이 개시되면서 국내 증시의 새로운 수급 버팀목으로 부상했다. 외국인 매도세 속에서 기관이 자금을 받아내며 증시 하방을 방어했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "'14조' SK하닉 배당금, 外人·SK스퀘어가 10조 받는다",
+        "description": "배당이 외국인 자금 흐름과 지주사의 주주환원 확대로 이어지면서 국내 증시 수급 에도 영향을 미칠... 나머지 국내 기관 투자자와 개인 투자자 등의 몫은 약 4조2224억원이다. SK하이닉스는 지난 10월 28일 이사회를...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005625543?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612281739054782",
+        "published_at": "2026-12-28T17:40:00+09:00",
+        "id": "url:6fcbc2e487ff191ea389",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "SK하이닉스의 14조 원 규모 배당금 중 약 10조 원이 외국인과 SK스퀘어에 돌아갈 예정이며, 나머지는 기관과 개인 투자자 등에게 지급된다. 이는 외국인 자금 흐름과 지주사의 주주환원에 영향을 미친다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mk.co.kr",
+        "title": "美中갈등에 양도세 회피 매물까지 … 코스피 반도체株 와르르",
+        "description": "쏟아지면서 국내 증시 가 코스피 대형주를 중심으로 약세를 보였다. 29일 주요 종목 배당락이 예정돼 있어 단기 수급 부담이 이어질 전망이다. 특히 삼성전자는 역대급 결산배당 기대감에 유입됐던 기관 자금이...",
+        "url": "https://n.news.naver.com/mnews/article/009/0005783758?sid=101",
+        "original_url": "https://www.mk.co.kr/article/12244391",
+        "published_at": "2026-12-28T17:38:00+09:00",
+        "id": "url:4404111344e009fea8a4",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미·중 갈등과 양도세 회피 매물이 겹치며 코스피 대형 반도체주가 약세를 보였다. 배당락을 앞두고 단기 수급 부담이 이어지는 가운데 기관 자금이 유입됐던 삼성전자 등도 영향을 받았다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ilyosisa.co.kr",
+        "title": "<오늘의 주식 시황 > 코스피 2%대 하락⋯연말 5000선 지킬까",
+        "description": "희토류주 연일 급등락 보안주는 강세 이어가 28일 오늘의 주식 시황 은 반도체 대형주의 동반 약세에... 바이오톡스텍, 한국첨단솔루션, 소마젠 ▼ 하한가 = 없음 28일 국내 증시( 코스피 · 코스닥 ) 마감 현황 ⓒ일요시사 DB",
+        "url": "https://www.ilyosisa.co.kr/news/article.html?no=259841",
+        "original_url": "https://www.ilyosisa.co.kr/news/article.html?no=259841",
+        "published_at": "2026-12-28T17:32:00+09:00",
+        "id": "url:8c3c966ee34760bcbe7e",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "반도체 대형주의 동반 약세로 코스피가 2%대 하락 마감한 가운데 연말 지수 방어선에 관심이 집중됐다. 희토류 관련주는 급등락을 보였고 보안주는 강세를 이어갔다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "polinews.co.kr",
+        "title": "[ 마감시황 ] 코스피 2.05% 급락 5139.09···美반도체 수출통제 우려에 반...",
+        "description": "이날 유가증권시장에서 코스피 는 전장보다 107.34포인트(2.05%) 내린 5139.09에 마감 했다. 지수는 전장 대비... 코스닥 지수는 전장보다 0.47포인트(0.06%) 오른 737.70에 마감 했다. 전장보다 6.82포인트(0.93%) 내린 730.41에서...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751806",
+        "original_url": "https://www.polinews.co.kr/news/articleView.html?idxno=751806",
+        "published_at": "2026-12-28T17:29:00+09:00",
+        "id": "url:6ebda32578df3a971493",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 반도체 수출통제 우려로 코스피는 전장 대비 2.05% 내린 5139.09에 마감했다. 반면 코스닥 지수는 0.06% 오른 737.70으로 소폭 상승 마감했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "delighti.co.kr",
+        "title": "코스피, 미 '반도체수출통제법' 시행 가능성으로 2% 내려",
+        "description": "이후에는 기관 의 배당차익거래 청산에 따른 매물 출회 가능성도 높아지는 만큼 연말 수급 변동성 확대에... 셀트리온은 이날 국내 증시 에서 SK하이닉스와 삼성전자에 이어 외국인 순매수 3위에 올랐다. 기관 순매수...",
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127499",
+        "original_url": "https://www.delighti.co.kr/news/articleView.html?idxno=127499",
+        "published_at": "2026-12-28T17:26:00+09:00",
+        "id": "url:b6a07dabbbbf3d2212e0",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미국의 반도체수출통제법 시행 가능성으로 코스피가 2% 하락했다. 향후 기관의 배당차익거래 청산 매물 출회 가능성 등 연말 수급 변동성 확대가 예상된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsfc.co.kr",
+        "title": "연말 증시 '비상'...삼성전자·SK하이닉스 급락, 코스피 5200선 붕괴",
+        "description": "초 국내 증시 의 주요 변수로 떠오르고 있다. 코스닥지수는 강보합으로 장을 마쳤다. 이날 지수는 전 거래일보다 0.47포인트(0.06%) 오른 737.70에 거래를 마쳤다. 수급 별로는 외국인 과 기관 이 각각 1903억원...",
+        "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83489",
+        "original_url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83489",
+        "published_at": "2026-12-28T17:26:00+09:00",
+        "id": "url:0c59b29de9be85aa3496",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "삼성전자와 SK하이닉스 등 반도체 대주주의 급락으로 코스피 5200선이 붕괴되며 연말 증시에 비상이 걸렸다. 반면 코스닥 지수는 강보합세로 장을 마쳤다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -4812,9 +4947,28 @@
   "sources": {
     "pre_market": [],
     "midday": [],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "주덕의 실전투자",
+        "title": "[🔴LIVE] 12/28 (월) 외국인이 아니다? 개인이 던지며 하락한 증시, 돈은 어디로 움직이고 있을까?",
+        "description": "",
+        "transcript_used": false,
+        "transcript_unavailable": true,
+        "url": "https://www.youtube.com/watch?v=b3rR83NS45A",
+        "published_at": "2026-12-28T17:21:27+09:00",
+        "id": "yt:b3rR83NS45A",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "12월 28일 증시는 외국인이 아닌 개인 투자자의 매도세로 인해 하락세를 기록했습니다. 본 라이브 방송에서는 개인의 매도세로 시장이 하락하는 상황에서 자금이 어디로 이동하고 있는지 수급 동향과 자금의 흐름을 분석합니다.",
+        "overview_summary": "12월 28일 증시는 외국인이 아닌 개인 투자자의 매도세로 인해 하락세를 기록했습니다. 본 라이브 방송에서는 개인의 매도세로 시장이 하락하는 상황에서 자금이 어디로 이동하고 있는지 수급 동향과 자금의 흐름을 분석합니다.",
+        "detailed_summary": "### 1. 시장·거시 흐름\n- **12월 28일** 증시는 외국인이 아닌 **개인 투자자**의 매도세가 하락을 주도함.\n- 개인이 물량을 던지며 시장이 하락한 가운데 증시 내 자금이 어디로 움직이고 있는지에 대한 수급 흐름 점검이 이뤄짐.",
+        "summary_mode": "gemini_single_deep"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-28T16:58:54+09:00"
+  "news_synced_at": "2026-12-28T18:01:07+09:00"
 }
