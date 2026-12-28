@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T11:33:16+09:00",
+  "updated_at": "2026-12-28T11:50:29+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2317,38 +2317,38 @@
   },
   "key_news": [
     {
-      "headline": "美 대중 반도체 규제 및 법안 발효 여파에 반도체주 약세",
-      "summary": "미 의회의 대중 AI 반도체 수출통제법 발효 및 중국의 희토류 보복 우려로 국내외 반도체 대형주가 동반 약세를 보였다. 산타랠리 기대감에도 불구하고 코스피는 반도체주 한파로 1% 넘게 하락하며 5,200선을 하회했다.",
+      "headline": "미국 대중국 반도체 규제 및 통제 강화 여파에 국내 반도체주 약세",
+      "summary": "미국의 대중국 반도체 수출통제 강화법 발효와 AI 칩 규제 우려가 부각되면서 코스피 지수가 1%대 하락하며 5200선을 밑돌았다. 삼성전자와 SK하이닉스 등 국내 대형 반도체주들이 동반 약세를 기록하며 국내 증시 전반에 하방 압력으로 작용했다.",
       "impact_tag": "반도체",
-      "source_title": "트럼프 “ 반도체 법 서명 않고 발효 허용”…산타랠리 안착 주목[뉴스새...",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431416?sid=101",
-      "press": "edaily.co.kr",
-      "published_at": "2026-12-28T08:20:00+09:00",
+      "source_title": "美 반도체 수출통제 강화 우려···코스피 1% 하락 출발",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163579",
+      "press": "smartbizn.com",
+      "published_at": "2026-12-28T09:42:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "39조원 규모 미래대응기금 운용 개시…연말 수급 버팀목 부각",
-      "summary": "39조 4000억 원 규모의 미래대응기금이 여유자금 위탁운용을 시작하며 기관 2.5조 원 순매수를 이끌어냈다. 외인의 지속적인 매도세로 지수 하방 압력이 이어지는 가운데 해당 기금이 연말 증시의 새로운 수급 버팀목으로 주목받고 있다.",
-      "impact_tag": "수급",
-      "source_title": "외인 매도에 ‘새 버팀목’ 미래대응기금… 기관 2.5조 순매수",
-      "url": "https://n.news.naver.com/mnews/article/016/0002742260?sid=101",
-      "press": "biz.heraldcorp.com",
-      "published_at": "2026-12-28T11:22:00+09:00",
+      "headline": "미국 암 조기진단 시장 성장 기대감에 생명과학도구주 일제히 급등",
+      "summary": "미국의 다중암 조기진단 검사 승인과 인공지능 접목 소식이 전해지면서 유전체 분석 및 정밀진단 관련주가 가파른 상승세를 기록했다. 섹터 전반의 투자심리가 크게 개선되며 바이오 및 AI 신약 개발 종목들로 매수세가 강하게 유입되었다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 생명과학도구 株, 美 암 조기진단 시장 기대.. '불기둥'",
+      "url": "https://www.g-enews.com/view.php?ud=2026122809590647844093b5d4e_1",
+      "press": "g-enews.com",
+      "published_at": "2026-12-28T10:06:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "美 연준 FOMC 의사록 발표 앞두고 매파 기조 강화 경계감 부각",
-      "summary": "미 연준의 12월 FOMC 의사록 공개를 앞두고 매파적 기조 강화 및 내년 초 금리 인상 가능성이 대두되며 금융시장의 경계감이 커지고 있다. 국채 금리 상승과 환율 변동성이 지속되면서 외국인 자금 흐름과 성장주 향방에 영향을 줄 전망이다.",
-      "impact_tag": "거시경제",
-      "source_title": "[국제금융리포트] 美 연준 매파 기조 강화…내년 1·3월 금리 인상 가능...",
-      "url": "https://www.ajunews.com/view/20261228082837585",
+      "headline": "미·중 기술 및 핵심 광물 패권 갈등 심화 속 희토류 관련주 상한가",
+      "summary": "미국의 반도체 수출 통제에 맞서 중국이 희토류 등 핵심 광물 수출 제한 및 보복 조치를 취할 것이라는 우려가 부각되었다. 이에 따라 국내 증시에서는 유니온머티리얼 등 희토류 및 대체 소재 관련 테마주가 상한가를 기록하는 등 급등세를 보였다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[ 특징주 ] 中 희토류 수출 제한 우려 재부각…유니온머티리얼 상한가",
+      "url": "https://www.ajunews.com/view/20261228092611839",
       "press": "ajunews.com",
-      "published_at": "2026-12-28T08:30:00+09:00",
-      "session": "장전"
+      "published_at": "2026-12-28T09:28:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "美 증시, 산타랠리 첫날 반도체 약세에도 3대 지수 일제히 상승",
-      "summary": "성탄절 연휴 전 조기 폐장한 미국 뉴욕증시는 미·중 무역 휴전 연장 호재와 타 섹터 강세에 힘입어 3대 지수가 일제히 상승 마감했다. 다만 대중 반도체 수출 규제 여파로 필라델피아 반도체지수는 0.90% 하락하며 업종별 엇갈린 흐름을 보였다.",
+      "headline": "반도체 제외 타 섹터 강세에 힘입어 뉴욕증시 3대 지수 일제히 상승",
+      "summary": "크리스마스 휴장을 앞두고 조기 폐장한 뉴욕증시는 반도체 업종의 약세에도 불구하고 다우지수 0.86%, S&P500 0.71% 등 3대 지수가 일제히 상승 마감했다. 연말 산타랠리 기대감이 유입되며 대형 기술주와 여타 섹터가 증시 상단을 지지했다.",
       "impact_tag": "미국증시",
       "source_title": "美 증시 , ‘산타 랠리’ 첫날 일제히 상승… 반도체주는 약세-[글로벌 마...",
       "url": "https://n.news.naver.com/mnews/article/215/0001277662?sid=101",
@@ -2357,13 +2357,13 @@
       "session": "장전"
     },
     {
-      "headline": "암 진단 시장 기대 및 미·중 갈등에 생명과학·희토류 테마 급등",
-      "summary": "미국 암 조기진단 시장 성장 기대감과 유전체 분석 수요 확대로 마크로젠 등 생명과학도구 테마주가 20% 넘게 동반 급등했다. 한편 미·중 반도체 갈등에 따른 중국의 보복 우려로 희토류 및 핵심광물 관련 테마주에도 강력한 매수가 유입됐다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 마크로젠, 생명과학도구 테마 매수세 유입에 급등…유전체 분...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306944",
-      "press": "widedaily.com",
-      "published_at": "2026-12-28T10:24:00+09:00",
+      "headline": "외국인 매도세 속 39조원대 미래대응기금 위탁운용 개시로 수급 지지",
+      "summary": "외국인 투자자의 지속적인 순매도 압력 속에서 39조원 규모의 미래대응기금 여유자금 위탁운용이 본격 개시되며 기관의 대규모 순매수를 이끌었다. 해당 기금은 연말 증시에서 외국인 매물을 방어하는 새로운 수급 버팀목 역할을 하고 있다.",
+      "impact_tag": "수급",
+      "source_title": "외인 매도에 ‘새 버팀목’ 미래대응기금… 기관 2.5조 순매수",
+      "url": "https://n.news.naver.com/mnews/article/016/0002742260?sid=101",
+      "press": "biz.heraldcorp.com",
+      "published_at": "2026-12-28T11:22:00+09:00",
       "session": "장중"
     }
   ],
@@ -3555,6 +3555,111 @@
         "stage_badge": "장중",
         "ai_summary": "유전자 치료제 및 분석 등 생명과학 도구 관련 테마주가 일제히 강세를 보였다. 이러한 섹터 전반의 매수세 유입에 힘입어 마크로젠이 장중 급등세를 나타냈다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.chosun.com",
+        "title": "코스피, 외국인 매도에 5190선 약세… 코스닥은 1% 상승 전환",
+        "description": "외국인 2732억원 순매도 삼성전자·SK하이닉스 동반 약세 코스닥, 외국인 · 기관 매수에 강세 외국인 ... 국내 증시 의 반도체주 약세에는 미국의 대중 수출 통제 강화 움직임도 영향을 미친 것으로 보인다. 도널드...",
+        "url": "https://n.news.naver.com/mnews/article/366/0001214322?sid=101",
+        "original_url": "https://biz.chosun.com/stock/stock_general/2026/12/28/LEZH3DSBHVEUHP4XJ6X4HQFXJ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "published_at": "2026-12-28T11:44:00+09:00",
+        "id": "url:d24166bfa642a2d7caf9",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피는 외국인의 2732억원 순매도와 삼성전자, SK하이닉스 등 반도체주 약세로 5190선에서 하락세를 보였습니다. 반면 코스닥은 외국인과 기관의 매수에 힘입어 1% 상승 전환했습니다. 국내 반도체주 약세에는 미국의 대중국 수출 통제 강화 움직임이 영향을 미친 것으로 분석됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstnt.com",
+        "title": "[특징주] 외국인 'KBI동양철관·나노엔텍', 기관 'LS에코에너지·쓰리빌...",
+        "description": "28일 오전 국내 증시 에서 키움증권 창구를 통한 장중 수급 을 집계한 결과, 외국인 과 기관 모두 한온시스템을 순매수 최상위 종목에 올렸다. 외국인 은 삼성전자에 대한 순매도를 이어갔으며, 기관 은...",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=735963",
+        "original_url": "https://www.newstnt.com/news/articleView.html?idxno=735963",
+        "published_at": "2026-12-28T11:40:00+09:00",
+        "id": "url:5627079a3e1cc9b45c3c",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시 장중 수급 집계 결과 외국인과 기관 모두 한온시스템을 순매수 최상위 종목에 올렸습니다. 외국인은 삼성전자에 대한 순매도를 지속한 반면, KBI동양철관과 나노엔텍 등을 매수했습니다. 기관은 LS에코에너지와 쓰리빌더 등을 순매수하며 종목별 차별화된 수급 양상을 나타냈습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pointe.co.kr",
+        "title": "코스피 5190선 약세·코스닥 강세…증권가 \"내년 주도주, 반도체에서 AI...",
+        "description": "도널드 트럼프 미국 대통령의 대중국 반도체 수출통제 강화법 거부권 미행사 시사 여파로 국내 증시 가... 730.41로 약세 출발했으나 외국인 과 기관 이 각각 1056억원, 663억원 순매수에 나서며 상승 전환했다....",
+        "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89823",
+        "original_url": "https://www.pointe.co.kr/news/articleView.html?idxno=89823",
+        "published_at": "2026-12-28T11:40:00+09:00",
+        "id": "url:fd28dcb21a45880c8836",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 미국의 대중국 반도체 수출통제 강화법 여파로 약세를 보인 반면 코스닥은 외국인과 기관의 순매수에 힘입어 상승 전환했습니다. 증권가는 내년 주도주가 기존 반도체에서 AI 등으로 이동할 가능성에 주목하고 있습니다. 이날 시장에서는 미·중 갈등과 관련된 섹터별 수급 변화가 뚜렷하게 나타났습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "g-enews.com",
+        "title": "[ 특징주 ] 생명과학도구 株, 美 암 조기진단 시장 기대.. '불기둥'",
+        "description": "생명과학도구 및 서비스 관련주 가 일제히 급등하고 있다. 미국의 다중암 조기진단 검사 승인과 인공지능... 승인하면서 유전체 분석 및 정밀진단 시장 확대에 대한 기대감이 높아지고 있다. AI 신약 개발 관련 투자...",
+        "url": "https://www.g-enews.com/view.php?ud=2026122809590647844093b5d4e_1",
+        "original_url": "https://www.g-enews.com/view.php?ud=2026122809590647844093b5d4e_1",
+        "published_at": "2026-12-28T10:06:00+09:00",
+        "id": "url:bd4e6eb19d218504a15e",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국의 다중암 조기진단 검사 승인과 인공지능 접목 소식에 생명과학도구 및 서비스 관련주가 일제히 급등했습니다. 미국의 규제 완화와 승인 조치가 유전체 분석 및 정밀진단 시장의 확대 기대를 높였습니다. 이로 인해 관련 바이오 및 AI 신약 개발 관련 종목들에 대한 투자심리가 크게 개선되었습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ekn.kr",
+        "title": "[ 특징주 ] 미·중 핵심 광물 갈등 우려 재부각… 희토류 관련주 강세",
+        "description": "28일 장 초반 국내 증시에서 희토류 관련주 가 일제히 상승하고 있다. 미중 희토류 관련 갈등이 재부각되면서 관련주 에 투자심리가 활성화된 것으로 풀이된다. 한국거래소에 따르면 이날 오전 9시 38분 현재...",
+        "url": "https://www.ekn.kr/web/view.php?key=20261228028298594",
+        "original_url": "https://www.ekn.kr/web/view.php?key=20261228028298594",
+        "published_at": "2026-12-28T09:52:00+09:00",
+        "id": "url:52f445979f7bce039c4a",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미·중 간 핵심 광물 갈등 우려가 다시 부각되면서 국내 증시에서 희토류 관련주가 일제히 강세를 보였습니다. 미국의 대중국 반도체 규제에 맞서 중국의 보복 조치 가능성이 제기되면서 관련 테마주에 매수세가 몰렸습니다. 투자자들은 양국 간 공급망 갈등에 따른 반사이익 수혜주를 예의주시하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newspim.com",
+        "title": "[ 특징주 ] 미중 반도체 갈등에 희토류 株 들썩",
+        "description": "중국이 미국의 반도체 수출통제 강화 움직임에 강력한 보복을 예고하면서 희토류 관련주 가 일제히 급등하고 있다. 미국의 대중국 반도체 규제에 맞서 중국이 희토류 등 핵심 광물 수출통제를 강화할 수 있다는 우려가...",
+        "url": "https://www.newspim.com/news/view/20261228000214",
+        "original_url": "https://www.newspim.com/news/view/20261228000214",
+        "published_at": "2026-12-28T09:45:00+09:00",
+        "id": "url:2b57e061045b55c43cdc",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국의 반도체 수출통제 강화 움직임에 중국이 강력한 보복을 예고하면서 희토류 관련주가 급등세를 기록했습니다. 미국의 첨단 기술 규제에 대응해 중국이 희토류 등 핵심 광물 수출통제를 강화할 것이라는 우려가 작용했습니다. 이러한 지정학적 리스크는 관련 소재 및 대체재 관련 종목들의 변동성을 키우고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ajunews.com",
+        "title": "[ 특징주 ] 中 희토류 수출 제한 우려 재부각…유니온머티리얼 상한가",
+        "description": "국내 희토류 관련주 가 급등하고 있다. 중국이 희토류 수출 제한을 통해 보복에 나설 수 있다는 우려가... 기술과 핵심 광물 을 둘러싼 갈등이 지속되면서 희토류 대체 소재 생산업체들의 반사이익 기대감이 커지는...",
+        "url": "https://www.ajunews.com/view/20261228092611839",
+        "original_url": "https://www.ajunews.com/view/20261228092611839",
+        "published_at": "2026-12-28T09:28:00+09:00",
+        "id": "url:f0c7478aaad296a4e627",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "중국의 희토류 수출 제한 우려가 재부각되면서 관련주인 유니온머티리얼 등이 상한가를 기록하는 등 급등세를 나타냈습니다. 미·중 간 기술 및 핵심 광물 패권 갈등이 지속되면서 희토류 대체 소재 생산업체들의 반사이익 기대감이 커졌습니다. 증시 내에서 지정학적 갈등에 따른 테마 장세가 강하게 형성되는 모습입니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -3568,5 +3673,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-28T10:54:21+09:00"
+  "news_synced_at": "2026-12-28T11:50:29+09:00"
 }
