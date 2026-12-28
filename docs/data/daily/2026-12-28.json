@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T21:39:22+09:00",
+  "updated_at": "2026-12-28T23:00:52+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2966,8 +2966,18 @@
   },
   "key_news": [
     {
-      "headline": "트럼프 쿠바 공격 발표에 美 증시 선물 하락… 지정학적 리스크 부각",
-      "summary": "도널드 트럼프 미국 대통령의 쿠바 공격 발표로 다우 및 S&P 500 선물 지수가 하락하며 지정학적 불안감이 고조되었습니다. 시장 전반의 투자심리가 위축된 가운데 수퍼마이크로컴퓨터와 로켓랩 등 주요 지정학 및 변동성 관련 종목들이 주목받고 있습니다.",
+      "headline": "미 반도체 규제 우려와 개인 매도에 코스피 2% 급락",
+      "summary": "미국의 대중국 반도체 수출통제 강화 우려와 개인투자자의 2조원대 대규모 순매도가 겹치며 코스피가 2.05% 하락한 5139.09로 마감했다. 삼성전자와 SK하이닉스 등 반도체 투톱이 동반 약세를 보인 반면, 코스닥은 강보합세로 장을 마쳤다.",
+      "impact_tag": "반도체",
+      "source_title": "[ 마감시황 ] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+      "press": "businesskorea.co.kr",
+      "published_at": "2026-12-28T17:54:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "미군 쿠바 공격 발표에 다우·S&P500 선물 하락",
+      "summary": "도널드 트럼프의 미군 쿠바 공격 발표 여파로 미국 다우존스와 S&P 500 선물 지수가 일제히 하락했다. 지정학적 불안감이 고조되면서 미국 증시 전반의 투자 심리가 위축되고 변동성이 확대되는 모습이다.",
       "impact_tag": "미국증시",
       "source_title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaHo2NmxYdzdobjJXZDduLUhzS0RoMW9YYTltTXpfa2cxRlV4b0tBNWVraFY3Rm5VZXdfTHh0ZWRaWkU1STZ4SVlxTEM5M1NOeWgyWDNPMFZjeklKdm96cVBUYWdmMWd2aXdYQmxIYnpoT0lqcFdtZHVCeEprZ2pkdmI5SEc5RVhjbUlEcVBXS09VeC1mUDFqZWo4aWNBbkQwU0dQdHpXSzdrY2VfN19uUDFONlVKVThuUlRsQi1hUXFyOVctemRXX2lkbWNvOF9CVkFFT3FqMXVMMHRsWF9XLTJDdW02NUhqRUNWSFprLUJhZmtYeEVQNVpteGhGQQ?oc=5",
@@ -2976,28 +2986,8 @@
       "session": "장후"
     },
     {
-      "headline": "美 대중 반도체 규제 강화 우려에 코스피 2.05% 급락… 5130선 후퇴",
-      "summary": "미국의 대중국 반도체 수출 통제 강화 법안 추진 소식에 삼성전자와 SK하이닉스 등 대형 반도체주가 약세를 보였습니다. 이에 따라 코스피 지수는 전 거래일 대비 2.05% 내린 5139.09로 하락 마감했으며 반도체 투자심리가 크게 위축되었습니다.",
-      "impact_tag": "반도체",
-      "source_title": "[KDF 시황 ] 코스피 , 美 대중 반도체 수출통제 강화법 우려에 2.05% 하락…...",
-      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192837",
-      "press": "kdfnews.com",
-      "published_at": "2026-12-28T16:58:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "연말 배당락 앞두고 개인 2.2조 원 매도 폭탄… 국내 증시 수급 부담",
-      "summary": "배당락일을 앞두고 개인 투자자들이 코스피 시장에서 2.2조 원 규모의 순매도를 기록하며 지수 하락을 부추겼습니다. 외국인과 기관의 매수세에도 불구하고 대규모 매도 물량이 출회되었으며 배당락 이후 차익거래 청산 가능성에 따른 수급 주의가 요구됩니다.",
-      "impact_tag": "수급",
-      "source_title": "코스피, 개인 2.2조원 매도에 2%대 급락…5130선 후퇴",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294910",
-      "press": "goodkyung.com",
-      "published_at": "2026-12-28T17:06:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "미·중 갈등 재점화에 희토류 관련주 급등… 정책 변화 따라 변동성 확대",
-      "summary": "미·중 반도체 규제 및 갈등이 재점화되면서 중국의 자원 보복 우려로 희토류 및 핵심광물 관련주로 매수세가 쏠렸습니다. 향후 중국의 실제 수출 제한 조치 여부와 미국의 반도체 통제법 발효 경과에 따라 관련 종목의 주가 변동성이 지속될 전망입니다.",
+      "headline": "미·중 반도체 갈등 재점화에 희토류 관련주 급등",
+      "summary": "미·중 갈등과 미국의 대중 반도체 규제 우려가 재부각되면서 희토류 관련주가 강세 섹터로 부상하며 급등세를 나타냈다. 정책 뉴스에 따라 단기 변동성이 확대되는 양상을 보이고 있다.",
       "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 미중 갈등 재점화에 희토류 株 또 급등…정책 뉴스에 롤러코스...",
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10104",
@@ -3006,9 +2996,19 @@
       "session": "본장"
     },
     {
-      "headline": "해킹 사고 발생 및 보안 수요 확대에 안랩 등 사이버보안 관련주 강세",
-      "summary": "최근 잇따른 해킹 사고 소식과 AI 플랫폼 도입에 따른 보안 수요 확대 기대감이 부각되며 사이버보안 테마로 자금이 유입되었습니다. 안랩이 급등세를 나타내는 등 코스닥 시장에서 보안 및 헬스케어 관련 중소형주가 코스피와 대조적인 강세를 보였습니다.",
-      "impact_tag": "강세섹터",
+      "headline": "미래대응기금 운용 개시…국내 증시 수급 버팀목 부상",
+      "summary": "미래대응기금의 여유자금 위탁운용이 개시되면서 국내 증시의 새로운 수급 버팀목으로 자리 잡았다. 외국인의 매도세 속에서도 기관이 자금을 받아내며 증시 하방 방어에 기여했다.",
+      "impact_tag": "수급",
+      "source_title": "“숨 막히는 코스피에 숨통” 외국인 팔 때 2.5조 사며 받아냈다…미래...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002742459?sid=101",
+      "press": "biz.heraldcorp.com",
+      "published_at": "2026-12-28T17:40:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "해킹 사고 여파 및 현대차 주가 4%대 하락 마감",
+      "summary": "차익실현 매물과 4분기 실적 우려가 겹치며 현대차 주가가 4%대 하락한 반면, 잇따른 해킹 사고 등의 이슈로 사이버보안 및 관련 보안주에는 매수세가 유입되었다. 연말 배당락을 앞두고 업종별 차별화 장세가 전개됐다.",
+      "impact_tag": "특징주",
       "source_title": "[오늘의 주목주] '차익실현·4분기 실적 우려' 현대차 주가 4%대 내려, 코...",
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455439",
       "press": "businesspost.co.kr",
@@ -5425,6 +5425,51 @@
         "stage_badge": "장후 신규",
         "ai_summary": "도널드 트럼프의 미군 쿠바 공격 발표 여파로 다우존스와 S&P 500 선물 지수가 일제히 하락했습니다. 지정학적 불안감이 고조되며 미국 증시 전반의 투자 심리가 위축된 모습입니다. 이러한 시장 변동성 속에서 수퍼마이크로컴퓨터(SMCI)와 로켓랩(RKLB) 등 주요 종목들이 투자자들의 주목을 받고 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Bloomberg.com",
+        "title": "US Premarket Movers for December 28, 2026 - Bloomberg.com",
+        "description": "US Premarket Movers for December 28, 2026 Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWVJOc2NncjRQeGcxLS1VUXRKbDRQU3pOMU9RWHJrQzV1MlRNaFY0cnRNV0hZckNQdVg3Zjk5SUY3dUktV1BTOTN5Uk5RaGp0bDhuMU52Mm9aT2VpUjFONmJJXzFMMVNNNEFfVjE3dV9lMVJKZ2RSZUY5MDVLME41cU51cGlPYTRlT25hcFR4VGVTYTNUVFRkUnRpR2FCSlFJZUpQcW92RzJVYnBaTHRtaUFmcy0?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWVJOc2NncjRQeGcxLS1VUXRKbDRQU3pOMU9RWHJrQzV1MlRNaFY0cnRNV0hZckNQdVg3Zjk5SUY3dUktV1BTOTN5Uk5RaGp0bDhuMU52Mm9aT2VpUjFONmJJXzFMMVNNNEFfVjE3dV9lMVJKZ2RSZUY5MDVLME41cU51cGlPYTRlT25hcFR4VGVTYTNUVFRkUnRpR2FCSlFJZUpQcW92RzJVYnBaTHRtaUFmcy0?oc=5",
+        "published_at": "2026-12-28T22:26:34+09:00",
+        "id": "url:cad421a485238afca623",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "2026년 12월 28일 미국 증시 프리마켓에서 주요 종목들의 변동성이 관찰되고 있습니다. 투자자들은 연말 거래 환경 속에서 시장의 방향성을 결정할 주요 종목들의 움직임을 주시하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Benzinga",
+        "title": "Bilibili, Strive, Anthropic And Other Big Stocks Moving Lower In Monday’s Pre-Market Session - Benzinga",
+        "description": "Bilibili, Strive, Anthropic And Other Big Stocks Moving Lower In Monday’s Pre-Market Session Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSngyQ0psWGJaaGJlQjRkcnlXcVBCRWhWbWthcW9iWDlJNmxoVWJKTlQ2TjBHZjB2TWQzcDJIT3k4RER2bTRJQVVNNlpEdzA0d1pvN3U5RWNONFhZTXlFcHdQVmthTW96T2VielAyTHJaekxMZndJaUxzU0JvU0l5SXBOVUpyNFYyV2pyUlJhV1RXS2U5c21hWGF3U211WHBmNWN6N25hT01qRjE0c0tJbHZpLWJ6dmpiSE84TU9WTnNHVkFHY3UyS2tlUkNUVzIxZGFKMTRfVGQ3UjNOZTNiR1FGOWY?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSngyQ0psWGJaaGJlQjRkcnlXcVBCRWhWbWthcW9iWDlJNmxoVWJKTlQ2TjBHZjB2TWQzcDJIT3k4RER2bTRJQVVNNlpEdzA0d1pvN3U5RWNONFhZTXlFcHdQVmthTW96T2VielAyTHJaekxMZndJaUxzU0JvU0l5SXBOVUpyNFYyV2pyUlJhV1RXS2U5c21hWGF3U211WHBmNWN6N25hT01qRjE0c0tJbHZpLWJ6dmpiSE84TU9WTnNHVkFHY3UyS2tlUkNUVzIxZGFKMTRfVGQ3UjNOZTNiR1FGOWY?oc=5",
+        "published_at": "2026-12-28T22:02:05+09:00",
+        "id": "url:397ca79ba16f15947e53",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "월요일 프리마켓 세션에서 빌리빌리(Bilibili), 스트라이브(Strive), 앤스로픽(Anthropic) 등 주요 종목들이 하락세를 보이고 있습니다. 기술주와 성장주를 중심으로 한 투자 심리 위축이 주가 하락의 주요 배경으로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Investing.com",
+        "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps - Investing.com",
+        "description": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUdvVjN3RHJDX0VOSEhSUTY3X3ZkV0h6ZXdaTHVhTHllYXNGUjlabC1nQ3BhTGp2bEdTM2dDMVR1QlN4OElZd0xSUHN4WUFfOTBLLU1RelgwSmNfdU1GNzdyZDBCcXEwOXBpRzNsWmJHQ1ltRFE2dmZ3amJqRUkzQk5pNTVtWWc2ZXd1ek1GTGlsanhtbDRRYlVNaXAxRl9vcXVxRXh5eWNzeFluOHBWcDZQdlE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUdvVjN3RHJDX0VOSEhSUTY3X3ZkV0h6ZXdaTHVhTHllYXNGUjlabC1nQ3BhTGp2bEdTM2dDMVR1QlN4OElZd0xSUHN4WUFfOTBLLU1RelgwSmNfdU1GNzdyZDBCcXEwOXBpRzNsWmJHQ1ltRFE2dmZ3amJqRUkzQk5pNTVtWWc2ZXd1ek1GTGlsanhtbDRRYlVNaXAxRl9vcXVxRXh5eWNzeFluOHBWcDZQdlE?oc=5",
+        "published_at": "2026-12-28T21:31:52+09:00",
+        "id": "url:8f6f5a13f823fb4a8c76",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "반도체 대장주인 엔비디아와 마이크론이 프리마켓에서 하락하며 기술주 전반에 약세 압력을 가하고 있습니다. 반면, USA Rare Earth는 상승세를 기록하며 희토류 관련 섹터에 대한 시장의 차별화된 관심을 반영하고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ]
   },
@@ -5492,5 +5537,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-28T20:48:24+09:00"
+  "news_synced_at": "2026-12-28T23:00:52+09:00"
 }
