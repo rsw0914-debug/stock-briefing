@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T21:39:29+09:00",
-  "count": 165,
+  "updated_at": "2026-12-29T08:31:36+09:00",
+  "count": 172,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1006,6 +1006,17 @@
       "id": "ai-2026-12-28-1b9c4fbf3938"
     },
     {
+      "id": "macro-2026-12-28-994c9457f481",
+      "date": "2026-12-28",
+      "time": "23:30 KST",
+      "title": "미국 President Trump Speaks",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "발표시각: 23:30 KST",
+      "url": "https://www.forexfactory.com/calendar",
+      "origin": "forexfactory"
+    },
+    {
       "id": "ant-2026-12-28-35cf3f49e8f4",
       "date": "2026-12-28",
       "time": "",
@@ -1173,8 +1184,8 @@
       "title": "미국 12월 FOMC 의사록 공개",
       "category": "거시지표",
       "importance": "high",
-      "description": "연방준비제도(Fed)의 12월 FOMC 회의 의사록 공개",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551707?sid=101",
+      "description": "연준의 12월 FOMC 회의 의사록이 공개되어 통화정책 방향을 가늠할 예정입니다.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-30-fd9e2aa3b3c1"
     },
@@ -1432,6 +1443,28 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2027-01-04-ab072dc6fa0c",
+      "date": "2027-01-04",
+      "time": "",
+      "title": "국내 증시 개장일 · 2027년 첫 거래일 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "국내 증시 개장일 · 2027년 첫 거래일 국내 증시 개장일 · 2027년 첫 거래일 개장·폐장 개장·폐장",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_session_open_2027-01-04?d=2027-01-04",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-04-d28166bb4d9c",
+      "date": "2027-01-04",
+      "time": "",
+      "title": "다비오 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "다비오 락업해제 락업해제 3,000주 · 발행주식 0.04% 3,000주 · 발행주식 0.04%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_1471913589a0a461038b9f9deb4aa747635dff694a80554ad755b15e0b028c95?d=2027-01-04&t=0012G0",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2027-01-04-8220b49dd1f3",
       "date": "2027-01-04",
       "time": "",
@@ -1439,6 +1472,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "락업해제 해제 1,004,876주 · 지분 5.36% · 보유 6개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_9cafa790e5e3697ccbe0605b5fc8cdaa36b8ee91d74045fe8ca0db3f3c5827cd?d=2027-01-04&t=0039P0",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-04-cfbe59b21175",
+      "date": "2027-01-04",
+      "time": "",
+      "title": "매드업 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "매드업 락업해제 락업해제 100만 주 · 발행주식 5.36% 100만 주 · 발행주식 5.36%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_9cafa790e5e3697ccbe0605b5fc8cdaa36b8ee91d74045fe8ca0db3f3c5827cd?d=2027-01-04&t=0039P0",
       "origin": "antwiki"
     },
@@ -1454,6 +1498,28 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2027-01-04-afe65d830c22",
+      "date": "2027-01-04",
+      "time": "",
+      "title": "브릴스 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "브릴스 락업해제 락업해제 153만 주 · 발행주식 13.50% 153만 주 · 발행주식 13.50%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_32372e4cbebc3cece6d4b1e68aef22fa93f1cb878b79b5f5d0316301499641a9?d=2027-01-04&t=468670",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-04-dd95d76d2a43",
+      "date": "2027-01-04",
+      "time": "",
+      "title": "이에스티 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "이에스티 락업해제 락업해제 54만 주 · 발행주식 3.91% 54만 주 · 발행주식 3.91%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_d6038ade7e529b4f475027d6bb772253c7219944f96adb4029fc0bf86ab2ec94?d=2027-01-04&t=495910",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2027-01-04-c3bdb402ffbc",
       "date": "2027-01-04",
       "time": "",
@@ -1461,6 +1527,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "기관 수요예측 출처: 공식 IPO 공시 기관 수요예측 2027-01-04~2027-01-08 예정. 희망 공모가 21,000~26,000원.",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Aipo_demand_450550?d=2027-01-04&t=450550",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-04-12f9157f415e",
+      "date": "2027-01-04",
+      "time": "",
+      "title": "제이앤티지 기관 수요예측 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "제이앤티지 기관 수요예측 기관 수요예측 신규상장 신규상장",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Aipo_demand_450550?d=2027-01-04&t=450550",
       "origin": "antwiki"
     },
