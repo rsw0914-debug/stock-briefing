@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T08:31:36+09:00",
-  "count": 172,
+  "updated_at": "2026-12-29T09:00:55+09:00",
+  "count": 173,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1059,6 +1059,16 @@
       "id": "ai-2026-12-29-cac1fd4b45c1"
     },
     {
+      "date": "2026-12-29",
+      "title": "미국 10월 주택가격지수 및 12월 소비자신뢰지수 발표",
+      "category": "거시지표",
+      "importance": "medium",
+      "description": "미국의 10월 대도시·연방주택금융청 주택가격지수와 12월 컨퍼런스보드 소비자신뢰지수가 발표된다.",
+      "url": "https://www.tokenpost.kr/news/economy/461499",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-29-fb86acb2d956"
+    },
+    {
       "id": "ant-2026-12-29-478774afa463",
       "date": "2026-12-29",
       "time": "",
@@ -1184,7 +1194,7 @@
       "title": "미국 12월 FOMC 의사록 공개",
       "category": "거시지표",
       "importance": "high",
-      "description": "연준의 12월 FOMC 회의 의사록이 공개되어 통화정책 방향을 가늠할 예정입니다.",
+      "description": "미국 연방준비제도(Fed)의 12월 FOMC 정례회의 의사록이 공개된다.",
       "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-30-fd9e2aa3b3c1"
