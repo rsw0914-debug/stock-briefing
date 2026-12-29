@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T21:06:01+09:00",
-  "count": 174,
+  "updated_at": "2026-12-29T21:45:48+09:00",
+  "count": 175,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1000,7 +1000,7 @@
       "title": "미국 11월 상품 무역수지 및 도매재고 발표",
       "category": "거시지표",
       "importance": "medium",
-      "description": "미국의 11월 상품 무역수지 속보치 및 도·소매 재고 지표 발표",
+      "description": "미국의 11월 상품 무역수지(속보치) 및 도매재고 지표 발표",
       "url": "https://n.news.naver.com/mnews/article/374/0000551432?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-28-1b9c4fbf3938"
@@ -1208,6 +1208,16 @@
       "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-30-fd9e2aa3b3c1"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "미국 12월 FOMC 회의록 공개",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "12월 연방공개시장위원회(FOMC) 회의록 공개",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551707?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-30-6ab896899cc1"
     },
     {
       "id": "ant-2026-12-30-9e7f287a2d23",
