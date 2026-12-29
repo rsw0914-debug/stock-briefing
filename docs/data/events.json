@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T21:45:48+09:00",
-  "count": 175,
+  "updated_at": "2026-12-30T08:31:44+09:00",
+  "count": 176,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1194,8 +1194,8 @@
       "title": "12월 FOMC 회의록 공개",
       "category": "거시지표",
       "importance": "high",
-      "description": "지난 12월 FOMC 회의 결과와 연준 위원들의 2027년 통화정책 관련 시각이 담긴 의사록 공개",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
+      "description": "미국 연방준비제도(Fed)의 12월 FOMC 회의록이 공개되어 향후 통화정책 방향을 가늠할 예정",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551707?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-30-9a98433ee7fe"
     },
@@ -1460,6 +1460,16 @@
       "description": "삼성전기 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 글로벌 클라우드 고객사 AI 서버용 MLCC 공급계약 서비스/제품 출시 서비스/제품 출시",
       "url": "https://www.ant.wiki/schedule/event/schedevt_1c9f7c57644741849d15cdd3?d=2027-01-01&t=009150",
       "origin": "antwiki"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "새해(1월 1일) 휴장",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "신정 연휴로 인해 글로벌 주요국 증시가 휴장",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551432?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2027-01-01-b7d7581ea635"
     },
     {
       "id": "ant-2027-01-04-505463fd8334",
