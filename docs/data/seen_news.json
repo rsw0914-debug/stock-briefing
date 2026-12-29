@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:39:47+09:00",
+  "updated_at": "2026-12-29T11:32:43+09:00",
   "items": {
     "url:6ed84363b1ad73821960": {
       "seen_at": "2026-12-09T13:05:16+09:00",
@@ -9392,6 +9392,66 @@
     "url:f5aea02441950cbdd17a": {
       "seen_at": "2026-12-29T10:39:47+09:00",
       "stage": "news_sync"
+    },
+    "url:91c64b7a990715733d1e": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:2799cdf76832861d1033": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:e428de8f565258304887": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:751ce9a03f304e08ec22": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:f3c5290311d48b6f597c": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:ba1eeb22e0ce0cf7b611": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:84b8ed205a9953f6b16d": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:8edd2810197a8e0bf412": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:6e182333a70261e0a2e0": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:b19fc3fef50dda5e981b": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:12b4f621017ff56ca3cd": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:c55903f36f9c25a36aa5": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:20022400e536140e3693": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:1b3b42e0c09235c6a9f2": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
+    },
+    "url:79fa9916e5904d3a6813": {
+      "seen_at": "2026-12-29T11:32:43+09:00",
+      "stage": "midday"
     }
   }
 }
