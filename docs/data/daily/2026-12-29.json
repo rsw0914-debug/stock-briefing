@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T22:37:40+09:00",
+  "updated_at": "2026-12-29T23:49:39+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -4145,28 +4145,28 @@
   },
   "key_news": [
     {
-      "headline": "배당락과 대외 악재 뚫은 국증, 코스피 5200선 탈환·코스닥 3%대 급등",
-      "summary": "연말 배당락일과 미국의 쿠바 공습 등 지정학적 리스크에도 불구하고 개인 매수세가 유입되며 코스피가 1.93% 상승한 5,238선에 마감했다. 전일 급락에 따른 저가 매수세가 수급 하방을 지탱했으며, 코스닥 지수 역시 3.3% 급등하며 강한 회복력을 나타냈다.",
+      "headline": "배당락·지정학 악재 뚫은 국내 증시…코스피 5200선 회복",
+      "summary": "연말 배당락과 미국의 쿠바 공격 등 지정학적 악재에도 불구하고 개인 저가 매수세가 유입되며 코스피가 1.93% 상승해 5,200선을 회복했습니다. 코스닥 지수 역시 3.3% 급등한 761.80으로 마감하는 등 양대 시장이 하루 만에 강한 반등세를 기록했습니다.",
       "impact_tag": "거시경제",
-      "source_title": "코스피 배당락·지정학 악재 뚫고 5238선 안착",
-      "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94818",
-      "press": "thereport.co.kr",
-      "published_at": "2026-12-29T16:58:00+09:00",
+      "source_title": "배당락 딛고 코스피 5200선 탈환… 코스닥 3.3% 급등[ 시황 종합]",
+      "url": "https://n.news.naver.com/mnews/article/421/0009370777?sid=101",
+      "press": "news1.kr",
+      "published_at": "2026-12-29T15:59:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "삼전·SK하이닉스 주가 반등에도 외국인 7000억 순매도 집중",
-      "summary": "코스피 5200선 회복 속에 삼성전자가 1.34%, SK하이닉스가 2.03% 상승 마감했으나 외국인 투자자들은 두 종목을 중심으로 7000억 원 넘게 순매도했다. 미국의 대중 반도체 수출 통제 경계감과 연말 차익 실현 물량이 맞물리며 외국인 수급 불안이 상존하고 있다.",
-      "impact_tag": "반도체",
-      "source_title": "코스피 5200선 회복에도… 외국인 , 삼성전자·SK하이닉스 7000억 팔았다",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=358981",
-      "press": "greened.kr",
-      "published_at": "2026-12-29T18:20:00+09:00",
-      "session": "본장"
+      "headline": "美 주식 선물, AI 반도체 긴장 및 쿠바 공습 여파에 약세",
+      "summary": "미국의 쿠바 타격 등 지정학적 불안과 AI 반도체 공급망 관련 긴장감이 지속되면서 뉴욕 증시 선물 지수가 하락세를 나타냈습니다. 투자자들은 기술주 중심의 변동성 확대와 국채 수익률 급등이 향후 글로벌 증시에 미칠 파급 효과를 주시하고 있습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+      "press": "Bloomberg.com",
+      "published_at": "2026-12-29T22:41:04+09:00",
+      "session": "장후"
     },
     {
-      "headline": "AI 전력망 확충 및 정책 훈풍에 ESS·태양광 관련주 동반 급등",
-      "summary": "미중 갈등과 글로벌 전력 인프라 수요 증가 호재로 ESS 전문기업 서진시스템이 상한가를 기록하고 HD현대에너지솔루션이 27% 급등했다. 태양광 업황 개선 기대감과 AI 데이터센터 전력 수요 확대 모멘텀이 더해지며 관련 에너지 섹터 전반에 강한 매수세가 쏠렸다.",
+      "headline": "전력망 확충·태양광 업황 개선에 ESS·신재생 관련주 폭등",
+      "summary": "전력망 확충 이슈와 태양광 업황 개선 기대감에 힘입어 서진시스템이 상한가를 치고 HD현대에너지솔루션이 27% 급등했습니다. AI 데이터센터의 전력 수요 증가와 신재생에너지 정책 훈풍이 더해지며 ESS 및 태양광 섹터 전반이 강세를 보였습니다.",
       "impact_tag": "강세섹터",
       "source_title": "[오늘의 특징주 ] 서진시스템 상한가·HD현대에너지솔루션 27%↑…ESS·태...",
       "url": "https://www.ppss.kr/news/articleView.html?idxno=329123",
@@ -4175,23 +4175,23 @@
       "session": "본장"
     },
     {
-      "headline": "미 주가지수 선물 하락에도 양자 컴퓨팅 관련주 프리마켓 강세",
-      "summary": "트럼프의 쿠바 공습 파장과 AI 경계감, 국채 금리 상승 영향으로 미 주요 지수 선물이 약세를 보이고 있다. 반면 양자내성암호 및 신사업 모멘텀에 힘입어 IONQ 등 양자 컴퓨팅 관련 종목들은 하락장에 역행하며 프리마켓 상승 흐름을 이어가고 있다.",
-      "impact_tag": "미국증시",
-      "source_title": "US Stock Futures Edge Lower as Quantum Computing Stocks Buck Trend to Rise Pre-Market - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaDRsUFFIZFpkcVlLdzdhRXpSTkFsTW9xWlFqZlhWdUNYQVNkQ1NxT1lDUjQwMXZlX05rMXhPcmFBdVRHelBpOXJ1ck9oZU5VQk14dzZ6cTN0VW9Ub2lEVzBFVnI1MG53VklwMEdvV0FGclNvMDRLQjRBd2twUnZVRmpiUjFSWUw3OFk5aTFENzVBSE4tVW95RWVkR2xFYkhfekFfa0xUWlNYTlhMcG9fenRYb1NRX0RYaFhQbzlJdjhhOEJER2NPZHYtQS1zMDFEZ0E?oc=5",
-      "press": "TradingKey",
-      "published_at": "2026-12-29T20:46:26+09:00",
-      "session": "장후"
+      "headline": "반도체 대장주 반등에도 외국인 삼성전자·SK하이닉스 순매도",
+      "summary": "삼성전자가 1.34%, SK하이닉스가 2.03% 상승하며 반도체 대장주가 반등에 성공했으나, 외국인은 두 종목을 중심으로 7,000억 원을 순매도했습니다. 개인이 물량을 받아내며 지수 하단을 방어했으나 외국인 수급 불안은 여전히 경계 요소로 꼽힙니다.",
+      "impact_tag": "반도체",
+      "source_title": "코스피 5200선 회복에도… 외국인 , 삼성전자·SK하이닉스 7000억 팔았다",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358981",
+      "press": "greened.kr",
+      "published_at": "2026-12-29T18:20:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "지정학적 리스크 심화에 방산·우주항공 테마 ETF 동반 상승",
-      "summary": "미국의 쿠바 공습 등 지정학적 불확실성이 고조되는 가운데 한화에어로스페이스, 현대로템 등 방산주와 관련 ETF가 급등세를 기록했다. 글로벌 지정학적 긴장감으로 인한 방산 수출 기대감과 스페이스X 모멘텀에 힘입어 우주항공 테마로의 자금 유입이 잇따르고 있다.",
+      "headline": "지정학적 리스크 심화에 방산·양자보안 테마 매수세 집중",
+      "summary": "미국의 쿠바 공습 등 지정학적 리스크가 고조되면서 한화에어로스페이스와 현대로템 등 방산 관련 종목 및 ETF에 강력한 매수세가 몰렸습니다. 이와 함께 AI 및 양자내성암호 기반 신사업 기대감으로 양자보안 섹터도 하락장에서 차별화된 강세를 나타냈습니다.",
       "impact_tag": "특징주",
-      "source_title": "[ETF 시황 ] 태양광·방산 ETF 급등… 코스피 상승에 인버스는 하락",
-      "url": "https://www.newspim.com/news/view/20261229000927",
-      "press": "newspim.com",
-      "published_at": "2026-12-29T15:59:00+09:00",
+      "source_title": "[코스피 지수선물 옵션] 한화에어로·현대로템·LIG디펜스 '방긋'…방산...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518897",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2026-12-29T16:48:00+09:00",
       "session": "본장"
     }
   ],
@@ -7024,6 +7024,21 @@
         "stage_badge": "장후 신규",
         "ai_summary": "미국 주식 선물이 AI 관련 거래에 대한 경계감과 쿠바 관련 불안감 지속으로 인해 하락세를 보이고 있습니다. 이와 함께 국채 수익률이 급등하며 장전 투자 심리에 부담을 더하고 있습니다. 인공지능 테마의 불확실성과 지정학적 리스크가 복합적으로 작용하는 양상입니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Bloomberg.com",
+        "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba - Bloomberg.com",
+        "description": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
+        "published_at": "2026-12-29T22:41:04+09:00",
+        "id": "url:a39ef6d499d5dc9e2ffd",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "AI 반도체 관련 긴장감과 미국의 쿠바 타격 등 지정학적 불안 요인으로 인해 미국 주식 선물 지수가 하락세를 보였습니다. 투자자들은 기술주 중심의 변동성 확대와 지정학적 리스크가 증시 전반에 미칠 파급 효과를 주시하고 있습니다. 향후 반도체 공급망 규제와 정세 변화가 추가 하방 압력으로 작용할지 관망이 필요합니다.",
+        "summary_mode": "gemini_batch"
       }
     ]
   },
@@ -7090,5 +7105,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-29T22:37:40+09:00"
+  "news_synced_at": "2026-12-29T23:49:39+09:00"
 }
