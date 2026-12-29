@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T09:00:55+09:00",
-  "count": 173,
+  "updated_at": "2026-12-29T21:06:01+09:00",
+  "count": 174,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1191,6 +1191,16 @@
     },
     {
       "date": "2026-12-30",
+      "title": "12월 FOMC 회의록 공개",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "지난 12월 FOMC 회의 결과와 연준 위원들의 2027년 통화정책 관련 시각이 담긴 의사록 공개",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-30-9a98433ee7fe"
+    },
+    {
+      "date": "2026-12-30",
       "title": "미국 12월 FOMC 의사록 공개",
       "category": "거시지표",
       "importance": "high",
@@ -1646,7 +1656,7 @@
       "title": "마이크로소프트(MSFT) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: MSFT · EPS 컨센서스: $4.85 · 매출 컨센서스: $96.67B",
+      "description": "티커: MSFT · EPS 컨센서스: $4.85 · 매출 컨센서스: $96.64B",
       "url": "https://finance.yahoo.com/quote/MSFT",
       "origin": "yfinance_earnings"
     },
