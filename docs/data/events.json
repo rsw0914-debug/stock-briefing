@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T08:31:44+09:00",
-  "count": 176,
+  "updated_at": "2026-12-30T08:56:49+09:00",
+  "count": 177,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1188,6 +1188,16 @@
       "description": "티앤이코리아 락업해제 락업해제 147만 주 · 발행주식 12.97% 147만 주 · 발행주식 12.97%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_0dead66dba335eecb8f9f5b638b36c89d9a550adb92ea1dc293c4f4ea2983d90?d=2026-12-29&t=0053F0",
       "origin": "antwiki"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "12월 FOMC 의사록 공개",
+      "category": "거시지표",
+      "importance": "high",
+      "description": "미국 연방준비제도(Fed)의 12월 연방공개시장위원회(FOMC) 회의록 공개",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
+      "origin": "ai_news_extract",
+      "id": "ai-2026-12-30-9e27ad65a012"
     },
     {
       "date": "2026-12-30",
