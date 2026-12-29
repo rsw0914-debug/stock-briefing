@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T17:33:23+09:00",
+  "updated_at": "2026-12-29T18:29:42+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3427,53 +3427,53 @@
   },
   "key_news": [
     {
-      "headline": "코스피, 쿠바 공습·배당락 딛고 하루 만에 5,200선 회복",
-      "summary": "미국의 쿠바 공습 및 배당락일이라는 대외 악재와 수급 부담에도 불구하고, 국내 증시는 개인의 저가 매수세에 힘입어 코스피가 1.93% 오른 5,238.44로 마감했다. 코스닥 역시 3% 이상 급등하며 양대 시장 모두 하루 만에 하락분을 회복하는 강한 반등세를 나타냈다.",
-      "impact_tag": "거시경제",
-      "source_title": "[ 마감시황 ] 코스피 , 하루 만에 5,200선 회복…1.93% 오른 5,238.44",
-      "url": "https://www.namdonews.com/news/articleView.html?idxno=933439",
-      "press": "namdonews.com",
-      "published_at": "2026-12-29T17:12:00+09:00",
+      "headline": "코스피, 배당락·쿠바 공습 악재 딛고 5200선 반등",
+      "summary": "배당락일과 미국의 쿠바 공습 등 대외 악재에도 불구하고 개인 저가 매수세가 유입되며 코스피는 1.93% 오른 5238선에 마감했다. 코스닥 지수 역시 3%대 급등세를 기록하며 양대 시장 모두 견조한 회복력을 보였다.",
+      "impact_tag": "미국증시",
+      "source_title": "[ 마감시황 ] 코스피 , 급락 하루 만에 1.93% 반등···배당락일에도 5238선...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751855",
+      "press": "polinews.co.kr",
+      "published_at": "2026-12-29T18:04:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "삼성전자·SK하이닉스 반도체 대형주 반등 마감",
-      "summary": "유가증권시장에서 삼성전자가 1.34%, SK하이닉스가 2.03% 상승하며 반도체 대장주가 강세를 보였다. 연말 배당락 부담과 대중국 반도체 수출 통제 우려 속에서도 저가 매수가 유입되며 지수 하단을 탄탄하게 방어했다.",
+      "headline": "전력인프라·신재생에너지주 강세…서진시스템 상한가",
+      "summary": "AI 데이터센터 전력 인프라 투자 확대와 전력망 확충 기대감이 맞물리며 전력설비 및 신재생에너지 관련 종목들이 동반 급등했다. 서진시스템이 상한가를 기록하고 HD현대에너지솔루션이 27% 급등하는 등 강한 매수세가 유입됐다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[오늘의 특징주 ] 서진시스템 상한가·HD현대에너지솔루션 27%↑…ESS·태...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=329123",
+      "press": "ppss.kr",
+      "published_at": "2026-12-29T17:42:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "외국인, 삼성전자·SK하이닉스 7천억 순매도…수급 엇갈려",
+      "summary": "코스피가 5200선을 회복했음에도 외국인은 삼성전자와 SK하이닉스를 중심으로 7000억 원어치를 순매도했다. 반면 개인 중심의 저가 매수세가 대규모 매도 물량을 소화하며 지수 하단을 탄탄하게 방어했다.",
+      "impact_tag": "수급",
+      "source_title": "코스피 5200선 회복에도… 외국인 , 삼성전자·SK하이닉스 7000억 팔았다",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358981",
+      "press": "greened.kr",
+      "published_at": "2026-12-29T18:20:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "연말 배당락일 뚫은 성장주…바이오·2차전지·반도체 동반상승",
+      "summary": "배당락 부담에도 불구하고 바이오, 이차전지, 반도체 소부장 등 성장주 전반에 저가 매수세가 유입되었다. 연초 증시를 앞두고 이러한 성장주의 상승 지속성과 외국인 수급 유입 여부가 주요 관전 포인트로 꼽힌다.",
       "impact_tag": "반도체",
-      "source_title": "삼성전자 1.34%·SK하이닉스 2.03% 상승 마감",
-      "url": "https://www.kjdaily.com/article.php?aid=1798532383696616276",
-      "press": "kjdaily.com",
-      "published_at": "2026-12-29T17:24:00+09:00",
+      "source_title": "배당락일 뚫은 성장주··· 바이오·이차전지· 반도체 소부장 '동반상...",
+      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308510",
+      "press": "greenpostkorea.co.kr",
+      "published_at": "2026-12-29T17:36:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "태양광 및 신재생에너지·전력설비주 폭등세 연출",
-      "summary": "AI 데이터센터 전력 인프라 투자 확대와 태양광 업황 개선 기대감이 맞물리며 태양광 및 전력기기 관련 종목들이 폭등했다. 지정학적 리스크 속에서도 정책 수혜와 실적 개선 전망이 유입된 섹터로 매수세가 집중됐다.",
-      "impact_tag": "강세섹터",
-      "source_title": "코스피, 쿠바 사태에도 1.93% 상승 5230선 마감···태양광주 폭등",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=647151",
-      "press": "seoulfn.com",
-      "published_at": "2026-12-29T16:48:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "방위산업·우주항공 및 2차전지주 동반 강세 기록",
-      "summary": "지정학적 리스크 부각과 대규모 공급 계약 체결 소식에 힘입어 방산 및 우주항공주가 강세를 보였다. 또한 중국 배터리 공급과잉 완화 기대감과 실적 개선 전망이 유입되면서 2차전지 대장주와 관련 종목들도 반등에 동참했다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[코스피 지수선물 옵션] 한화에어로·현대로템·LIG디펜스 '방긋'…방산...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518897",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2026-12-29T16:48:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "코스닥 시장 3%대 급등 및 새내기주 강세 시황",
-      "summary": "코스닥 지수가 3%대 급등세를 기록하며 코스피 대비 높은 상승 탄력을 보였다. 연말 새내기주 매수세 유입과 양자내성암호 등 신사업 기대감이 신규 상장 종목의 급등세를 견인하며 투자심리를 개선시켰다.",
-      "impact_tag": "강세섹터",
-      "source_title": "<오늘의 주식 시황 > 코스피 5200선 회복⋯ 코스닥 3%대 급등",
-      "url": "https://www.ilyosisa.co.kr/news/article.html?no=259870",
-      "press": "ilyosisa.co.kr",
-      "published_at": "2026-12-29T17:24:00+09:00",
+      "headline": "국내 ETF 시장, 태양광·방산 테마 급등 속 차별화 장세",
+      "summary": "국내 ETF 시장에서 지정학적 리스크와 정책 기대를 반영한 태양광, 방산, 2차전지 관련 테마가 강한 상승세를 나타냈다. 반면 희토류 및 베트남 관련 ETF는 하락 마감하며 업종별 뚜렷한 희비가 교차했다.",
+      "impact_tag": "특징주",
+      "source_title": "[ETF 시황 ] 태양광·방산 ETF 급등… 코스피 상승에 인버스는 하락",
+      "url": "https://www.newspim.com/news/view/20261229000927",
+      "press": "newspim.com",
+      "published_at": "2026-12-29T15:59:00+09:00",
       "session": "본장"
     }
   ],
@@ -6152,6 +6152,96 @@
         "stage_badge": "본장",
         "ai_summary": "뷰노가 내년 1분기 건강보험 수가 보상체계 구체화 전망에 힘입어 8,100원을 돌파했다. 의료 AI 수가 불확실성 해소 기대감이 주가 상승을 견인한 핵심 배경이다. 내년 1월 개최되는 JP모건 헬스케어 콘퍼런스 기대감도 관련 종목 전반의 투심을 자극했다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "greened.kr",
+        "title": "코스피 5200선 회복에도… 외국인 , 삼성전자·SK하이닉스 7000억 팔았다",
+        "description": "챗GPT 생성 이미지 올해 국내 증시 폐장을 하루 앞두고 코스피가 5200선을 회복했지만 외국인 은... 성탄절 연휴 직후인 28일 두 종목을 6000억원 이상 순매수했던 외국인 의 수급 방향이 하루 만에 뒤집혔다. 미국의...",
+        "url": "https://www.greened.kr/news/articleView.html?idxno=358981",
+        "original_url": "https://www.greened.kr/news/articleView.html?idxno=358981",
+        "published_at": "2026-12-29T18:20:00+09:00",
+        "id": "url:2cca70bd57f72062dd19",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "코스피가 5200선을 회복했음에도 외국인은 삼성전자와 SK하이닉스를 중심으로 7000억 원어치를 순매도했다. 성탄절 연휴 직후 보였던 대규모 순매수 기조가 하루 만에 뒤집히며 투자자들의 주의가 요구된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "polinews.co.kr",
+        "title": "[ 마감시황 ] 코스피 , 급락 하루 만에 1.93% 반등···배당락일에도 5238선...",
+        "description": "전날(28일) 반도체 수출통제 우려에 2.05% 급락했던 코스피 가 하루 만인 29일 2% 가까이 반등하며 5200선을... 25%) 등은 약세로 마감 했다. 코스닥 지수는 이번 주 내내 740선 안팎에서 횡보하다 이날 전장보다 24.10포인트...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751855",
+        "original_url": "https://www.polinews.co.kr/news/articleView.html?idxno=751855",
+        "published_at": "2026-12-29T18:04:00+09:00",
+        "id": "url:afd29e3c234b1acaedc2",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "전날 반도체 수출 통제 우려로 급락했던 코스피가 배당락일임에도 1.93% 반등하며 5238선에 마감했다. 코스닥 지수 역시 740선 안팎에서 횡보세를 보이며 지지력을 테스트했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "goodnews1.com",
+        "title": "코스피, 개인 매수세에 5,200선 회복…코스닥도 3%대 급등",
+        "description": "4분기 배당락일과 대외 불확실성에도 불구하고 국내 증시 는 뚜렷한 반등세를 보였다. 29일... 이경민 대신증권 연구원 역시 전일 수급 의 되돌림 현상이 나타나며 개인 매수세가 외국인 과 기관 의 동반 순매도를...",
+        "url": "https://www.goodnews1.com/news/articleView.html?idxno=468095",
+        "original_url": "https://www.goodnews1.com/news/articleView.html?idxno=468095",
+        "published_at": "2026-12-29T17:58:00+09:00",
+        "id": "url:640181ba3e787c5d4289",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "4분기 배당락일과 대외 불확실성 속에서도 개인 매수세가 유입되며 코스피는 5200선을 회복하고 코스닥은 3%대 급등했다. 전일의 수급 되돌림 현상과 함께 개인 중심의 매수세가 외국인과 기관의 순매도를 방어했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ppss.kr",
+        "title": "[오늘의 특징주 ] 서진시스템 상한가·HD현대에너지솔루션 27%↑…ESS·태...",
+        "description": "미·중 갈등에 전력망 확충까지…태양광 관련주 동반 상승 HD현대에너지솔루션은 전 거래일 대비 2만3700원... 소마젠, 글로벌 면역세포 연구 참여 부각…28%대 강세 바이오 업종에서는 전날 상한가를 기록했던...",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=329123",
+        "original_url": "https://www.ppss.kr/news/articleView.html?idxno=329123",
+        "published_at": "2026-12-29T17:42:00+09:00",
+        "id": "url:044d6de1156eb6757ff5",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "미중 갈등 및 전력망 확충 이슈에 힘입어 서진시스템이 상한가를 기록하고 HD현대에너지솔루션이 27% 급등하는 등 ESS와 태양광 관련주가 동반 상승했다. 바이오 섹터에서도 소마젠이 글로벌 면역세포 연구 참여 부각으로 28%대 강세를 나타냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "greenpostkorea.co.kr",
+        "title": "배당락일 뚫은 성장주··· 바이오·이차전지· 반도체 소부장 '동반상...",
+        "description": "연말 배당락일인 29일 국내 증시 에서 성장주에 매수세가 쏠리며 코스피지수와 코스닥지수가 동반... 성장주 상승의 지속성과 함께 외국인 이 기관 매물을 얼마나 소화하는지도 연초 증시 의 관전 요소다....",
+        "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308510",
+        "original_url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308510",
+        "published_at": "2026-12-29T17:36:00+09:00",
+        "id": "url:839a73c1a08bb27c8e02",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "연말 배당락일에도 불구하고 바이오, 이차전지, 반도체 소부장 등 성장주 전반에 매수세가 유입되며 양대 시장이 동반 상승했다. 향후 연초 증시에서는 이러한 성장주의 상승 지속성과 외국인의 수급 소화 여부가 주요 관전 포인트로 꼽힌다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "whitepaper.co.kr",
+        "title": "코스피 , 1.93% 오른 5,238 마감 …배당락·쿠바 공습에도 반등",
+        "description": "강진혁 신한투자증권 연구원은 이날 마감시황 에서 \"지정학 이벤트 영향은 제한된 가운데 반도체... 코스닥 은 헬스케어와 우주 업종이 강세를 보이며 12월 들어 코스피 보다 3.1%포인트(p) 높은 수익률을 기록하고...",
+        "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270170",
+        "original_url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270170",
+        "published_at": "2026-12-29T17:30:00+09:00",
+        "id": "url:bfad7988ba5417fe81f0",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "쿠바 공습 등 지정학적 이벤트의 영향이 제한된 가운데 코스피는 1.93% 오른 5238로 마감했다. 코스닥은 헬스케어와 우주 업종의 강세에 힘입어 12월 동안 코스피 대비 우수한 수익률을 기록했다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "after_market_diff": [],
@@ -6183,5 +6273,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-29T17:33:23+09:00"
+  "news_synced_at": "2026-12-29T18:29:42+09:00"
 }
