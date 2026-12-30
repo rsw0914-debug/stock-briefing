@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T22:33:14+09:00",
+  "updated_at": "2026-12-30T23:53:38+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3263,53 +3263,53 @@
   },
   "key_news": [
     {
-      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO - Benzinga",
-      "summary": "미국 증시 선물 시장에서 다우존스와 S&P 500 선물이 데드크로스 신호 포착 이후 혼조세를 보이고 있습니다. 주요 지수의 기술적 약세 신호가 나타남에 따라 시장 전반에서 방향성을 탐색하는 흐름이 이어지고 있습니다. 개별 종목 가운데는 팔로알토 네트워크(PANW), 폴라 파워(POLA), 닥고(DCGO) 등이 주요 관심 종목으로 거론됩니다.",
-      "impact_tag": "시장주요",
-      "source_title": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGEzbmtBMURoSDc0S2lMaE9qZDVIcXA0YkhudklDbEF6MG1MWmwzYTh1djkzU2E1TGNJMml0dTh2aTFfMktQYk9HWnEzRVFaNlpOYmNzZW8wdXZtMWFsN0xJTzM4S05SaElhbmtKRlpIeWhIM191cDN5ZUc4bVZWd1VCUGc4OUNVMEpjbkozY3lvNnVuS0pPWnVrWU1xS1RpZHhlRUlobjQ3bzBrSmd2dERnWDNsbVlzVnJjNngwd3k5QW9Felp0WkYtSm0zZ3dtUVYtQTc2aXVyTVZ1VlBrV0VHcXRwcWk0cDdnMWhLczVZY1FucFE?oc=5",
-      "press": "Benzinga",
-      "published_at": "2026-12-30T19:00:30+09:00",
+      "headline": "2026년 증시 폐장: 코스피 5177.80 마감, 연간 22.9% 상승",
+      "summary": "올해 마지막 거래일 코스피는 반도체 대형주 약세와 외국인·기관의 동반 순매도로 1.16% 하락한 5177.80에 마감했다. 사상 최고치 9000선을 기록했던 코스피는 고점 대비 43% 급락하는 롤러코스터 장세를 보였으나, 연간 기준으로는 전년 대비 22.9% 상승하며 한 해를 마무리했다.",
+      "impact_tag": "미국증시|수급",
+      "source_title": "코스피 5177.80 마감 '올해 23%↑'…9000선 고점서 43% 급락[ 시황 종합]",
+      "url": "https://n.news.naver.com/mnews/article/421/0009373175?sid=101",
+      "press": "news1.kr",
+      "published_at": "2026-12-30T16:15:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "코스닥, 이차전지·바이오 강세에 2.27% 급등하며 폐장",
+      "summary": "코스피의 하락세와 달리 코스닥 지수는 외국인과 기관의 동반 매수세가 유입되며 2.27% 상승한 779.11에 거래를 마쳤다. 특히 이차전지 및 제약·바이오 섹터가 강세를 보이며 시장의 상승 흐름을 견인했고, 연말 성장주 순환매 장세가 뚜렷하게 나타났다.",
+      "impact_tag": "강세섹터|수급",
+      "source_title": "올해 23% 오른 코스피 …5177선 폐장 [MTN 마감시황 ]",
+      "url": "https://news.mtn.co.kr/article/2026123015552611020",
+      "press": "news.mtn.co.kr",
+      "published_at": "2026-12-30T15:56:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "삼성바이오로직스 등 제약·바이오주, 임단협 및 기대감에 급등",
+      "summary": "삼성바이오로직스가 노사 임단협 타결 호재와 신약 개발 모멘텀에 힘입어 8%대 급등세를 보였다. 또한 JP모건 헬스케어 콘퍼런스를 앞두고 바이넥스 등 관련주 전반으로 매수세가 확산하며 제약·바이오 섹터가 당일 코스닥 시장의 상승을 주도했다.",
+      "impact_tag": "강세섹터|특징주",
+      "source_title": "[오늘의 주목주] '노사 갈등 해소 기대감' 삼성바이오로직스 주가 8%대 ...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455641",
+      "press": "businesspost.co.kr",
+      "published_at": "2026-12-30T16:54:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "미국 증시 개장 전 사이버 보안주 강세 및 기술주 변동성",
+      "summary": "미국 증시 개장 전 거래에서 구글 AI 해킹 파장과 정보보안 우려로 사이버 보안 관련주가 강세를 보이고 있다. 반면 다우 및 S&P 500 선물은 데드크로스 신호 이후 혼조세를 보이고 있어, 기술주 중심의 변동성 확대와 시장 방향성 탐색이 이어질 전망이다.",
+      "impact_tag": "미국증시|강세섹터",
+      "source_title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVR0VmVPNDRwWEFpU2VxeHJrbGVxZGRFUm12SXNkT2FNNzlTSEJHTWpYb0ZzbUNvcnVXblFzd0swUnhwWlUwTkJ4OUdVUTFFS25ON3BGVXRyQTh0RVNWRHh3Wlc1WXJyUGZLN0Y5UHoyTDJUQlFPeDQzUTAwNWtlc3BXUmhSUi1ndXAwLTFhWlMyUWwzMnF1UUplZm5xRDh3YzdNaGJwd0JIN0Fud0ZOMER3dF81OS1RSE5FZC1rS3d0VWhjTjJZ?oc=5",
+      "press": "Investing.com",
+      "published_at": "2026-12-30T21:23:57+09:00",
       "session": "장후"
     },
     {
-      "headline": "📊 장 마감 시황 & 오늘의 테마 정리 / 2026. 12. 30 (수) - 네이버 프리미엄콘텐츠",
-      "summary": "2026년 12월 30일 수요일 장 마감 시황 및 당일 시장 테마 정리 자료입니다. 해당 일자 증시의 종목별 흐름과 섹터별 이슈를 정리하여 제공합니다. 투자자 관점에서 당일 증시 마무리 현황과 주요 테마 동향을 점검하고 전략을 수립하는 데 참고할 수 있습니다.",
-      "impact_tag": "시장주요",
-      "source_title": "📊 장 마감 시황 & 오늘의 테마 정리 / 2026. 12. 30 (수) - 네이버 프리미엄콘텐츠",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTNlWk82NHU5Q05xeVphd05UQnZZWGd4MlZ3a2wzU3Jsd2dlazd0M09laHFzTkdwU3lNa0RvaWxyZ0otd3ZHWW1mMVIwVzRodUEyRGNOMDBjdVR6WmRWaUY4VW8xSHZUdmVQNjBkSTFZOFhkdXc1enJSLWpTamVuSUhyY2tDYU8xWW5YdA?oc=5",
-      "press": "네이버 프리미엄콘텐츠",
-      "published_at": "2026-12-30T18:50:00+09:00",
-      "session": "장후"
-    },
-    {
-      "headline": "내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목”",
-      "summary": "내년 코스피 예상 범주가 4,300~8,700선으로 넓게 제시되며 높은 시장 불확실성이 예고됐다. 대신증권은 미 금리 정점 통과와 외국인 수급 복귀에 따른 밸류에이션 정상화를 기대하면서도, AI 규제 확대에 따른 신용위험 발생 가능성을 주요 리스크로 지목했다.",
-      "impact_tag": "시장주요",
+      "headline": "내년 코스피 4300~8700 전망…AI 규제 및 수급 불확실성",
+      "summary": "대신증권은 내년 코스피 예상 범위를 4300~8700선으로 제시하며 높은 시장 불확실성을 경고했다. 미 금리 정점 통과에 따른 밸류에이션 정상화 기대감은 유효하나, AI 규제 확대에 따른 신용위험과 외국인 수급 복귀 여부가 향후 증시 향방을 결정할 핵심 변수로 지목됐다.",
+      "impact_tag": "거시경제|정책",
       "source_title": "내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목”",
       "url": "https://n.news.naver.com/mnews/article/011/0004698180?sid=101",
       "press": "sedaily.com",
       "published_at": "2026-12-30T18:15:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "[ 마감시황 ] 코스피 1.16% 내린 5177.80 마감 ···외인·기관 1조1657억 순...",
-      "summary": "올해 마지막 거래일 코스피가 반도체 대형주 약세와 외인·기관의 1조 1,657억 원 동반 순매도 영향으로 1.16% 하락한 5,177.80에 마감했다. 반면 코스닥 시장은 이차전지 및 바이오 종목의 강세에 힘입어 2.27% 상승한 779.11로 장을 마쳤다.",
-      "impact_tag": "시장주요",
-      "source_title": "[ 마감시황 ] 코스피 1.16% 내린 5177.80 마감 ···외인·기관 1조1657억 순...",
-      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807403",
-      "press": "weeklytoday.com",
-      "published_at": "2026-12-30T18:10:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "코스피 , 1.16% 내린 5,177 마감 …변동성에도 올해 22.9% 상승",
-      "summary": "코스피가 금리 및 AI·반도체 부담에 1.16% 하락한 5,177선으로 한 해를 마감했으나, 연간으로는 22.9% 상승했다. 올해 유가증권시장과 코스닥 시장에서는 극심한 변동성 여파로 프로그램매매 호가 일시효력정지(사이드카)가 총 65회(매수 30회, 매도 35회) 발동됐다.",
-      "impact_tag": "시장주요",
-      "source_title": "코스피 , 1.16% 내린 5,177 마감 …변동성에도 올해 22.9% 상승",
-      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270219",
-      "press": "whitepaper.co.kr",
-      "published_at": "2026-12-30T18:00:00+09:00",
       "session": "본장"
     }
   ],
@@ -6217,6 +6217,21 @@
         "stage_badge": "장후 신규",
         "ai_summary": "2026년 12월 30일 수요일 장 마감 시황 및 당일 시장 테마 정리 자료입니다. 해당 일자 증시의 종목별 흐름과 섹터별 이슈를 정리하여 제공합니다. 투자자 관점에서 당일 증시 마무리 현황과 주요 테마 동향을 점검하고 전략을 수립하는 데 참고할 수 있습니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Investing.com",
+        "title": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide - Investing.com",
+        "description": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVR0VmVPNDRwWEFpU2VxeHJrbGVxZGRFUm12SXNkT2FNNzlTSEJHTWpYb0ZzbUNvcnVXblFzd0swUnhwWlUwTkJ4OUdVUTFFS25ON3BGVXRyQTh0RVNWRHh3Wlc1WXJyUGZLN0Y5UHoyTDJUQlFPeDQzUTAwNWtlc3BXUmhSUi1ndXAwLTFhWlMyUWwzMnF1UUplZm5xRDh3YzdNaGJwd0JIN0Fud0ZOMER3dF81OS1RSE5FZC1rS3d0VWhjTjJZ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVR0VmVPNDRwWEFpU2VxeHJrbGVxZGRFUm12SXNkT2FNNzlTSEJHTWpYb0ZzbUNvcnVXblFzd0swUnhwWlUwTkJ4OUdVUTFFS25ON3BGVXRyQTh0RVNWRHh3Wlc1WXJyUGZLN0Y5UHoyTDJUQlFPeDQzUTAwNWtlc3BXUmhSUi1ndXAwLTFhWlMyUWwzMnF1UUplZm5xRDh3YzdNaGJwd0JIN0Fud0ZOMER3dF81OS1RSE5FZC1rS3d0VWhjTjJZ?oc=5",
+        "published_at": "2026-12-30T21:23:57+09:00",
+        "id": "url:a50679943a5bc3e92273",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국 증시 개장 전 거래에서 사이버 보안 관련 종목들이 강세를 보이고 있다. 반면 방산 기업 노스롭 그루먼(Northrop Grumman)과 로퍼(Roper)의 주가는 하락세를 보이며 엇갈린 흐름을 기록 중이다. 장 시작 전 사이버 보안 섹터의 상승 모멘텀과 개별 종목들의 주가 변동성에 주목할 필요가 있다.",
+        "summary_mode": "gemini_batch"
       }
     ]
   },
@@ -6302,5 +6317,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-30T22:33:14+09:00"
+  "news_synced_at": "2026-12-30T23:53:38+09:00"
 }
