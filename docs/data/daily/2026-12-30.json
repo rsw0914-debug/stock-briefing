@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T19:03:03+09:00",
+  "updated_at": "2026-12-30T19:19:31+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3006,53 +3006,53 @@
   },
   "key_news": [
     {
-      "headline": "코스피 5177.80 마감…연간 23% 상승 속 롤러코스터 장세",
-      "summary": "2026년 마지막 거래일 코스피는 반도체 대형주 약세와 외국인·기관 동반 순매도 여파로 1.16% 하락한 5177.80으로 마감했다. 한 해 동안 사상 첫 9000선을 돌파한 뒤 고점 대비 43% 급락하는 극심한 변동성을 겪었으나, 연간 기준으로는 23% 상승하며 한 해 거래를 마무리했다.",
-      "impact_tag": "미국증시",
-      "source_title": "코스피 5177.80 마감 '올해 23%↑'…9000선 고점서 43% 급락[ 시황 종합]",
-      "url": "https://n.news.naver.com/mnews/article/421/0009373175?sid=101",
-      "press": "news1.kr",
-      "published_at": "2026-12-30T16:15:00+09:00",
+      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO - Benzinga",
+      "summary": "미국 증시 선물 시장에서 다우존스와 S&P 500 선물이 데드크로스 신호 포착 이후 혼조세를 보이고 있습니다. 주요 지수의 기술적 약세 신호가 나타남에 따라 시장 전반에서 방향성을 탐색하는 흐름이 이어지고 있습니다. 개별 종목 가운데는 팔로알토 네트워크(PANW), 폴라 파워(POLA), 닥고(DCGO) 등이 주요 관심 종목으로 거론됩니다.",
+      "impact_tag": "시장주요",
+      "source_title": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGEzbmtBMURoSDc0S2lMaE9qZDVIcXA0YkhudklDbEF6MG1MWmwzYTh1djkzU2E1TGNJMml0dTh2aTFfMktQYk9HWnEzRVFaNlpOYmNzZW8wdXZtMWFsN0xJTzM4S05SaElhbmtKRlpIeWhIM191cDN5ZUc4bVZWd1VCUGc4OUNVMEpjbkozY3lvNnVuS0pPWnVrWU1xS1RpZHhlRUlobjQ3bzBrSmd2dERnWDNsbVlzVnJjNngwd3k5QW9Felp0WkYtSm0zZ3dtUVYtQTc2aXVyTVZ1VlBrV0VHcXRwcWk0cDdnMWhLczVZY1FucFE?oc=5",
+      "press": "Benzinga",
+      "published_at": "2026-12-30T19:00:30+09:00",
+      "session": "장후"
+    },
+    {
+      "headline": "내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목”",
+      "summary": "내년 코스피 예상 범주가 4,300~8,700선으로 넓게 제시되며 높은 시장 불확실성이 예고됐다. 대신증권은 미 금리 정점 통과와 외국인 수급 복귀에 따른 밸류에이션 정상화를 기대하면서도, AI 규제 확대에 따른 신용위험 발생 가능성을 주요 리스크로 지목했다.",
+      "impact_tag": "시장주요",
+      "source_title": "내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004698180?sid=101",
+      "press": "sedaily.com",
+      "published_at": "2026-12-30T18:15:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "폐장일 엇갈린 양시장…코스피 하락·코스닥 2%대 상승 마감",
-      "summary": "코스피가 반도체 대형주의 부진으로 하락한 반면, 코스닥 지수는 이차전지 및 바이오 종목으로 매수세가 유입되며 2.27% 오른 779.11로 강세를 보였다. 연간 누적 기준 코스닥은 15.81% 하락을 기록했으나 폐장일에는 양 시장이 대조적인 희비 속 마감 시황을 나타냈다.",
-      "impact_tag": "강세섹터",
-      "source_title": "반도체에 발목 잡힌 폐장일... 코스피 내리고 코스닥 뛰었다 [ 마감시황 ]",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2036963",
-      "press": "m-i.kr",
-      "published_at": "2026-12-30T15:42:00+09:00",
+      "headline": "[ 마감시황 ] 코스피 1.16% 내린 5177.80 마감 ···외인·기관 1조1657억 순...",
+      "summary": "올해 마지막 거래일 코스피가 반도체 대형주 약세와 외인·기관의 1조 1,657억 원 동반 순매도 영향으로 1.16% 하락한 5,177.80에 마감했다. 반면 코스닥 시장은 이차전지 및 바이오 종목의 강세에 힘입어 2.27% 상승한 779.11로 장을 마쳤다.",
+      "impact_tag": "시장주요",
+      "source_title": "[ 마감시황 ] 코스피 1.16% 내린 5177.80 마감 ···외인·기관 1조1657억 순...",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807403",
+      "press": "weeklytoday.com",
+      "published_at": "2026-12-30T18:10:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "삼성바이오로직스 노사 갈등 해소 기대감에 8%대 급등",
-      "summary": "삼성바이오로직스가 노사 갈등 해소 기대감에 힘입어 주가가 8%대 급등하며 지수 하방 압력 속에서도 대형주 중 두드러진 강세를 보였다. 외국인과 기관의 순매수가 유입된 가운데 바이오·의료AI 섹터 전반의 투자 심리를 견인하는 핵심 종목으로 작용했다.",
-      "impact_tag": "특징주",
-      "source_title": "[오늘의 주목주] '노사 갈등 해소 기대감' 삼성바이오로직스 주가 8%대 ...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455641",
-      "press": "businesspost.co.kr",
-      "published_at": "2026-12-30T16:54:00+09:00",
+      "headline": "코스피 , 1.16% 내린 5,177 마감 …변동성에도 올해 22.9% 상승",
+      "summary": "코스피가 금리 및 AI·반도체 부담에 1.16% 하락한 5,177선으로 한 해를 마감했으나, 연간으로는 22.9% 상승했다. 올해 유가증권시장과 코스닥 시장에서는 극심한 변동성 여파로 프로그램매매 호가 일시효력정지(사이드카)가 총 65회(매수 30회, 매도 35회) 발동됐다.",
+      "impact_tag": "시장주요",
+      "source_title": "코스피 , 1.16% 내린 5,177 마감 …변동성에도 올해 22.9% 상승",
+      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270219",
+      "press": "whitepaper.co.kr",
+      "published_at": "2026-12-30T18:00:00+09:00",
       "session": "본장"
     },
     {
-      "headline": "JP모건 헬스케어 앞두고 바이오·의료AI주 동반 강세",
-      "summary": "내년 1월 개최될 JP모건 헬스케어 콘퍼런스를 앞두고 바이넥스, 뉴온 등 제약·바이오 및 의료 AI 관련주가 동반 상한가 및 급등세를 기록했다. 글로벌 제약사와의 기술수출 및 사업 협력 기대감이 유입되며 연말 순환매 장세의 중심축을 형성했다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] JP모건 헬스케어 앞두고 바이오 주 들썩…바이넥스·뉴온 상한...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10240",
-      "press": "moneystorm.kr",
-      "published_at": "2026-12-30T16:50:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "외인 230조 팔았지만 개·기·법이 방어…역대급 수급 변화",
-      "summary": "올해 국내 증시에서는 외국인이 230조 원을 넘는 대규모 순매도를 기록한 반면, 개인과 기관 및 기타법인이 적극적으로 물량을 흡수하며 주요 수급 주체로 부상했다. 극심한 변동성 속에서 사이드카가 빈번히 발동되는 등 수급 구조의 대전환이 일어난 한 해였다.",
-      "impact_tag": "수급",
-      "source_title": "[ 증시 프리즘] 9천피 찍고 5,177로 마감…코스피 22.9% 올랐지만 '롤러코...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10237",
-      "press": "moneystorm.kr",
-      "published_at": "2026-12-30T16:32:00+09:00",
+      "headline": "사상 첫 '9천피' 밟았던 코스피…5,177 마감 \"아듀 2026\"",
+      "summary": "2026년 국내 증시는 사상 첫 9,000선 등정과 하반기 깊은 조정을 한 해에 겪으며 5,177선에 마감했다. 유례없는 변동성 장세 속에서 거센 외국인 순매도세가 이어진 반면, 개인·기관 수급과 기업 자사주 매입이 매도 압력을 완화하는 축으로 작용했다.",
+      "impact_tag": "시장주요",
+      "source_title": "사상 첫 '9천피' 밟았던 코스피…5,177 마감 \"아듀 2026\"",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231833",
+      "press": "youthdaily.co.kr",
+      "published_at": "2026-12-30T17:42:00+09:00",
       "session": "본장"
     }
   ],
@@ -5928,7 +5928,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "after_market_diff": [],
+    "after_market_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Benzinga",
+        "title": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO - Benzinga",
+        "description": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGEzbmtBMURoSDc0S2lMaE9qZDVIcXA0YkhudklDbEF6MG1MWmwzYTh1djkzU2E1TGNJMml0dTh2aTFfMktQYk9HWnEzRVFaNlpOYmNzZW8wdXZtMWFsN0xJTzM4S05SaElhbmtKRlpIeWhIM191cDN5ZUc4bVZWd1VCUGc4OUNVMEpjbkozY3lvNnVuS0pPWnVrWU1xS1RpZHhlRUlobjQ3bzBrSmd2dERnWDNsbVlzVnJjNngwd3k5QW9Felp0WkYtSm0zZ3dtUVYtQTc2aXVyTVZ1VlBrV0VHcXRwcWk0cDdnMWhLczVZY1FucFE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGEzbmtBMURoSDc0S2lMaE9qZDVIcXA0YkhudklDbEF6MG1MWmwzYTh1djkzU2E1TGNJMml0dTh2aTFfMktQYk9HWnEzRVFaNlpOYmNzZW8wdXZtMWFsN0xJTzM4S05SaElhbmtKRlpIeWhIM191cDN5ZUc4bVZWd1VCUGc4OUNVMEpjbkozY3lvNnVuS0pPWnVrWU1xS1RpZHhlRUlobjQ3bzBrSmd2dERnWDNsbVlzVnJjNngwd3k5QW9Felp0WkYtSm0zZ3dtUVYtQTc2aXVyTVZ1VlBrV0VHcXRwcWk0cDdnMWhLczVZY1FucFE?oc=5",
+        "published_at": "2026-12-30T19:00:30+09:00",
+        "id": "url:a9a8dbc8ccec62961242",
+        "stage": "after_market",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국 증시 선물 시장에서 다우존스와 S&P 500 선물이 데드크로스 신호 포착 이후 혼조세를 보이고 있습니다. 주요 지수의 기술적 약세 신호가 나타남에 따라 시장 전반에서 방향성을 탐색하는 흐름이 이어지고 있습니다. 개별 종목 가운데는 팔로알토 네트워크(PANW), 폴라 파워(POLA), 닥고(DCGO) 등이 주요 관심 종목으로 거론됩니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "final_diff": []
   },
   "sources": {
@@ -5994,5 +6010,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-30T18:21:07+09:00"
+  "news_synced_at": "2026-12-30T19:19:31+09:00"
 }
