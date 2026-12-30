@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T21:04:51+09:00",
+  "updated_at": "2026-12-30T21:11:44+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -6265,7 +6265,26 @@
       }
     ],
     "after_market_diff": [],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "[생방송] 12월 FOMC 의사록 ｜구글 AI 모델 코드 유출…사이버보안주 급등 ｜트럼프, 쿠바 무기 공급처로 이란 가능성 시사 ｜ - 오선의 미국 증시 라이브",
+        "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+        "transcript_used": false,
+        "transcript_unavailable": true,
+        "url": "https://www.youtube.com/watch?v=JuathqgZywE",
+        "published_at": "2026-12-30T20:58:54+09:00",
+        "id": "yt:JuathqgZywE",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "본 방송은 12월 FOMC 의사록 내용과 함께 구글의 AI 모델 코드 유출로 인한 사이버보안주의 급등세를 다룹니다. 아울러 트럼프가 쿠바의 무기 공급처로 이란 가능성을 시사함에 따라 발생한 지정학적 이슈 등 미 증시 주요 현안을 살펴봅니다.",
+        "overview_summary": "본 방송은 12월 FOMC 의사록 내용과 함께 구글의 AI 모델 코드 유출로 인한 사이버보안주의 급등세를 다룹니다. 아울러 트럼프가 쿠바의 무기 공급처로 이란 가능성을 시사함에 따라 발생한 지정학적 이슈 등 미 증시 주요 현안을 살펴봅니다.",
+        "detailed_summary": "### 1. 시장·거시 흐름\n- **12월 FOMC 의사록**: 12월 FOMC 회의록 공개 및 시장 영향 점검\n- **지정학적 이슈**: 트럼프 전 대통령이 쿠바의 무기 공급처로 이란의 개입 가능성을 시사\n\n### 2. 언급 섹터·종목 및 상세 근거\n- **구글**: AI 모델 코드 유출 이슈 발생\n- **사이버보안 섹터**: 구글의 AI 모델 코드 유출 여파로 인해 사이버보안 관련 종목 급등",
+        "summary_mode": "gemini_single_deep"
+      }
+    ]
   },
-  "news_synced_at": "2026-12-30T19:19:31+09:00"
+  "news_synced_at": "2026-12-30T21:11:44+09:00"
 }
