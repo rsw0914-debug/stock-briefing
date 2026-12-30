@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T08:31:39+09:00",
+  "updated_at": "2026-12-31T08:34:45+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -463,18 +463,28 @@
   },
   "key_news": [
     {
-      "headline": "연준 매파적 기조·추가 긴축 우려에 뉴욕증시 사흘째 하락",
-      "summary": "미 연방준비제도의 12월 FOMC 의사록에서 대다수 위원이 추가 금리 인상을 지지하고 빅스텝 가능성까지 거론되면서 뉴욕증시 3대 지수가 일제히 하락했다. 다우지수는 5만 선 아래로 밀려났으며, 고강도 긴축 지속 우려가 연말 산타랠리 기대감을 약화시키고 글로벌 증시 전반에 하방 압력으로 작용하고 있다.",
+      "headline": "뉴욕증시 매파 FOMC·AI 우려에 사흘째 하락…다우 5만선 붕괴",
+      "summary": "연준의 추가 금리 인상 경계감과 AI 테마 불확실성이 겹치며 뉴욕증시 주요 지수가 사흘 연속 하락했습니다. 다우 지수는 0.98% 하락해 5만 선 아래로 밀려났으며 S&P500과 나스닥 지수도 일제히 내렸습니다. 통화 긴축 우려와 달러 강세가 투자 심리를 약화시키며 증시 전반에 하방 압력을 가하고 있습니다.",
       "impact_tag": "미국증시",
-      "source_title": "[뉴욕 증시 마감 ] 연준 추가 긴축 우려에 하락…다우 0.98%↓",
-      "url": "https://www.ajunews.com/view/20261231072725726",
-      "press": "ajunews.com",
-      "published_at": "2026-12-31T07:32:00+09:00",
+      "source_title": "뉴욕 증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016529079?sid=104",
+      "press": "yna.co.kr",
+      "published_at": "2026-12-31T07:30:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "엔비디아 등 AI 반도체주 약세…수익성 논란 및 불확실성 확대",
-      "summary": "인공지능(AI) 반도체 사업 방식의 변화와 수익성 둔화 우려가 부각되면서 엔비디아와 마이크론 등 주요 기술주가 일제히 약세를 나타냈다. AI 산업을 둘러싼 불확실성과 스페이스X·앤트로픽 관련 이슈 등이 겹치며 필라델피아 반도체 지수가 하락했고, 국내 반도체 및 IT 투자 심리에도 부담을 주고 있다.",
+      "headline": "달러인덱스 107선 돌파…연준 긴축 시사에 강달러·환율 상승",
+      "summary": "12월 FOMC 의사록에서 연준 당국자들의 추가 금리 인상 필요성 의견이 확인되며 달러 인덱스가 장중 107선을 돌파했습니다. 이에 따라 원·달러 환율도 1330원대 후반에서 등락하며 연말 상방 압력이 지속되고 있습니다. 고금리 기조 유지 전망이 외환시장 변동성을 높이는 요인으로 작용하고 있습니다.",
+      "impact_tag": "거시경제",
+      "source_title": "[뉴욕환시] 달러 또 강세…DXY, 장중 작년 3월 이후 첫 107선 돌파",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452011",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-31T08:32:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "엔비디아 2.5% 하락…AI 칩 경쟁 심화 및 실적 둔화 경계감",
+      "summary": "매출 성장세에도 불구하고 수익성 둔화 가능성과 AI 칩 경쟁 우려가 부각되며 엔비디아 주가가 2.5% 하락했습니다. 이에 따라 마이크론, 퀄컴 등 반도체 종목들이 일제히 약세를 보이고 필라델피아 반도체 지수도 1.49% 하락했습니다. 내년 실적 전망에 대한 투자자들의 경계심이 커지는 모습입니다.",
       "impact_tag": "반도체",
       "source_title": "엔비디아 2.5% 하락… 내년 실적 눈높이 낮아지나",
       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004531",
@@ -483,33 +493,13 @@
       "session": "장전"
     },
     {
-      "headline": "국채 금리 상승과 강달러 기조 지속…원·달러 환율 상승 압력",
-      "summary": "미국 국채 금리 상승과 연준의 매파적 통화정책 기조에 힘입어 달러화 가치가 강세를 보이며 연초 이후 최고 수준을 기록했다. 이로 인해 원·달러 환율이 상승 압력을 받고 있으며, 외환시장 변동성 확대가 국내 수급과 외국인 자본 유출입에 영향을 미칠 것으로 전망된다.",
-      "impact_tag": "거시경제",
-      "source_title": "뉴욕 증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016529079?sid=104",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-31T07:30:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "코스피 연간 22.9% 상승 마감…새해 증시 변수와 전망 주목",
-      "summary": "코스피는 연말 마지막 거래일 뉴욕증시의 기술주 약세와 반도체 수출 통제 우려 여파로 조정을 받았으나 연간 기준으로는 상승세를 기록하며 한 해를 마무리했다. 전문가들은 2027년 1분기를 증시 반등의 분수령으로 꼽으며, 미·중 갈등과 환율 변동성 등이 주요 변수가 될 것으로 분석하고 있다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[KFT 모닝 브리프] 2026.12.31 — 오늘 꼭 알아야 할 국내외 경제뉴스",
-      "url": "https://www.fntimes.com/html/view.php?ud=202612310729282744141825007d_18",
-      "press": "fntimes.com",
-      "published_at": "2026-12-31T07:46:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "정부, 로봇·반도체 등 28개 기업 사업재편 승인…산업계 활력 모색",
-      "summary": "산업통상부가 로봇, 반도체, 우주·방산, 인공지능 등 미래 첨단 산업 분야의 28개 기업에 대한 사업재편 계획을 승인했다. 글로벌 공급망 재편과 기술 경쟁 심화 속에서 국내 주요 기업들의 체질 개선과 신성장 동력 확보를 위한 투자 및 정책적 지원이 가속화될 전망이다.",
-      "impact_tag": "정책",
-      "source_title": "[오늘의 신문] 탄핵 규탄 학생총회 83건 가결·코스피 연간 22.9% 상승·네...",
-      "url": "http://kor.theasian.asia/archives/428246",
-      "press": "kor.theasian.asia",
-      "published_at": "2026-12-31T08:24:00+09:00",
+      "headline": "스터닝밸류리서치, 2027년 코스피 7500~8000 전망 발표",
+      "summary": "스터닝밸류리서치가 2027년 코스피 지수가 7500~8000선에 이를 것으로 전망하며 내년 1분기를 증시 반등의 분수령으로 지목했습니다. 미국 금리와 환율, 외국인 수급 및 미·중 통상 갈등이 내년 국내 증시를 좌우할 변수로 거론되었습니다. 장기 상승 전망 속에서 주요 지표 변동성이 주목받고 있습니다.",
+      "impact_tag": "수급",
+      "source_title": "스터닝밸류리서치 \"2027년 코스피 7500~8000 전망…1분기가 분수령\"",
+      "url": "https://www.ajunews.com/view/20261231081822822",
+      "press": "ajunews.com",
+      "published_at": "2026-12-31T08:20:00+09:00",
       "session": "장전"
     }
   ],
@@ -1144,6 +1134,81 @@
         "stage_badge": "장전",
         "ai_summary": "엔비디아를 대체할 수 있는 2027년 유망 투자 종목 5선에 대한 시장의 관심이 집중되고 있다. AI 칩 시장 경쟁 심화 국면에서 투자자들의 포트폴리오 다변화 전략이 주목받고 있다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "뉴욕 증시 , AI 규제·추가 긴축 우려에 사흘째 하락 [굿모닝 마켓]",
+        "description": "마감 상황보면 다우 지수가 0.98%, S&P 500 지수가 0.83% 하락했고요. 나스닥 지수 역시 1% 가까이 내려갔습니다.... 마감 했습니다. 월가에서도 최근 유럽 증시 에 대해서 낙관적인 전망들이 나오고 있는데요. 새해에는 미국 ...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000552255?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000356028?division=NAVER",
+        "published_at": "2026-12-31T08:33:00+09:00",
+        "id": "url:8af29f40a894f7968a84",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕 증시는 AI 규제 우려와 연준의 추가 긴축 가능성이 겹치며 사흘 연속 하락 마감했습니다. 다우 지수가 0.98%, S&P 500 지수가 0.83% 내렸고 나스닥 지수도 1% 가까이 하락했습니다. 반면 월가에서는 유럽 증시에 대한 낙관적 전망이 제기되며 미국 시장과의 대비가 주목받고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[뉴욕환시] 달러 또 강세…DXY, 장중 작년 3월 이후 첫 107선 돌파",
+        "description": "달러-엔 환율 은 162.396엔으로, 전장 대비 0.331엔(0.203%) 낮아졌다. 아시아 오후 장에서 급락 장면을... 오후 2시 공개된 12월 FOMC 의사록은 연방준비제도(연준ㆍFed) 당국자들이 금리 를 향후 더 올린다는 데 거의 의견...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452011",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452011",
+        "published_at": "2026-12-31T08:32:00+09:00",
+        "id": "url:d080047c30d6b16e2ecd",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "달러 인덱스(DXY)가 장중 작년 3월 이후 처음으로 107선을 돌파하며 강세를 나타냈습니다. 12월 FOMC 의사록에서 연준 당국자들이 향후 추가 금리 인상이 필요하다는 데 의견을 모은 점이 강달러를 주도했습니다. 한편 달러-엔 환율은 전장 대비 0.331엔 내린 162.396엔을 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "tokenpost.kr",
+        "title": "[국제금융 브리핑] 12월 FOMC 추가 금리 인상 의견 다수...0.25%p 초과 인상...",
+        "description": "미국 연방공개시장위원회( FOMC ) 위원 다수가 추가 금리 인상이 적절해질 가능성이 높다고 판단하면서 미국... 뉴욕 원·달러 환율 은 1335.9원으로 서울 오후 3시 30분 대비 2.9원 올랐다. 1개월물 역외차액결제선물환(NDF)...",
+        "url": "https://www.tokenpost.kr/news/economy/462706",
+        "original_url": "https://www.tokenpost.kr/news/economy/462706",
+        "published_at": "2026-12-31T08:32:00+09:00",
+        "id": "url:d2d37eaeea1fba86fb82",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "12월 FOMC 의사록에서 위원 다수가 추가 금리 인상이 적절해질 가능성이 높다고 판단한 것으로 나타났습니다. 연준의 긴축 기조 재확인 여파로 뉴욕 시장에서 원·달러 환율은 서울 마감가 대비 2.9원 오른 1335.9원을 기록했습니다. 시장에서는 0.25%p를 초과하는 금리 인상 가능성까지 언급되며 경계감이 고조되었습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "edaily.co.kr",
+        "title": "강달러에 배당금 환전까지… 환율 1330원대 후반 등락[외환브리핑]",
+        "description": "원·달러 환율 은 올해 마지막 거래일인 31일 1330원대 후반을 중심으로 등락할 전망이다. 미국의 추가 금리 ... 12월 연방공개시장위원회( FOMC ) 의사록에 따르면 거의 모든 참석자가 금리 를 더 올리는 것이 적절할...",
+        "url": "https://n.news.naver.com/mnews/article/018/0006433129?sid=101",
+        "original_url": "https://www.edaily.co.kr/News/Read?newsId=01899126645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "published_at": "2026-12-31T08:31:00+09:00",
+        "id": "url:33182fc68ed94e5aa89d",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "원·달러 환율은 미국 연준의 추가 금리 인상 우려와 배당금 환전 수요가 겹치며 1330원대 후반에서 등락을 이어가고 있습니다. 12월 FOMC 의사록에 따르면 대부분의 참석자가 추가 금리 인상을 적절하다고 판단하며 강달러를 지지했습니다. 이에 따라 올해 마지막 거래일까지 환율 상방 압력이 지속될 전망입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Bloomberg",
+        "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg",
+        "description": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+        "published_at": "2026-12-30T07:20:55+09:00",
+        "id": "url:c24a504baf61d97f8718",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연방공개시장위원회(FOMC) 의사록 공개를 앞두고 글로벌 증시가 연말 관망세를 보이며 횡보했습니다. 투자자들은 연준의 향후 통화정책 방향성을 확인하기 위해 신중한 행보를 이어가고 있습니다. 연말 거래량 감소와 주요 이벤트 대기 심리가 맞물리며 시장의 뚜렷한 방향성이 나타나지 않았습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -1177,5 +1242,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-31T07:38:49+09:00"
+  "news_synced_at": "2026-12-31T08:34:45+09:00"
 }
