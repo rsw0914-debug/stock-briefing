@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T21:36:56+09:00",
+  "updated_at": "2026-12-30T22:33:14+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -3263,19 +3263,9 @@
   },
   "key_news": [
     {
-      "headline": "코스피, 반도체 약세에 5177선 폐장…연간 22.9% 상승",
-      "summary": "2026년 마지막 거래일 코스피가 반도체 대형주 약세와 외국인·기관의 동반 매도 영향으로 1.16% 하락한 5,177.80에 마감했다. 연중 9,000선을 터치하는 등 극심한 변동성을 겪었으나 연간 기준으로는 22.9% 상승했다. 반면 코스닥은 2차전지 및 바이오 강세로 2.27% 상승 마감했다.",
-      "impact_tag": "수급",
-      "source_title": "[ 마감시황 ] 코스피 1.16% 내린 5177.80 마감 ···외인·기관 1조1657억 순...",
-      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807403",
-      "press": "weeklytoday.com",
-      "published_at": "2026-12-30T18:10:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "미 증시 선물 기술적 약세…다우·S&P500 데드크로스 속 혼조",
-      "summary": "미국 증시 선물 시장에서 다우존스와 S&P 500 선물이 데드크로스 기술적 신호 포착 이후 혼조세를 나타내고 있다. 주요 지수의 약세 신호로 증시 전반의 방향성 탐색이 지속되는 모습이다. 개별 종목 가운데는 팔로알토 네트워크(PANW), 폴라 파워 등 주요 종목이 관심으로 거론된다.",
-      "impact_tag": "미국증시",
+      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO - Benzinga",
+      "summary": "미국 증시 선물 시장에서 다우존스와 S&P 500 선물이 데드크로스 신호 포착 이후 혼조세를 보이고 있습니다. 주요 지수의 기술적 약세 신호가 나타남에 따라 시장 전반에서 방향성을 탐색하는 흐름이 이어지고 있습니다. 개별 종목 가운데는 팔로알토 네트워크(PANW), 폴라 파워(POLA), 닥고(DCGO) 등이 주요 관심 종목으로 거론됩니다.",
+      "impact_tag": "시장주요",
       "source_title": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross — PANW, POLA, DCGO - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGEzbmtBMURoSDc0S2lMaE9qZDVIcXA0YkhudklDbEF6MG1MWmwzYTh1djkzU2E1TGNJMml0dTh2aTFfMktQYk9HWnEzRVFaNlpOYmNzZW8wdXZtMWFsN0xJTzM4S05SaElhbmtKRlpIeWhIM191cDN5ZUc4bVZWd1VCUGc4OUNVMEpjbkozY3lvNnVuS0pPWnVrWU1xS1RpZHhlRUlobjQ3bzBrSmd2dERnWDNsbVlzVnJjNngwd3k5QW9Felp0WkYtSm0zZ3dtUVYtQTc2aXVyTVZ1VlBrV0VHcXRwcWk0cDdnMWhLczVZY1FucFE?oc=5",
       "press": "Benzinga",
@@ -3283,33 +3273,43 @@
       "session": "장후"
     },
     {
-      "headline": "삼성바이오로직스 노사 갈등 해소 기대에 8%대 급등",
-      "summary": "삼성바이오로직스가 노사 임단협 타결 등 갈등 해소 기대감에 힘입어 주가가 8%대 급등했다. 이날 외국인과 기관은 각각 779억 원, 2,138억 원을 순매수하며 강세를 주도했다. 노사 갈등 해소와 함께 제약바이오 업종의 모멘텀이 더해지며 유입된 수급이 주가를 견인했다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[오늘의 주목주] '노사 갈등 해소 기대감' 삼성바이오로직스 주가 8%대 ...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455641",
-      "press": "businesspost.co.kr",
-      "published_at": "2026-12-30T16:54:00+09:00",
-      "session": "본장"
+      "headline": "📊 장 마감 시황 & 오늘의 테마 정리 / 2026. 12. 30 (수) - 네이버 프리미엄콘텐츠",
+      "summary": "2026년 12월 30일 수요일 장 마감 시황 및 당일 시장 테마 정리 자료입니다. 해당 일자 증시의 종목별 흐름과 섹터별 이슈를 정리하여 제공합니다. 투자자 관점에서 당일 증시 마무리 현황과 주요 테마 동향을 점검하고 전략을 수립하는 데 참고할 수 있습니다.",
+      "impact_tag": "시장주요",
+      "source_title": "📊 장 마감 시황 & 오늘의 테마 정리 / 2026. 12. 30 (수) - 네이버 프리미엄콘텐츠",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTNlWk82NHU5Q05xeVphd05UQnZZWGd4MlZ3a2wzU3Jsd2dlazd0M09laHFzTkdwU3lNa0RvaWxyZ0otd3ZHWW1mMVIwVzRodUEyRGNOMDBjdVR6WmRWaUY4VW8xSHZUdmVQNjBkSTFZOFhkdXc1enJSLWpTamVuSUhyY2tDYU8xWW5YdA?oc=5",
+      "press": "네이버 프리미엄콘텐츠",
+      "published_at": "2026-12-30T18:50:00+09:00",
+      "session": "장후"
     },
     {
-      "headline": "JP모건 헬스케어 앞두고 바이넥스·뉴온 등 바이오주 급등",
-      "summary": "내년 1월 개최되는 JP모건 헬스케어 콘퍼런스를 앞두고 바이넥스, 뉴온 등 제약·바이오 및 의료 AI 관련 종목이 동반 상한가를 기록하는 강세를 보였다. 글로벌 제약사와의 기술수출 기대감 및 사업 협력 가능성이 자극제로 작용하며 투자 심리가 대폭 개선되었다.",
-      "impact_tag": "특징주",
-      "source_title": "[ 특징주 ] JP모건 헬스케어 앞두고 바이오 주 들썩…바이넥스·뉴온 상한...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10240",
-      "press": "moneystorm.kr",
-      "published_at": "2026-12-30T16:50:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "대신증권 \"내년 코스피 4300~8700선…AI 규제 위험 경계\"",
-      "summary": "대신증권은 내년 코스피 예상 범주를 4,300~8,700선으로 제시하며 증시의 높은 불확실성을 예고했다. 미국 금리 정점 통과와 외국인 수급 복귀에 따른 밸류에이션 정상화를 기대하면서도, AI 규제 확대에 따른 신용위험 발생 가능성을 시장의 핵심 위험 요인으로 지목했다.",
-      "impact_tag": "거시경제",
+      "headline": "내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목”",
+      "summary": "내년 코스피 예상 범주가 4,300~8,700선으로 넓게 제시되며 높은 시장 불확실성이 예고됐다. 대신증권은 미 금리 정점 통과와 외국인 수급 복귀에 따른 밸류에이션 정상화를 기대하면서도, AI 규제 확대에 따른 신용위험 발생 가능성을 주요 리스크로 지목했다.",
+      "impact_tag": "시장주요",
       "source_title": "내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목”",
       "url": "https://n.news.naver.com/mnews/article/011/0004698180?sid=101",
       "press": "sedaily.com",
       "published_at": "2026-12-30T18:15:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "[ 마감시황 ] 코스피 1.16% 내린 5177.80 마감 ···외인·기관 1조1657억 순...",
+      "summary": "올해 마지막 거래일 코스피가 반도체 대형주 약세와 외인·기관의 1조 1,657억 원 동반 순매도 영향으로 1.16% 하락한 5,177.80에 마감했다. 반면 코스닥 시장은 이차전지 및 바이오 종목의 강세에 힘입어 2.27% 상승한 779.11로 장을 마쳤다.",
+      "impact_tag": "시장주요",
+      "source_title": "[ 마감시황 ] 코스피 1.16% 내린 5177.80 마감 ···외인·기관 1조1657억 순...",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807403",
+      "press": "weeklytoday.com",
+      "published_at": "2026-12-30T18:10:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "코스피 , 1.16% 내린 5,177 마감 …변동성에도 올해 22.9% 상승",
+      "summary": "코스피가 금리 및 AI·반도체 부담에 1.16% 하락한 5,177선으로 한 해를 마감했으나, 연간으로는 22.9% 상승했다. 올해 유가증권시장과 코스닥 시장에서는 극심한 변동성 여파로 프로그램매매 호가 일시효력정지(사이드카)가 총 65회(매수 30회, 매도 35회) 발동됐다.",
+      "impact_tag": "시장주요",
+      "source_title": "코스피 , 1.16% 내린 5,177 마감 …변동성에도 올해 22.9% 상승",
+      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270219",
+      "press": "whitepaper.co.kr",
+      "published_at": "2026-12-30T18:00:00+09:00",
       "session": "본장"
     }
   ],
@@ -6202,7 +6202,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "네이버 프리미엄콘텐츠",
+        "title": "📊 장 마감 시황 & 오늘의 테마 정리 / 2026. 12. 30 (수) - 네이버 프리미엄콘텐츠",
+        "description": "📊 장 마감 시황 & 오늘의 테마 정리 / 2026. 12. 30 (수) 네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTNlWk82NHU5Q05xeVphd05UQnZZWGd4MlZ3a2wzU3Jsd2dlazd0M09laHFzTkdwU3lNa0RvaWxyZ0otd3ZHWW1mMVIwVzRodUEyRGNOMDBjdVR6WmRWaUY4VW8xSHZUdmVQNjBkSTFZOFhkdXc1enJSLWpTamVuSUhyY2tDYU8xWW5YdA?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTNlWk82NHU5Q05xeVphd05UQnZZWGd4MlZ3a2wzU3Jsd2dlazd0M09laHFzTkdwU3lNa0RvaWxyZ0otd3ZHWW1mMVIwVzRodUEyRGNOMDBjdVR6WmRWaUY4VW8xSHZUdmVQNjBkSTFZOFhkdXc1enJSLWpTamVuSUhyY2tDYU8xWW5YdA?oc=5",
+        "published_at": "2026-12-30T18:50:00+09:00",
+        "id": "url:271517239e042103b952",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "2026년 12월 30일 수요일 장 마감 시황 및 당일 시장 테마 정리 자료입니다. 해당 일자 증시의 종목별 흐름과 섹터별 이슈를 정리하여 제공합니다. 투자자 관점에서 당일 증시 마무리 현황과 주요 테마 동향을 점검하고 전략을 수립하는 데 참고할 수 있습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "sources": {
     "pre_market": [
@@ -6286,5 +6302,5 @@
       }
     ]
   },
-  "news_synced_at": "2026-12-30T21:11:44+09:00"
+  "news_synced_at": "2026-12-30T22:33:14+09:00"
 }
