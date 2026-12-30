@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T08:56:49+09:00",
-  "count": 177,
+  "updated_at": "2026-12-30T21:06:11+09:00",
+  "count": 178,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1489,6 +1489,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "국내 증시 개장일 · 2027년 첫 거래일 시장 전체 출처: 한국거래소 2027년 코스피·코스닥의 첫 정규장 거래일입니다. 직전 거래일은 2026년 폐장일인 12월 30일(수)입니다. 새해 첫 거래일의 개장 시각은 한국거래소 공지를 확인하세요.",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_session_open_2027-01-04?d=2027-01-04",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-04-21a5af352ace",
+      "date": "2027-01-04",
+      "time": "",
+      "title": "국내 증시 개장일 · 2027년 첫 거래일 (오전 10시 개장) 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "국내 증시 개장일 · 2027년 첫 거래일 (오전 10시 개장) 국내 증시 개장일 · 2027년 첫 거래일 (오전 10시 개장) 개장·폐장 개장·폐장",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Amarket_session_open_2027-01-04?d=2027-01-04",
       "origin": "antwiki"
     },
