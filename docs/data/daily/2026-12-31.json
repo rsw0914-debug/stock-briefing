@@ -1,10 +1,10 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T08:34:45+09:00",
+  "updated_at": "2026-12-31T08:55:32+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
-      "updated_at": "2026-12-31T08:31:00+09:00"
+      "updated_at": "2026-12-31T08:54:53+09:00"
     },
     "midday": {
       "completed": false,
@@ -38,7 +38,7 @@
       "change_pct": -1.33,
       "regular_close": 785.45,
       "observed_at": "2026-12-31T06:00:01+09:00",
-      "captured_at": "2026-12-31T08:31:02+09:00",
+      "captured_at": "2026-12-31T08:54:56+09:00",
       "source": "hangon",
       "url": "https://hangon.co.kr/kospi-night-futures"
     },
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1334.68,
-        "change": -2.46,
-        "change_pct": -0.18,
+        "close": 1334.43,
+        "change": -2.71,
+        "change_pct": -0.2,
         "trade_date": "2026-12-30"
       },
       {
@@ -176,10 +176,10 @@
         "trade_date": ""
       }
     ],
-    "updated_at": "2026-12-31T08:31:03+09:00"
+    "updated_at": "2026-12-31T08:54:57+09:00"
   },
   "us_stocks": {
-    "captured_at": "2026-12-31T08:31:03+09:00",
+    "captured_at": "2026-12-31T08:54:57+09:00",
     "m8": [
       {
         "symbol": "AAPL",
@@ -210,7 +210,18 @@
         "change_pct": 0.07,
         "trade_date": "2026-12-30",
         "url": "https://finance.yahoo.com/quote/MSFT",
-        "news": []
+        "news": [
+          {
+            "title": "Microsoft Defender Falters on iPhones, Microsoft Stock (NASDAQ:MSFT) Slips - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWhLTVo1YTBqMl9vZzBsNFgycUhFQ1BvVnZEZDM1dnV5Slo0SF9QLTNIRkNRdVJIMzdGX0tMX3VnZlVHX2NvYmZEZVNOX1ZIdG5aYzU0RHNrVl9rVlFHU2E2dlp1dHE3M1ZuRTZPMTNidHhza2syMml0M3o0WlJZc2xWVEpXbFdFOG8yRTYtS1N1QjNKcEpHdkNhTW5JN3l4bHc?oc=5",
+            "source": "TipRanks"
+          },
+          {
+            "title": "Microsoft's Valuation Has Compressed For Good Reason (NASDAQ:MSFT) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcURMQzVLUHdwemZrekozR3RpS1FGQ0dwWkp4RWZ5V2VnWEw4UXdWeUpVdFNVQTV0dlY2dlpoVERLdVA0MHZqaU1JZlNVdHQwOUJTSDlpZklaZTNtV21tWHVJSUVnSjBhWXotXzZ5VTJBOHlRQlo3NnlvVzd4WlQ3S0x6dlZ1TnI0RnF2MUFkN0dVV2tSb2hv?oc=5",
+            "source": "Seeking Alpha"
+          }
+        ]
       },
       {
         "symbol": "NVDA",
@@ -262,7 +273,18 @@
         "change_pct": -1.23,
         "trade_date": "2026-12-30",
         "url": "https://finance.yahoo.com/quote/GOOGL",
-        "news": []
+        "news": [
+          {
+            "title": "GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUy1INzlHUGNtcXZaMzRaZFgwQnZ5YThibnE5WXg1R0hJRnBySzBaZW1jZXQzb0JadndEWkk2UWFLS0VHWTR5dC1vX19iSmtCMnhaN1V0OUFVNTFOTzEyUEFEdTJEM3JtT0V2X2FhVndyU0JDYzlEakNXcWtwRGx2LUd4anFTcWVzSWdVZVAzWm1aQ0QzWFBMcQ?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "One AI Stock to Buy in 2027 and Hold for Five Years - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnlnSFpjVmNHcWNvTEJsZ0ZaOHdvOTctVHMtd0tpQXhDYXF6RXNfQkRyeDNTSHZFejlTcmx6TlNfOE5YT3UyWlBPQkV6RW5Xb0hDNkd2cXF5UXp5SjBLejlzQ0tjUlY2Q0ZhRFhyZjR1N0N0OTdpMzNZOU9aMnpKVm9BRlotV0ItbjlJbHltcXBVcnRlUGV3Wm5n?oc=5",
+            "source": "The Motley Fool"
+          }
+        ]
       },
       {
         "symbol": "META",
@@ -423,7 +445,18 @@
         "change_pct": 2.11,
         "trade_date": "2026-12-30",
         "url": "https://finance.yahoo.com/quote/PLTR",
-        "news": []
+        "news": [
+          {
+            "title": "Prediction: This Will Be Palantir's Stock Price at the End of 2027 - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM1NfQnhXQkdhSENxMU4wU2g2LVo3VEllLVF0djdwVXlRaktZZmhiRWJwU1lfaTdyVmV2S2kxalo3cjRmWFRTZzlTZ1ZJUThEMklJRGY0aTZqZ0c2V25pZnJ6LTMycEhLN2pGZ0ZFS3l2S3JzRHp6YTk1em9zWkstdHllTkZOSmZka2p6ckhSZlZMQ2YtVkpoY0poVy1lNkdEUTVURHBzLVgyRkk?oc=5",
+            "source": "The Motley Fool"
+          },
+          {
+            "title": "Palantir Technologies Inc. (PLTR) Gains As Market Dips: What You Should Know - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0VmZWo1N3FqRG1tUHYycld2RndLQ1gxd2xITUktb3hua09oakc5MFpqaFBlMW5relJpTHUxcTRfUFo1cmZsUU9tY0dnWmpzWnlETlQ0ek92aVA1c3JjUEdXQzZUay01UG5WYnVXNlZYXzI4T3JldVVEaUllT21IcjExNklOcG1TYi12XzI5eV85ZW9OalpWR1NWLUFIU1pzclp3?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
       },
       {
         "symbol": "NFLX",
@@ -463,18 +496,28 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시 매파 FOMC·AI 우려에 사흘째 하락…다우 5만선 붕괴",
-      "summary": "연준의 추가 금리 인상 경계감과 AI 테마 불확실성이 겹치며 뉴욕증시 주요 지수가 사흘 연속 하락했습니다. 다우 지수는 0.98% 하락해 5만 선 아래로 밀려났으며 S&P500과 나스닥 지수도 일제히 내렸습니다. 통화 긴축 우려와 달러 강세가 투자 심리를 약화시키며 증시 전반에 하방 압력을 가하고 있습니다.",
+      "headline": "뉴욕증시, 연준 긴축 우려에 사흘째 하락…다우 5만선 붕괴",
+      "summary": "미국 뉴욕증시가 12월 FOMC 의사록에서 확인된 연준의 추가 금리 인상 및 긴축 기조 경계감으로 3거래일 연속 하락했다. 다우지수는 5만 선을 하회했고, S&P500과 나스닥지수도 일제히 약세를 보이며 연말 증시 하방 압력을 높였다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016529079?sid=104",
-      "press": "yna.co.kr",
-      "published_at": "2026-12-31T07:30:00+09:00",
+      "source_title": "뉴욕 증시 3거래일 연속 하락…다우 5만선 하회",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612310003",
+      "press": "sentv.co.kr",
+      "published_at": "2026-12-31T08:52:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "달러인덱스 107선 돌파…연준 긴축 시사에 강달러·환율 상승",
-      "summary": "12월 FOMC 의사록에서 연준 당국자들의 추가 금리 인상 필요성 의견이 확인되며 달러 인덱스가 장중 107선을 돌파했습니다. 이에 따라 원·달러 환율도 1330원대 후반에서 등락하며 연말 상방 압력이 지속되고 있습니다. 고금리 기조 유지 전망이 외환시장 변동성을 높이는 요인으로 작용하고 있습니다.",
+      "headline": "엔비디아 등 AI 반도체주 약세…기술주 중심 투자심리 위축",
+      "summary": "AI 산업 수익성 우려와 주요 기술주의 조정 여파로 나스닥과 필라델피아 반도체지수가 큰 폭으로 하락했다. 엔비디아와 마이크론 등 주요 반도체주의 약세는 국내 IT 및 반도체 섹터의 투자 심리에도 부정적 요인으로 작용하고 있다.",
+      "impact_tag": "반도체",
+      "source_title": "매파 FOMC 여파...미국 증시 '사흘째 하락', 산타랠리 '흔들'",
+      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174481",
+      "press": "choicenews.co.kr",
+      "published_at": "2026-12-31T08:04:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "달러인덱스 107선 돌파…원·달러 환율 1330원대 후반 등락",
+      "summary": "연준의 추가 긴축 가능성에 힘입어 달러인덱스가 장중 107선을 돌파하는 등 강달러 현상이 심화되었다. 이에 따라 원·달러 환율은 1330원대 후반에서 등락하며 국내 수급과 외환시장 변동성을 확대시키고 있다.",
       "impact_tag": "거시경제",
       "source_title": "[뉴욕환시] 달러 또 강세…DXY, 장중 작년 3월 이후 첫 107선 돌파",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452011",
@@ -483,23 +526,23 @@
       "session": "장전"
     },
     {
-      "headline": "엔비디아 2.5% 하락…AI 칩 경쟁 심화 및 실적 둔화 경계감",
-      "summary": "매출 성장세에도 불구하고 수익성 둔화 가능성과 AI 칩 경쟁 우려가 부각되며 엔비디아 주가가 2.5% 하락했습니다. 이에 따라 마이크론, 퀄컴 등 반도체 종목들이 일제히 약세를 보이고 필라델피아 반도체 지수도 1.49% 하락했습니다. 내년 실적 전망에 대한 투자자들의 경계심이 커지는 모습입니다.",
-      "impact_tag": "반도체",
-      "source_title": "엔비디아 2.5% 하락… 내년 실적 눈높이 낮아지나",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004531",
-      "press": "it.chosun.com",
-      "published_at": "2026-12-31T07:26:00+09:00",
+      "headline": "원유 재고 급증 영향…WTI 등 국제유가 2%대 급락세 기록",
+      "summary": "미국 원유 재고가 급증한 영향으로 WTI 등 국제유가가 2% 이상 하락하며 배럴당 77달러를 기록했다. 원자재 시장의 급락세는 글로벌 경기 둔화 우려를 반영하며 에너지 및 관련 파생 상품 시장에 부담을 주고 있다.",
+      "impact_tag": "원자재",
+      "source_title": "美 증시 도 AI 산업 우려에 기술주 약세…3거래일 연속 하락",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111726",
+      "press": "theguru.co.kr",
+      "published_at": "2026-12-31T08:34:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "스터닝밸류리서치, 2027년 코스피 7500~8000 전망 발표",
-      "summary": "스터닝밸류리서치가 2027년 코스피 지수가 7500~8000선에 이를 것으로 전망하며 내년 1분기를 증시 반등의 분수령으로 지목했습니다. 미국 금리와 환율, 외국인 수급 및 미·중 통상 갈등이 내년 국내 증시를 좌우할 변수로 거론되었습니다. 장기 상승 전망 속에서 주요 지표 변동성이 주목받고 있습니다.",
-      "impact_tag": "수급",
-      "source_title": "스터닝밸류리서치 \"2027년 코스피 7500~8000 전망…1분기가 분수령\"",
-      "url": "https://www.ajunews.com/view/20261231081822822",
-      "press": "ajunews.com",
-      "published_at": "2026-12-31T08:20:00+09:00",
+      "headline": "코스피 연간 22.9% 상승 마감…마지막 거래일 약세",
+      "summary": "코스피는 미국 반도체 수출 통제 우려와 뉴욕증시 기술주 약세 여파로 연말 마지막 거래일 하락세로 마감했다. 다만 연간 기준으로는 22.9% 상승한 5,177선으로 한 해 장을 마쳐 견조한 성적표를 남겼다.",
+      "impact_tag": "강세섹터",
+      "source_title": "[KFT 모닝 브리프] 2026.12.31 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+      "url": "https://www.fntimes.com/html/view.php?ud=202612310729282744141825007d_18",
+      "press": "fntimes.com",
+      "published_at": "2026-12-31T07:46:00+09:00",
       "session": "장전"
     }
   ],
@@ -1208,6 +1251,156 @@
         "stage": "pre_market",
         "stage_badge": "장전",
         "ai_summary": "연방공개시장위원회(FOMC) 의사록 공개를 앞두고 글로벌 증시가 연말 관망세를 보이며 횡보했습니다. 투자자들은 연준의 향후 통화정책 방향성을 확인하기 위해 신중한 행보를 이어가고 있습니다. 연말 거래량 감소와 주요 이벤트 대기 심리가 맞물리며 시장의 뚜렷한 방향성이 나타나지 않았습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sentv.co.kr",
+        "title": "뉴욕 증시 3거래일 연속 하락…다우 5만선 하회",
+        "description": "미국 뉴욕 증시 가 30일(현지시간) 통화 긴축 경계감과 기술주 약세에 3거래일 연속 하락하며 다우지수가... 스탠더드앤드푸어스(S&P)500지수는 0.84% 하락한 7331.44, 나스닥 종합지수는 0.83% 내린 2만4729.82로 마감 했다....",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612310003",
+        "original_url": "https://www.sentv.co.kr/article/view/sentv202612310003",
+        "published_at": "2026-12-31T08:52:00+09:00",
+        "id": "url:81abe15ee7f866d0bc67",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕 증시가 통화 긴축 경계감과 기술주 약세의 영향으로 30일(현지시간) 3거래일 연속 하락했습니다. 다우지수가 5만 선을 하회한 가운데, S&P500지수는 0.84% 하락한 7331.44, 나스닥지수는 0.83% 내린 2만4729.82로 장을 마감했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "joseilbo.com",
+        "title": "원·달러 환율 , 1330원대 공방 예상…美 추가 긴축·배당금 역송금 변수",
+        "description": "30일(현지시간) 공개된 12월 연방공개시장위원회( FOMC ) 의사록에 따르면 참석자 대부분은 물가 둔화세가... 원·달러 환율 이 1330원대를 중심으로 등락할 것으로 예상했다. 연준의 추가 금리 인상 가능성과 미·중 반도체...",
+        "url": "https://n.news.naver.com/mnews/article/123/0002397229?sid=101",
+        "original_url": "http://www.joseilbo.com/news/news_read.php?uid=582912&class=18&grp=",
+        "published_at": "2026-12-31T08:51:00+09:00",
+        "id": "url:453b8b5d377af3ac9521",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "공개된 12월 FOMC 의사록에서 연준의 추가 금리 인상 가능성이 확인되면서 원·달러 환율이 1330원대를 중심으로 등락할 것으로 전망됩니다. 연준의 긴축 기조 유지 가능성과 미·중 반도체 갈등, 외인 배당금 역송금 등이 환율 움직임의 주요 변수로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "megaeconomy.co.kr",
+        "title": "뉴욕증시 , ‘추가 인상’ 연준 의사록에 사흘째 하락…다우 5만선 붕괴...",
+        "description": "50%포인트 인상)’ 가능성까지 확인된 데다, 인공지능( AI ) 투자 수익성 및 보안 우려가 겹치며... 30~31일 뉴욕증시 반도체 주 낙폭과 미국 10년물 국채금리 5%대 고착화, 달러인덱스 107선 돌파에 따른 원·달러 환율...",
+        "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570124713426",
+        "original_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570124713426",
+        "published_at": "2026-12-31T08:46:00+09:00",
+        "id": "url:77f2808b1fc7bf98681b",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연준 의사록의 추가 금리 인상 가능성 확인과 AI 투자 수익성 및 보안 우려가 겹치며 뉴욕증시가 사흘째 하락하고 다우 5만 선이 무너졌습니다. 미 10년물 국채금리의 5%대 고착화와 달러인덱스 107선 돌파가 이어지며 반도체주 낙폭 확대와 환율 상승 압력이 커지고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[ 뉴욕 마켓워치] 꿈속 산타보다 현실 AI ·연준이 세다…주식↓달러↑채권...",
+        "description": "뉴욕증시 의 3대 주가지수는 3거래일 연속 하락세로 내려앉았다. 스페이스X(NAS:SPCX)의 인공지능( AI ) 모델... 필라델피아 반도체 지수는 전장 대비 143.45포인트(1.49%) 떨어진 9,491.35에 거래를 마쳤다. 2거래일 연속 약세를...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452014",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452014",
+        "published_at": "2026-12-31T08:42:00+09:00",
+        "id": "url:87ba58837353766fe763",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연준의 매파적 태도와 AI 산업 관련 우려 속에서 뉴욕증시 3대 주가지수가 3거래일 연속 하락했습니다. 스페이스X의 AI 모델 등 이슈 속에 필라델피아 반도체 지수는 전장 대비 143.45포인트(1.49%) 떨어진 9,491.35에 거래를 마쳐 2거래일 연속 약세를 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hansbiz.co.kr",
+        "title": "뉴욕 증시 사흘 연속 하락…국제유가, 급락",
+        "description": "기자 | 미국 뉴욕 증시 주요 지수가 3거래일 연속 내림세를 이어갔다. 30일(현지시간) 뉴욕 증시 에서 다우존스30산업평균지수는 전 거래일보다 493.43포인트(0.98%) 내린 4만9962.51에 마감 , 5만선 아래로 내려앉았다....",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900090",
+        "original_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900090",
+        "published_at": "2026-12-31T08:40:00+09:00",
+        "id": "url:2164ac17f7bc153c7ad9",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕증시 주요 지수가 통화 긴축 우려 속에서 3거래일 연속 내림세를 이어갔습니다. 30일(현지시간) 다우존스30산업평균지수는 전 거래일보다 493.43포인트(0.98%) 내린 4만9962.51에 마감하며 5만 선 아래로 내려앉았고, 국제유가도 급락세를 나타냈습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mediafine.co.kr",
+        "title": "뉴욕 증시 3거래일 연속 하락… 금리 인상·AI 수익성 우려에 다우 5만선...",
+        "description": "미국 뉴욕 증시 가 연방준비제도(Fed·연준)의 추가 금리 인상 가능성과 인공지능(AI) 산업의 수익성에 대한... 44에, 나스닥 종합지수는 206.51포인트(0.83%) 하락한 24,729.82에 거래를 마감 했다. S&P500지수의 12월 수익률은...",
+        "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97746",
+        "original_url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97746",
+        "published_at": "2026-12-31T08:40:00+09:00",
+        "id": "url:7a88eb8a09db3a1e4448",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연준의 추가 금리 인상 가능성과 AI 산업의 수익성에 대한 우려가 겹치며 뉴욕 증시가 3거래일 연속 하락했습니다. 다우지수가 5만 선 아래로 후퇴한 가운데, 나스닥 종합지수는 전장 대비 206.51포인트(0.83%) 하락한 2만4729.82에 거래를 마쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "코리아리포트",
+        "title": "AI 투자 우려에 뉴욕증시 하락…연준 보고서는 '강경' - 코리아리포트",
+        "description": "AI 투자 우려에 뉴욕증시 하락…연준 보고서는 '강경' 코리아리포트",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NkdJNEUxY2ZGd0hIOWNDRk1WYTQ2MXJnOWdDWEpYcEl6aEpKYUZLTlhSUWMwY0VuY2hIV2hFTTZzNUZVOGNBVk81dFpiS0V4TVV3NU1NZTFRS3hhM2JNMmFGUUJjOWNGRlZLUjI4N00?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NkdJNEUxY2ZGd0hIOWNDRk1WYTQ2MXJnOWdDWEpYcEl6aEpKYUZLTlhSUWMwY0VuY2hIV2hFTTZzNUZVOGNBVk81dFpiS0V4TVV3NU1NZTFRS3hhM2JNMmFGUUJjOWNGRlZLUjI4N00?oc=5",
+        "published_at": "2026-12-31T08:38:08+09:00",
+        "id": "url:1f1e5e86a459f635ca68",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연준 보고서의 강경한 통화정책 기조와 AI 분야 투자 수익성에 대한 시장의 우려가 겹치며 뉴욕증시가 하락했습니다. 기술주 중심의 투심 약화와 긴축 경계감이 증시 하락 압력으로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "koreareport.co.kr",
+        "title": "AI 투자 우려에 뉴욕증시 하락…연준 보고서는 '강경'",
+        "description": "오픈 AI 가 자체 개발한 AI 반도체 '할라페뇨'를 사주기 위해 오라클이 157억달러(약 21조원)을 연 5.5% 이자로... 앤스로픽 AI 무단도용 등이 겹쳐 기술주가 하락해 30일(현지시간) 뉴욕증시 도 3거래일 연속 하락했다....",
+        "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56608",
+        "original_url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56608",
+        "published_at": "2026-12-31T08:38:00+09:00",
+        "id": "url:7ffce1fdf5da1be6684e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "오픈AI의 자체 반도체 개발 및 오라클의 157억 달러 자금 조달, 앤스로픽 AI 무단도용 논란 등 악재가 겹치며 기술주가 하락했습니다. 연준 보고서의 강경한 긴축 기조까지 더해져 30일(현지시간) 뉴욕증시는 3거래일 연속 내림세를 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "theguru.co.kr",
+        "title": "美 증시 도 AI 산업 우려에 기술주 약세…3거래일 연속 하락",
+        "description": "지난 30일(현지시간) 뉴욕 증시 에서 나스닥 100지수는 전장 대비 0.7%, S&P500지수는 0.8% 하락 마감 했다.... 미 국 채 10년물 금리는 5.06%로 보합권이었다. 서부텍사스산원유(WTI)는 원유 재고 급증에 2.4% 내린 배럴당 77달러(약...",
+        "url": "https://www.theguru.co.kr/news/article.html?no=111726",
+        "original_url": "https://www.theguru.co.kr/news/article.html?no=111726",
+        "published_at": "2026-12-31T08:34:00+09:00",
+        "id": "url:47e6084b51d22e9f3dfc",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "AI 산업 우려로 인한 기술주 약세 속에 지난 30일(현지시간) 나스닥100지수는 0.7%, S&P500지수는 0.8% 하락하며 3거래일 연속 내림세를 보였습니다. 미 국채 10년물 금리는 5.06%로 보합세를 보였으나, WTI는 원유 재고 급증 영향으로 2.4% 내린 배럴당 77달러를 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "issuenbiz.com",
+        "title": "뉴욕 증시 3일째 하락...금리 인상 우려에 AI 악재까지",
+        "description": "/사진=연합뉴스 미국 뉴욕 증시 3대 지수가 3거래일 연속 하락했다. 연방준비제도(Fed·연준)의 추가... 44, 나스닥 종합지수는 206.51포인트(0.83%) 내린 2만4729.82에 마감 했다. 이날 공개된 12월 연방공개시장위원회...",
+        "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83211",
+        "original_url": "http://www.issuenbiz.com/news/articleView.html?idxno=83211",
+        "published_at": "2026-12-31T08:34:00+09:00",
+        "id": "url:c0fbdd6233338ed70cdc",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "공개된 12월 FOMC 의사록에서 연준의 추가 금리 인상 우려가 확인되고 AI 악재까지 더해지며 뉴욕증시 3대 지수가 3일째 하락했습니다. 나스닥 종합지수는 전 거래일 대비 206.51포인트(0.83%) 내린 2만4729.82에 마감했습니다.",
         "summary_mode": "gemini_batch"
       }
     ],

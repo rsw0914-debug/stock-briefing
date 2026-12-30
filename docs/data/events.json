@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:31:51+09:00",
+  "updated_at": "2026-12-31T08:55:42+09:00",
   "count": 182,
   "events": [
     {
@@ -1194,7 +1194,7 @@
       "title": "12월 FOMC 의사록 공개",
       "category": "거시지표",
       "importance": "high",
-      "description": "미국 연방준비제도(Fed)의 12월 연방공개시장위원회(FOMC) 회의록 공개",
+      "description": "12월 FOMC 회의 결과 및 연준 위원들의 향후 금리 정책 방향 확인",
       "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-30-9e27ad65a012"
