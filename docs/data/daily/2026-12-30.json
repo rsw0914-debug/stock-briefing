@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T12:51:24+09:00",
+  "updated_at": "2026-12-30T13:53:08+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2823,19 +2823,19 @@
   },
   "key_news": [
     {
-      "headline": "美 금리 상승과 반도체주 약세에 코스피 1%대 하락",
-      "summary": "뉴욕증시에서 마이크론 급락 및 필라델피아 반도체 지수 하락 여파로 국내 증시가 압박을 받았습니다. 대중국 반도체 수출 통제 우려와 D램 가격 둔화 전망이 가미되며 삼성전자와 SK하이닉스가 동반 약세를 기록하고 지수 하락을 주도했습니다.",
-      "impact_tag": "반도체",
-      "source_title": "코스피, 美 반도체 주 약세에 장초반 1%대 하락…5160선 출발",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612300063",
-      "press": "sentv.co.kr",
-      "published_at": "2026-12-30T10:20:00+09:00",
+      "headline": "미국 금리·반도체 충격에 코스피 1%대 하락 마감",
+      "summary": "올해 마지막 거래일 코스피는 미국 국채금리 상승과 메모리 반도체 업황 둔화 우려로 1%대 하락하며 5200선을 내줬다. 뉴욕증시 기술주 약세와 대중국 수출통제 경계감이 복합적으로 작용해 대형주 중심의 하방 압력이 커졌다.",
+      "impact_tag": "미국증시",
+      "source_title": "美 금리· 반도체 충격에 코스피 1%대 하락…올해 증시 오늘 폐장",
+      "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200924",
+      "press": "mstoday.co.kr",
+      "published_at": "2026-12-30T10:24:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "구글 AI 모델 코드 유출 이슈에 보안 관련주 장중 강세",
-      "summary": "구글의 AI 모델 제미나이 소스코드 도난 소식이 알려지면서 사이버 보안의 중요성이 급부각되었습니다. 이에 따라 AI 기술 보호 및 데이터 보안 투자 확대 기대감이 반영되어 삼성에스디에스 등 국내 보안·소프트웨어 종목들이 일제히 급등했습니다.",
-      "impact_tag": "강세섹터",
+      "headline": "구글 AI 모델 코드 유출…국내 보안주 강세",
+      "summary": "구글의 AI 모델 소프트웨어 코드 도난 소식과 클라우드 해킹 사고가 잇따르며 사이버 보안 강화 필요성이 부각됐다. 이로 인해 삼성에스디에스와 티사이언티픽 등 국내 정보보안 관련주들이 일제히 장초반 강세를 기록했다.",
+      "impact_tag": "보안·정보보호",
       "source_title": "[ 특징주 ] 구글 AI 모델 해킹⋯국내 보안 株 장 초반 강세",
       "url": "https://n.news.naver.com/mnews/article/031/0001088091?sid=101",
       "press": "inews24.com",
@@ -2843,9 +2843,9 @@
       "session": "장중"
     },
     {
-      "headline": "모더나 암백신·AI 신약 기대감에 소마젠 3일간 107% 폭등",
-      "summary": "모더나의 암백신 수혜와 AI 기반 신약 개발 성과 기대감이 바이오 업종 전반으로 확산되었습니다. 바이오 대표 특징주인 소마젠이 3거래일 만에 100% 이상 폭등하며 투자경고종목으로 지정되는 등 관련주로 자금 이동이 가속화되는 흐름입니다.",
-      "impact_tag": "특징주",
+      "headline": "소마젠, 모더나 암백신·AI 신약개발 수혜로 급등",
+      "summary": "소마젠이 모더나의 암백신 및 AI 신약개발 수혜 기대감에 힘입어 최근 3거래일간 100% 넘게 급등했다. JP모건 헬스케어 콘퍼런스를 앞두고 바이오 및 의료AI 섹터 전반으로 매수세가 유입되며 차별화된 흐름을 보였다.",
+      "impact_tag": "강세섹터",
       "source_title": "[ 특징주 ] 소마젠, 모더나 암백신·AI 신약개발 수혜 부각?3거래일간 107%...",
       "url": "https://www.viva100.com/article/20261230500258",
       "press": "viva100.com",
@@ -2853,23 +2853,23 @@
       "session": "장중"
     },
     {
-      "headline": "스페이스X '루나링크' 부각에 미래에셋벤처투자 12% 급등",
-      "summary": "스페이스X의 루나링크 프로젝트 추진 소식에 과거 4000억 원 규모의 지분 투자 이력이 있는 미래에셋벤처투자가 부각되었습니다. 미래기술 벤처투자 포트폴리오 가치 재평가 기대감이 형성되며 장중 12% 이상의 강한 상승세를 보였습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[ 특징주 ] 미래에셋벤처투자, 스페이스X '루나링크'로 주목…12%대 상승",
-      "url": "https://www.ajunews.com/view/20261230112443703",
-      "press": "ajunews.com",
-      "published_at": "2026-12-30T11:28:00+09:00",
+      "headline": "미래에셋벤처투자, 스페이스X '루나링크' 부각 급등",
+      "summary": "미래에셋벤처투자가 스페이스X의 루나링크 추진 및 투자사 컬리의 흑자 전환 기대감 속에서 관련주로 주목받았다. 미래에셋그룹의 과거 대규모 지분 투자 이력이 부각되며 미래에셋벤처투자를 비롯한 투자사 벤처테마가 강세를 보였다.",
+      "impact_tag": "특징주",
+      "source_title": "[ 특징주 ] 미래에셋 벤처투자 , 스페이스X '루나링크' 추진·컬리 흑자 전환...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=307091",
+      "press": "widedaily.com",
+      "published_at": "2026-12-30T13:28:00+09:00",
       "session": "장중"
     },
     {
-      "headline": "美 FOMC 의사록 경계감에 환율 1334원대…긴축 우려 지속",
-      "summary": "연준의 12월 FOMC 의사록 공개를 앞두고 추가 긴축 가능성에 대한 경계감이 환시를 압박하고 있습니다. 미 국채 금리 상승과 강달러 기조 속에 원·달러 환율이 1334원대까지 올라서며 글로벌 자산시장 변동성을 확대시키고 있습니다.",
+      "headline": "미 국채금리 상승·FOMC 의사록 경계감, 환율 1330원대",
+      "summary": "미국 국채 10년물 금리가 고공행진을 이어가는 가운데 연준의 12월 FOMC 의사록 공개를 앞둔 경계감이 시장을 압박했다. 원·달러 환율은 1330원대에서 등락하며 추가 긴축 우려에 따른 강달러 기조가 유지되었다.",
       "impact_tag": "거시경제",
-      "source_title": "원·달러 환율 , 1334.1원…미국 추가 긴축 우려에 상승",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=158952",
-      "press": "ziksir.com",
-      "published_at": "2026-12-30T09:48:00+09:00",
+      "source_title": "[위클리오늘] 코스피 5100선 출발··· 환율 1330원대",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807303",
+      "press": "weeklytoday.com",
+      "published_at": "2026-12-30T10:08:00+09:00",
       "session": "장전"
     }
   ],
@@ -4841,6 +4841,81 @@
         "stage_badge": "장중",
         "ai_summary": "의료AI 테마의 강세와 생성형 AI 허가 이력이 부각되면서 딥노이드 주가가 14%대 급등세를 기록했다. 보건복지부와 식약처의 시장 즉시진입 의료 기술 제도 시행에 따른 수혜 기대감이 작용했다. 여기에 JP모건 헬스케어 콘퍼런스를 앞둔 기대감까지 더해지며 관련주 전반으로 매수세가 유입되는 모습이다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "topstarnews.net",
+        "title": "오늘의뉴스 - 노란우산 개인정보 유출에서 새해 복지·한파까지",
+        "description": "외국인 과 기관 의 수급 , 업종별 흐름, 미국 증시 와 환율 움직임을 함께 살펴야 한다. 이날은 국내 증시 의 올해 마지막 거래일이다. 최종 연간 수익률과 지수 종가는 장 마감 이후 확정된다. 네이버파이낸셜·두나무...",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313652",
+        "original_url": "https://www.topstarnews.net/news/articleView.html?idxno=16313652",
+        "published_at": "2026-12-30T13:32:00+09:00",
+        "id": "url:4f22a764445ff7477432",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시가 올해 마지막 거래일을 맞아 외국인과 기관의 수급, 업종별 흐름, 미국 증시와 환율 움직임에 주목하고 있다. 최종 연간 수익률과 지수 종가는 장 마감 이후 확정될 예정이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 미래에셋 벤처투자 , 스페이스X '루나링크' 추진·컬리 흑자 전환...",
+        "description": "있어 관련주 로 주목받고 있다. 미래에셋그룹은 2022~2023년 스페이스X에 약 4000억원을 투자 했으며 이 가운데 미래에셋 벤처투자 의 투자 규모는 40억~50억원 수준으로 알려졌다. 이와 함께 초기 투자사 로 이름을 올린...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=307091",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=307091",
+        "published_at": "2026-12-30T13:28:00+09:00",
+        "id": "url:4adc3acf0d73a341011e",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미래에셋벤처투자가 스페이스X의 루나링크 추진 및 컬리 흑자 전환 기대감 속에서 관련주로 주목받고 있다. 미래에셋그룹은 과거 스페이스X에 약 4000억원을 투자했으며, 이 중 미래에셋벤처투자의 투자 규모는 40억~50억원 수준이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 아크릴, 국가암AI데이터센터 수주 부각·의료AI 강세에 15%대 급...",
+        "description": "아크릴이 장중 15% 넘게 급등 하고 있다. 30일 한국거래소에 따르면 이날 오후 1시 6분 기준 코스닥 시장에서... 주도주의 상한가 행진에 따른 업종 투자심리 확산이 맞물린 영향이 주가에 반영된 것으로 풀이된다....",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=307089",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=307089",
+        "published_at": "2026-12-30T13:26:00+09:00",
+        "id": "url:515c5fc6516b73378ec3",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "아크릴이 국가암AI데이터센터 수주 소식과 의료AI 테마의 강세에 힘입어 장중 15% 이상 급등했다. 이는 주도주의 상한가 행진에 따른 업종 전반의 투자심리 확산이 복합적으로 작용한 결과로 분석된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 티사이언티픽, 보안 테마 매수세 유입에 급등 …AI 개인정보 보...",
+        "description": "정보보안 업종 전반으로 연말 매수세가 유입되는 가운데 티사이언티픽이 장중 15% 넘게 급등 하며... 종목별로는 파라택시스이더리움(+29.85%)이 상한가 를 기록한 가운데 페스카로(+19.83%), 모니터랩(+17.84...",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=307088",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=307088",
+        "published_at": "2026-12-30T13:24:00+09:00",
+        "id": "url:90d9b03336baa8f8fe62",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "정보보안 테마로 연말 매수세가 유입되면서 티사이언티픽이 장중 15% 넘게 급등했다. 이와 함께 파라택시스이더리움이 상한가를 기록하고 페스카로와 모니터랩 등 관련 종목들도 동반 상승세를 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "widedaily.com",
+        "title": "[ 특징주 ] 에코프로머티, 中 배터리 공급과잉 완화 기대·그룹주 강세에...",
+        "description": "거래일 급등 에 이어 후속 상승 흐름을 지속하고 있다. 30일 한국거래소에 따르면 이날 오후 1시 5분 기준... 종목별로는 자회사 흡수합병 소식이 전해진 강원에너지(+29.99%)가 상한가 를 기록한 가운데 에코프로비엠(+7....",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=307087",
+        "original_url": "https://www.widedaily.com/news/articleView.html?idxno=307087",
+        "published_at": "2026-12-30T13:20:00+09:00",
+        "id": "url:1c5bc75944d7b5a6e9c8",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "에코프로머티가 중국의 배터리 공급과잉 완화 기대감과 에코프로 그룹주의 강세에 힘입어 상승 흐름을 이어가고 있다. 이날 시장에서는 자회사 흡수합병 소식이 전해진 강원에너지가 상한가를 기록하고 에코프로비엠도 강세를 나타냈다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -4873,5 +4948,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-30T12:51:24+09:00"
+  "news_synced_at": "2026-12-30T13:53:08+09:00"
 }
