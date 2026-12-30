@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T21:37:10+09:00",
-  "count": 178,
+  "updated_at": "2026-12-31T08:31:51+09:00",
+  "count": 182,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1204,8 +1204,8 @@
       "title": "12월 FOMC 회의록 공개",
       "category": "거시지표",
       "importance": "high",
-      "description": "미국 연방준비제도(Fed)의 12월 FOMC 회의록이 공개되어 향후 통화정책 방향을 가늠할 예정",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551707?sid=101",
+      "description": "12월 연방공개시장위원회(FOMC) 회의록이 공개되며 향후 통화정책 방향을 가늠할 예정입니다.",
+      "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-30-9a98433ee7fe"
     },
@@ -1603,6 +1603,39 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2027-01-06-781aa54f4454",
+      "date": "2027-01-06",
+      "time": "",
+      "title": "메쎄이상 실적 발표 내용 보기",
+      "category": "실적발표",
+      "importance": "high",
+      "description": "메쎄이상 실적 발표",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Ac9249bcc4cf54c730f90f6329a9b78ce19b9246fe861b68b00f4ee6fc82c7d8f?d=2027-01-06&t=408920",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-06-833288a9a808",
+      "date": "2027-01-06",
+      "time": "",
+      "title": "Qualcomm, CES Foundry 첫 기조연설 진행 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "Q Qualcomm CES Foundry 첫 기조연설 진행 CES Foundry 첫 기조연설 진행 IR/컨퍼런스 IR/컨퍼런스",
+      "url": "https://www.ant.wiki/schedule/event/schedevt_f0e9d0d75565f6d9d609e2b1?d=2027-01-06",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-06-bb9f3abdd88e",
+      "date": "2027-01-06",
+      "time": "",
+      "title": "데스틴파워 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "데스틴파워 락업해제 락업해제 41만 주 · 발행주식 2.88% 41만 주 · 발행주식 2.88%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_263ff6799084923b51bf5d2f72026d29fa1634b5512782869e705606db1c2275?d=2027-01-06&t=273940",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2027-01-06-e85585200719",
       "date": "2027-01-06",
       "time": "",
@@ -1610,6 +1643,17 @@
       "category": "주요 이벤트",
       "importance": "medium",
       "description": "락업해제 해제 296,514주 · 지분 2.20% · 보유 6개월",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_84e4df583116fd9ebca73d16ce86fa14811fd080eae69211bc1d80793d7249fd?d=2027-01-06&t=365660",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-06-ab8b15f02c03",
+      "date": "2027-01-06",
+      "time": "",
+      "title": "레몬헬스케어 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "레몬헬스케어 락업해제 락업해제 30만 주 · 발행주식 2.20% 30만 주 · 발행주식 2.20%",
       "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_84e4df583116fd9ebca73d16ce86fa14811fd080eae69211bc1d80793d7249fd?d=2027-01-06&t=365660",
       "origin": "antwiki"
     },
@@ -1829,7 +1873,7 @@
       "title": "알파벳 A(GOOGL) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: GOOGL · EPS 컨센서스: $3.25 · 매출 컨센서스: $142.26B",
+      "description": "티커: GOOGL · EPS 컨센서스: $3.25 · 매출 컨센서스: $142.27B",
       "url": "https://finance.yahoo.com/quote/GOOGL",
       "origin": "yfinance_earnings"
     },
@@ -1840,7 +1884,7 @@
       "title": "아마존(AMZN) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: AMZN · EPS 컨센서스: $2.49 · 매출 컨센서스: $245.00B",
+      "description": "티커: AMZN · EPS 컨센서스: $2.49 · 매출 컨센서스: $244.99B",
       "url": "https://finance.yahoo.com/quote/AMZN",
       "origin": "yfinance_earnings"
     },
