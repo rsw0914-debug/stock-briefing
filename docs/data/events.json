@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:06:11+09:00",
+  "updated_at": "2026-12-30T21:37:10+09:00",
   "count": 178,
   "events": [
     {
@@ -1214,7 +1214,7 @@
       "title": "미국 12월 FOMC 의사록 공개",
       "category": "거시지표",
       "importance": "high",
-      "description": "미국 연방준비제도(Fed)의 12월 FOMC 정례회의 의사록이 공개된다.",
+      "description": "연방준비제도(Fed)의 12월 FOMC 회의록이 공개되어 연준 위원들의 향후 금리 전망 및 통화정책 기조를 확인 가능",
       "url": "https://n.news.naver.com/mnews/article/374/0000551561?sid=101",
       "origin": "ai_news_extract",
       "id": "ai-2026-12-30-fd9e2aa3b3c1"
@@ -1719,7 +1719,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.13B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.14B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },
