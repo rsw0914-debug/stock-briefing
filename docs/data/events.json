@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T21:39:22+09:00",
-  "count": 182,
+  "updated_at": "2027-01-01T08:34:06+09:00",
+  "count": 184,
   "events": [
     {
       "id": "macro-2026-12-08-4f590d18b460",
@@ -1658,6 +1658,28 @@
       "origin": "antwiki"
     },
     {
+      "id": "ant-2027-01-07-4115ae58cabe",
+      "date": "2027-01-07",
+      "time": "",
+      "title": "엠디에스코리아 락업해제 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "엠디에스코리아 락업해제 락업해제 3만 주 · 발행주식 0.36% 3만 주 · 발행주식 0.36%",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Alockup_0b94689970a8b71f834fe371e3c49ffb40bf33300658b51ef94dd158465b83cc?d=2027-01-07&t=0159M0",
+      "origin": "antwiki"
+    },
+    {
+      "id": "ant-2027-01-07-68abeb83acc2",
+      "date": "2027-01-07",
+      "time": "",
+      "title": "태석광학 기관 수요예측 내용 보기",
+      "category": "주요 이벤트",
+      "importance": "medium",
+      "description": "태석광학 기관 수요예측 기관 수요예측 신규상장 신규상장",
+      "url": "https://www.ant.wiki/schedule/event/market_schedule%3Aipo_demand_0221D0?d=2027-01-07&t=0221D0",
+      "origin": "antwiki"
+    },
+    {
       "id": "ant-2027-01-11-a0bdecb4201f",
       "date": "2027-01-11",
       "time": "",
@@ -1763,7 +1785,7 @@
       "title": "테슬라(TSLA) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.14B",
+      "description": "티커: TSLA · EPS 컨센서스: $0.50 · 매출 컨센서스: $29.13B",
       "url": "https://finance.yahoo.com/quote/TSLA",
       "origin": "yfinance_earnings"
     },

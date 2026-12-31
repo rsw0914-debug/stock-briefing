@@ -1,10 +1,10 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T07:39:45+09:00",
+  "updated_at": "2027-01-01T08:33:46+09:00",
   "stages": {
     "pre_market": {
-      "completed": false,
-      "updated_at": null
+      "completed": true,
+      "updated_at": "2027-01-01T08:30:55+09:00"
     },
     "midday": {
       "completed": false,
@@ -24,20 +24,375 @@
     }
   },
   "market_status": {
-    "kr_open": true,
-    "kr_last_trading_date": "2027-01-01",
-    "holiday_notice": ""
+    "kr_open": false,
+    "kr_last_trading_date": "2026-12-30",
+    "kr_market_status": "CLOSE",
+    "holiday_notice": "2027-01-01은(는) 한국 증시 휴장일 또는 장 개시 전입니다 (최근 거래일: 2026-12-30)."
   },
   "indices": {
-    "kospi200_night_futures": null,
-    "snapshots": [],
-    "updated_at": null
+    "kospi200_night_futures": {
+      "name": "코스피200 야간선물",
+      "contract": "F 2703",
+      "close": 775.0,
+      "change": -10.45,
+      "change_pct": -1.33,
+      "regular_close": 785.45,
+      "observed_at": "2026-12-31T06:00:01+09:00",
+      "captured_at": "2027-01-01T08:30:58+09:00",
+      "source": "hangon",
+      "url": "https://hangon.co.kr/kospi-night-futures"
+    },
+    "snapshots": [
+      {
+        "key": "nasdaq_futures",
+        "name": "나스닥100 선물",
+        "symbol": "NQ=F",
+        "market": "US_FUT",
+        "unit": "pt",
+        "close": null,
+        "change": null,
+        "change_pct": null,
+        "trade_date": ""
+      },
+      {
+        "key": "sp500_futures",
+        "name": "S&P500 선물",
+        "symbol": "ES=F",
+        "market": "US_FUT",
+        "unit": "pt",
+        "close": null,
+        "change": null,
+        "change_pct": null,
+        "trade_date": ""
+      },
+      {
+        "key": "nasdaq",
+        "name": "나스닥 종합",
+        "symbol": "^IXIC",
+        "market": "US",
+        "unit": "pt",
+        "close": 24493.17,
+        "change": -236.65,
+        "change_pct": -0.96,
+        "trade_date": "2026-12-31"
+      },
+      {
+        "key": "sp500",
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "market": "US",
+        "unit": "pt",
+        "close": 7265.61,
+        "change": -65.83,
+        "change_pct": -0.9,
+        "trade_date": "2026-12-31"
+      },
+      {
+        "key": "dow",
+        "name": "다우존스",
+        "symbol": "^DJI",
+        "market": "US",
+        "unit": "pt",
+        "close": 49520.78,
+        "change": -441.73,
+        "change_pct": -0.88,
+        "trade_date": "2026-12-31"
+      },
+      {
+        "key": "sox",
+        "name": "필라델피아 반도체",
+        "symbol": "^SOX",
+        "market": "US",
+        "unit": "pt",
+        "close": 9339.92,
+        "change": -151.43,
+        "change_pct": -1.6,
+        "trade_date": "2026-12-31"
+      },
+      {
+        "key": "kospi",
+        "name": "코스피",
+        "symbol": "^KS11",
+        "market": "KR",
+        "unit": "pt",
+        "close": 5177.8,
+        "change": -60.64,
+        "change_pct": -1.16,
+        "trade_date": "2026-12-30"
+      },
+      {
+        "key": "kosdaq",
+        "name": "코스닥",
+        "symbol": "^KQ11",
+        "market": "KR",
+        "unit": "pt",
+        "close": 779.11,
+        "change": 17.31,
+        "change_pct": 2.27,
+        "trade_date": "2026-12-30"
+      },
+      {
+        "key": "usdkrw",
+        "name": "원/달러 환율",
+        "symbol": "KRW=X",
+        "market": "FX",
+        "unit": "원",
+        "close": 1330.31,
+        "change": -0.24,
+        "change_pct": -0.02,
+        "trade_date": "2026-12-31"
+      },
+      {
+        "key": "dxy",
+        "name": "달러인덱스",
+        "symbol": "DX-Y.NYB",
+        "market": "FX",
+        "unit": "pt",
+        "close": 107.45,
+        "change": 0.45,
+        "change_pct": 0.42,
+        "trade_date": "2026-12-31"
+      },
+      {
+        "key": "wti",
+        "name": "WTI 원유",
+        "symbol": "CL=F",
+        "market": "CMDTY",
+        "unit": "$",
+        "close": null,
+        "change": null,
+        "change_pct": null,
+        "trade_date": ""
+      },
+      {
+        "key": "gold",
+        "name": "국제 금",
+        "symbol": "GC=F",
+        "market": "CMDTY",
+        "unit": "$",
+        "close": null,
+        "change": null,
+        "change_pct": null,
+        "trade_date": ""
+      }
+    ],
+    "updated_at": "2027-01-01T08:30:59+09:00"
   },
   "us_stocks": {
-    "captured_at": null,
-    "m8": [],
-    "semiconductors": [],
-    "watchlist": []
+    "captured_at": "2027-01-01T08:30:59+09:00",
+    "m8": [
+      {
+        "symbol": "AAPL",
+        "name": "애플",
+        "close": 337.33,
+        "change": -2.65,
+        "change_pct": -0.78,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/AAPL",
+        "news": []
+      },
+      {
+        "symbol": "MSFT",
+        "name": "마이크로소프트",
+        "close": 457.31,
+        "change": -4.86,
+        "change_pct": -1.05,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/MSFT",
+        "news": []
+      },
+      {
+        "symbol": "NVDA",
+        "name": "엔비디아",
+        "close": 134.85,
+        "change": -1.82,
+        "change_pct": -1.33,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/NVDA",
+        "news": [
+          {
+            "title": "엔비디아 , 134.85달러로 2026년 거래 마감…3거래일 연속 하락",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=856677",
+            "source": "jemin.com"
+          }
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "아마존",
+        "close": 270.02,
+        "change": -1.82,
+        "change_pct": -0.67,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/AMZN",
+        "news": [
+          {
+            "title": "Amazon Just Locked Up 20 Years of Nuclear Power. Here's the Stock to Research Before Investing More in AMZN - 24/7 Wall St.",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWWNxZF9iNmlNdE5NMkY4YXA4MGtQLVZPdXNMcU9PYTQxWjhwaFpCdkk1elRuTWdZTGI4ajhiWk1NYUN0Z3BFeWhMNjNFLXNsbWdXQWpSWFVRaGF3YnExLWpndF9mVGRiQ0MxNkxHQnlyREF6YmNESkFmQTZjS080ZTJCYTVSMlpJNDBScDhIdHRTUjItSHVKSXcza2lxRHNzR0dLSWEyOUthbGZFSzVRbGp5SnhjSFU3ZEpNNDF6TXhnTVNwY2tSNkFwRnNRQ2drZV9oQlByY0I0YzBYVWh2NHl0dw?oc=5",
+            "source": "24/7 Wall St."
+          },
+          {
+            "title": "Amazon (AMZN) Is One of Rosenblatt’s Top Internet Stock Picks for 2027 — Here’s Why - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjRrS1RDSjMzcmZvRDhoQmtRRUZPd2t1TFhaOFkySHVWaC15UmJHT1laVVMwS0xGM01TVWZzZlhSWjd6ME5OLVB6eDRXUGRRei1lZDlqSVhUSnFXclV6UDF5Mnhoc3AwMk5SWVJQWkR0V0Y3UHBOV0lOZnBOakhOYWhlZmFTSmhzRm0zQ2NKTVdPZE5pZXpoeDZLcTRDczlpdjJHMmZB?oc=5",
+            "source": "TipRanks"
+          }
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "알파벳 A",
+        "close": 281.25,
+        "change": -0.8,
+        "change_pct": -0.28,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/GOOGL",
+        "news": []
+      },
+      {
+        "symbol": "META",
+        "name": "메타",
+        "close": 703.13,
+        "change": -2.06,
+        "change_pct": -0.29,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/META",
+        "news": []
+      },
+      {
+        "symbol": "TSLA",
+        "name": "테슬라",
+        "close": 389.99,
+        "change": 2.45,
+        "change_pct": 0.63,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/TSLA",
+        "news": []
+      },
+      {
+        "symbol": "AVGO",
+        "name": "브로드컴",
+        "close": 386.85,
+        "change": -6.84,
+        "change_pct": -1.74,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/AVGO",
+        "news": [
+          {
+            "title": "Broadcom (AVGO) and Oracle (ORCL) Stocks Rise amid Reports of a $15.7B Chip Deal - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa204eTU5OXFoNTNhdkprd3VFWDdzOG5KOFBOM0Z5ZzJpM3Zad25QNjlMZ1dCSDV4ZWxyS0QzZlhhZFpOWkJHNDd4V2lQR2Rib2Y5Z1doWDNKWmM4eWQtamo5TDBmYVBSczJ6TkFMeU9BQVZJSmxzYnU3bVM2eWw5YV9TZmZqOFF3NFc2Smh5eV9fWHpSd1hrT0xraVlYMFBUUU1FUTM2M1I?oc=5",
+            "source": "TipRanks"
+          },
+          {
+            "title": "Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc29DZjdfZXZPM1lDSC1GYnU2dHFFWHc1aktWYWUtTjNZVk5YNmwxUFlORUdadnVYQ1hYeklZWXAzYnBiejRaLUVBdUZNOWNFdkU3VlNiZnF5ZHptRjdNbXVXdXYtd01iOHhaelhNQXIwbVNtNEI3VzVQVUpQMWR6dzFZMU1HXzkyRUZuOTdQUG9Sak9oVWpYLUV6Yw?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
+      }
+    ],
+    "semiconductors": [
+      {
+        "symbol": "MU",
+        "name": "마이크론",
+        "close": 680.03,
+        "change": -18.19,
+        "change_pct": -2.61,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/MU",
+        "news": [
+          {
+            "title": "엔비디아· 마이크론 에 369억달러 몰렸다…월가 돈의 방향은 AI 반도체",
+            "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519839",
+            "source": "pinpointnews.co.kr"
+          }
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "name": "TSMC",
+        "close": 339.09,
+        "change": -2.29,
+        "change_pct": -0.67,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/TSM",
+        "news": []
+      },
+      {
+        "symbol": "AMD",
+        "name": "AMD",
+        "close": 466.37,
+        "change": -6.68,
+        "change_pct": -1.41,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/AMD",
+        "news": []
+      },
+      {
+        "symbol": "ASML",
+        "name": "ASML",
+        "close": 1354.29,
+        "change": -13.38,
+        "change_pct": -0.98,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/ASML",
+        "news": [
+          {
+            "title": "마이크론 2%↓…SK하닉· ASML 10조원 계약에 과잉공급 우려",
+            "url": "https://n.news.naver.com/mnews/article/008/0005462465?sid=101",
+            "source": "mt.co.kr"
+          },
+          {
+            "title": "SK하이닉스 ASML 반도체 장비 구매가 메모리 투자 경쟁 촉발할까, 외신 ...",
+            "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455670",
+            "source": "businesspost.co.kr"
+          }
+        ]
+      }
+    ],
+    "watchlist": [
+      {
+        "symbol": "PLTR",
+        "name": "팔란티어",
+        "close": 210.54,
+        "change": -2.38,
+        "change_pct": -1.12,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/PLTR",
+        "news": [
+          {
+            "title": "[서학개미 레이더] 팔란티어 주가 26.84% 올랐는데…버리는 다시 ‘숏’",
+            "url": "http://coinreaders.com/282370",
+            "source": "coinreaders.com"
+          },
+          {
+            "title": "팔란티어 , 미국 국방 AI 시장 공략 가속…메이븐 사업 성장 주목",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=856658",
+            "source": "jemin.com"
+          }
+        ]
+      },
+      {
+        "symbol": "NFLX",
+        "name": "넷플릭스",
+        "close": 62.34,
+        "change": 0.06,
+        "change_pct": 0.1,
+        "trade_date": "2026-12-31",
+        "url": "https://finance.yahoo.com/quote/NFLX",
+        "news": [
+          {
+            "title": "3 Stocks Down 30% or More That Can Rebound in 2027 - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTZqVVEzNlNmeXAtVHZJY0V5X0s1ZjJyWjFzRUlKOXNXa0xLNzBwWHp2S0ptZXU5eVp4OVZvMXN1a1hicVV2WHM3M0tpY05jWTJ4RXJSak0yUDVBUjQxRGZRaFhtVzViemJYVU1ab3QxcElUbDhSb0RHZXhnY05MR3BQR1RUWGlzYTRPc2s3QQ?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Netflix Makes NFL History with 36 Million Christmas Day Viewers — but NFLX Stock Faces Warning - TipRanks",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUpKa09DSXdmWEJhSTZTRnhIUnJoOFN1d1lFWEpEMEJsaWdMNXRxWFYyQVRtRThyRW0waTMyY1NGZENBNXd4U1QwbTRIUzZxUUFIZG92dDY5V2FxcEhQWURrNGNlMmlBTEVtQ2pCNmJtcHdxV1U0V1N6ZmVXNWRiaTVId1NXeTB6VkRqbVFveEJ3M2h2cGlQbE9xSENWMmo2M2UtcUtIcnhIblp4VkxvN0daVTc0QU4xNTM0VE9uNA?oc=5",
+            "source": "TipRanks"
+          }
+        ]
+      }
+    ]
   },
   "sectors": {
     "captured_at": null,
@@ -54,8 +409,8 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 이란 리스크·유가 급등에 나흘 연속 하락 마감",
-      "summary": "이란 관련 지정학적 리스크 확대로 유가와 국채 금리가 급등하면서 뉴욕증시 주요 지수가 4거래일 연속 하락했다. 기술주 중심의 나스닥이 1% 가까이 내리는 등 산타 랠리 없이 부진한 연말 장세를 기록하며 투자 심리가 크게 위축됐다.",
+      "headline": "연말 뉴욕증시 삼중 악재에 나흘 연속 하락…지정학적 불안·금리 부담 가중",
+      "summary": "이란 관련 지정학적 리스크와 구리 관세 우려, 국채 금리 급등 등 복합 악재로 뉴욕증시 3대 지수가 4거래일 연속 하락하며 연말을 마무리했습니다. 기술주와 주요 반도체주를 중심으로 매도 압력이 커지면서 나스닥 지수는 0.96% 내린 2만4493.17로 장을 마감했습니다.",
       "impact_tag": "미국증시",
       "source_title": "산타 없이 끝난 올해 뉴욕 증시 …나흘연속 하락(종합)",
       "url": "https://n.news.naver.com/mnews/article/001/0016530966?sid=104",
@@ -64,18 +419,18 @@
       "session": "장전"
     },
     {
-      "headline": "2027년 S&P500 전망 엇갈려…AI 투자 둔화·반도체주 경고",
-      "summary": "월가에서 2027년 S&P500 지수 전망을 두고 시각이 엇갈리는 가운데, AI 투자 지출 둔화에 따른 반도체 기업들의 이익 하향 위험이 제기됐다. 엔비디아와 마이크론 등 AI 반도체 종목별 주가 차별화가 심화되며 국내 증시에도 부담으로 작용하고 있다.",
+      "headline": "AI 반도체 옥석 가리기 본격화…종목별 주가 차별화 및 반도체지수 약세",
+      "summary": "AI 투자 지속 가능성에 대한 검증이 본격화되며 엔비디아가 연간 27% 하락한 반면 마이크론은 138% 급등하는 등 종목 간 주가 차별화가 진행됐습니다. 유가 및 국채 금리 급등까지 더해지면서 필라델피아 반도체 지수는 1.6% 내린 9,339.9로 장을 마감해 약세를 보였습니다.",
       "impact_tag": "반도체",
-      "source_title": "2027년 S&P 500 전망, 9000 vs 7700 격차\"…서학개미· 반도체 주 갈림길",
-      "url": "https://www.g-enews.com/view.php?ud=202701010719165417e250e8e188_1",
-      "press": "g-enews.com",
-      "published_at": "2027-01-01T07:32:00+09:00",
+      "source_title": "엔비디아 27% 하락·마이크론 138% 급등… AI 반도체 승자 갈렸다",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519830",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2027-01-01T07:16:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "달러화 11년만 최대 강세 기록 속 원/달러 환율 1,325원 마감",
-      "summary": "글로벌 달러화가 2015년 이후 최대 연간 상승폭을 기록하며 강세를 보인 가운데, 원/달러 환율은 연말 1,325.9원으로 마감했다. 미 연준의 긴축 기조 유지 전망 속에서도 한국 원화는 상대적 강세를 나타냈으나 환율 변동성 경계감은 지속되고 있다.",
+      "headline": "미 긴축 기조 속 글로벌 달러 강세 지속…원·달러 환율 향방에 주목",
+      "summary": "미 연준의 통화 긴축 기조 유지가 확인되며 달러 인덱스가 107선에 안착하는 등 글로벌 달러 강세 흐름이 지속됐습니다. 원/달러 환율은 연말 1,325.9원으로 마감해 상대적 원화 강세를 나타냈으나, 1월 FOMC 금리 결정을 앞두고 환율 변동성 위험은 여전히 이어지고 있습니다.",
       "impact_tag": "거시경제",
       "source_title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
       "url": "https://n.news.naver.com/mnews/article/001/0016530961?sid=101",
@@ -84,8 +439,18 @@
       "session": "장전"
     },
     {
-      "headline": "미 국채 금리 상승과 긴축 장기화 우려에 서학개미 손실 심화",
-      "summary": "FOMC 의사록에서 연준의 추가 금리 인상 가능성이 시사되면서 미국 국채 가격이 하락세를 이어갔다. 안전자산으로 장기국채 ETF에 투자했던 서학개미들의 평가 손실이 심화되었으며, 금리 하락 폭 제한 우려가 투자자들을 압박하고 있다.",
+      "headline": "연준 금리 경로·반도체 수출통제 변수…2027년 국내외 증시 향방 갈림길",
+      "summary": "미 연준의 금리 정책과 미 당국의 반도체 수출통제 조치가 국내외 증시 향방을 가를 주요 변수로 떠올랐습니다. AI 투자 지출 둔화 가능성과 연준의 통화 정책 행보가 환율 및 외국인 수급과 연동되면서 증시 밸류에이션과 기업 실적에 직접적인 영향을 줄 것으로 전망됩니다.",
+      "impact_tag": "정책",
+      "source_title": "2027 코스피 전망 4300~9000… 연준 금리 ·반도체 수출통제가 변수",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570",
+      "press": "newsclaim.co.kr",
+      "published_at": "2027-01-01T07:44:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "미 연준 추가 금리 인상 우려에 미 국채 가격 6년째 하락…서학개미 손실 심화",
+      "summary": "FOMC 의사록에서 미 연준의 추가 금리 인상 가능성이 확인됨에 따라 미국 국채 가격이 6년째 하락세를 이어가고 있습니다. 안전자산 피신처로 미 장기국채 ETF를 매입했던 서학개미들의 평가손실이 심화되는 가운데, 금리 하락 폭 제한 우려가 투자 심리를 압박하고 있습니다.",
       "impact_tag": "수급",
       "source_title": "주식 무서워 美국채 샀는데…6년째 가격 하락에 억장 무너지는 서학개미...",
       "url": "https://n.news.naver.com/mnews/article/016/0002744124?sid=104",
@@ -424,6 +789,291 @@
         "stage": "pre_market",
         "stage_badge": "장전",
         "ai_summary": "2026년 달러화는 9.32% 상승하여 2015년 이후 최대 연간 상승폭을 기록했습니다. 미일 금리 격차 등으로 인해 엔화는 약세 압력을 받으며 엔·달러 환율이 160엔대에 달했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.heraldcorp.com",
+        "title": "‘산타랠리’ 대신 이란·관세·금리 ‘삼중 악재’…뉴욕 증시 , 우울한...",
+        "description": "지난해 마지막 거래일인 31일(현지시간) 미국 뉴욕 증시 주요 지수가 4거래일 연속 하락 마감 했다. 이란에... 스탠더드앤드푸어스(S&P)500지수는 전 거래일보다 65.83포인트(0.90%) 하락한 7265.61에, 기술주 중심의 나스닥 ...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002744142?sid=101",
+        "original_url": "https://biz.heraldcorp.com/article/10985852?ref=naver",
+        "published_at": "2027-01-01T08:25:00+09:00",
+        "id": "url:8294069ee1d0148acfac",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "12월 31일 뉴욕증시는 이란 관련 지정학적 리스크, 관세 부담, 국채금리 상승 등 삼중 악재로 4거래일 연속 하락 마감했다. S&P500 지수는 0.90% 내린 7265.61, 나스닥 지수는 0.96% 하락하며 연말 산타랠리 없이 우울하게 한 해를 마무리했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "sentv.co.kr",
+        "title": "뉴욕 증시 , 연말 산타랠리 실종…3대 지수 나흘 연속 하락",
+        "description": "미국 뉴욕 증시 가 중동발 지정학적 불확실성과 관세 부담, 국채금리 상승 여파로 2026년 마지막 거래일을... 61에, 기술주 중심의 나스닥 지수는 236.65포인트(0.96%) 떨어진 2만4493.17에 장을 마감 했다. 뉴욕 증시 3대...",
+        "url": "https://www.sentv.co.kr/article/view/sentv202701010003",
+        "original_url": "https://www.sentv.co.kr/article/view/sentv202701010003",
+        "published_at": "2027-01-01T08:24:00+09:00",
+        "id": "url:860b6b6a4f7cd3fd76ba",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕 증시가 중동발 지정학적 불확실성과 관세 부담, 국채금리 상승 여파로 연말 산타랠리 없이 4거래일 연속 하락했다. 나스닥 지수는 236.65포인트(0.96%) 떨어진 2만4493.17에 장을 마치며 3대 지수 모두 약세로 한 해 거래를 마감했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "seoulfn.com",
+        "title": "[ 뉴욕증시 ] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·...",
+        "description": "소식에 뉴욕증시 가 일제히 하락했다. 국제유가가 급등한 가운데 정제 구리에 관세까지 매기자... AI 반도체 대장주 엔비디아는 1.33% 하락 마감했고 연간 하락률은 27.7%에 달한다. 시가총액은 한때 5조8000억...",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=647467",
+        "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=647467",
+        "published_at": "2027-01-01T08:23:00+09:00",
+        "id": "url:c64f3966b0c8520cb3b1",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "국제유가 급등과 정제 구리 신규 관세 부담으로 뉴욕증시가 나흘 연속 하락 마감했다. 종목별로는 애플이 연간 24% 상승한 반면, AI 반도체 대장주 엔비디아는 당일 1.33% 하락하며 연간 하락률 27.7%를 기록해 극명한 대비를 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "gukjenews.com",
+        "title": "뉴욕 증시 , 나흘 연속 하락으로 한 해 마감 …엔비디아 연간 27.7% 급락",
+        "description": "61, 나스닥 종합지수는 236.65포인트, 0.96% 하락한 2만4493.17로 마감 했다. 인공지능 투자 열풍의 지속... 연말을 맞아 이날 미국 증시 거래량은 147억6000만 주에 그쳐 최근 20거래일 평균인 179억8000만 주를 밑돌았다....",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798383",
+        "original_url": "https://www.gukjenews.com/news/articleView.html?idxno=3798383",
+        "published_at": "2027-01-01T08:18:00+09:00",
+        "id": "url:a2a8e5c8161694cecf6e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕 증시가 나흘 연속 하락하며 한 해를 마감한 가운데 AI 열풍을 이끌던 엔비디아는 연간 27.7% 급락했다. 연말 거래량은 147억 6000만 주로 최근 20거래일 평균(179억 8000만 주)을 밑돌았으며 나스닥 지수는 2만4493.17로 장을 마쳤다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.kbs.co.kr",
+        "title": "뉴욕 증시 , 산타 없이 마감 …나흘 연속 ‘하락’",
+        "description": "올해 마지막 거래일인 현지 시각 지난달 31일 미국 뉴욕 증시 주요 지수가 4거래일 연속 하락 마감 했습니... 61에, 기술주 중심의 나스닥 종합지수는 236.65포인트(0.96%) 떨어진 24,493.17에 마감 했습니다. 연말 최종...",
+        "url": "https://n.news.naver.com/mnews/article/056/0012324259?sid=104",
+        "original_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753783&ref=A",
+        "published_at": "2027-01-01T08:11:00+09:00",
+        "id": "url:ebceafe9486941e68f32",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "올해 뉴욕 증시 마지막 거래일 주요 지수가 산타랠리 없이 4거래일 연속 하락세로 마감했다. S&P500 지수는 7265.61을 기록했고, 기술주 중심의 나스닥 종합지수는 236.65포인트(0.96%) 떨어진 24,493.17에 연말 최종 거래를 끝냈다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newstopkorea.com",
+        "title": "‘산타 랠리’ 실종…이란·관세·금리 삼중고에 뉴욕 증시 뚝",
+        "description": "올해 마지막 거래일인 지난달 31일(현지시간) 미국 뉴욕 증시 3대 지수가 나흘 연속 하락하며 연말 최종일... 17로 마감 했다. 다만 연간 기준으로는 S&P500지수 6.13%, 나스닥 지수 5.38%, 다우지수 3.03% 등 3대 지수 모두...",
+        "url": "https://www.newstopkorea.com/ko-kr/articles/50087",
+        "original_url": "https://www.newstopkorea.com/ko-kr/articles/50087",
+        "published_at": "2027-01-01T08:10:00+09:00",
+        "id": "url:2007d57c4dc2868e280a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "이란 리스크, 관세, 금리 상승이라는 삼중고로 뉴욕 증시 3대 지수가 나흘 연속 하락하며 연말 장을 마무리했다. 다만 연간 기준으로는 S&P500(6.13%), 나스닥(5.38%), 다우(3.03%) 지수 모두 상승세로 한 해를 마감했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.chosun.com",
+        "title": "뉴욕 증시 , 새해 앞두고 나흘 연속 하락… 유가·금리 급등",
+        "description": "미국 의 이란 공습 재개 가능성과 신규 구리 관세 부과로 물가 상승 우려가 커진 데다 미 국 채 금리까지... 61에, 기술주 중심의 나스닥 지수는 0.96% 하락한 2만4493.17에 마감 했다. 블룸버그통신에 따르면 뉴욕 증시 는...",
+        "url": "https://n.news.naver.com/mnews/article/366/0001215224?sid=101",
+        "original_url": "https://biz.chosun.com/stock/overseas_stock/2027/01/01/TEFJQCCDEND2PEOASJL7PKQM3U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "published_at": "2027-01-01T08:02:00+09:00",
+        "id": "url:2088a9dcf1c205b2f419",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 이란 공습 재개 가능성과 신규 구리 관세 부과에 따른 물가 상승 우려, 미 국채 금리 급등이 뉴욕 증시를 압박했다. 나흘 연속 하락세가 이어진 가운데 기술주 중심의 나스닥 지수는 0.96% 내린 2만4493.17에 장을 닫았다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pinpointnews.co.kr",
+        "title": "엔비디아·마이크론에 369억달러 몰렸다…월가 돈의 방향은 AI 반도체",
+        "description": "뉴욕증시 투자자들의 시선이 인공지능( AI ) 산업의 핵심 인프라인 반도체 와 데이터센터로 향하고 있다. 거래대금 상위 종목에서 엔비디아와 마이크론 테크놀로지가 나란히 선두권을 차지했고, 브로드컴과 AMD, TSMC, 인텔...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519839",
+        "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519839",
+        "published_at": "2027-01-01T07:56:00+09:00",
+        "id": "url:9679552f6b5451faed1e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "월가 투자자들의 자금이 AI 산업 핵심 인프라인 반도체와 데이터센터 관련 종목으로 집중되고 있다. 거래대금 상위권에서 엔비디아와 마이크론 테크놀로지에 369억 달러가 몰렸으며 브로드컴, AMD, TSMC, 인텔 등도 높은 관심을 받았다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hankyung.com",
+        "title": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [ 뉴욕증시 브리핑]",
+        "description": "뉴욕증시 주요 3대 지수가 4거래일 연속 하락 마감했다. 미국이 이란에 대한 추가 공격을 검토 중이라는... 필라델피아 반도체 지수는 1.60% 하락했다. 마이크론이 2.61% 내렸고 인텔(-1.86%), 브로드컴(-1.74%), AMD(-1.41...",
+        "url": "https://n.news.naver.com/mnews/article/015/0005372127?sid=101",
+        "original_url": "https://www.hankyung.com/article/2027010146247",
+        "published_at": "2027-01-01T07:52:00+09:00",
+        "id": "url:674d340b3c52ea9b33ab",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국의 이란 추가 공격 검토 소식에 지정학적 긴장이 커지며 뉴욕증시 3대 지수가 나흘 연속 하락했다. 특히 마이크론(-2.61%), 인텔(-1.86%), 브로드컴(-1.74%), AMD(-1.41%) 등 주요 반도체주가 약세를 보이며 필라델피아 반도체 지수는 1.60% 떨어졌다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "topstarnews.net",
+        "title": "한국 증시 전망, 코스피 5000선 위협받나…삼성전자·SK하이닉스에 겹친...",
+        "description": "한국 증시 코스피 연말 마감 . (사진=연합뉴스) 한국 증시 가 고유가와 미국 금리 상승에 직면했다. 메모리... 미국증시 는 지난해 마지막 거래일인 31일(현지시간)까지 나흘 연속 하락했다. S&P500지수는 0.90%, 나스닥 종합지...",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315749",
+        "original_url": "https://www.topstarnews.net/news/articleView.html?idxno=16315749",
+        "published_at": "2027-01-01T07:48:00+09:00",
+        "id": "url:e36b3cac10517b81e42f",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "국제유가 급등과 미국 국채금리 상승 악재 속에 메모리 반도체 불확실성이 더해지며 한국 코스피 증시에 대한 우려가 커지고 있다. 미국 증시 역시 연말 마지막 거래일까지 나흘 연속 하락해 국내 증시 하방 압력을 높이고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "getnews.co.kr",
+        "title": "뉴욕 증시 , '산타랠리' 없이 마감 …나흘 연속 ↓",
+        "description": "뉴욕 증시 가 31일(현지시간) 4거래일 연속 하락이라는 '불명예'로 올해장을 마감 했다. 더구나 미국 이... 61에 마감 했다. 또 기술주 중심의 나스닥 종합지수는 236.65포인트(0.96%) 떨어진 24,493.17을 기록했다. 연말 최종...",
+        "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892665",
+        "original_url": "https://www.getnews.co.kr/news/articleView.html?idxno=892665",
+        "published_at": "2027-01-01T07:48:00+09:00",
+        "id": "url:6aff053fef16b8ed47c8",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕 증시가 연말 산타랠리 없이 4거래일 연속 하락 마감하며 우울하게 한 해를 마쳤다. S&P500 지수와 더불어 기술주 중심의 나스닥 종합지수는 236.65포인트(0.96%) 내린 24,493.17을 기록하며 최종장을 마감했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsclaim.co.kr",
+        "title": "2027 코스피 전망 4300~9000… 연준 금리 ·반도체 수출통제가 변수",
+        "description": "대신증권 양지환 리서치센터장은 미국 물가와 금리 가 국내 증시 밸류에이션과 원·달러 환율 , 외국인 수급에 함께 작용한다고 밝혔습니다. ◇ 4일 오전 10시 개장… 26~27일 FOMC 한국거래소는 새해 첫 개장일인...",
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570",
+        "original_url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570",
+        "published_at": "2027-01-01T07:44:00+09:00",
+        "id": "url:6bee78c9a279c011bcc4",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미 연준의 금리 정책과 반도체 수출통제가 향후 코스피 향방의 주요 변수로 떠올랐다. 전문가들은 미국 물가와 금리가 원·달러 환율 및 외국인 수급과 연동되어 국내 증시 밸류에이션에 직접적인 영향을 미칠 것으로 전망했다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "topstarnews.net",
+        "title": "미국증시 나흘째 하락, 유가 7% 급등…반도체 ETF 4.86%↓",
+        "description": "보관금액은 주가와 환율 , 보유수량 등의 영향을 함께 받는다. 보관금액 증가를 순매수로, 감소를... 고용시장 변화와 국제유가 상승의 지속 여부는 1월 26~27일 열리는 연준의 새해 첫 FOMC 를 앞두고 금리 전망에...",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315743",
+        "original_url": "https://www.topstarnews.net/news/articleView.html?idxno=16315743",
+        "published_at": "2027-01-01T07:44:00+09:00",
+        "id": "url:4c14910d452e8977e190",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시가 국제유가 7% 급등 등의 영향으로 나흘 연속 하락하였으며 반도체 ETF는 4.86% 급락했습니다. 고용시장 변화와 유가 상승 지속 여부는 1월 26~27일 예정된 연준의 새해 첫 FOMC를 앞두고 금리 전망의 핵심 변수로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Reuters",
+        "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+        "description": "US stocks stumble to end 2026, down for fourth straight day Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+        "published_at": "2027-01-01T06:32:04+09:00",
+        "id": "url:478b17af4ad473c9b9cd",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시가 4일 연속 하락세를 기록하며 불안하게 2026년을 마감했습니다. 연말을 맞아 매수 심리가 위축되면서 뉴욕증시 주요 지수 전반에 약세 흐름이 지속되었습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Business Insider",
+        "title": "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Business Insider",
+        "description": "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpTzV3WVhhRUFEVVBOSndPUXZOVUdQV0lIeTF1WjItWllua3YteXl0QV9xQ3FhNmlIcG85SXVWRkxIeElyZWxPU2J1SU41RUpaSXo0LXdmRDNsX1ZGQXM4dGtXeFdsd0xmMXNnNGNXYmZtT09MNlh0dl9xOXhFNzZORlBDSWtvMW1kU2lRcE5hX0o3Yk1yYlFYMmRDMms?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpTzV3WVhhRUFEVVBOSndPUXZOVUdQV0lIeTF1WjItWllua3YteXl0QV9xQ3FhNmlIcG85SXVWRkxIeElyZWxPU2J1SU41RUpaSXo0LXdmRDNsX1ZGQXM4dGtXeFdsd0xmMXNnNGNXYmZtT09MNlh0dl9xOXhFNzZORlBDSWtvMW1kU2lRcE5hX0o3Yk1yYlFYMmRDMms?oc=5",
+        "published_at": "2027-01-01T06:01:00+09:00",
+        "id": "url:f3534882fe73e2e81c4e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "S&P 500 지수가 2026 한 해 동안 6%의 상승률을 기록하며 거래를 마감했습니다. 연말 기준 주식, 미 달러화, 유가, 비트코인, 미국 국채 금리 등 주요 금융 자산군 전반의 성과가 정리되었습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "미 달러화 강세…이란 타격 검토에 DXY 107선 안착",
+        "description": "달러-엔 환율 은 162.669엔으로 전장(162.396엔)보다 0.273엔(0.168%) 올랐다. 유로-달러 환율 은 1.05740달러로... 12월 FOMC 의사록 역시 달러 강세를 뒷받침했다. 의사록에 따르면 위원들은 25bp(베이시스포인트) 금리 ...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452153",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452153",
+        "published_at": "2027-01-01T00:44:00+09:00",
+        "id": "url:41a926599aeec37382b0",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "이란 타격 검토 소식과 25bp 금리 조정을 다룬 12월 FOMC 의사록 영향으로 달러 인덱스(DXY)가 107선에 안착했습니다. 이에 따라 달러-엔 환율은 전장 대비 0.273엔(0.168%) 상승한 162.669엔을 기록하며 달러 강세를 반영했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "뉴스핌",
+        "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...유가·국채금리 급등에 반도체주 일제 약세 - 뉴스핌",
+        "description": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...유가·국채금리 급등에 반도체주 일제 약세 뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45Q2k5QzlZb2dOT2ZtYUVHcHpLZkdiNEhOVXRhakZWbUI5bHl2SjlVa2hCVDRGWEE3Q2tDN1JvNDlxN3V6WnhXOVdaVHhRbEM1T2lySW1rU3p5Zjlz?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45Q2k5QzlZb2dOT2ZtYUVHcHpLZkdiNEhOVXRhakZWbUI5bHl2SjlVa2hCVDRGWEE3Q2tDN1JvNDlxN3V6WnhXOVdaVHhRbEM1T2lySW1rU3p5Zjlz?oc=5",
+        "published_at": "2026-12-31T23:35:00+09:00",
+        "id": "url:fbd0af18d302d67987a0",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "국제유가와 미국 국채 금리가 동시에 급등하면서 뉴욕증시 주요 반도체 종목들이 일제히 약세를 보였습니다. 금리 및 원가 부담 상승 우려가 반도체 업종 전반의 투자 심리를 위축시켰습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "매일경제 마켓",
+        "title": "[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나 - 매일경제 마켓",
+        "description": "[마켓뷰] 美반도체·AI 관련주 급반등…코스피 반등 이어가나 매일경제 마켓",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wZjBseTlEbzAyWm9NNWZzS3dXU29VUnZEcENqX2JvQi1KaGR3bjljU0hsb0lIeW9MMV9Ea2xFMmZoSXVmN2dMSzFFd0pHWlI3NWc?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wZjBseTlEbzAyWm9NNWZzS3dXU29VUnZEcENqX2JvQi1KaGR3bjljU0hsb0lIeW9MMV9Ea2xFMmZoSXVmN2dMSzFFd0pHWlI3NWc?oc=5",
+        "published_at": "2026-12-31T10:51:49+09:00",
+        "id": "url:1af213e4f0ac4eae5e6b",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시에서 반도체 및 AI 관련 주요 종목들이 급반등을 나타냈습니다. 미 기술주의 강한 반등세에 힘입어 국내 코스피 시장 또한 상승 흐름을 이어갈 수 있을지 주목됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Bloomberg",
+        "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap - Bloomberg",
+        "description": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+        "published_at": "2026-12-31T07:16:28+09:00",
+        "id": "url:760a0483ad3e608bbbca",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연말을 앞두고 국제유가가 급등하면서 글로벌 주식과 채권 시장 모두에 하락 압력으로 작용하고 있습니다. 에너지 가격 상승에 따른 인플레이션 우려가 금융시장 전반의 하강 요인으로 꼽힙니다.",
         "summary_mode": "gemini_batch"
       }
     ],
