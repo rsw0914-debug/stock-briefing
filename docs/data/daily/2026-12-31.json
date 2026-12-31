@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T16:00:48+09:00",
+  "updated_at": "2026-12-31T16:57:23+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -11,8 +11,8 @@
       "updated_at": "2026-12-31T12:12:41+09:00"
     },
     "regular_close": {
-      "completed": false,
-      "updated_at": null
+      "completed": true,
+      "updated_at": "2026-12-31T16:57:07+09:00"
     },
     "after_market": {
       "completed": false,
@@ -137,8 +137,8 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1329.12,
-        "change": -1.43,
+        "close": 1329.06,
+        "change": -1.49,
         "change_pct": -0.11,
         "trade_date": "2026-12-31"
       },
@@ -148,10 +148,10 @@
         "symbol": "DX-Y.NYB",
         "market": "FX",
         "unit": "pt",
-        "close": 106.99,
-        "change": 0.18,
-        "change_pct": 0.17,
-        "trade_date": "2026-12-30"
+        "close": 107.13,
+        "change": 0.13,
+        "change_pct": 0.12,
+        "trade_date": "2026-12-31"
       },
       {
         "key": "wti",
@@ -176,7 +176,7 @@
         "trade_date": ""
       }
     ],
-    "updated_at": "2026-12-31T12:12:44+09:00"
+    "updated_at": "2026-12-31T16:57:10+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-31T08:54:57+09:00",
@@ -496,53 +496,53 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 연준 추가 긴축 우려 속 다우 5만선 붕괴",
-      "summary": "미국 연준의 매파적 통화정책과 추가 금리 인상 가능성이 부각되면서 뉴욕증시 주요 지수가 3거래일 연속 하락했다. 특히 기술주 약세와 인공지능(AI) 투자의 수익성 우려가 겹쳐 다우지수는 5만 선이 무너졌으며 글로벌 증시 투자 심리가 크게 위축되었다.",
-      "impact_tag": "미국증시",
-      "source_title": "美 연준 ‘빅스텝’ 거론에 다우 5만선 붕괴 [뉴욕 증시 ]",
-      "url": "https://n.news.naver.com/mnews/article/024/0000110710?sid=101",
-      "press": "mk.co.kr",
-      "published_at": "2026-12-31T09:08:00+09:00",
-      "session": "장전"
+      "headline": "환희와 충격이 공존한 2026년 증시 …내년은 어떨까 [ 증시 인사이트]",
+      "summary": "2026년 국내 증시는 환희와 충격이 공존했던 가운데, 전문가들은 내년 시장에서 외국인 투자자의 귀환과 주도주 변화에 주목해야 한다고 조언합니다. 올해 증시를 되짚어보고 새해 시장 전망과 구체적인 투자 전략을 점검할 필요가 있습니다.",
+      "impact_tag": "시장주요",
+      "source_title": "환희와 충격이 공존한 2026년 증시 …내년은 어떨까 [ 증시 인사이트]",
+      "url": "https://n.news.naver.com/mnews/article/374/0000552361?sid=101",
+      "press": "biz.sbs.co.kr",
+      "published_at": "2026-12-31T16:37:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "코스피, 글로벌 반도체 약세 여파로 연말 장 5177선 마감",
-      "summary": "뉴욕증시 하락과 필라델피아 반도체 지수 약세 여파로 국내 코스피 지수는 전 거래일 대비 하락한 5177.80으로 연말 거래를 마감했다. 연간 기준으로는 G20 국가 중 높은 상승률을 기록했으나, 연말 장에서는 대형주 중심의 하락 압력이 지수를 끌어내렸다.",
-      "impact_tag": "반도체",
-      "source_title": "[오늘 일본은] 닛케이, 사상 첫 6만선에서 한 해 마감 …연간 상승폭 역...",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89982",
-      "press": "pointe.co.kr",
-      "published_at": "2026-12-31T09:10:00+09:00",
-      "session": "장전"
+      "headline": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일)",
+      "summary": "연초에는 기관 투자가의 신규 자금 집행과 개인 자금이 집중되면서 주식시장의 수급 환경에 변화가 생기는 경향이 있습니다. 특히 미국 증시에서는 1월의 주가 흐름이 상반기 전체 성과를 가늠하는 중요한 지표가 될 수 있습니다.",
+      "impact_tag": "시장주요",
+      "source_title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일)",
+      "url": "https://n.news.naver.com/mnews/article/015/0005371934?sid=101",
+      "press": "hankyung.com",
+      "published_at": "2026-12-31T16:32:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "2026년 국내 증시 결산: 외국인 대규모 매도와 개인 수급 대립",
-      "summary": "올해 국내 증시는 외국인이 기록적인 규모의 순매도를 지속한 반면, 개인과 기관이 이를 받아내며 극단적인 수급 불균형을 나타냈다. 외국인의 이탈 속에서도 기업의 자사주 매입과 국내 수급 주체의 방어로 시장 변동성이 크게 확대된 한 해였다.",
-      "impact_tag": "수급",
-      "source_title": "[2026 증권시장 결산] 262조원 팔아치운 외국인 , 38조원 빚낸 개미…'900...",
-      "url": "https://www.cnbizm.com/news/articleView.html?idxno=326495",
-      "press": "cnbizm.com",
-      "published_at": "2026-12-31T12:06:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "FOMC 의사록 매파적 해석에 원·달러 환율 1330원대 등락",
-      "summary": "12월 FOMC 의사록에서 대다수 연준 위원이 추가 금리 인상을 지지하면서 달러 강세 압력이 확대되었다. 이로 인해 원·달러 환율은 1330원대 초중반에서 등락을 보이며 외환시장 내 경계감을 높였고, 국내 통화정책 운용에도 부담으로 작용하고 있다.",
-      "impact_tag": "거시경제",
-      "source_title": "[오늘의 외환분석] 22년 만의 12월 31일 거래",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452054",
-      "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-31T09:48:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "외국인 국채선물 매수 속 국내 채권금리 하락 반전",
-      "summary": "외국인의 국채선물 대량 매수세 유입으로 국내 채권금리가 하락 반전하며 숨 고르기에 들어갔다. 향후 국고채 입찰 결과와 외국인의 현물시장 매수 확산 여부가 향후 금리 흐름과 성장주 반등의 주요 분수령이 될 전망이다.",
-      "impact_tag": "거시경제",
+      "headline": "외국인 국채선물 4500계약 사들였다… 국내 채권금리 하락 반전",
+      "summary": "외국인이 국채선물 4500계약을 매수하면서 국내 채권금리가 하락 반전했다. 향후 국고채 입찰과 외국인 매수세의 현물시장 확산 여부가 금리 흐름을 결정할 전망이며, 이는 성장주와 금리 민감 업종에 긍정적이다.",
+      "impact_tag": "시장주요",
       "source_title": "외국인 국채선물 4500계약 사들였다… 국내 채권금리 하락 반전",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519731",
       "press": "pinpointnews.co.kr",
       "published_at": "2026-12-31T15:46:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라",
+      "summary": "CATL의 전고체 배터리 투자 소식과 함께 삼성SDI 및 LG에너지솔루션의 매수 기회가 주목받고 있다. 증시는 반도체 대형주 약세와 외국인·기관의 동반 매도로 하락했으며, 메모리 가격은 수급과 HBM 및 범용 제품의 공급 전략에 따라 움직이고 있다.",
+      "impact_tag": "시장주요",
+      "source_title": "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519728",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T15:40:00+09:00",
+      "session": "본장"
+    },
+    {
+      "headline": "변동성 커진 증권시장… 키움증권·한국금융지주 실적 변수 부상",
+      "summary": "증권시장 변동성이 확대되면서 키움증권과 한국금융지주의 실적이 주요 변수로 부상했다. 선물 수급이 단기 방향성을 좌우하고 있으나, 중장기 투자를 위해서는 외국인의 현물 및 선물 포지션과 기관의 포트폴리오 조정을 함께 살펴야 한다.",
+      "impact_tag": "시장주요",
+      "source_title": "변동성 커진 증권시장… 키움증권·한국금융지주 실적 변수 부상",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519720",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T15:22:00+09:00",
       "session": "본장"
     }
   ],
@@ -2125,6 +2125,36 @@
         "stage": "regular_close",
         "stage_badge": "본장",
         "ai_summary": "올해 마지막 거래일인 30일 코스피는 1.16% 하락한 5,177.80으로 마감했다. 삼성전자와 SK하이닉스가 2%대 하락세를 기록한 반면, 코스닥은 2% 이상 상승하며 양 시장 간의 엇갈린 흐름으로 한 해를 마쳤다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "환희와 충격이 공존한 2026년 증시 …내년은 어떨까 [ 증시 인사이트]",
+        "description": "내년에는 외국인 의 귀환과 주도주 변화에 주목해야 할 텐데요. 신혁승 초아파트너스 대표, 이지은 이지스탁 대표 두 분과 함께 올해 국내증시 를 돌아보고 새해 시장 전망과 투자전략까지 짚어보겠습니다. Q. 어제...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000552361?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000356155?division=NAVER",
+        "published_at": "2026-12-31T16:37:00+09:00",
+        "id": "url:ce819a9f86f070e6844c",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "2026년 국내 증시는 환희와 충격이 공존했던 가운데, 전문가들은 내년 시장에서 외국인 투자자의 귀환과 주도주 변화에 주목해야 한다고 조언합니다. 올해 증시를 되짚어보고 새해 시장 전망과 구체적인 투자 전략을 점검할 필요가 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "hankyung.com",
+        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 31일)",
+        "description": "연초에는 기관 투자가의 신규 자금 집행과 개인의 투자자금 유입이 집중되면서 주식시장의 수급 환경이 달라지는 경향이 있다. 서정훈 삼성증권 글로벌주식팀장은 미국 증시 에서 1월의 주가 흐름이 상반기 성과와...",
+        "url": "https://n.news.naver.com/mnews/article/015/0005371934?sid=101",
+        "original_url": "https://www.hankyung.com/article/202612313818i",
+        "published_at": "2026-12-31T16:32:00+09:00",
+        "id": "url:eb3e5a3846979e06a179",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "연초에는 기관 투자가의 신규 자금 집행과 개인 자금이 집중되면서 주식시장의 수급 환경에 변화가 생기는 경향이 있습니다. 특히 미국 증시에서는 1월의 주가 흐름이 상반기 전체 성과를 가늠하는 중요한 지표가 될 수 있습니다.",
         "summary_mode": "gemini_batch"
       }
     ],
