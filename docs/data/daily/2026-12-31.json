@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T10:55:49+09:00",
+  "updated_at": "2026-12-31T11:31:17+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
       "updated_at": "2026-12-31T08:54:53+09:00"
     },
     "midday": {
-      "completed": false,
-      "updated_at": null
+      "completed": true,
+      "updated_at": "2026-12-31T11:30:54+09:00"
     },
     "regular_close": {
       "completed": false,
@@ -137,10 +137,10 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1334.43,
-        "change": -2.71,
-        "change_pct": -0.2,
-        "trade_date": "2026-12-30"
+        "close": 1331.32,
+        "change": 0.77,
+        "change_pct": 0.06,
+        "trade_date": "2026-12-31"
       },
       {
         "key": "dxy",
@@ -148,9 +148,9 @@
         "symbol": "DX-Y.NYB",
         "market": "FX",
         "unit": "pt",
-        "close": 106.98,
-        "change": 0.17,
-        "change_pct": 0.16,
+        "close": 107.05,
+        "change": 0.24,
+        "change_pct": 0.22,
         "trade_date": "2026-12-30"
       },
       {
@@ -176,7 +176,7 @@
         "trade_date": ""
       }
     ],
-    "updated_at": "2026-12-31T08:54:57+09:00"
+    "updated_at": "2026-12-31T11:30:58+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-31T08:54:57+09:00",
@@ -496,19 +496,29 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 연준 긴축 우려 속 3일 연속 하락…다우 5만선 붕괴",
-      "summary": "미국 연방준비제도의 매파적 추가 금리 인상 시사와 인공지능(AI) 산업 수익성에 대한 불확실성이 겹치며 뉴욕증시가 3거래일 연속 하락했습니다. 다우존스지수는 5만 선이 무너졌으며 S&P500과 나스닥 지수도 동반 약세를 기록하며 연말 장을 마감했습니다.",
-      "impact_tag": "미국증시",
-      "source_title": "다우 5만선 붕괴…코스피 5177로 한 해 마감",
-      "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200940",
-      "press": "mstoday.co.kr",
-      "published_at": "2026-12-31T10:40:00+09:00",
+      "headline": "뉴욕증시, 연준 긴축 우려 및 AI 거품론에 3일 연속 하락",
+      "summary": "12월 FOMC 의사록에서 연준의 추가 금리 인상 의지가 확인되며 뉴욕증시가 3거래일 연속 하락했습니다. 특히 다우지수는 5만 선이 붕괴되었으며, AI 산업의 수익성 우려와 기술주 약세가 시장 전반의 투자 심리를 위축시켰습니다.",
+      "impact_tag": "미국증시|거시경제",
+      "source_title": "美 연준 ‘빅스텝’ 거론에 다우 5만선 붕괴 [뉴욕 증시 ]",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110710?sid=101",
+      "press": "mk.co.kr",
+      "published_at": "2026-12-31T09:08:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "연준 추가 금리 인상 경계감에 원·달러 환율 1330원대 등락",
-      "summary": "12월 FOMC 의사록에서 대다수 연준 위원이 추가 금리 인상을 지지하면서 달러인덱스가 107선을 돌파하는 등 강달러 현상이 지속되었습니다. 이에 따라 원·달러 환율은 1330원대 초중반에서 상방 압력을 받으며 등락을 거듭했습니다.",
-      "impact_tag": "거시경제",
+      "headline": "2026년 코스피 G20 상승률 1위…외인 매도 속 기관 방어",
+      "summary": "2026년 코스피는 연간 22.9% 상승하며 G20 국가 중 1위를 기록했으나, 외국인이 232조 원 규모를 순매도하며 수급 공백을 초래했습니다. 이를 기관과 기업의 자사주 매입이 흡수하며 시장 하단을 지지하는 치열한 공방이 이어졌습니다.",
+      "impact_tag": "수급|특징주",
+      "source_title": "코스피, 22.9% 뛰며 G20 상승률 1위…코스닥은 15.8% 뒷걸음질",
+      "url": "https://www.g-enews.com/view.php?ud=202612310854525393923c501012_1",
+      "press": "g-enews.com",
+      "published_at": "2026-12-31T10:16:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "FOMC 매파적 의사록 여파, 원·달러 환율 1330원대 등락",
+      "summary": "연준의 추가 금리 인상 가능성이 재확인되면서 달러 강세 기조가 유지되고 있습니다. 외환시장은 1,330원대 초반에서 등락을 거듭하고 있으며, 배당금 역송금 수요와 미·중 반도체 갈등 등이 환율 상방 압력으로 작용하고 있습니다.",
+      "impact_tag": "거시경제|수급",
       "source_title": "원·달러 환율 , 1333.0원대 초반 등락",
       "url": "https://n.news.naver.com/mnews/article/003/0014416831?sid=101",
       "press": "newsis.com",
@@ -516,33 +526,23 @@
       "session": "장전"
     },
     {
-      "headline": "글로벌 증시 약세 여파…코스피 5177선으로 연말 휴장 마감",
-      "summary": "미국 증시의 하락세와 글로벌 반도체주 약세 여파의 영향으로 코스피 지수는 전 거래일 대비 60.64포인트 하락한 5177.80으로 연말 거래를 마쳤습니다. 환율 변동성 확대와 연준의 긴축 기조가 국내 증시의 투자 심리에도 부담으로 작용했습니다.",
-      "impact_tag": "강세섹터",
-      "source_title": "[오늘 일본은] 닛케이, 사상 첫 6만선에서 한 해 마감 …연간 상승폭 역...",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89982",
-      "press": "pointe.co.kr",
-      "published_at": "2026-12-31T09:10:00+09:00",
-      "session": "장전"
+      "headline": "SK하이닉스 이상거래 논란…거래소 감시 강화 필요성 제기",
+      "summary": "SK하이닉스의 동시호가 중 발생한 이상거래 논란으로 인해 시장 투명성 확보가 핵심 과제로 떠올랐습니다. 거래 시간 확대에 따른 유동성 부족 구간의 수급 불균형과 시세조종 위험이 커지면서 불공정거래 감시 강화 목소리가 높아지고 있습니다.",
+      "impact_tag": "반도체|특징주",
+      "source_title": "SK하닉 동시호가 이상거래 방치 논란 … 거래소, 통정매매·시세조종 우...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150050.html",
+      "press": "biz.newdaily.co.kr",
+      "published_at": "2026-12-31T10:12:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "AI 열풍 견인했던 뉴욕증시, 2027년 실적 검증 시험대 직면",
-      "summary": "그동안 뉴욕증시 상승세를 견인해 온 AI 인프라 투자와 반도체·데이터센터 관련주들이 2027년에는 본격적인 실적 검증이라는 중요한 시험대에 오를 전망입니다. 월가에서는 AI 산업의 수익성과 규제 이슈 등을 둘러싼 시각 차이가 커지고 있습니다.",
-      "impact_tag": "반도체",
-      "source_title": "AI 가 띄운 뉴욕증시 …2027년은 실적 시험대",
-      "url": "https://n.news.naver.com/mnews/article/014/0005627131?sid=101",
-      "press": "fnnews.com",
-      "published_at": "2026-12-31T10:42:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "국제 유가 WTI 3.26% 하락…원유 재고 영향 약세 전환",
-      "summary": "원유 재고 급증 등의 영향으로 국제 유가(WTI)가 3.26% 급락하며 약세를 나타냈습니다. 연준의 긴축 경계감에 따른 글로벌 위험회피 심리와 맞물려 원자재 시장 전반의 가격 하락 압력이 커진 모습입니다.",
-      "impact_tag": "원자재",
-      "source_title": "환율 1333.0원 마감…WTI 3.26%↓, 국제 금 0.86%↓",
-      "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39117",
-      "press": "junggi.co.kr",
-      "published_at": "2026-12-31T10:44:00+09:00",
+      "headline": "2027년 증시 향방 가를 핵심 변수 'AI·금리'…전망 엇갈려",
+      "summary": "증권가와 월가는 2027년 글로벌 증시의 핵심 변수로 AI 인프라 투자의 실적 검증과 연준의 금리 경로를 꼽고 있습니다. 반도체 업황 회복 여부와 함께 통화정책 기조가 시장 방향성을 결정할 주요 동력이 될 전망입니다.",
+      "impact_tag": "정책|반도체",
+      "source_title": "2027년 한미 증시 전망 '극과 극'…새해 방향 가를 ' AI ·금리'",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=761398",
+      "press": "newsprime.co.kr",
+      "published_at": "2026-12-31T09:48:00+09:00",
       "session": "장전"
     }
   ],
@@ -1839,7 +1839,158 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "midday": [],
+    "midday": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.heraldcorp.com",
+        "title": "외인 232조 ‘폭풍 매도’할 때 기타법인<자사주 등> 순매수 8배 급증",
+        "description": "2026년 국내 증시 는 역대급 매물을 쏟아낸 외국인 과 이를 받아낸 개인· 기관 ·기타법인의 치열한 수급 공방의 장이었다. 특히 삼성전자와 SK하이닉스의 대규모 자사주 매입에 힘입어 기타법인의 순매수 규모는...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002743878?sid=101",
+        "original_url": "https://biz.heraldcorp.com/article/10985199?ref=naver",
+        "published_at": "2026-12-31T11:24:00+09:00",
+        "id": "url:917ffda62d1016acf8a2",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "2026년 국내 증시는 외국인의 기록적인 매도세와 이를 방어한 국내 수급 주체 간의 치열한 공방이 이어졌습니다. 특히 삼성전자와 SK하이닉스의 대규모 자사주 매입에 힘입어 기타법인의 순매수 규모가 전년 대비 8배 급증하며 시장 하단을 지지했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kdfnews.com",
+        "title": "코스피 연 22.9% 올랐지만… 고점 5~6월에 96조원 담은 개인엔 '체감 약...",
+        "description": "하락 구간에서는 외국인 이 차익실현 매물을 쏟아내 수급 공백이 생겼다. 외국인 의 연간 순매도액은 262조6000억원이다. 투자자별로 보면 같은 기간 순매수 주체가 달랐다. 기관 은 46조4000억원, 기업의 자사주...",
+        "url": "http://www.kdfnews.com/news/articleView.html?idxno=192995",
+        "original_url": "http://www.kdfnews.com/news/articleView.html?idxno=192995",
+        "published_at": "2026-12-31T11:02:00+09:00",
+        "id": "url:305cc882e728acd15668",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 연간 22.9% 상승했으나, 고점인 5~6월에 집중 매수한 개인 투자자들은 체감 수익률이 낮았습니다. 외국인이 연간 262조 6천억 원을 순매도하며 수급 공백을 초래한 가운데, 기관과 기업의 자사주 매입이 이를 흡수하며 시장 변동성을 키웠습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "g-enews.com",
+        "title": "코스피, 22.9% 뛰며 G20 상승률 1위…코스닥은 15.8% 뒷걸음질",
+        "description": "올해 국내 증시 는 유가증권시장과 코스닥 시장 성적표가 엇갈리며 한 해를 마쳤다. 코스피가 연간 22... 수급 별로는 기관 이 11조 5000억 원을 순매수했으나 외국인 (-3조 1000억 원)과 개인(-2조 4000억 원)...",
+        "url": "https://www.g-enews.com/view.php?ud=202612310854525393923c501012_1",
+        "original_url": "https://www.g-enews.com/view.php?ud=202612310854525393923c501012_1",
+        "published_at": "2026-12-31T10:16:00+09:00",
+        "id": "url:c2a7ba39a9543460e49e",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "2026년 국내 증시는 코스피가 G20 국가 중 상승률 1위를 기록했으나 코스닥은 15.8% 하락하며 양극화된 성적표를 보였습니다. 수급 측면에서는 기관이 11조 5천억 원을 순매수하며 지수를 견인한 반면, 외국인과 개인은 동반 순매도를 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.newdaily.co.kr",
+        "title": "SK하닉 동시호가 이상거래 방치 논란 … 거래소, 통정매매·시세조종 우...",
+        "description": "거래시간이 확대되면 상대적으로 유동성이 부족한 시간대를 중심으로 수급 불균형에 따른 가격 급변이나 불공정거래 위험이 커질 가능성이 있기 때문이다. 특히 외국인 투자자 유입과 국내 자본시장의 경쟁력 강화를...",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150050.html",
+        "original_url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150050.html",
+        "published_at": "2026-12-31T10:12:00+09:00",
+        "id": "url:7fe93d08598f738fb7ab",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "SK하이닉스 동시호가 중 발생한 이상거래 논란으로 인해 거래소의 불공정거래 감시 강화 필요성이 제기되었습니다. 거래 시간 확대에 따른 유동성 부족 구간의 수급 불균형과 시세조종 위험이 커지면서, 외국인 투자자 유입을 위한 시장 투명성 확보가 핵심 과제로 떠올랐습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ajunews.com",
+        "title": "대신證 \"새해 코스피 반등 기대…삼성전자 실적·CES 주목\"",
+        "description": "외국인 의 순매도가 지속되는 가운데 개인과 기관 역시 뚜렷한 매수 방향성을 잡지 못하면서 지수 반등을 이끌 수급 주체가 부재한 상황이다. 최근 시장조사업체 트렌드포스는 내년 1분기 범용 D램 계약가격 상승률이...",
+        "url": "https://www.ajunews.com/view/20261231095104080",
+        "original_url": "https://www.ajunews.com/view/20261231095104080",
+        "published_at": "2026-12-31T09:54:00+09:00",
+        "id": "url:c5f2d154fe464497ff45",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인의 지속적인 순매도로 인해 시장을 주도할 수급 주체가 부재한 상황입니다. 증권가는 새해 코스피 반등을 위해 삼성전자의 실적 개선 여부와 CES를 통한 반도체 업황 회복, 특히 1분기 D램 가격 상승세에 주목하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thetracker.co.kr",
+        "title": "[2026 증권업 결산] 9000피 찍고 출렁…11조 벌어들인 증권사, 하반기 급...",
+        "description": "수급 에서도 이례적인 기록이 나왔다. 한국거래소에 따르면 외국인 은 올해 국내 증시 에서 232조5597억원을 순매도했다. 통계 확인이 가능한 1998년 이후 최대 규모다. 개인은 88조1947억원, 기관 은 54조4943억원을...",
+        "url": "https://thetracker.co.kr/View.aspx?No=4380173",
+        "original_url": "https://thetracker.co.kr/View.aspx?No=4380173",
+        "published_at": "2026-12-31T09:35:00+09:00",
+        "id": "url:166a382d991afad99bc6",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "2026년 외국인은 1998년 통계 작성 이후 최대 규모인 232조 5,597억 원을 순매도하며 증시 변동성을 확대했습니다. 개인과 기관은 각각 88조 원, 54조 원 규모를 순매수하며 외국인 이탈 물량을 받아냈으나, 하반기 들어 증권업계의 수익성은 둔화세를 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "theviewers.co.kr",
+        "title": "[애널픽] 코스피 연초 반등 모색…반도체 실적·美 지표 관건",
+        "description": "강화됐지만, 외국인 순매도가 지속되는 가운데, 개인과 기관 도 뚜렷한 매수 방향성을 잡지 못하며 지수 반등을 주도할 매수세가 없었다\"고 설명했다. 내년 3일까지 이어지는 국내 증시 휴장 기간엔 미·중 반도체...",
+        "url": "https://theviewers.co.kr/View.aspx?No=4381117",
+        "original_url": "https://theviewers.co.kr/View.aspx?No=4381117",
+        "published_at": "2026-12-31T09:06:00+09:00",
+        "id": "url:1176c8f6e168cd1d5f1e",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 연초 반등을 모색하고 있으나 외국인의 매도세가 여전해 뚜렷한 상승 동력이 부족한 상태입니다. 투자자들은 휴장 기간 중 발표될 미·중 반도체 관련 지표와 국내 주요 기업의 실적 전망을 중심으로 시장 방향성을 가늠할 것으로 보입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsworks.co.kr",
+        "title": "코스피 G20 상승률 1위에도…사이드카 107회 '롤러코스터 증시 '",
+        "description": "올해 국내 증시 는 다사다난한 한 해를 보냈다. 코스피는 주요 20개국(G20) 가운데 가장 높은 상승률을... 수급 별로 보면 외국인 이 코스피시장에서 262조6000억원을 순매도했다. 반면 기관 과 개인은 각각 46조4000억원...",
+        "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908695",
+        "original_url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908695",
+        "published_at": "2026-12-31T09:02:00+09:00",
+        "id": "url:f64cddffe86bbe549b1a",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "코스피가 G20 상승률 1위를 기록했음에도 불구하고 사이드카가 107회 발동되는 등 극심한 변동성을 겪었습니다. 외국인이 262조 6천억 원을 순매도하는 동안 개인과 기관이 각각 46조 4천억 원을 순매수하며 시장의 충격을 완화하는 역할을 수행했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "富途牛牛",
+        "title": "U.S. Stock Preview | Nasdaq futures rise nearly 0.5% as markets await the Fed minutes; Google's Gemini code was stolen, sending several cybersecurity stocks higher in pre-market trading; memory and optical communications stocks rebound in pre-market ac - 富途牛牛",
+        "description": "U.S. Stock Preview | Nasdaq futures rise nearly 0.5% as markets await the Fed minutes; Google's Gemini code was stolen, sending several cybersecurity stocks higher in pre-market trading; memory and optical communications stocks rebound in pre-market ac 富途牛牛",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVFuN1lzdkxwU2s0RHBhWjFhUU9kbGNRa2o3ZXBhNG1wZ2lTSzBUWjRFWXkwTHg0M0hTOWVXTEV0djUtWTB4cnFhQk9TdGtlYTJKQ2EtLW5WazFHRVFpZDBmMjNyeEVRZGV3UGRzb2VrWC04V0VyTGlMMjJRWFNtMFc3VkpRYm5pWEYyTk5ZVEIwSjZPQmlGTA?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVFuN1lzdkxwU2s0RHBhWjFhUU9kbGNRa2o3ZXBhNG1wZ2lTSzBUWjRFWXkwTHg0M0hTOWVXTEV0djUtWTB4cnFhQk9TdGtlYTJKQ2EtLW5WazFHRVFpZDBmMjNyeEVRZGV3UGRzb2VrWC04V0VyTGlMMjJRWFNtMFc3VkpRYm5pWEYyTk5ZVEIwSjZPQmlGTA?oc=5",
+        "published_at": "2026-12-30T21:51:53+09:00",
+        "id": "url:3f2feb864ee551d8231b",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 증시는 연준 의사록 공개를 앞두고 나스닥 선물이 0.5% 상승하며 기대감을 반영하고 있습니다. 구글 제미나이 코드 유출 이슈로 사이버 보안주가 강세를 보였으며, 메모리 및 광통신 관련 종목들이 프리마켓에서 반등세를 나타냈습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "네이버 프리미엄콘텐츠",
+        "title": "[마감시황] 12/30 폐장일 코스피 -1.16%, 코스닥 +2.27% - 네이버 프리미엄콘텐츠",
+        "description": "[마감시황] 12/30 폐장일 코스피 -1.16%, 코스닥 +2.27% 네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXltLS12ZGtIR3FKa1FScGRJUHdGMllHa3UwOVBILTREZ01oVGFrNFRyeDhuY3hEZVJKYUxNTmRCalVYTFN5V0VLT0pNV3hUNWlLaXVLY0dSdXhtTFM4UTVpeWZ5eGJGcHAxdUZJWlZsTEJ3R1d5V1ExbWF6U1RhQ0FXTVRhbGg5MXBienJaMGg?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdXltLS12ZGtIR3FKa1FScGRJUHdGMllHa3UwOVBILTREZ01oVGFrNFRyeDhuY3hEZVJKYUxNTmRCalVYTFN5V0VLT0pNV3hUNWlLaXVLY0dSdXhtTFM4UTVpeWZ5eGJGcHAxdUZJWlZsTEJ3R1d5V1ExbWF6U1RhQ0FXTVRhbGg5MXBienJaMGg?oc=5",
+        "published_at": "2026-12-30T17:57:00+09:00",
+        "id": "url:b5589d2a85371f10f10c",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "2026년 폐장일인 12월 30일, 코스피는 1.16% 하락하며 마감했으나 코스닥은 2.27% 상승하며 대조적인 모습을 보였습니다. 연말 수급 변화와 함께 시장은 내년 초 반등을 위한 새로운 모멘텀을 탐색하며 한 해를 마무리했습니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "regular_close": [],
     "after_market_diff": [],
     "final_diff": []
