@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T21:01:18+09:00",
+  "updated_at": "2026-12-31T21:11:16+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -2185,7 +2185,26 @@
     "midday": [],
     "regular_close": [],
     "after_market_diff": [],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "[생방송] 아듀 2026, 웰컴 2027 ｜ 트럼프, 이란 추가 군사 공격 검토 ｜ 미국, 정제 구리에 15% 관세 부과 ｜ - 오선의 미국 증시 라이브",
+        "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+        "transcript_used": false,
+        "transcript_unavailable": true,
+        "url": "https://www.youtube.com/watch?v=t58h1y8j5XI",
+        "published_at": "2026-12-31T20:59:01+09:00",
+        "id": "yt:t58h1y8j5XI",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "본 라이브 방송에서는 트럼프의 이란 추가 군사 공격 검토와 미국의 정제 구리 15% 관세 부과 등 주요 지정학적 및 무역 이슈를 다룹니다. 또한 투자 웹 및 앱 'SAVE' 출시 소식을 전하며 관련 서비스 이용 방법을 안내합니다.",
+        "overview_summary": "본 라이브 방송에서는 트럼프의 이란 추가 군사 공격 검토와 미국의 정제 구리 15% 관세 부과 등 주요 지정학적 및 무역 이슈를 다룹니다. 또한 투자 웹 및 앱 'SAVE' 출시 소식을 전하며 관련 서비스 이용 방법을 안내합니다.",
+        "detailed_summary": "### 1. 시장·거시 흐름\n- 트럼프, 이란 추가 군사 공격 검토\n- 미국, 정제 구리에 15% 관세 부과\n\n### 2. 언급 섹터·종목 및 상세 근거\n- 구리 관련\n  - **정제 구리**: 미국이 15% 관세 부과\n\n### 4. 작성자/채널 핵심 뷰 및 대응 전략\n- 오선이 만든 투자 웹/앱 'SAVE' 100% 무료 출시\n  - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더 제공\n  - 웹사이트(saveticker.com), 애플 앱 스토어, 구글 플레이 스토어에서 이용 가능",
+        "summary_mode": "gemini_single_deep"
+      }
+    ]
   },
-  "news_synced_at": "2026-12-31T16:00:48+09:00"
+  "news_synced_at": "2026-12-31T21:11:16+09:00"
 }
