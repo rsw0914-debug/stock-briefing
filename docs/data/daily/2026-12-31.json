@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T14:51:12+09:00",
+  "updated_at": "2026-12-31T16:00:48+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -496,18 +496,28 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 연준 긴축 우려 및 AI 불확실성에 3일 연속 하락…다우 5만선 붕괴",
-      "summary": "미국 연준의 매파적 금리 인상 기조와 AI 산업 수익성 우려가 겹치며 뉴욕증시가 3거래일 연속 하락했다. 다우지수가 5만 선 아래로 밀려났고 S&P500과 나스닥 역시 동반 약세를 기록하며 글로벌 증시 전반에 하방 압력을 가했다.",
+      "headline": "뉴욕증시, 연준 추가 긴축 우려 속 다우 5만선 붕괴",
+      "summary": "미국 연준의 매파적 통화정책과 추가 금리 인상 가능성이 부각되면서 뉴욕증시 주요 지수가 3거래일 연속 하락했다. 특히 기술주 약세와 인공지능(AI) 투자의 수익성 우려가 겹쳐 다우지수는 5만 선이 무너졌으며 글로벌 증시 투자 심리가 크게 위축되었다.",
       "impact_tag": "미국증시",
-      "source_title": "다우 5만선 붕괴…코스피 5177로 한 해 마감",
-      "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200940",
-      "press": "mstoday.co.kr",
-      "published_at": "2026-12-31T10:40:00+09:00",
+      "source_title": "美 연준 ‘빅스텝’ 거론에 다우 5만선 붕괴 [뉴욕 증시 ]",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110710?sid=101",
+      "press": "mk.co.kr",
+      "published_at": "2026-12-31T09:08:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "2026년 국내 증시 결산: 코스피 G20 1위 vs 외국인 262조 순매도",
-      "summary": "올해 국내 증시는 코스피가 연간 22.9% 상승하며 G20 국가 중 1위를 기록했으나, 외국인이 262조 원 이상을 팔아치우며 극단적인 수급 불균형을 나타냈다. 개인과 기관이 대규모 매수세로 지수 하단을 방어했으나 변동성이 매우 컸다.",
+      "headline": "코스피, 글로벌 반도체 약세 여파로 연말 장 5177선 마감",
+      "summary": "뉴욕증시 하락과 필라델피아 반도체 지수 약세 여파로 국내 코스피 지수는 전 거래일 대비 하락한 5177.80으로 연말 거래를 마감했다. 연간 기준으로는 G20 국가 중 높은 상승률을 기록했으나, 연말 장에서는 대형주 중심의 하락 압력이 지수를 끌어내렸다.",
+      "impact_tag": "반도체",
+      "source_title": "[오늘 일본은] 닛케이, 사상 첫 6만선에서 한 해 마감 …연간 상승폭 역...",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89982",
+      "press": "pointe.co.kr",
+      "published_at": "2026-12-31T09:10:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "2026년 국내 증시 결산: 외국인 대규모 매도와 개인 수급 대립",
+      "summary": "올해 국내 증시는 외국인이 기록적인 규모의 순매도를 지속한 반면, 개인과 기관이 이를 받아내며 극단적인 수급 불균형을 나타냈다. 외국인의 이탈 속에서도 기업의 자사주 매입과 국내 수급 주체의 방어로 시장 변동성이 크게 확대된 한 해였다.",
       "impact_tag": "수급",
       "source_title": "[2026 증권시장 결산] 262조원 팔아치운 외국인 , 38조원 빚낸 개미…'900...",
       "url": "https://www.cnbizm.com/news/articleView.html?idxno=326495",
@@ -516,34 +526,24 @@
       "session": "장중"
     },
     {
-      "headline": "FOMC 의사록 매파적 해석에 원·달러 환율 1330원대 초반 등락",
-      "summary": "미국 12월 FOMC 의사록에서 추가 금리 인상 가능성이 재확인되면서 달러 강세가 이어져 환율이 1330원대 초반에서 등락을 보이고 있다. 연준의 긴축 경계감과 외환시장 변동성 확대가 국내 금융시장의 부담으로 작용하고 있다.",
+      "headline": "FOMC 의사록 매파적 해석에 원·달러 환율 1330원대 등락",
+      "summary": "12월 FOMC 의사록에서 대다수 연준 위원이 추가 금리 인상을 지지하면서 달러 강세 압력이 확대되었다. 이로 인해 원·달러 환율은 1330원대 초중반에서 등락을 보이며 외환시장 내 경계감을 높였고, 국내 통화정책 운용에도 부담으로 작용하고 있다.",
       "impact_tag": "거시경제",
-      "source_title": "원·달러 환율 , 1333.0원대 초반 등락",
-      "url": "https://n.news.naver.com/mnews/article/003/0014416831?sid=101",
-      "press": "newsis.com",
-      "published_at": "2026-12-31T10:23:00+09:00",
+      "source_title": "[오늘의 외환분석] 22년 만의 12월 31일 거래",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452054",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-31T09:48:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "외국인 이탈 속 삼성전자 실적과 CES 계기 반도체 업황 회복 주목",
-      "summary": "증권가는 외국인의 지속적인 순매도로 수급 주체가 부재한 상황에서 새해 코스피 반등의 열쇠로 삼성전자의 실적과 CES를 통한 반도체 업황 회복을 꼽았다. 특히 D램 가격 상승세와 1분기 실적 가시화 여부가 시장 방향성을 결정할 전망이다.",
-      "impact_tag": "반도체",
-      "source_title": "대신證 \"새해 코스피 반등 기대…삼성전자 실적·CES 주목\"",
-      "url": "https://www.ajunews.com/view/20261231095104080",
-      "press": "ajunews.com",
-      "published_at": "2026-12-31T09:54:00+09:00",
-      "session": "장중"
-    },
-    {
-      "headline": "AI 랠리 이끈 뉴욕증시, 2027년 실적 검증의 해 맞이한다",
-      "summary": "AI 열풍이 뉴욕증시의 상승세를 견인해왔으나, 주요 투자기관들은 2027년을 AI 인프라 투자에 대한 실적 검증이 본격화되는 중요한 시험대로 평가하고 있다. 관련 반도체 및 데이터센터, 전력주의 실적 가시화가 향후 증시의 핵심 동력이 될 것이다.",
-      "impact_tag": "미국증시",
-      "source_title": "AI 가 띄운 뉴욕증시 …2027년은 실적 시험대",
-      "url": "https://n.news.naver.com/mnews/article/014/0005627131?sid=101",
-      "press": "fnnews.com",
-      "published_at": "2026-12-31T10:42:00+09:00",
-      "session": "장전"
+      "headline": "외국인 국채선물 매수 속 국내 채권금리 하락 반전",
+      "summary": "외국인의 국채선물 대량 매수세 유입으로 국내 채권금리가 하락 반전하며 숨 고르기에 들어갔다. 향후 국고채 입찰 결과와 외국인의 현물시장 매수 확산 여부가 향후 금리 흐름과 성장주 반등의 주요 분수령이 될 전망이다.",
+      "impact_tag": "거시경제",
+      "source_title": "외국인 국채선물 4500계약 사들였다… 국내 채권금리 하락 반전",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519731",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T15:46:00+09:00",
+      "session": "본장"
     }
   ],
   "news": {
@@ -2021,7 +2021,113 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pinpointnews.co.kr",
+        "title": "외국인 국채선물 4500계약 사들였다… 국내 채권금리 하락 반전",
+        "description": "새해 첫 국고채 입찰을 앞두고 장기물 수급 이 개선될지, 외국인 의 매수세가 현물시장으로까지 확산할지가 향후 금리 흐름을 좌우할 전망이다. 채권금리 하락은 국내 증시 에서 성장주와 금리 민감 업종에 긍정적인 재료가...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519731",
+        "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519731",
+        "published_at": "2026-12-31T15:46:00+09:00",
+        "id": "url:da64929279f7c2156721",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인이 국채선물 4500계약을 매수하면서 국내 채권금리가 하락 반전했다. 향후 국고채 입찰과 외국인 매수세의 현물시장 확산 여부가 금리 흐름을 결정할 전망이며, 이는 성장주와 금리 민감 업종에 긍정적이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pinpointnews.co.kr",
+        "title": "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라",
+        "description": "국내 증시 가 연말 거래 부진 속에 반도체 대형주의 약세와 외국인 · 기관 의 동반 매도로 하락했다.... 메모리 가격은 수급 과 고객사의 재고, 생산업체의 공급 전략에 따라 움직인다. AI 서버용 고대역폭메모리(HBM)와 범용...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519728",
+        "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519728",
+        "published_at": "2026-12-31T15:40:00+09:00",
+        "id": "url:5450ddd129381e56d794",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "CATL의 전고체 배터리 투자 소식과 함께 삼성SDI 및 LG에너지솔루션의 매수 기회가 주목받고 있다. 증시는 반도체 대형주 약세와 외국인·기관의 동반 매도로 하락했으며, 메모리 가격은 수급과 HBM 및 범용 제품의 공급 전략에 따라 움직이고 있다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pinpointnews.co.kr",
+        "title": "변동성 커진 증권시장… 키움증권·한국금융지주 실적 변수 부상",
+        "description": "선물 수급 이 국내 증시 의 단기 방향을 좌우할 수 있음을 보여줬다. 다만 하루의 선물 매매만으로 중장기 투자 방향을 단정하기는 어렵다. 외국인 의 현물 매매와 선물 포지션 변화, 기관 의 연말 포트폴리오 조정이 함께...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519720",
+        "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519720",
+        "published_at": "2026-12-31T15:22:00+09:00",
+        "id": "url:2f8ce1bc9246ced1bd05",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "증권시장 변동성이 확대되면서 키움증권과 한국금융지주의 실적이 주요 변수로 부상했다. 선물 수급이 단기 방향성을 좌우하고 있으나, 중장기 투자를 위해서는 외국인의 현물 및 선물 포지션과 기관의 포트폴리오 조정을 함께 살펴야 한다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "wikitree.co.kr",
+        "title": "2026년 주식시장 폐장일, 2027년 개장일 시간",
+        "description": "2026년 주식시장 폐장일( 마감 일) 거래시간과 2027년 첫 주식 개장일에 많은 관심이 쏠린다.지난달 30일 서울... 코스피 200과 코스닥 150 선물·옵션 등은 오전 9시 45분에 거래를 시작한다. 그리고 오후 3시 45분에 거래를...",
+        "url": "https://www.wikitree.co.kr/articles/1186857",
+        "original_url": "https://www.wikitree.co.kr/articles/1186857",
+        "published_at": "2026-12-31T01:16:00+09:00",
+        "id": "url:47f18f9367c8dc52bad8",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "2026년 주식시장 폐장일과 2027년 개장일 거래 시간에 시장의 관심이 집중되고 있다. 코스피 200과 코스닥 150 선물·옵션 등 주요 파생상품은 오전 9시 45분에 거래를 시작해 오후 3시 45분에 마감한다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "breaknews.com",
+        "title": "상상인증권 \"연말에도 코스닥 은 문전성시..성장주 매수 자금이 증시 주...",
+        "description": "상상인증권은 30일 주간 시황 보고서 '주관 있는 주간 해석'에서 \"연말을 맞아... 12월 결산 기업의 배당락일인 29일에도 코스피 는 1.93% 오른 5238.44로 마감 했다. 다만...",
+        "url": "http://www.breaknews.com/1265712",
+        "original_url": "http://www.breaknews.com/1265712",
+        "published_at": "2026-12-30T22:56:00+09:00",
+        "id": "url:aaf2ef1fc876f22ae09c",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "상상인증권은 연말 코스닥 시장이 성장주 매수 자금 유입으로 활기를 띠고 있다고 분석했다. 12월 결산 기업 배당락일인 29일 코스피는 1.93% 상승한 5238.44로 마감하며 견조한 흐름을 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "kjdaily.com",
+        "title": "삼성전자·SK하이닉스 거래대금 1.4조원 줄었다",
+        "description": "79에 마감 했다. 코스피 보다 낙폭이 컸다. 반면 코스닥 지수는 전 거래일보다 17.31포인트(2.27%) 오른 779.... 정규장 시황 과 본문의 KRX 종목별 거래실적은 집계 범위 및 시점에 차이가 있을 수 있다. 거래대금...",
+        "url": "https://www.kjdaily.com/article.php?aid=1798637336696790276",
+        "original_url": "https://www.kjdaily.com/article.php?aid=1798637336696790276",
+        "published_at": "2026-12-30T22:28:00+09:00",
+        "id": "url:3634a6c346ffdbc9d593",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "삼성전자와 SK하이닉스의 거래대금이 1조 4000억 원 감소하며 대형주 부진을 나타냈다. 반면 코스닥 지수는 전 거래일 대비 17.31포인트(2.27%) 상승한 779로 마감하며 코스피보다 상대적으로 강한 모습을 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "namdonews.com",
+        "title": "[ 마감시황 ] 올해 마지막 거래일 코스피 1.16% 하락…5,177.80 마감",
+        "description": "올해 마지막 거래일인 30일 코스피 가 1% 넘게 내리며 5,170선에서 한 해를 마감 했다. 삼성전자와 SK하이닉스는 2%대 하락한 반면 코스닥 은 2%대 올라 두 시장의 희비가 엇갈렸다. 한국거래소에 따르면 이날...",
+        "url": "https://www.namdonews.com/news/articleView.html?idxno=933582",
+        "original_url": "https://www.namdonews.com/news/articleView.html?idxno=933582",
+        "published_at": "2026-12-30T18:56:00+09:00",
+        "id": "url:4165b55ba3b178295bf6",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "올해 마지막 거래일인 30일 코스피는 1.16% 하락한 5,177.80으로 마감했다. 삼성전자와 SK하이닉스가 2%대 하락세를 기록한 반면, 코스닥은 2% 이상 상승하며 양 시장 간의 엇갈린 흐름으로 한 해를 마쳤다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
@@ -2051,5 +2157,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2026-12-31T14:51:12+09:00"
+  "news_synced_at": "2026-12-31T16:00:48+09:00"
 }
