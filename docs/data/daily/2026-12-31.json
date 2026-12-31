@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T19:44:03+09:00",
+  "updated_at": "2026-12-31T21:01:18+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -19,8 +19,8 @@
       "updated_at": "2026-12-31T19:42:21+09:00"
     },
     "final_close": {
-      "completed": false,
-      "updated_at": null
+      "completed": true,
+      "updated_at": "2026-12-31T21:01:02+09:00"
     }
   },
   "market_status": {
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1330.94,
-        "change": 0.39,
-        "change_pct": 0.03,
+        "close": 1330.18,
+        "change": -0.37,
+        "change_pct": -0.03,
         "trade_date": "2026-12-31"
       },
       {
@@ -148,9 +148,9 @@
         "symbol": "DX-Y.NYB",
         "market": "FX",
         "unit": "pt",
-        "close": 107.02,
-        "change": 0.02,
-        "change_pct": 0.02,
+        "close": 107.06,
+        "change": 0.06,
+        "change_pct": 0.05,
         "trade_date": "2026-12-31"
       },
       {
@@ -176,7 +176,7 @@
         "trade_date": ""
       }
     ],
-    "updated_at": "2026-12-31T19:42:24+09:00"
+    "updated_at": "2026-12-31T21:01:05+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-31T08:54:57+09:00",
@@ -496,8 +496,8 @@
   },
   "key_news": [
     {
-      "headline": "미 연준 긴축 경계감 및 AI 우려에 다우 5만선 붕괴",
-      "summary": "미국 연준의 추가 금리 인상 가능성과 AI 산업 투자 불확실성 여파로 뉴욕증시 주요 지수가 3거래일 연속 하락했습니다. 다우지수가 5만 선 밑으로 밀려난 가운데 기술주 전반이 약세를 보이며 글로벌 증시 전반에 투자심리 위축 우려가 커졌습니다.",
+      "headline": "미 연준 긴축 우려 속 뉴욕증시 다우 5만선 붕괴",
+      "summary": "미국 연방공개시장위원회(FOMC) 의사록에서 추가 금리 인상 가능성이 확인되면서 뉴욕증시가 3거래일 연속 하락했다. 다우지수가 5만 선을 밑돌았고 S&P500과 나스닥 지수도 동반 약세를 기록하며 투자 심리가 위축됐다.",
       "impact_tag": "미국증시",
       "source_title": "美 연준 ‘빅스텝’ 거론에 다우 5만선 붕괴 [뉴욕 증시 ]",
       "url": "https://n.news.naver.com/mnews/article/024/0000110710?sid=101",
@@ -506,18 +506,28 @@
       "session": "장전"
     },
     {
-      "headline": "매파적 FOMC 의사록에 달러인덱스 107 돌파…환율 1330원대 상방 압력",
-      "summary": "12월 FOMC 의사록에서 위원 대다수의 추가 금리 인상 지지가 확인되면서 달러 강세와 위험회피 심리가 확대되었습니다. 달러인덱스가 한때 107을 돌파함에 따라 원·달러 환율도 1330원대 중반으로 오르며 상방 압력을 지속하고 있습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "[외환] 위험회피 속 DXY 한때 107 돌파…1,330원 중반대 거래",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452049",
-      "press": "news.einfomax.co.kr",
-      "published_at": "2026-12-31T09:36:00+09:00",
+      "headline": "코스피, 글로벌 반도체주 약세 여파로 5177선 마감",
+      "summary": "뉴욕증시 기술주 약세와 필라델피아 반도체 지수 하락의 여파로 국내 코스피 지수 역시 1%대 하락하며 연말 거래를 마감했다. 외국인 투자자의 지속적인 매도세와 맞물려 국내 증시 전반에 하방 압력을 가중시켰다.",
+      "impact_tag": "반도체",
+      "source_title": "[오늘 일본은] 닛케이, 사상 첫 6만선에서 한 해 마감 …연간 상승폭 역...",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89982",
+      "press": "pointe.co.kr",
+      "published_at": "2026-12-31T09:10:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "코스피 상승 뒤 숨은 외국인 262조 폭풍 순매도…수급 불균형 심화",
-      "summary": "2026년 코스피 지수가 G20 상승률 1위를 기록했으나 외국인 투자자는 262조 원 규모를 순매도하며 시장을 이탈했습니다. 개인과 기관이 자금 집행 및 자사주 매입으로 매도 물량을 받쳐주었으나, 향후 증시 상승을 위한 외인 복귀가 과제로 남았습니다.",
+      "headline": "매파적 FOMC 의사록 공개에 원·달러 환율 1330원대 등락",
+      "summary": "연준의 추가 금리 인상 의지가 담긴 12월 FOMC 의사록 여파로 달러인덱스가 107선을 돌파하며 강세를 보였다. 원·달러 환율은 1330원대 초중반에서 상방 압력을 받으며 변동성이 확대되는 양상을 나타냈다.",
+      "impact_tag": "거시경제",
+      "source_title": "원·달러 환율 , 1333.0원대 초반 등락",
+      "url": "https://n.news.naver.com/mnews/article/003/0014416831?sid=101",
+      "press": "newsis.com",
+      "published_at": "2026-12-31T10:23:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "2026년 증시 결산: 외국인 대규모 매도 속 수급 양극화",
+      "summary": "올해 국내 증시는 외국인이 기록적인 순매도를 나타낸 반면, 개인과 국내 기관이 매수세를 보이며 극단적인 수급 불균형을 보였다. 코스피는 G20 국가 중 상위권 상승률을 기록했으나 변동성이 매우 컸다.",
       "impact_tag": "수급",
       "source_title": "[2026 증권시장 결산] 262조원 팔아치운 외국인 , 38조원 빚낸 개미…'900...",
       "url": "https://www.cnbizm.com/news/articleView.html?idxno=326495",
@@ -526,24 +536,14 @@
       "session": "장중"
     },
     {
-      "headline": "CATL 전고체 배터리 투자 발표…삼성SDI·LG엔솔 매수 관심",
-      "summary": "CATL의 전고체 배터리 투자 소식이 전해지면서 국내 배터리 대형주인 삼성SDI와 LG에너지솔루션에 매수 관심이 쏠리고 있습니다. 반도체 대형주 약세와 증시 변동성 속에서 차세대 배터리 투자 모멘텀이 관련 특징주의 수급 개선 계기가 될지 주목됩니다.",
+      "headline": "AI 열풍 휩쓴 뉴욕증시, 2027년 실적 검증 시험대",
+      "summary": "AI 인프라 투자가 뉴욕증시를 견인했으나, 관련 기업들의 실적 가시성과 수익성에 대한 우려가 고개를 들고 있다. 반도체와 데이터센터 등 핵심 주도주의 실적 검증 여부가 향후 글로벌 증시의 주요 변수로 지목됐다.",
       "impact_tag": "특징주",
-      "source_title": "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519728",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2026-12-31T15:40:00+09:00",
-      "session": "본장"
-    },
-    {
-      "headline": "외국인 국채선물 4500계약 순매수…국내 채권금리 하락 반전",
-      "summary": "외국인이 국채선물 4,500계약을 대량 매수함에 따라 국내 채권금리가 하락 반전했습니다. 이번 외국인 매수세의 현물 시장 확산 여부와 국고채 입찰 결과에 따라 향후 금리 민감 업종 및 성장주의 수급 환경에 긍정적 영향이 기대됩니다.",
-      "impact_tag": "거시경제",
-      "source_title": "외국인 국채선물 4500계약 사들였다… 국내 채권금리 하락 반전",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519731",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2026-12-31T15:46:00+09:00",
-      "session": "본장"
+      "source_title": "AI 가 띄운 뉴욕증시 …2027년은 실적 시험대",
+      "url": "https://n.news.naver.com/mnews/article/014/0005627131?sid=101",
+      "press": "fnnews.com",
+      "published_at": "2026-12-31T10:42:00+09:00",
+      "session": "장전"
     }
   ],
   "news": {
