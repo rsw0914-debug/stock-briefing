@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T21:11:16+09:00",
+  "updated_at": "2026-12-31T21:32:21+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -20,7 +20,7 @@
     },
     "final_close": {
       "completed": true,
-      "updated_at": "2026-12-31T21:01:02+09:00"
+      "updated_at": "2026-12-31T21:31:48+09:00"
     }
   },
   "market_status": {
@@ -137,8 +137,8 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1330.18,
-        "change": -0.37,
+        "close": 1330.11,
+        "change": -0.44,
         "change_pct": -0.03,
         "trade_date": "2026-12-31"
       },
@@ -148,9 +148,9 @@
         "symbol": "DX-Y.NYB",
         "market": "FX",
         "unit": "pt",
-        "close": 107.06,
-        "change": 0.06,
-        "change_pct": 0.05,
+        "close": 107.05,
+        "change": 0.05,
+        "change_pct": 0.04,
         "trade_date": "2026-12-31"
       },
       {
@@ -176,7 +176,7 @@
         "trade_date": ""
       }
     ],
-    "updated_at": "2026-12-31T21:01:05+09:00"
+    "updated_at": "2026-12-31T21:31:50+09:00"
   },
   "us_stocks": {
     "captured_at": "2026-12-31T08:54:57+09:00",
@@ -496,8 +496,8 @@
   },
   "key_news": [
     {
-      "headline": "미 연준 긴축 우려 속 뉴욕증시 다우 5만선 붕괴",
-      "summary": "미국 연방공개시장위원회(FOMC) 의사록에서 추가 금리 인상 가능성이 확인되면서 뉴욕증시가 3거래일 연속 하락했다. 다우지수가 5만 선을 밑돌았고 S&P500과 나스닥 지수도 동반 약세를 기록하며 투자 심리가 위축됐다.",
+      "headline": "미 연준 긴축 경계감에 뉴욕증시 3일 연속 하락… 다우 5만선 붕괴",
+      "summary": "미 연준의 추가 금리 인상 가능성과 인공지능(AI) 수익성에 대한 불확실성이 재부각되며 뉴욕증시가 3거래일 연속 하락했습니다. 엔비디아와 마이크론 등 주요 기술주가 내림세를 보인 가운데 다우지수 5만 선이 깨지며 글로벌 증시 투자 심리가 약화되었습니다.",
       "impact_tag": "미국증시",
       "source_title": "美 연준 ‘빅스텝’ 거론에 다우 5만선 붕괴 [뉴욕 증시 ]",
       "url": "https://n.news.naver.com/mnews/article/024/0000110710?sid=101",
@@ -506,28 +506,18 @@
       "session": "장전"
     },
     {
-      "headline": "코스피, 글로벌 반도체주 약세 여파로 5177선 마감",
-      "summary": "뉴욕증시 기술주 약세와 필라델피아 반도체 지수 하락의 여파로 국내 코스피 지수 역시 1%대 하락하며 연말 거래를 마감했다. 외국인 투자자의 지속적인 매도세와 맞물려 국내 증시 전반에 하방 압력을 가중시켰다.",
-      "impact_tag": "반도체",
-      "source_title": "[오늘 일본은] 닛케이, 사상 첫 6만선에서 한 해 마감 …연간 상승폭 역...",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89982",
-      "press": "pointe.co.kr",
-      "published_at": "2026-12-31T09:10:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "매파적 FOMC 의사록 공개에 원·달러 환율 1330원대 등락",
-      "summary": "연준의 추가 금리 인상 의지가 담긴 12월 FOMC 의사록 여파로 달러인덱스가 107선을 돌파하며 강세를 보였다. 원·달러 환율은 1330원대 초중반에서 상방 압력을 받으며 변동성이 확대되는 양상을 나타냈다.",
+      "headline": "매파적 FOMC 의사록 파장에 달러 강세… 환율 1,330원대 등락",
+      "summary": "12월 FOMC 의사록에서 연준 위원 다수의 추가 금리 인상 공감대가 확인되며 달러인덱스가 107을 돌파했습니다. 연준의 긴축 기조 유지 전망에 위험회피 심리가 짙어지면서 원·달러 환율 또한 1,330원대 초중반에서 강한 상방 압력을 받고 있습니다.",
       "impact_tag": "거시경제",
-      "source_title": "원·달러 환율 , 1333.0원대 초반 등락",
-      "url": "https://n.news.naver.com/mnews/article/003/0014416831?sid=101",
-      "press": "newsis.com",
-      "published_at": "2026-12-31T10:23:00+09:00",
+      "source_title": "[외환] 위험회피 속 DXY 한때 107 돌파…1,330원 중반대 거래",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452049",
+      "press": "news.einfomax.co.kr",
+      "published_at": "2026-12-31T09:36:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "2026년 증시 결산: 외국인 대규모 매도 속 수급 양극화",
-      "summary": "올해 국내 증시는 외국인이 기록적인 순매도를 나타낸 반면, 개인과 국내 기관이 매수세를 보이며 극단적인 수급 불균형을 보였다. 코스피는 G20 국가 중 상위권 상승률을 기록했으나 변동성이 매우 컸다.",
+      "headline": "2026년 국내 증시 결산… 외국인 262조 폭풍 매도 속 수급 불균형",
+      "summary": "2026년 국내 증시는 외국인 투자자가 260조 원 안팎의 대규모 순매도를 기록하며 사상 최대 이탈세를 보였습니다. 기관의 매수세와 기업 자사주 매입이 시장 하단을 지지했으나 외국인의 부재가 계속되며 증시 내 수급 불균형과 변동성이 크게 확대되었습니다.",
       "impact_tag": "수급",
       "source_title": "[2026 증권시장 결산] 262조원 팔아치운 외국인 , 38조원 빚낸 개미…'900...",
       "url": "https://www.cnbizm.com/news/articleView.html?idxno=326495",
@@ -536,14 +526,24 @@
       "session": "장중"
     },
     {
-      "headline": "AI 열풍 휩쓴 뉴욕증시, 2027년 실적 검증 시험대",
-      "summary": "AI 인프라 투자가 뉴욕증시를 견인했으나, 관련 기업들의 실적 가시성과 수익성에 대한 우려가 고개를 들고 있다. 반도체와 데이터센터 등 핵심 주도주의 실적 검증 여부가 향후 글로벌 증시의 주요 변수로 지목됐다.",
+      "headline": "미국 구리 관세 부과 소식에 구리 관련주 장전 급등 및 선물 하락",
+      "summary": "미국의 구리 관세 부과 소식으로 장전 거래에서 구리 관련 종목들이 급등세를 나타냈습니다. 그러나 관세 부과에 따른 비용 부담과 시장 불확실성이 반영되면서 미 주식 선물 지수는 하락세를 보여 원자재 이슈가 증시에 상반된 영향을 미쳤습니다.",
+      "impact_tag": "원자재",
+      "source_title": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
+      "press": "TradingKey",
+      "published_at": "2026-12-31T20:56:57+09:00",
+      "session": "장후"
+    },
+    {
+      "headline": "CATL 전고체 배터리 투자 소식에 국내 2차전지 대형주 주목",
+      "summary": "CATL의 전고체 배터리 투자 소식이 전해지며 삼성SDI, LG에너지솔루션 등 국내 배터리 대표주들에 대한 매수 관심이 높아지고 있습니다. 반도체 대형주 약세와 외국인 순매도가 이어지는 가운데 차세대 배터리 이슈가 새로운 변수로 떠올랐습니다.",
       "impact_tag": "특징주",
-      "source_title": "AI 가 띄운 뉴욕증시 …2027년은 실적 시험대",
-      "url": "https://n.news.naver.com/mnews/article/014/0005627131?sid=101",
-      "press": "fnnews.com",
-      "published_at": "2026-12-31T10:42:00+09:00",
-      "session": "장전"
+      "source_title": "CATL 전고체 배터리 투자… 삼성SDI·LG에너지솔루션 매수 노려라",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519728",
+      "press": "pinpointnews.co.kr",
+      "published_at": "2026-12-31T15:40:00+09:00",
+      "session": "본장"
     }
   ],
   "news": {
@@ -2159,7 +2159,23 @@
       }
     ],
     "after_market_diff": [],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "TradingKey",
+        "title": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks - TradingKey",
+        "description": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
+        "published_at": "2026-12-31T20:56:57+09:00",
+        "id": "url:390556e4abc567a57626",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "미국 구리 관세 부과 소식으로 장전 거래에서 구리 관련 종목들이 급등세를 보이고 있습니다. 반면 관세 정책에 따른 시장 불확실성이 반영되며 미국 주식 선물 지수는 하락세를 나타내고 있습니다. 원자재 관세 이슈가 증시 전반의 투자 심리와 구리 관련주에 상반된 영향을 미치는 모습입니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ]
   },
   "sources": {
     "pre_market": [
