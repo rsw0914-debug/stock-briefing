@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T16:01:36+09:00",
+  "updated_at": "2027-01-01T16:59:25+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
@@ -12,7 +12,7 @@
     },
     "regular_close": {
       "completed": true,
-      "updated_at": "2027-01-01T16:00:59+09:00"
+      "updated_at": "2027-01-01T16:59:07+09:00"
     },
     "after_market": {
       "completed": false,
@@ -176,7 +176,7 @@
         "trade_date": ""
       }
     ],
-    "updated_at": "2027-01-01T16:01:02+09:00"
+    "updated_at": "2027-01-01T16:59:10+09:00"
   },
   "us_stocks": {
     "captured_at": "2027-01-01T08:53:56+09:00",
@@ -471,53 +471,53 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 4거래일 연속 하락하며 산타랠리 없이 폐장",
-      "summary": "미국 뉴욕증시 주요 지수가 연말 마지막 거래일에도 하락하며 4거래일 연속 약세로 한 해를 마무리했습니다. 이란 관련 지정학적 긴장과 관세발 인플레이션 우려, 국채금리 급등이 겹치면서 투자심리가 크게 위축되었습니다.",
+      "headline": "뉴욕증시, 이란·관세·금리 삼중 악재로 4거래일 연속 하락 마감",
+      "summary": "뉴욕증시는 이란 리스크와 관세 부담, 국채금리 상승 등 삼중 악재가 겹치며 연말 마지막 거래일까지 4거래일 연속 하락했다. S&P500 지수와 나스닥 지수가 모두 약세를 보이며 산타랠리 없이 우울하게 한 해를 마무리했다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , 나흘 연속 하락…'산타' 없이 마무리",
-      "url": "https://n.news.naver.com/mnews/article/422/0000941828?sid=101",
-      "press": "yonhapnewstv.co.kr",
-      "published_at": "2027-01-01T10:47:00+09:00",
+      "source_title": "‘산타랠리’ 대신 이란·관세·금리 ‘삼중 악재’…뉴욕 증시 , 우울한...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002744142?sid=101",
+      "press": "biz.heraldcorp.com",
+      "published_at": "2027-01-01T08:25:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "달러 11년 만에 최고 수준 기록, 연준 긴축 기조 유지",
-      "summary": "2026년 달러 가치가 11년 만에 최고 수준을 기록한 가운데 연준은 기준금리를 인상하며 당분간 긴축 기조를 이어갈 전망입니다. FOMC 의사록에서도 긴축 유지가 확인되었으며, 유로와 엔화는 약세를 보였습니다.",
+      "headline": "달러 11년래 최고치… 반도체 호황 업고 원화는 상대적 강세",
+      "summary": "글로벌 시장에서 달러 가치가 2015년 이후 최고 수준으로 치솟은 가운데, 한국은 반도체 호황과 통화당국의 긴축 기조 속에서 원화 가치가 상대적인 방어력을 보였다. 연준의 매파적 FOMC 의사록과 고금리 기조가 지속되며 강달러 흐름이 이어졌다.",
       "impact_tag": "거시경제",
-      "source_title": "2026년 달러가치 11년 만에 최고 수준…원화는 이례적 강세",
-      "url": "https://www.news2day.co.kr/article/20270101500022",
-      "press": "news2day.co.kr",
-      "published_at": "2027-01-01T10:50:00+09:00",
+      "source_title": "달러 2015년 이후 최대 강세...유로·엔 밀릴 때 원화는 반도체 호황에 ...",
+      "url": "https://n.news.naver.com/mnews/article/023/0004018724?sid=101",
+      "press": "chosun.com",
+      "published_at": "2027-01-01T09:13:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "빅테크 성적표 엇갈려…애플 선전 속 엔비디아 부진",
-      "summary": "글로벌 빅테크 기업 중 애플과 아마존은 선전한 반면, 엔비디아는 규제 강화와 우회 수출 의혹 등으로 연간 부진한 성적을 기록했습니다. 클라우드 및 AI 사업은 고성장했으나 막대한 인프라 투자비의 빠른 수익화가 과제로 부상했습니다.",
-      "impact_tag": "반도체",
-      "source_title": "빅테크 한해 성적은?…애플·아마존 선전, 엔비디아 '최악'",
-      "url": "https://n.news.naver.com/mnews/article/422/0000941772?sid=104",
-      "press": "yonhapnewstv.co.kr",
-      "published_at": "2027-01-01T08:57:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "코스피 재반등 관건은 외국인 수급 회복과 AI 수익화",
-      "summary": "국내 증시의 재반등을 위해 외국인 자금의 유입과 AI 산업의 변화가 핵심 변수로 꼽힙니다. 유가증권시장에서 개인과 기관이 순매수한 반면 외국인은 대규모 순매도를 기록해 향후 수급 개선 여부가 관전 포인트입니다.",
+      "headline": "외국인 코스피 이탈 속도 둔화… 새해 순매수 재개 시점 촉각",
+      "summary": "국내 증시에서 외국인 투자자의 대규모 이탈 속도가 다소 둔화되며 수급 개선 조짐을 보이고 있다. 다만 증권가에서는 연방준비제도의 금리 인상 사이클이 마무리되는 2분기 이후에나 본격적인 외국인 순매수 재개가 가능할 것이라는 분석이 나온다.",
       "impact_tag": "수급",
-      "source_title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시 , AI 수익화·...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10286",
-      "press": "moneystorm.kr",
-      "published_at": "2027-01-01T10:53:00+09:00",
-      "session": "장중"
+      "source_title": "‘232조 셀코리아’ 외국인 , 증시 이탈 속도 둔화…새해엔 돌아올까",
+      "url": "https://n.news.naver.com/mnews/article/081/0003714213?sid=101",
+      "press": "seoul.co.kr",
+      "published_at": "2027-01-01T16:35:00+09:00",
+      "session": "본장"
     },
     {
-      "headline": "테슬라 뉴욕증시 약세 속 이틀 연속 상승하며 마감",
-      "summary": "뉴욕증시 전반의 약세 흐름과 3대 지수의 동반 하락 속에서도 테슬라는 이틀 연속 상승세를 기록하며 선방했습니다. 다만 대다수 기술주와 네오클라우드 관련주는 동반 약세를 보이며 혼조세를 나타냈습니다.",
+      "headline": "빅테크 명암 엇갈려… 애플·아마존 선전 vs 엔비디아 급락",
+      "summary": "2026년 빅테크 성적표는 애플과 아마존이 선전한 반면, 엔비디아는 규제 강화와 우회 수출 의혹 등으로 연간 27.7% 급락하며 부진했다. 마이크로소프트와 메타 등은 AI 고성장을 기록했으나 막대한 인프라 투자비의 빠른 수익화가 과제로 떠올랐다.",
+      "impact_tag": "반도체",
+      "source_title": "[ 뉴욕증시 ] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=647467",
+      "press": "seoulfn.com",
+      "published_at": "2027-01-01T08:23:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "AMD·마이크론 등 AI 반도체주, 연말 차익실현에 약세 마감",
+      "summary": "AI 데이터센터 수요 기대감에도 불구하고 인프라 투자 수익률 논란과 미 국채금리 상승 여파로 주요 반도체주들이 약세를 기록했다. AMD와 마이크론 등은 연말 거래에서 차익실현 매물이 출회되며 하락세로 한 해를 마무리했다.",
       "impact_tag": "특징주",
-      "source_title": "테슬라, 뉴욕 증시 약세에도 이틀 연속 상승…389.99달러 마감",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=856681",
+      "source_title": "AMD, 466.37달러로 연말 거래 마감… AI 반도체 성장 기대 속 3거래일 연속...",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=856682",
       "press": "jemin.com",
-      "published_at": "2027-01-01T08:38:00+09:00",
+      "published_at": "2027-01-01T08:40:00+09:00",
       "session": "장전"
     }
   ],
@@ -1876,7 +1876,23 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "regular_close": [],
+    "regular_close": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "seoul.co.kr",
+        "title": "‘232조 셀코리아’ 외국인 , 증시 이탈 속도 둔화…새해엔 돌아올까",
+        "description": "아직 본격적인 순매수 전환을 기대하긴 이르지만, 증권가에서는 외국인 수급 개선이 코스피 반등의... 전망”이라며 “ 국내 증시 에서 외국인 순매수는 연준의 기준금리 인상 사이클이 종료되는 2분기 이후...",
+        "url": "https://n.news.naver.com/mnews/article/081/0003714213?sid=101",
+        "original_url": "https://www.seoul.co.kr/news/economy/finance/2027/01/01/20270101500145?wlog_tag3=naver",
+        "published_at": "2027-01-01T16:35:00+09:00",
+        "id": "url:64d05228987e4d7e82e9",
+        "stage": "regular_close",
+        "stage_badge": "본장",
+        "ai_summary": "외국인 투자자의 국내 증시 이탈 속도가 둔화되며 수급 개선 조짐을 보이고 있다. 다만 본격적인 순매수 전환을 기대하기는 아직 이르다는 분석이다. 증권가에서는 연방준비제도의 기준금리 인상 사이클이 종료되는 2분기 이후에나 국내 증시에서 외국인 순매수가 재개될 것이라는 전망이 나온다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "after_market_diff": [],
     "final_diff": []
   },
