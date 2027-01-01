@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T11:02:51+09:00",
+  "updated_at": "2027-01-01T11:32:59+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
       "updated_at": "2027-01-01T08:53:52+09:00"
     },
     "midday": {
-      "completed": false,
-      "updated_at": null
+      "completed": true,
+      "updated_at": "2027-01-01T11:31:03+09:00"
     },
     "regular_close": {
       "completed": false,
@@ -137,9 +137,9 @@
         "symbol": "KRW=X",
         "market": "FX",
         "unit": "원",
-        "close": 1330.31,
-        "change": -0.24,
-        "change_pct": -0.02,
+        "close": 1333.61,
+        "change": 3.06,
+        "change_pct": 0.23,
         "trade_date": "2026-12-31"
       },
       {
@@ -176,7 +176,7 @@
         "trade_date": ""
       }
     ],
-    "updated_at": "2027-01-01T08:53:56+09:00"
+    "updated_at": "2027-01-01T11:31:06+09:00"
   },
   "us_stocks": {
     "captured_at": "2027-01-01T08:53:56+09:00",
@@ -471,53 +471,53 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 지정학 악재·금리 급등에 나흘 연속 하락하며 연말 마감",
-      "summary": "미국 뉴욕증시 3대 지수가 이란 관련 지정학적 리스크, 관세 부담, 국채금리 급등 등 겹악재로 나흘 연속 하락 마감했습니다. 산타 랠리 없이 한 해 거래를 마친 가운데 S&P500지수는 0.90%, 나스닥지수는 0.96% 하락했습니다. 시장은 연준의 추가 금리 인상 가능성과 물가 상승 우려를 반영하며 불안한 연말 흐름을 나타냈습니다.",
+      "headline": "뉴욕증시, 4거래일 연속 하락하며 산타랠리 없이 폐장",
+      "summary": "2026년 마지막 거래일 뉴욕증시 주요 지수가 이란 지정학적 리스크와 국채금리 급등 등 삼중고 속에 나흘 연속 하락 마감했다. S&P500은 0.90%, 나스닥은 0.96% 하락하며 산타 랠리 없이 우울한 한 해를 마무리했으며, 새해 국내 증시에도 부담으로 작용할 전망이다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , 새해 앞두고 나흘 연속 하락… 유가·금리 급등",
-      "url": "https://n.news.naver.com/mnews/article/366/0001215224?sid=101",
-      "press": "biz.chosun.com",
-      "published_at": "2027-01-01T08:02:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "달러 가치 11년 만에 최고치 기록…원화는 반도체 호황 속 상대적 선방",
-      "summary": "연준의 긴축 기조 유지와 금리 인상 영향으로 미 달러 가치가 11년 만에 최고 수준을 기록했습니다. 유로화와 엔화가 약세를 보인 반면, 한국 원화는 반도체 호황과 한국은행의 금리 정책 대응에 힘입어 상대적인 강세와 방어력을 나타냈습니다. 12월 FOMC 의사록에서도 매파적 기조가 재확인되며 강달러 흐름이 지속되고 있습니다.",
-      "impact_tag": "거시경제",
-      "source_title": "달러 2015년 이후 최대 강세...유로·엔 밀릴 때 원화는 반도체 호황에 ...",
-      "url": "https://n.news.naver.com/mnews/article/023/0004018724?sid=101",
-      "press": "chosun.com",
-      "published_at": "2027-01-01T09:13:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "2026년 빅테크 성적표 엇갈림…애플·아마존 선전 속 엔비디아 연간 급락",
-      "summary": "2026년 미국 빅테크 기업들의 성적표가 엇갈린 가운데 애플과 아마존은 선전한 반면, 엔비디아는 규제 강화와 스캔들 여파로 연간 27.7% 급락했습니다. 마이크로소프트, 메타, 알파벳 등은 클라우드 및 AI 사업에서 고성장을 이어갔으나 막대한 인프라 투자 비용의 빠른 수익 전환이 주요 과제로 부각되었습니다.",
-      "impact_tag": "반도체",
-      "source_title": "빅테크 한해 성적은?…애플·아마존 선전, 엔비디아 '최악'",
-      "url": "https://n.news.naver.com/mnews/article/422/0000941772?sid=104",
+      "source_title": "뉴욕 증시 , 나흘 연속 하락…'산타' 없이 마무리",
+      "url": "https://n.news.naver.com/mnews/article/422/0000941828?sid=101",
       "press": "yonhapnewstv.co.kr",
-      "published_at": "2027-01-01T08:57:00+09:00",
+      "published_at": "2027-01-01T10:47:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "모더나, 연간 764% 폭등 기록하며 미국 증시 연간 상승률 1위 등극",
-      "summary": "모더나가 연간 764% 폭등하며 2026년 미국 증시 상승률 정상에 올랐습니다. 연말 마지막 거래일에는 전일 대비 1.87% 하락한 255.01달러로 마감했으나, 장중 강한 변동성을 보이며 바이오 섹터 내 독보적인 연간 수익률을 기록해 투자자들의 이목을 집중시켰습니다.",
-      "impact_tag": "특징주",
-      "source_title": "모더나, 연간 764% 상승하며 미국 증시 정상 등극…255.01달러로 장 마감",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=856688",
-      "press": "jemin.com",
-      "published_at": "2027-01-01T08:56:00+09:00",
+      "headline": "빅테크 명암 엇갈려…애플 선전 vs 엔비디아 급락",
+      "summary": "연말 뉴욕증시에서 애플과 아마존 등은 선전했으나, AI 대장주 엔비디아는 규제 강화와 우회 수출 의혹 등으로 연간 27.7% 급락하며 부진한 성적표를 받았다. 마이크로소프트와 메타 등도 고성장을 기록했으나 막대한 인프라 투자비의 빠른 수익화가 주요 과제로 부각됐다.",
+      "impact_tag": "반도체",
+      "source_title": "[ 뉴욕증시 ] 유가 급등·구리 관세에 나흘째 하락···연간 애플 24%↑·...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=647467",
+      "press": "seoulfn.com",
+      "published_at": "2027-01-01T08:23:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "월가 투자 자금, AI 반도체 및 데이터센터 집중…엔비디아·마이크론 쏠림",
-      "summary": "월가 투자자들의 자금이 AI 산업 핵심 인프라인 반도체와 데이터센터 관련 종목으로 집중되고 있습니다. 거래대금 상위권에서 엔비디아와 마이크론 테크놀로지에만 369억 달러가 쏠렸으며 브로드컴, AMD, TSMC 등 주요 반도체 기업들에 대한 높은 수급 관심이 이어졌습니다.",
+      "headline": "달러 가치 11년래 최고치…원화는 상대적 강세 방어",
+      "summary": "2026년 달러 가치가 11년 만에 최고 수준을 기록한 가운데 연준의 긴축 기조가 지속되었다. 유로와 엔화가 큰 폭의 약세를 보인 반면, 원화는 반도체 호황과 당국 요인 등에 힘입어 상대적으로 견조한 방어력을 나타냈다.",
+      "impact_tag": "거시경제",
+      "source_title": "2026년 달러가치 11년 만에 최고 수준…원화는 이례적 강세",
+      "url": "https://www.news2day.co.kr/article/20270101500022",
+      "press": "news2day.co.kr",
+      "published_at": "2027-01-01T10:50:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "코스피 재반등 관건은 외국인 수급 회복과 AI 수익화",
+      "summary": "국내 증시의 반등을 위해 외국인 자금의 대규모 유입 재개와 AI 산업의 실질적인 수익화 여부가 핵심 변수로 떠올랐다. 유가증권시장에서 개인과 기관 중심의 매수세가 이어졌으나, 외국인 수급 개선이 지수 상방을 결정할 관전 포인트다.",
       "impact_tag": "수급",
-      "source_title": "엔비디아·마이크론에 369억달러 몰렸다…월가 돈의 방향은 AI 반도체",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519839",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2027-01-01T07:56:00+09:00",
+      "source_title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시 , AI 수익화·...",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10286",
+      "press": "moneystorm.kr",
+      "published_at": "2027-01-01T10:53:00+09:00",
+      "session": "장중"
+    },
+    {
+      "headline": "서학개미 인기 3배 레버리지 SOXL 등 반도체주 약세",
+      "summary": "뉴욕증시 약세와 필라델피아 반도체 지수 하락의 여파로 서학개미 순매수 상위 종목인 SOXL이 이틀 연속 4%대 급락세를 기록했다. AI 인프라 투자수익률 논란과 국채금리 상승 압력이 기술주 전반의 투자심리를 위축시켰다.",
+      "impact_tag": "특징주",
+      "source_title": "[오전판] SOXL 주가 이틀째 4%대 급락…미장 4연패 마감",
+      "url": "http://coinreaders.com/282390",
+      "press": "coinreaders.com",
+      "published_at": "2027-01-01T09:02:00+09:00",
       "session": "장전"
     }
   ],
@@ -1769,7 +1769,113 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "midday": [],
+    "midday": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "moneystorm.kr",
+        "title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시 , AI 수익화·...",
+        "description": "자금이 국내 증시 로 돌아올 가능성이 거론된다. 올해 증시 의 핵심 변수는 외국인 수급 에 더해 AI 산업의... 같은 기간 개인과 기관 은 유가증권시장에서 각각 88조2032억원, 54조4853억원을 순매수했다. 외국인 의 대규모...",
+        "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10286",
+        "original_url": "https://www.moneystorm.kr/news/articleView.html?idxno=10286",
+        "published_at": "2027-01-01T10:53:00+09:00",
+        "id": "url:f10cfd38eae0fcff9345",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시의 재반등을 위해서는 외국인 자금 유입과 AI 산업의 변화가 핵심 변수로 꼽힙니다. 유가증권시장에서 개인과 기관이 각각 88조2032억원, 54조4853억원을 순매수한 반면 외국인은 대규모 순매도를 기록했습니다. 올해 증시는 외국인 수급 회복 및 AI 수익화 여부가 주요 관전 포인트입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "busan.com",
+        "title": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
+        "description": "반면 개인과 기관 은 유가증권시장에서 각각 88조 2032억 원, 54조 4853억 원을 순매수했다. 외국인 의 대규모... 증권가에서는 외국인 의 매도세 둔화가 국내 증시 의 수급 개선으로 이어질 가능성에 주목하고 있다. 다만...",
+        "url": "https://n.news.naver.com/mnews/article/082/0001414490?sid=101",
+        "original_url": "https://www.busan.com/view/busan/view.php?code=2027010109355560541",
+        "published_at": "2027-01-01T09:36:00+09:00",
+        "id": "url:20456dc2f8a02c3e8db2",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "유가증권시장에서 개인과 기관이 각각 88조2032억원, 54조4853억원을 순매수하며 시장을 지지했습니다. 최근 외국인의 매도세가 둔화되면서 국내 증시 수급 개선 가능성에 시장의 관심이 쏠리고 있습니다. 외국인 투심 회복 및 자금 유입 여부가 향후 코스피 향방을 결정할 것으로 전망됩니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "dailian.co.kr",
+        "title": "2026년 뒤흔든 ' 증시 파탄'…국민의힘, 새해엔 특검·국조 관철할 수 있...",
+        "description": "지난해 외국인 의 코스피 순매도 규모는 262조6000억원으로 전년(9조원)의 29배에 달했다. 반면 개인은 126조3000억원, 기타법인과 기관 은 각각 90조원, 46조4000억원을 순매수했다. 정점식 국민의힘 원내대표가 지난해 증시 ...",
+        "url": "https://n.news.naver.com/mnews/article/119/0003173116?sid=100",
+        "original_url": "https://www.dailian.co.kr/news/view/1734601/?sc=Naver",
+        "published_at": "2027-01-01T08:40:00+09:00",
+        "id": "url:2653bf211ae6b43d433c",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "지난해 외국인의 코스피 순매도 규모는 262조6000억원으로 전년(9조원)의 29배에 달하며 증시 변동성을 키웠습니다. 같은 기간 개인은 126조3000억원, 기타법인은 90조원, 기관은 46조4000억원을 순매수했습니다. 국민의힘은 이러한 증시 상황 속에서 새해 특검과 국정조사 관철을 추진하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "pinpointnews.co.kr",
+        "title": "미국 사이버보안 ETF 6개월 64% 상승…안랩·지니언스도 기회 잡나",
+        "description": "증시 에서 외국인 투자심리와 업종별 자금 이동을 가늠하는 참고 자료가 될 수 있다. 다만 미국 ETF의 수익률이 국내 종목의 주가를 그대로 결정하는 것은 아니다. 국내 기업의 실적과 수주, 환율, 외국인 수급 이...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519838",
+        "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519838",
+        "published_at": "2027-01-01T07:48:00+09:00",
+        "id": "url:b71251eb7a122bfa1811",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 사이버보안 ETF가 6개월간 64% 상승하며 글로벌 외국인 투자심리와 자금 이동의 참고 지표로 주목받고 있습니다. 안랩과 지니언스 등 국내 보안 관련 종목도 수주, 실적, 환율 및 외국인 수급에 따라 기회를 모색할 수 있습니다. 다만 미국 ETF의 성과가 국내 종목 주가를 그대로 결정짓는 것은 아닙니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.mtn.co.kr",
+        "title": "232조 매물폭탄 던진 외국인 , 새해엔 돌아오나",
+        "description": "외국인 수급 이 개선될 수 있을지 관심이 쏠린다.1일 한국거래소에 따르면 지난해 외국인 은 국내증시 에서... 나온다. 외국인 이 팔고 나간 물량은 개인(88조1350억원)과 기관 (54조6390억원)이 나눠 받았다. 특히...",
+        "url": "https://news.mtn.co.kr/article/2026123015221096601",
+        "original_url": "https://news.mtn.co.kr/article/2026123015221096601",
+        "published_at": "2027-01-01T06:02:00+09:00",
+        "id": "url:b1ce54037f89e26883d2",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "지난해 국내 증시에서 232조원의 매물 폭탄을 던진 외국인의 수급 개선 여부에 관심이 쏠리고 있습니다. 외국인이 매도한 물량은 개인(88조1350억원)과 기관(54조6390억원)이 나누어 받아냈습니다. 새해 외국인 자금이 돌아올지가 국내 증시 흐름의 핵심 변수로 작동할 전망입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ziksir.com",
+        "title": "[직썰 2027 전망] AI·반도체 독주 끝날까…K 증시 , '실적 확산'이 가른다",
+        "description": "상향되고 기관 투자자 비중이 낮으면서 개인 순매수가 유입되는 종목에 주목해야 한다\"고 분석했다. ◇금리·환율· 외국인 …대외 변수가 방향 좌우 수출 기업과 외국인 비중이 큰 국내 증시 는 글로벌 금융시장 변화에...",
+        "url": "https://www.ziksir.com/news/articleView.html?idxno=158623",
+        "original_url": "https://www.ziksir.com/news/articleView.html?idxno=158623",
+        "published_at": "2027-01-01T06:00:00+09:00",
+        "id": "url:ee7280c44671e7d27dbb",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시는 실적 상향 기대감 속에 기관 비중이 낮고 개인 순매수가 들어오는 종목에 주목할 필요가 있습니다. 또한 금리, 환율, 외국인 수급 등 대외 변수가 증시 전반의 방향성을 결정짓는 요소로 꼽힙니다. 수출 기업과 외국인 비중이 큰 시장 특성상 글로벌 금융시장 변화에 민감하게 반응할 것으로 보입니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "kalkine.com",
+        "title": "StoneCo (NASDAQ:STNE) Stock Slips Premarket as Stock Futures Point Lower - kalkine.com",
+        "description": "StoneCo (NASDAQ:STNE) Stock Slips Premarket as Stock Futures Point Lower kalkine.com",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaEUzcGVKeHFoblpaQW1TMUloa1JPVS1wU0hodjlERU1kTUtGVnpJWFZPR3B5UkdLLWctdVZjSEItNERYQS1qNF9fUjVBekhHbzA0aEwzOXFscXlYbkdhTlozN0dMRkpaQ0pKQjBTV1ZndjYyTjBlcmJOWURmX1VyZnB2VUZtMDQ3M3dmd0Vqcml2VVVOU0NkRDRrWnZJcElyemZTZVpQSQ?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaEUzcGVKeHFoblpaQW1TMUloa1JPVS1wU0hodjlERU1kTUtGVnpJWFZPR3B5UkdLLWctdVZjSEItNERYQS1qNF9fUjVBekhHbzA0aEwzOXFscXlYbkdhTlozN0dMRkpaQ0pKQjBTV1ZndjYyTjBlcmJOWURmX1VyZnB2VUZtMDQ3M3dmd0Vqcml2VVVOU0NkRDRrWnZJcElyemZTZVpQSQ?oc=5",
+        "published_at": "2026-12-31T23:40:00+09:00",
+        "id": "url:d86e65af01675b9fc2e7",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 주가지수 선물의 약세 영향으로 스톤코(NASDAQ:STNE) 주가가 개장 전 거래에서 하락세를 나타냈습니다. 지수 선물 하락이 투자심리에 부담을 주면서 주가 약세를 유발한 것으로 분석됩니다. 개별 종목 투자 시 미 증시 선물 및 대외 금융 환경 동향을 지속적으로 파악해야 합니다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "regular_close": [],
     "after_market_diff": [],
     "final_diff": []
