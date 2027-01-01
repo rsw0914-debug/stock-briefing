@@ -1,10 +1,10 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T08:33:46+09:00",
+  "updated_at": "2027-01-01T08:59:56+09:00",
   "stages": {
     "pre_market": {
       "completed": true,
-      "updated_at": "2027-01-01T08:30:55+09:00"
+      "updated_at": "2027-01-01T08:53:52+09:00"
     },
     "midday": {
       "completed": false,
@@ -38,7 +38,7 @@
       "change_pct": -1.33,
       "regular_close": 785.45,
       "observed_at": "2026-12-31T06:00:01+09:00",
-      "captured_at": "2027-01-01T08:30:58+09:00",
+      "captured_at": "2027-01-01T08:53:56+09:00",
       "source": "hangon",
       "url": "https://hangon.co.kr/kospi-night-futures"
     },
@@ -176,10 +176,10 @@
         "trade_date": ""
       }
     ],
-    "updated_at": "2027-01-01T08:30:59+09:00"
+    "updated_at": "2027-01-01T08:53:56+09:00"
   },
   "us_stocks": {
-    "captured_at": "2027-01-01T08:30:59+09:00",
+    "captured_at": "2027-01-01T08:53:56+09:00",
     "m8": [
       {
         "symbol": "AAPL",
@@ -189,7 +189,18 @@
         "change_pct": -0.78,
         "trade_date": "2026-12-31",
         "url": "https://finance.yahoo.com/quote/AAPL",
-        "news": []
+        "news": [
+          {
+            "title": "美 증시 1년 성적표는?… 애플 ·아마존 선전, 엔비디아 최악",
+            "url": "https://n.news.naver.com/mnews/article/374/0000552424?sid=101",
+            "source": "biz.sbs.co.kr"
+          },
+          {
+            "title": "빅테크 한해 성적… 애플 ·아마존 선전, 엔비디아 최악",
+            "url": "https://n.news.naver.com/mnews/article/001/0016531062?sid=101",
+            "source": "yna.co.kr"
+          }
+        ]
       },
       {
         "symbol": "MSFT",
@@ -199,7 +210,18 @@
         "change_pct": -1.05,
         "trade_date": "2026-12-31",
         "url": "https://finance.yahoo.com/quote/MSFT",
-        "news": []
+        "news": [
+          {
+            "title": "How Far Could Microsoft Stock Fall Next Year? - Trefis",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTGJud3JWRGVfU0ZvenQwWnh0dUREMFlTWmoxOHFKZVMyaEtlQUJnMUhyelNzdm5IRWFWNnJ1ejdZZGtMRk40LW5kTmI5c2x5Zmhmazl4TW41NUhaa1lIRThnVk5wMlBRY1pSa3BwQTNCRlhLX0RmOFMycGJwWHFub2J1VVBlWjN2SzV6S25pZHJzYk41UmJZUHNCVmZlOE1adUZLSzVvSGw?oc=5",
+            "source": "Trefis"
+          },
+          {
+            "title": "Microsoft Is A Fortress Worth Owning (NASDAQ:MSFT) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Dc0NGek15UFVLNnFkSVJMLWlLUTM2ck4waGpzVFVCR1ktZ0gwQTRZZlhCMUVfbFg5Vkl2TzZ6YUhJSDhnZTZOUEhjWUVOZVFKX3JJNHluMEVHU0RsTENLX051UDc4U3dKelhNSHY4Q2RKbWFpVXZUTnBVekE?oc=5",
+            "source": "Seeking Alpha"
+          }
+        ]
       },
       {
         "symbol": "NVDA",
@@ -246,7 +268,18 @@
         "change_pct": -0.28,
         "trade_date": "2026-12-31",
         "url": "https://finance.yahoo.com/quote/GOOGL",
-        "news": []
+        "news": [
+          {
+            "title": "Alphabet (GOOGL), What Is Behind The Fresh Attention On The Stock? - Simply Wall St",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhNY05hdlFRem42MlJHRWhIYkJYbnBUVGF6MXZPRzJYa0RDTDNkSVlVdDJhVU5vN3BzSS1UeVlCVnM0cFB3dHBjc2luMXBYdlpmNEhUMmZyWHVfSVQza0FrRXE2YXlIRk5xcy1yc2szZHlacW80Qy1LZTVhamtoRXlNOEp0X1ZmR2RWRlNWbXVkd0xrV2VIanRHYWMyRlM5NW8tUEl1MXc3YUxYWEo2eGZQTDRlaEtsaDJQMjZjeTJMcVHSAcgBQVVfeXFMTWlpMTVnbkpKRnZrTXBHZGEtNmN0WDl1OE9XV0tDNTAxWjdSX1NkeHQ3Zldjd0IyR29ka2YybEw3WXZ2Mm95aUNmMUdlTldtRTdaanQyeW5xUDdiYXVPcURyc1Y0TWx0dVg3YkdNak5qLVpfRU11Vnk3YXd2dnlEVkRhQzBtMkNNNGt2eVFGWkc4bWlVV1JaMUgxaFdSRDhTQWF0VFBybGNZcG92Qkh1Rmg2NGstOWhrRm0wS0pOa3ExdFFwdGNLRXM?oc=5",
+            "source": "Simply Wall St"
+          },
+          {
+            "title": "Alphabet (GOOGL) CDS Costs Hit Record Highs - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlZJVU84M1dmTTNaaUJBWUwyNFlobUhXN09oVGt5RU1rc0J5TDZleDlkY0NkZ01jd19ZbHp0WG1PaUloSi1fMi1KV0hObmFzV1N6ekt6UURlU1dXOXN4WVY2M25MOXdwTE16SlM3V1BzQUhYZW91d1NQenA5UEQxVmNlQ05SMHp1UWRjWUhHdlpjQ3Q3Q0ZCaA?oc=5",
+            "source": "Yahoo Finance"
+          }
+        ]
       },
       {
         "symbol": "META",
@@ -256,7 +289,13 @@
         "change_pct": -0.29,
         "trade_date": "2026-12-31",
         "url": "https://finance.yahoo.com/quote/META",
-        "news": []
+        "news": [
+          {
+            "title": "메타 , 703.13달러로 연말 장세 종료…AI 투자 확대 속 나흘째 하락",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=856685",
+            "source": "jemin.com"
+          }
+        ]
       },
       {
         "symbol": "TSLA",
@@ -266,7 +305,13 @@
         "change_pct": 0.63,
         "trade_date": "2026-12-31",
         "url": "https://finance.yahoo.com/quote/TSLA",
-        "news": []
+        "news": [
+          {
+            "title": "테슬라 , 뉴욕증시 약세에도 이틀 연속 상승…389.99달러 마감",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=856681",
+            "source": "jemin.com"
+          }
+        ]
       },
       {
         "symbol": "AVGO",
@@ -315,7 +360,18 @@
         "change_pct": -0.67,
         "trade_date": "2026-12-31",
         "url": "https://finance.yahoo.com/quote/TSM",
-        "news": []
+        "news": [
+          {
+            "title": "China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmdPaUZza0Q5UTI1MV90bU5DaXhxV1lVcnpUZ3EybHpwblcyMGxjQjJJMzZ0M1NvZ0owaHMtZTVkVkVCRHFaNkVpUjd5UEZjUmprME5USmVmaTZnaVNkYnRFZ3k2V2lYV0NvUmNvTTlMV0FxNk9fWmRMSjJvbmRqWjRTczd1ZndjbXJvTTJR?oc=5",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "TSMC: Beware The Cracks In Taiwan’s Silicon Shield (NYSE:TSM) - Seeking Alpha",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3Rsa2taazhRS3duWkdqNzlNV0c0QUdYZlRBSnE5cVBYem9aMU9hVGgwT25OVzVCVTNCclM3R0dBelVtSUxFN1BWeWNxT19lWmtJb3VHUjRnRzk0OVJaYmt5bHYwUUpUckhIX3JXQm1vSmkzbjRrZGM1Rkw3LWMydG44WFJiU1VMdWt0UEZsTncySUk?oc=5",
+            "source": "Seeking Alpha"
+          }
+        ]
       },
       {
         "symbol": "AMD",
@@ -325,7 +381,13 @@
         "change_pct": -1.41,
         "trade_date": "2026-12-31",
         "url": "https://finance.yahoo.com/quote/AMD",
-        "news": []
+        "news": [
+          {
+            "title": "AMD , 466.37달러로 연말 거래 마감…AI 반도체 성장 기대 속 3거래일 연속...",
+            "url": "https://www.jemin.com/news/articleView.html?idxno=856682",
+            "source": "jemin.com"
+          }
+        ]
       },
       {
         "symbol": "ASML",
@@ -409,28 +471,28 @@
   },
   "key_news": [
     {
-      "headline": "연말 뉴욕증시 삼중 악재에 나흘 연속 하락…지정학적 불안·금리 부담 가중",
-      "summary": "이란 관련 지정학적 리스크와 구리 관세 우려, 국채 금리 급등 등 복합 악재로 뉴욕증시 3대 지수가 4거래일 연속 하락하며 연말을 마무리했습니다. 기술주와 주요 반도체주를 중심으로 매도 압력이 커지면서 나스닥 지수는 0.96% 내린 2만4493.17로 장을 마감했습니다.",
+      "headline": "뉴욕증시, 이란·관세·금리 삼중 악재에 산타랠리 없이 나흘 연속 하락",
+      "summary": "미국의 이란 관련 지정학적 리스크와 구리 관세 부과, 국채금리 급등이 복합적으로 작용하며 뉴욕증시 3대 지수가 나흘 연속 하락 마감했습니다. S&P500과 나스닥 지수가 내림세를 보이며 연말 장세를 마친 가운데, 유가 급등에 따른 인플레이션 재발 우려가 투자 심리를 크게 위축시켰습니다.",
       "impact_tag": "미국증시",
-      "source_title": "산타 없이 끝난 올해 뉴욕 증시 …나흘연속 하락(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016530966?sid=104",
-      "press": "yna.co.kr",
-      "published_at": "2027-01-01T07:29:00+09:00",
+      "source_title": "‘산타랠리’ 대신 이란·관세·금리 ‘삼중 악재’…뉴욕 증시 , 우울한...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002744142?sid=101",
+      "press": "biz.heraldcorp.com",
+      "published_at": "2027-01-01T08:25:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "AI 반도체 옥석 가리기 본격화…종목별 주가 차별화 및 반도체지수 약세",
-      "summary": "AI 투자 지속 가능성에 대한 검증이 본격화되며 엔비디아가 연간 27% 하락한 반면 마이크론은 138% 급등하는 등 종목 간 주가 차별화가 진행됐습니다. 유가 및 국채 금리 급등까지 더해지면서 필라델피아 반도체 지수는 1.6% 내린 9,339.9로 장을 마감해 약세를 보였습니다.",
+      "headline": "빅테크 연간 성적표 명암…애플·아마존 선전 속 엔비디아 수익화 과제 부상",
+      "summary": "빅테크 기업 중 애플과 아마존이 상대적으로 선전한 반면 엔비디아는 연간 약세를 보이며 부진한 성적표를 남겼습니다. 마이크로소프트, 메타 등 주요 기업의 클라우드와 AI 사업 고성장세에도 불구하고 막대한 인프라 투자를 빠르게 수익화해야 하는 과제가 시장의 핵심 변수로 떠올랐습니다.",
       "impact_tag": "반도체",
-      "source_title": "엔비디아 27% 하락·마이크론 138% 급등… AI 반도체 승자 갈렸다",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519830",
-      "press": "pinpointnews.co.kr",
-      "published_at": "2027-01-01T07:16:00+09:00",
+      "source_title": "美 증시 1년 성적표는?…애플·아마존 선전, 엔비디아 최악",
+      "url": "https://n.news.naver.com/mnews/article/374/0000552424?sid=101",
+      "press": "biz.sbs.co.kr",
+      "published_at": "2027-01-01T08:52:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "미 긴축 기조 속 글로벌 달러 강세 지속…원·달러 환율 향방에 주목",
-      "summary": "미 연준의 통화 긴축 기조 유지가 확인되며 달러 인덱스가 107선에 안착하는 등 글로벌 달러 강세 흐름이 지속됐습니다. 원/달러 환율은 연말 1,325.9원으로 마감해 상대적 원화 강세를 나타냈으나, 1월 FOMC 금리 결정을 앞두고 환율 변동성 위험은 여전히 이어지고 있습니다.",
+      "headline": "글로벌 달러 11년 만에 최대 강세…원/달러 환율 1,325.9원 선방 마감",
+      "summary": "미 연준의 매파적 금리 기조 속에 글로벌 달러화가 11년 만의 최대 강세를 기록했으나, 원/달러 환율은 연말 1,325.9원으로 내리며 원화 가치가 상대적으로 선방했습니다. 다만 연준의 추가 금리 인상 가능성과 미 당국의 규제 리스크가 향후 환율 및 수급의 주요 변수로 작용할 전망입니다.",
       "impact_tag": "거시경제",
       "source_title": "달러 11년만의 최대 강세…유로·엔 약세 속 원화는 반등",
       "url": "https://n.news.naver.com/mnews/article/001/0016530961?sid=101",
@@ -439,23 +501,23 @@
       "session": "장전"
     },
     {
-      "headline": "연준 금리 경로·반도체 수출통제 변수…2027년 국내외 증시 향방 갈림길",
-      "summary": "미 연준의 금리 정책과 미 당국의 반도체 수출통제 조치가 국내외 증시 향방을 가를 주요 변수로 떠올랐습니다. AI 투자 지출 둔화 가능성과 연준의 통화 정책 행보가 환율 및 외국인 수급과 연동되면서 증시 밸류에이션과 기업 실적에 직접적인 영향을 줄 것으로 전망됩니다.",
+      "headline": "미 연준 매파 기조 지속에 국채 금리 급등…장기채 투자 서학개미 손실 확대",
+      "summary": "FOMC 의사록에서 연준 위원 다수가 추가 금리 인상을 고려함에 따라 미 국채 금리가 급등하고 국채 가격 하락세가 이어지고 있습니다. 증시 피난처로 미국 장기국채 ETF를 매수한 국내 서학개미들의 평가 손실 심화 우려와 환율 변동성 위험이 시장에 압박을 가하고 있습니다.",
       "impact_tag": "정책",
-      "source_title": "2027 코스피 전망 4300~9000… 연준 금리 ·반도체 수출통제가 변수",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570",
-      "press": "newsclaim.co.kr",
-      "published_at": "2027-01-01T07:44:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "미 연준 추가 금리 인상 우려에 미 국채 가격 6년째 하락…서학개미 손실 심화",
-      "summary": "FOMC 의사록에서 미 연준의 추가 금리 인상 가능성이 확인됨에 따라 미국 국채 가격이 6년째 하락세를 이어가고 있습니다. 안전자산 피신처로 미 장기국채 ETF를 매입했던 서학개미들의 평가손실이 심화되는 가운데, 금리 하락 폭 제한 우려가 투자 심리를 압박하고 있습니다.",
-      "impact_tag": "수급",
       "source_title": "주식 무서워 美국채 샀는데…6년째 가격 하락에 억장 무너지는 서학개미...",
       "url": "https://n.news.naver.com/mnews/article/016/0002744124?sid=104",
       "press": "biz.heraldcorp.com",
       "published_at": "2027-01-01T07:00:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "유가·금리 급등에 메모리 불확실성 겹쳐…국내 반도체 대장주 하방 압력",
+      "summary": "국제유가 급등과 미국 국채금리 상승 악재 속에 메모리 반도체 불확실성이 더해지며 국내 증시에 대한 경계감이 높아졌습니다. 미 증시의 나흘 연속 하락과 필라델피아 반도체 지수의 약세가 이어짐에 따라 삼성전자와 SK하이닉스 등 국내 주요 기술주의 주가 하방 압력이 늘어나는 양상입니다.",
+      "impact_tag": "수급",
+      "source_title": "한국 증시 전망, 코스피 5000선 위협받나…삼성전자·SK하이닉스에 겹친...",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315749",
+      "press": "topstarnews.net",
+      "published_at": "2027-01-01T07:48:00+09:00",
       "session": "장전"
     }
   ],
@@ -1075,6 +1137,216 @@
         "stage_badge": "장전",
         "ai_summary": "연말을 앞두고 국제유가가 급등하면서 글로벌 주식과 채권 시장 모두에 하락 압력으로 작용하고 있습니다. 에너지 가격 상승에 따른 인플레이션 우려가 금융시장 전반의 하강 요인으로 꼽힙니다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "biz.sbs.co.kr",
+        "title": "美 증시 1년 성적표는?…애플·아마존 선전, 엔비디아 최악",
+        "description": "마이크로소프트와 메타, 알파벳 역시 클라우드와 AI 사업의 고성장에도 막대한 인프라 투자비를 얼마나 빠르게 수익으로 전환할 수 있을지가 주요 과제로 부상했습니다. 31일 뉴욕증시 에서도 M7 종목들은 테슬라(0.63...",
+        "url": "https://n.news.naver.com/mnews/article/374/0000552424?sid=101",
+        "original_url": "https://biz.sbs.co.kr/article_hub/20000356215?division=NAVER",
+        "published_at": "2027-01-01T08:52:00+09:00",
+        "id": "url:6637bd660553b5bda72a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 증시에서 애플과 아마존은 선전한 반면 엔비디아는 부진한 성적표를 받았습니다. 마이크로소프트, 메타, 알파벳 등은 클라우드와 AI 고성장세를 보였으나, 막대한 인프라 투자비를 얼마나 빠르게 수익화할지가 주요 과제로 떠올랐습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "news.einfomax.co.kr",
+        "title": "[ 뉴욕 마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑",
+        "description": "올해 마지막 거래일인 이날 뉴욕증시 의 3대 주가지수는 나흘 연속 동반 하락했다. 이란 긴장과 구리 관세가 물가 우려를 키웠고 인공지능( AI ) 악재까지 겹쳤다. 스탠더드앤드푸어스(S&P) 500지수는 2015년 이후 가장...",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173",
+        "original_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173",
+        "published_at": "2027-01-01T08:46:00+09:00",
+        "id": "url:ad2e40bd5b1ce67d82d6",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "올해 마지막 거래일 뉴욕증시 3대 지수는 나흘 연속 동반 하락하며 마감했습니다. 이란 긴장과 구리 관세에 따른 물가 우려, AI 악재가 겹치며 주식과 채권은 약세, 달러는 강세를 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Yahoo Finance",
+        "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months - Yahoo Finance",
+        "description": "Factbox-S&P 500 advances for 2026 despite losses in final four months Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON1pDcGNHX0hOSmZZOUNCWVR0QU9RVlZwQVUxd093YjVzeXhWOGlZWk41amNjM0V4dUM3RF9tekZYMGtiY1JhaXBPaGc0aUJzbjIyYkNPOFhVeUkwMzNMMzk3c0JaOWhHWkYydk5ERFRyc3JPODY0RFFCLVBRRGFpLXpQNmhYLWxlS0hIalBucmdweEtTY1gxS0ZxcXRQcThl?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON1pDcGNHX0hOSmZZOUNCWVR0QU9RVlZwQVUxd093YjVzeXhWOGlZWk41amNjM0V4dUM3RF9tekZYMGtiY1JhaXBPaGc0aUJzbjIyYkNPOFhVeUkwMzNMMzk3c0JaOWhHWkYydk5ERFRyc3JPODY0RFFCLVBRRGFpLXpQNmhYLWxlS0hIalBucmdweEtTY1gxS0ZxcXRQcThl?oc=5",
+        "published_at": "2027-01-01T08:42:09+09:00",
+        "id": "url:6d1f86bc1b0cad889927",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "S&P 500 지수는 마지막 4개월 동안의 손실에도 불구하고 2026년 연간 기준으로는 상승세를 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jnilbo.com",
+        "title": "이란·관세·금리 삼중고에 산타 없는 뉴욕 증시 …4거래일 연속 하락 마...",
+        "description": "올해 마지막 거래일인 31일(현지시간) 미국 뉴욕 증시 주요 지수가 4거래일 연속 하락 마감 했다. 이란에... 스탠더드앤드푸어스(S&P)500지수는 전 거래일보다 65.83포인트(0.90%) 하락한 7,265.61에, 기술주 중심의 나스닥 ...",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102026",
+        "original_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102026",
+        "published_at": "2027-01-01T08:42:00+09:00",
+        "id": "url:cc66a47ce34fb45f139a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "이란 리스크, 관세, 금리 인상의 삼중고로 뉴욕 증시는 산타랠리 없이 4거래일 연속 하락 마감했습니다. 31일 S&P500지수는 전장보다 0.90% 하락한 7,265.61을 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "newsroad.co.kr",
+        "title": "나흘째 미끄러진 뉴욕 증시 …연말 장마저 '불안의 그림자'",
+        "description": "올해 마지막 거래일인 31일(현지시간) 미국 뉴욕 증시 가 4거래일 연속 약세를 이어가며 하락 마감 했다.... 스탠더드앤드푸어스(S&P)500지수는 65.83포인트(0.90%) 내린 7,265.61에, 기술주 비중이 높은 나스닥 종합지수는 236....",
+        "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70615",
+        "original_url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70615",
+        "published_at": "2027-01-01T08:42:00+09:00",
+        "id": "url:479ae6381dbfeb31b359",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 뉴욕증시가 연말 마지막 거래일까지 4거래일 연속 약세를 보이며 하락 마감했습니다. S&P500지수는 0.90% 내린 7,265.61, 나스닥 종합지수도 약세로 마감하며 불안한 연말을 보냈습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yna.co.kr",
+        "title": "빅테크 한해 성적…애플·아마존 선전, 엔비디아 최악",
+        "description": "마이크로소프트와 메타, 알파벳 역시 클라우드와 AI 사업의 고성장에도 막대한 인프라 투자비를 얼마나 빠르게 수익으로 전환할 수 있을지가 주요 과제로 부상했다. 31일 뉴욕증시 에서도 M7 종목들은 테슬라(0.63%)를...",
+        "url": "https://n.news.naver.com/mnews/article/001/0016531062?sid=101",
+        "original_url": "https://www.yna.co.kr/view/AKR20270101021800009?input=1195m",
+        "published_at": "2027-01-01T08:42:00+09:00",
+        "id": "url:6c7ea591ca722918fbb6",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "빅테크 기업들의 한해 성적은 애플과 아미존이 선전한 반면 엔비디아는 부진했습니다. 마이크로소프트, 메타, 알파벳은 클라우드와 AI 사업이 고성장했으나 막대한 인프라 투자 비용의 빠른 수익 전환이 과제로 부상했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "yonhapnewstv.co.kr",
+        "title": "'연말 산타랠리 없었다'…뉴욕 증시 나흘 연속 하락",
+        "description": "2026년 마지막 거래일인 현지시간 지난달 31일 미국 뉴욕 증시 주요 지수가 4거래일 연속 하락 마감 했습니... S&P500지수는 0.90% 하락한 7,265.61에, 기술주 중심 나스닥 종합지수는 0.96% 떨어진 24,493.17에 마감 했습니다....",
+        "url": "https://n.news.naver.com/mnews/article/422/0000941762?sid=104",
+        "original_url": "http://www.yonhapnewstv.co.kr/news/AKR20270101084043LCM",
+        "published_at": "2027-01-01T08:41:00+09:00",
+        "id": "url:7b6d5a1ab4225c47653f",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "연말 산타랠리 없이 뉴욕증시 주요 지수가 4거래일 연속 하락 마감했습니다. S&P500지수는 0.90% 하락한 7,265.61, 나스닥지수는 0.96% 떨어진 24,493.17을 기록했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "AMD, 466.37달러로 연말 거래 마감… AI 반도체 성장 기대 속 3거래일 연속...",
+        "description": "사진=AMD CI 미국 반도체 기업 AMD가 인공지능( AI ) 데이터센터 시장에서 가파른 외형 성장세를 나타내고... 이날 뉴욕증시 에서는 인공지능 인프라에 투입되는 대규모 자금의 투자수익률을 둘러싼 논란과 미국 국채금리...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=856682",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=856682",
+        "published_at": "2027-01-01T08:40:00+09:00",
+        "id": "url:e0bd36ee0aeade348c53",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "AMD는 AI 데이터센터 시장의 외형 성장 기대감 속에서 466.37달러로 연말 거래를 마쳤습니다. 다만 AI 인프라 투자수익률 논란과 미 국채금리 영향으로 3거래일 연속 약세를 보였습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jnilbo.com",
+        "title": "미 달러 11년 만 최대 강세…원화 가치는 8.5% 올라 선방",
+        "description": "원/달러 환율 은 31일 1,325.9원으로 마감하며 작년 말 1,439원보다 113.1원 하락했다. 원화 가치가 8.5% 상승한... 연준은 지난해 기준 금리 를 두 차례 인상했으며, 12월 연방공개시장위원회( FOMC ) 의사록에서도 상당수 위원이...",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102024",
+        "original_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102024",
+        "published_at": "2027-01-01T08:40:00+09:00",
+        "id": "url:b4c6e02b375ff933d0f5",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "원/달러 환율은 1,325.9원으로 마감하며 전년 말 대비 113.1원 하락해 원화 가치가 8.5% 상승했습니다. 연준은 지난해 기준금리를 두 차례 인상했으며, 12월 FOMC 의사록에서도 매파적 기조가 확인되었습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "테슬라, 뉴욕 증시 약세에도 이틀 연속 상승…389.99달러 마감",
+        "description": "뉴욕 증시 전반의 흐름과는 대조적이었다. 이날 다우존스30산업평균지수는 49,520.78, 스탠더드앤드푸어스500지수는 7,265.61로 마감 했다. 나스닥 종합지수 역시 약 1% 떨어진 24,493.17을 기록했다. 테슬라의 주요 관심사는...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=856681",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=856681",
+        "published_at": "2027-01-01T08:38:00+09:00",
+        "id": "url:b271ea11375c65737247",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시 전반의 약세 흐름 속에서도 테슬라는 이틀 연속 상승하며 389.99달러로 마감했습니다. 다우지수와 S&P500, 나스닥 등 주요 지수는 일제히 하락 마감했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "jemin.com",
+        "title": "마이크론, 680달러로 연말 거래 종료…9거래일 연속 약세",
+        "description": "2026년 증시 거래를 마무리했다. 인공지능( AI ) 반도체 수요 확대에 힘입어 기록적인 실적을 달성했지만... 뉴욕증시 전반의 약세도 부담으로 작용했다. 이날 다우존스30산업평균지수는 0.88...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=856678",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=856678",
+        "published_at": "2027-01-01T08:34:00+09:00",
+        "id": "url:d255a9e2037a1b7d77a5",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "마이크론은 AI 반도체 수요 확대에 힘입어 사상 최고 수준의 실적을 달성했음에도, 뉴욕증시 전반의 약세 부담으로 9거래일 연속 약세를 보이며 680달러로 연말 거래를 마쳤습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "한국경제",
+        "title": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑] - 한국경제",
+        "description": "3대 지수 나흘 연속 하락 마감…나스닥 0.96%↓ [뉴욕증시 브리핑] 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX3BZeG5CQjkzX3ZTYjNzNXQ4SHpfMF9FeWxzNl9jbXNDaUJyWnE1SXd3N0c4cnlNUzRJV3NJWThpTkg0aldKM202U2QwdGxsZnowNklvRDczZw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX3BZeG5CQjkzX3ZTYjNzNXQ4SHpfMF9FeWxzNl9jbXNDaUJyWnE1SXd3N0c4cnlNUzRJV3NJWThpTkg0aldKM202U2QwdGxsZnowNklvRDczZw?oc=5",
+        "published_at": "2027-01-01T07:51:25+09:00",
+        "id": "url:e66ac5f4593ab2e6e52e",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시 3대 지수가 나흘 연속 하락 마감했으며, 나스닥 지수는 0.96% 하락했습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Nasdaq",
+        "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - Nasdaq",
+        "description": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb25lZ0tXZHZfTHkwa2RENUlPZ1BpR3NzbXNULWR6TlRaYmV2UXh2TU1yV1R6djRETE5GZmpHVWxUaTZ5aHF2QmU0Um1kQUVxTUU3TFptQWxwWVRGZkZOcnpGdGJkSk52bkFoX3FualJJenB2bDZmR3JNWWlQNWVDdW1aY3YyU0NWemh2V0FfRjhVLU1kd2t5S2dCM3d1dDdVZXJQVUMtY1dOZw?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb25lZ0tXZHZfTHkwa2RENUlPZ1BpR3NzbXNULWR6TlRaYmV2UXh2TU1yV1R6djRETE5GZmpHVWxUaTZ5aHF2QmU0Um1kQUVxTUU3TFptQWxwWVRGZkZOcnpGdGJkSk52bkFoX3FualJJenB2bDZmR3JNWWlQNWVDdW1aY3YyU0NWemh2V0FfRjhVLU1kd2t5S2dCM3d1dDdVZXJQVUMtY1dOZw?oc=5",
+        "published_at": "2027-01-01T07:39:00+09:00",
+        "id": "url:572e7cfabd4fd5c5705a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "12월 31일 증시에서 엔비디아 주가가 AI 칩 조사 여파로 하락하며 한 해를 마감했습니다. 반도체 조사와 관련된 불확실성이 투자 심리에 악영향을 미친 것으로 풀이됩니다. 엔비디아를 둘러싼 규제 및 조사 리스크가 주가 하락의 주요 배경으로 작용하고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "24/7 Wall St.",
+        "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27% - 24/7 Wall St.",
+        "description": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27% 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEhjN01XUmdPbnlxQUdjNzFhR2huYWJNUC1sajk4WEltZ1lpRGJibDdmU0cwdm1jcHVPRDFKVjY5a0Vib19JZVNuc1Ftb2ZxWkVhU0tyb2lDc21PZ2RhMC15WkNKZThsN1JaTUNHcERXcmlSU3g2dzkyS1Q2RzBmR0tVbUpUSXFHWjIxa050X0VXaV9YbGtnWDdVd1Z6SkRBLWQ2eS1JYk0yWFZqNWRIRTA0UkhPUUpjNnRLaU91c2VxMjFGeVp0b0M2eHIza0p6LWhVeA?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEhjN01XUmdPbnlxQUdjNzFhR2huYWJNUC1sajk4WEltZ1lpRGJibDdmU0cwdm1jcHVPRDFKVjY5a0Vib19JZVNuc1Ftb2ZxWkVhU0tyb2lDc21PZ2RhMC15WkNKZThsN1JaTUNHcERXcmlSU3g2dzkyS1Q2RzBmR0tVbUpUSXFHWjIxa050X0VXaV9YbGtnWDdVd1Z6SkRBLWQ2eS1JYk0yWFZqNWRIRTA0UkhPUUpjNnRLaU91c2VxMjFGeVp0b0M2eHIza0p6LWhVeA?oc=5",
+        "published_at": "2027-01-01T02:32:00+09:00",
+        "id": "url:b4e4c82e27661617c750",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "미국 연방준비제도(Fed)가 AI 지출 축소를 경제의 새로운 위험 요인으로 지적했습니다. 이러한 거시적 경고 속에 대표 AI 종목인 엔비디아 주가는 27% 하락을 기록했습니다. AI 투자 둔화 우려가 현실화되면서 관련 주식 전반에 대한 투자자들의 경계감이 높아지고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -1083,7 +1355,26 @@
     "final_diff": []
   },
   "sources": {
-    "pre_market": [],
+    "pre_market": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "【미국 증시 오늘의 요약】 2026년 마지막 날, 올해의 악재가 다 모였다 - 2026/12/31",
+        "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app #미국주식 #비트코인 #해외선물 #암호화폐 ----------------------------------------------------------------------------------------------------------------------",
+        "transcript_used": false,
+        "transcript_unavailable": true,
+        "url": "https://www.youtube.com/watch?v=D4Em-FOL2ns",
+        "published_at": "2027-01-01T08:32:10+09:00",
+        "id": "yt:D4Em-FOL2ns",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "2026년 12월 31일 미국 증시 마감 상황과 한 해 동안 집적된 시장 악재를 다루는 요약 영상입니다. 이와 함께 빠른 속보, 맞춤 알림, 경제지표 캘린더 등을 한곳에서 제공하는 무료 투자 앱 'SAVE'의 출시 소식 및 다운로드 링크를 안내합니다.",
+        "overview_summary": "2026년 12월 31일 미국 증시 마감 상황과 한 해 동안 집적된 시장 악재를 다루는 요약 영상입니다. 이와 함께 빠른 속보, 맞춤 알림, 경제지표 캘린더 등을 한곳에서 제공하는 무료 투자 앱 'SAVE'의 출시 소식 및 다운로드 링크를 안내합니다.",
+        "detailed_summary": "### 1. 시장·거시 흐름\n- **2026년 12월 31일 미국 증시 마감 요약**\n  - 2026년 마지막 거래일 기준 주요 시장 악재 요인을 점검\n\n### 3. 주요 일정·체크포인트·리스크\n- **2026년 12월 31일 (목)**: 2026년 마지막 날 증시 요약 일정\n\n### 4. 작성자/채널 핵심 뷰 및 대응 전략\n- **'SAVE' 투자 앱 활용 전략**\n  - 빠른 투자 속보, 사용자 맞춤 알림, 경제지표 캘린더 등의 투자 소식을 통합 제공받아 대응 (웹사이트, 애플 앱스토어, 구글 플레이스토어에서 100% 무료 이용 가능)",
+        "summary_mode": "gemini_single_deep"
+      }
+    ],
     "midday": [],
     "regular_close": [],
     "after_market_diff": [],

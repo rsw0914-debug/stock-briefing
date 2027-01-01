@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:34:06+09:00",
+  "updated_at": "2027-01-01T09:00:03+09:00",
   "count": 184,
   "events": [
     {
@@ -1862,7 +1862,7 @@
       "title": "AMD(AMD) 실적발표",
       "category": "실적발표",
       "importance": "high",
-      "description": "티커: AMD · EPS 컨센서스: $2.94 · 매출 컨센서스: $17.06B",
+      "description": "티커: AMD · EPS 컨센서스: $2.94 · 매출 컨센서스: $17.05B",
       "url": "https://finance.yahoo.com/quote/AMD",
       "origin": "yfinance_earnings"
     },
