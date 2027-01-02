@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T10:54:00+09:00",
+  "updated_at": "2027-01-02T11:45:11+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,8 +54,8 @@
   },
   "key_news": [
     {
-      "headline": "미국·이란 군사 충돌 우려에 유가·국채금리 급등…증시 경계감 감돌아",
-      "summary": "미국의 이란 공격 우려가 고조되면서 국제유가와 미 국채금리가 동반 급등하고 있습니다. 지정학적 리스크 심화로 월가에서는 블랙 먼데이 경고음이 나오는 등 주요 지수의 하방 압력이 강화되는 모습입니다. 이에 따라 반도체 등 고밸류에이션 성장주를 중심으로 매도세가 확대될 가능성이 커졌습니다.",
+      "headline": "美 이란 공격 우려에 유가·국채금리 급등…월가 '블랙 먼데이' 경고",
+      "summary": "미국의 이란 공격 우려로 국제유가와 미 국채금리가 동반 급등하면서 글로벌 증시의 경계감이 극에 달하고 있습니다. 중동의 지정학적 리스크 확산은 미 10년물 국채금리를 자극해 대형 기술주의 밸류에이션 부담을 높이고 있습니다. 반도체 비중이 높은 국내 증시 역시 개장을 앞두고 하락 압력이 커질 전망입니다.",
       "impact_tag": "거시경제",
       "source_title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경...",
       "url": "https://www.newspim.com/news/view/20270102000036",
@@ -64,8 +64,8 @@
       "session": "장전"
     },
     {
-      "headline": "뉴욕증시 연말 나흘 연속 하락…S&P500, 1941년 후 첫 4개월 연속 내림세",
-      "summary": "미국 뉴욕증시가 연말 마지막 거래일까지 나흘 연속 하락 마감하며 부진하게 한 해를 마쳤습니다. 특히 S&P500 지수는 1941년 이후 처음으로 4개월 연속 하락하는 이례적인 기록을 남겼습니다. 주요 기술주의 약세와 투자 심리 위축이 지속되며 새해 증시 향방에 대한 경계감이 커지고 있습니다.",
+      "headline": "S&P500, 연말 4개월 연속 하락…1941년 이후 85년 만의 이례적 약세",
+      "summary": "뉴욕증시 S&P 500 지수가 4개월 연속 하락하며 2026년 거래를 부진하게 마감했습니다. 연말 4개월 연속 하락은 1941년 이후 85년 만에 일어난 이례적 현상으로, 기술주 중심의 매도세가 지수 발목을 잡았습니다. 장기 상승 추세 훼손 우려 속에 새해 첫 정규장 향방에 투자자들의 관심이 쏠립니다.",
       "impact_tag": "미국증시",
       "source_title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941 - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5",
@@ -74,18 +74,8 @@
       "session": "장전"
     },
     {
-      "headline": "매파적 FOMC 의사록에 연준 3월 추가 금리 인상 전망 75% 급증",
-      "summary": "12월 FOMC 의사록 공개 이후 연준의 추가 통화 긴축 기조가 확인되면서 3월 금리 인상 확률이 75%까지 치솟았습니다. 강달러 현상이 11년 만에 최고 수준을 나타내는 등 환율 변동성 역시 확대되고 있습니다. 투자자들은 향후 발표될 고용보고서와 CPI 등 거시경제 지표에 집중하고 있습니다.",
-      "impact_tag": "정책",
-      "source_title": "[ 금리 ·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
-      "url": "http://coinreaders.com/282454",
-      "press": "coinreaders.com",
-      "published_at": "2027-01-01T13:32:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "필라델피아 반도체지수 4분기 26% 급락…AI 수익성 우려 확대",
-      "summary": "필라델피아 반도체 지수가 지난해 연간 상승분에도 불구하고 4분기 들어 26% 급락하며 조정받았습니다. AI 설비투자 대비 수익성에 대한 의구심과 전력·용수 소비 논란이 가중된 영향입니다. 엔비디아 등 AI 대장주의 약세 속에 반도체 업종 전반의 밸류에이션 부담이 가중되고 있습니다.",
+      "headline": "美 반도체 지수, 지난해 연간 상승세에도 4분기 26% 급락",
+      "summary": "필라델피아 반도체 지수(SOX)가 지난해 연간 31.9% 상승했으나 AI 투자 지속성 의구심으로 4분기에만 26% 급락했습니다. 엔비디아 등 핵심 AI 반도체 종목의 가격 조정이 깊어지면서 고점 대비 하락 폭이 확대되는 양상입니다. AI 칩 수출 통제와 수익성 불확실성이 중첩되어 당분간 업종 변동성이 이어질 전망입니다.",
       "impact_tag": "반도체",
       "source_title": "美 반도체 지수 지난해 31.9% 상승…4분기엔 26% 급락",
       "url": "https://www.kjdaily.com/article.php?aid=1798796409696875276",
@@ -94,14 +84,24 @@
       "session": "장전"
     },
     {
-      "headline": "비트코인 ETF, 연간 72.9억 달러 순유출…연초 유입분 모두 반납",
-      "summary": "비트코인 현물 ETF가 연간 72억 9,000만 달러의 순유출을 기록하며 사상 첫 연간 유출로 마감했습니다. 연초에 유입되었던 자금이 연말 미 증시 약세 및 위험자산 회피 심리와 맞물려 전량 소진되었습니다. 거시경제 불확실성과 통화 긴축 기조가 암호화폐 시장 변동성을 높이는 주요 원인으로 꼽힙니다.",
-      "impact_tag": "특징주",
-      "source_title": "비트코인 ETF, 첫 연간 순유출 72억 9,000만 달러…연초 유입분 모두 지...",
-      "url": "https://www.wikitree.co.kr/articles/1188371",
-      "press": "wikitree.co.kr",
-      "published_at": "2027-01-02T02:12:00+09:00",
+      "headline": "매파적 FOMC 의사록 공개…연준 3월 추가 금리 인상론 급부상",
+      "summary": "12월 연준 FOMC 의사록 공개 이후 3월 기준금리 추가 인상 전망 확률이 75%까지 급등했습니다. 긴축 기조 재확인으로 달러 강세가 11년 만에 최고 수준을 나타내며 외환 시장과 안전자산 가격을 자극하고 있습니다. 고금리 장기화 우려가 성장주 할인율을 높여 국내외 증시의 상단을 제한할 것으로 보입니다.",
+      "impact_tag": "정책",
+      "source_title": "[ 금리 ·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+      "url": "http://coinreaders.com/282454",
+      "press": "coinreaders.com",
+      "published_at": "2027-01-01T13:32:00+09:00",
       "session": "장전"
+    },
+    {
+      "headline": "2026년 국내 증시 외국인 230조 원 이탈…2027년 수급 복귀 가늠길",
+      "summary": "지난 한 해 동안 국내 증시에서 유출된 외국인 증권투자자금이 230조 원을 넘어서며 심각한 수급 이탈을 보였습니다. 개인 매수세가 한계에 다다른 상황에서 2027년 코스피 향방은 외국인의 복귀 여부에 전적으로 달렸습니다. 미 통화정책 기조와 반도체 기업 실적 회복 여부가 외국인 자금 유입의 핵심 변수로 꼽힙니다.",
+      "impact_tag": "수급",
+      "source_title": "[김이코의 시장분석]2027년 증시 엔 ' 외국인 ' 돌아올까",
+      "url": "https://www.mediapen.com/news/view/1148482",
+      "press": "mediapen.com",
+      "published_at": "2027-01-02T09:12:00+09:00",
+      "session": "장중"
     }
   ],
   "news": {
@@ -632,7 +632,83 @@
         "summary_mode": "gemini_batch"
       }
     ],
-    "midday": [],
+    "midday": [
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "joseilbo.com",
+        "title": "\"1월 코스피 4800~5600 전망\"…유안타證 \"외인 투매 진정· 기관 매수세 ...",
+        "description": "올해 1월 국내 증시 가 외국인 의 매도세 진정과 기관 투자자의 신규 자금 집행, 주요 기업의 실적 발표... 실적·주가· 수급 개선 가능성을 갖춘 종목을 선별하는 전략을 제시했다. 지난해 하반기 증시 가 큰 폭으로...",
+        "url": "https://n.news.naver.com/mnews/article/123/0002397309?sid=101",
+        "original_url": "http://www.joseilbo.com/news/news_read.php?uid=582994&class=18&grp=",
+        "published_at": "2027-01-02T10:59:00+09:00",
+        "id": "url:50ae75fd498b11d95345",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "유안타증권은 1월 코스피 예상 범위를 4800~5600선으로 제시했다. 외국인의 매도세 진정과 기관 투자자의 신규 자금 집행, 주요 기업의 실적 발표가 시장 분위기를 좌우할 전망이다. 투자자들은 수급과 실적 개선 가능성이 높은 종목을 중심으로 선별 대응하는 전략이 필요하다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "thescoop.co.kr",
+        "title": "봄꿈으로 끝난 국장 9000선… 종가 5177.80와 롤러코스피의 미래 [주간 증...",
+        "description": "순매수한 기관 투자자였다. 그렇다면 외국인 이 국내 증시 로 돌아오고 있는 걸까. 아직은 외국인 이... 주요 기업의 자사주 매입이 끝나면서 수급 에 공백이 생길 수 있다. # 주요 종목 = 2026년 국내 증시 를...",
+        "url": "https://n.news.naver.com/mnews/article/665/0000008890?sid=101",
+        "original_url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312845",
+        "published_at": "2027-01-02T09:59:00+09:00",
+        "id": "url:a1c1b151926b96c51fd2",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "국내 증시가 종가 5177.80을 기록하며 롤러코스터 장세를 보인 가운데 수급 주체로서 기관의 순매수가 이어졌다. 다만 외국인의 본격적인 국내 증시 복귀 여부는 아직 불투명한 상황이다. 향후 주요 기업들의 자사주 매입이 마무리되면 수급 공백이 발생할 수 있어 주의가 요구된다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "mediapen.com",
+        "title": "[김이코의 시장분석]2027년 증시 엔 ' 외국인 ' 돌아올까",
+        "description": "[미디어펜=편집국] 작년(2026년) 국내 증시 에서 빠져나간 외국인 증권투자자금은 집계 시점에 따라 230조... 수급 지표는 외국인 이탈의 심각성을 여실히 보여줍니다. 한국거래소에 따르면 2026년 한 해...",
+        "url": "https://www.mediapen.com/news/view/1148482",
+        "original_url": "https://www.mediapen.com/news/view/1148482",
+        "published_at": "2027-01-02T09:12:00+09:00",
+        "id": "url:f971a54ed5abbb13f449",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "2026년 한 해 동안 국내 증시에서 유출된 외국인 증권투자자금이 230조 원에 달하며 심각한 수급 이탈을 보였다. 한국거래소 수급 지표는 외국인 부재에 따른 증시의 취약성을 여실히 보여준다. 오는 2027년 국내 증시에 외국인 자금이 다시 유입될 수 있을지가 향후 시장 반등의 핵심이다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "fnnews.com",
+        "title": "[이번주 증시 는?]산타랠리 대신 수급 공방…반도체 흔들리자 바이오·2차...",
+        "description": "이번 주 국내 증시 는 산타랠리보다 수급 공방과 업종별 차별화가 두드러졌다. 개인이 저가 매수에 나서고 기관 과 외국인 이 매도하는 흐름이 반복됐으며, 반도체 부진 속에 바이오와 2차전지가 상대적으로 강세를...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005627608?sid=101",
+        "original_url": "https://www.fnnews.com/news/202612311059566199",
+        "published_at": "2027-01-02T06:01:00+09:00",
+        "id": "url:a7bcb0cb8459b2dbc118",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "이번 주 국내 증시는 산타랠리 대신 개인의 저가 매수와 기관·외국인의 매도세가 맞서는 수급 공방이 펼쳐졌다. 장세가 정체된 가운데 기존 주도주인 반도체 업종이 부진한 흐름을 보였다. 반면 바이오와 2차전지 업종은 상대적 강세를 나타내며 뚜렷한 업종별 차별화 양상을 보였다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ebn.co.kr",
+        "title": "[기로에 선 코스피] 개미 체력 한계… 외국인 에 달린 2027년",
+        "description": "같은 기간 외국인 은 232조5597억원을 순매도했다. 기관 과 기타법인은 각각 54조4943억원, 89조2111억원을... 증권가에서는 외국인 의 국내 증시 복귀를 좌우할 변수로 미국의 통화정책과 반도체 기업의 이익 지속성을...",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735532",
+        "original_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735532",
+        "published_at": "2027-01-02T06:00:00+09:00",
+        "id": "url:70600fef6d7abb3e16e1",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "증시 내 외국인이 232조 5,597억 원을 순매도하고 기관과 기타법인이 각각 54조 원, 89조 원대를 매수했으나 개인 매수세는 한계에 다다랐다. 2027년 코스피의 향방은 결국 외국인의 복귀 여부에 달려 있다. 증권가는 외국인 유입을 결정짓는 주요 변수로 미국의 통화정책과 반도체 기업의 실적 지속성을 꼽고 있다.",
+        "summary_mode": "gemini_batch"
+      }
+    ],
     "regular_close": [],
     "after_market_diff": [],
     "final_diff": []
@@ -644,5 +720,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2027-01-02T10:54:00+09:00"
+  "news_synced_at": "2027-01-02T11:45:11+09:00"
 }
