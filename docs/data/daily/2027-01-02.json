@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T12:43:55+09:00",
+  "updated_at": "2027-01-02T13:45:10+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,28 +54,38 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 연말 삼중고에 나흘 연속 하락 마감",
-      "summary": "2026년 마지막 거래일 뉴욕증시는 이란 리스크와 관세 우려, 금리 인상 부담 등 삼중고 속에 3대 지수가 일제히 하락했다. S&P500과 나스닥이 4거래일 연속 약세를 보이며 연말 산타랠리가 실종되었으며, 미 증시 부진이 연초 국내 증시에도 하방 압력으로 작용할 전망이다.",
-      "impact_tag": "미국증시",
-      "source_title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690",
-      "press": "newsclaim.co.kr",
-      "published_at": "2027-01-02T07:34:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "연준 추가 긴축 우려 속 3월 금리 인상 확률 급등",
-      "summary": "매파적 12월 FOMC 의사록 공개 이후 연준의 추가 금리 인상 전망이 확산되며 시장 참여자들의 긴장감이 고조되고 있다. 3월 추가 금리 인상 확률이 급등한 가운데, 향후 발표될 미국 고용보고서와 소비자물가지수(CPI)가 통화정책의 향방을 가를 주요 분기점이 될 것이다.",
+      "headline": "미·이란 충돌 우려에 유가·금리 급등…월가 '블랙 먼데이' 경고",
+      "summary": "미국의 이란 공격 가능성 등 지정학적 리스크가 재점화되며 국제유가와 국채금리가 동반 급등했습니다. 이로 인해 AI 및 반도체 등 주요 기술주를 중심으로 매도 압력이 가중되며 신년 증시 하방 압력 및 변동성이 크게 확대될 전망입니다.",
       "impact_tag": "거시경제",
-      "source_title": "[ 금리 ·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
-      "url": "http://coinreaders.com/282454",
-      "press": "coinreaders.com",
-      "published_at": "2027-01-01T13:32:00+09:00",
+      "source_title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경...",
+      "url": "https://www.newspim.com/news/view/20270102000036",
+      "press": "newspim.com",
+      "published_at": "2027-01-02T10:24:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "필라델피아 반도체 지수 4분기 급락…AI 거품론 대두",
-      "summary": "필라델피아 반도체 지수가 연간으로는 상승했으나 4분기 들어 AI 투자 지속성에 대한 불확실성으로 26% 급락했다. AI 칩 대장주인 엔비디아의 조정을 비롯해 빅테크 주가 차별화가 심화되면서 국내 반도체 업종에도 투자 심리 위축과 밸류에이션 부담이 커지고 있다.",
+      "headline": "美 국채금리 27년 만에 최고치…연준 긴축 경고에 강달러 지속",
+      "summary": "미 연준의 매파적 통화정책 기조와 추가 금리 인상 가능성으로 미 국채금리가 27년 만에 최고치로 치솟았습니다. 강달러 현상이 지속되는 가운데 외환 시장 변동성 확대와 신흥국 자금 유출 부담이 국내외 증시에 악재로 작용하고 있습니다.",
+      "impact_tag": "정책",
+      "source_title": "美 국채금리 급등, 27년만 최고치… 새해 코스피 ‘긴장’",
+      "url": "https://n.news.naver.com/mnews/article/022/0004187533?sid=101",
+      "press": "segye.com",
+      "published_at": "2027-01-01T19:31:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "뉴욕증시 연말 4일 연속 하락…S&P500 4개월 연속 약세 기록",
+      "summary": "미 증시가 연말 마지막 거래일까지 4거래일 연속 하락하며 2026년을 부진하게 마무리했습니다. 특히 S&P 500 지수는 연말 기준 4개월 연속 하락하는 1941년 이후 이례적인 기록을 세우며 장기 흐름에 대한 경계감을 높였습니다.",
+      "impact_tag": "미국증시",
+      "source_title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5",
+      "press": "The Motley Fool",
+      "published_at": "2027-01-02T04:52:24+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "AI 투자 불확실성에 필라델피아 반도체 지수 4분기 26% 급락",
+      "summary": "필라델피아 반도체 지수가 연간 상승에도 불구하고 4분기 들어 AI 자본지출 수익성에 대한 의구심으로 26% 급락했습니다. 엔비디아가 하락하고 애플이 상승하는 등 테크주 내 차별화가 심화되며 반도체 업종 전반의 밸류에이션 부담이 커졌습니다.",
       "impact_tag": "반도체",
       "source_title": "美 반도체 지수 지난해 31.9% 상승…4분기엔 26% 급락",
       "url": "https://www.kjdaily.com/article.php?aid=1798796409696875276",
@@ -84,24 +94,14 @@
       "session": "장전"
     },
     {
-      "headline": "연준 긴축 장기화에 강달러 지속…국내 수급 변동성 확대",
-      "summary": "미 연준의 추가 긴축 기조에 힘입어 강달러 현상이 지속되는 가운데 연초 수급과 미국 경제지표가 환율 변동성을 좌우하고 있다. 외국인의 포트폴리오 재조정과 대규모 자금 유출입 가능성이 국내 증시의 주요 리스크 요인으로 작용하며 투자자들의 선별 대응이 요구된다.",
+      "headline": "국내 증시 외국인 230조 원대 순매도…2027년 자금 유입이 반등 열쇠",
+      "summary": "2026년 국내 증시에서 외국인 투자자가 230조 원 넘는 순매도를 기록하며 개인 매수세 한계와 수급 불안을 유발했습니다. 향후 미국 통화정책과 반도체 실적 지속성에 따라 외국인 복귀 여부가 결정되며 증시 향방을 좌우할 것으로 보입니다.",
       "impact_tag": "수급",
-      "source_title": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급 ·美 경제지...",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=295026",
-      "press": "goodkyung.com",
-      "published_at": "2027-01-02T12:14:00+09:00",
+      "source_title": "[기로에 선 코스피] 개미 체력 한계… 외국인 에 달린 2027년",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735532",
+      "press": "ebn.co.kr",
+      "published_at": "2027-01-02T06:00:00+09:00",
       "session": "장중"
-    },
-    {
-      "headline": "미국 이란 공습 재개 우려…유가·국채금리 동반 급등",
-      "summary": "미국의 이란 공격 우려와 지정학적 리스크가 재부각되면서 국제유가와 미 국채금리가 동반 급등했다. 지정학적 불안이 글로벌 자산가격 변동성을 키우고 성장주 할인율 부담을 높임에 따라 국내외 증시 전반에 걸쳐 투자 심리가 크게 냉각되는 모습이다.",
-      "impact_tag": "거시경제",
-      "source_title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경...",
-      "url": "https://www.newspim.com/news/view/20270102000036",
-      "press": "newspim.com",
-      "published_at": "2027-01-02T10:24:00+09:00",
-      "session": "장전"
     }
   ],
   "news": {
@@ -737,6 +737,21 @@
         "stage_badge": "장중",
         "ai_summary": "외국인 투자자가 262조 원을 매도하고 국민연금 적립금이 넉 달 새 275조 원 변동하는 등 2026년 한국 증시는 코스피 5000 달성과 함께 큰 수급 변화를 겪었다. 증시 급등으로 국내 주식 평가액이 크게 커짐에 따라 기계적인 대규모 주식 매도가 시장에 충격을 줄 수 있다는 우려가 제기되었다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "Stocktwits",
+        "title": "Why Are Nasdaq Futures Falling Premarket? CRWV, NBIS, TSLA, SPCX, MU, ASTS, NFLX, SLS Stocks In Focus - Stocktwits",
+        "description": "Why Are Nasdaq Futures Falling Premarket? CRWV, NBIS, TSLA, SPCX, MU, ASTS, NFLX, SLS Stocks In Focus Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN1p2UDR2QnVsRTFYeFB5RDk1TVRBYWttcTdxWG1oa2cwT1gya21NNEM4d0FQWXhfYlR2UTREVkJYZHU2WldMcDVCZ0ljblVwb2lLemN5bjlxM2s4NElCdjhCa29ENXZRcm03SW5fZmZuUUE4N3Z4SEpNVmJUNjBCTmE3N2ZkaUgtOERVbWJYdF9IbEk5ZTFBeG9xSHdReEQ4VDZRMHlxejROX3AxRUF5Yl9pdVdtQ0djbHV6QzZZS0FBTy1wSVM2Z2p5RnplWU1FY1NLRUE0b3djTF9LaGNOS21odXJMaUhMZml2clhn?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN1p2UDR2QnVsRTFYeFB5RDk1TVRBYWttcTdxWG1oa2cwT1gya21NNEM4d0FQWXhfYlR2UTREVkJYZHU2WldMcDVCZ0ljblVwb2lLemN5bjlxM2s4NElCdjhCa29ENXZRcm03SW5fZmZuUUE4N3Z4SEpNVmJUNjBCTmE3N2ZkaUgtOERVbWJYdF9IbEk5ZTFBeG9xSHdReEQ4VDZRMHlxejROX3AxRUF5Yl9pdVdtQ0djbHV6QzZZS0FBTy1wSVM2Z2p5RnplWU1FY1NLRUE0b3djTF9LaGNOS21odXJMaUhMZml2clhn?oc=5",
+        "published_at": "2027-01-02T00:28:18+09:00",
+        "id": "url:8b87c3d801e9028dbf2f",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미 증시 개장 전 나스닥 선물 지수가 하락세를 기록하며 시장의 관심이 쏠리고 있습니다. 이에 따라 주요 종목인 CRWV, NBIS, TSLA, SPCX, MU, ASTS, NFLX, SLS 등이 장전 거래에서 투자자들의 집중 조명을 받고 있습니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -750,5 +765,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2027-01-02T12:43:55+09:00"
+  "news_synced_at": "2027-01-02T13:45:10+09:00"
 }
