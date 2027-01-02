@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T08:31:34+09:00",
+  "updated_at": "2027-01-02T09:50:31+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,28 +54,28 @@
   },
   "key_news": [
     {
-      "headline": "뉴욕증시, 연말 4거래일 연속 하락…금리·관세·지정학 3중고",
-      "summary": "2026년 마지막 거래일 뉴욕증시는 지정학적 리스크와 관세 우려, 연준의 매파적 금리 전망이 겹치며 4거래일 연속 하락 마감했습니다. S&P500과 나스닥 지수가 0.9% 이상 밀린 가운데, 미 국채금리가 급등하며 새해 증시 전반에 하방 압력과 경계감을 키우고 있습니다.",
+      "headline": "S&P500 연말 4개월 연속 하락…1941년 이후 최장 약세",
+      "summary": "뉴욕증시 3대 지수가 지정학적 불확실성과 금리 부담 속에 나흘 연속 하락하며 2026년 거래를 마감했습니다. S&P500 지수는 연말 기준 4개월 연속 하락해 1941년 이후 이례적인 기록을 세우며 새해 장세에 대한 투자자들의 경계감을 높였습니다.",
       "impact_tag": "미국증시",
-      "source_title": "뉴욕 증시 , 연말 마지막 거래일 일제히 하락...이란·관세·금리 ‘삼중고...",
-      "url": "https://www.m-economynews.com/news/article.html?no=75038",
-      "press": "m-economynews.com",
-      "published_at": "2027-01-01T13:34:00+09:00",
+      "source_title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5",
+      "press": "The Motley Fool",
+      "published_at": "2027-01-02T04:52:24+09:00",
       "session": "장전"
     },
     {
-      "headline": "연준 FOMC 의사록 여파…3월 추가 금리 인상 가능성 75%로 급등",
-      "summary": "매파적인 12월 FOMC 의사록이 공개된 이후 연준의 3월 추가 금리 인상 전망 확률이 75%까지 급상승했습니다. 달러 강세가 11년 만에 최고 수준을 기록하고 국채금리가 급등함에 따라 서학개미와 국내 증시 모두 외환 변동성 및 고금리 부담에 직면했습니다.",
+      "headline": "美 국채금리 27년 만에 최고치 급등…연준 긴축 경계감 고조",
+      "summary": "미 국채금리가 27년 만에 최고 수준으로 급등하면서 나스닥 등 기술주 중심의 하방 압력이 확대되었습니다. 12월 FOMC 의사록의 매파적 기조로 연준의 추가 금리 인상 가능성이 커지면서 환율과 금융시장의 변동성이 더욱 가중되는 양상입니다.",
       "impact_tag": "거시경제",
-      "source_title": "[ 금리 ·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
-      "url": "http://coinreaders.com/282454",
-      "press": "coinreaders.com",
-      "published_at": "2027-01-01T13:32:00+09:00",
+      "source_title": "美 국채금리 급등, 27년만 최고치… 새해 코스피 ‘긴장’",
+      "url": "https://n.news.naver.com/mnews/article/022/0004187533?sid=101",
+      "press": "segye.com",
+      "published_at": "2027-01-01T19:31:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "필라델피아 반도체 지수, AI 투자의문 속 4분기 26% 급락",
-      "summary": "필라델피아 반도체 지수(SOX)가 연간 상승분에도 불구하고 4분기 동안 AI 투자 지속성 우려로 26% 급락 마감했습니다. 정치권의 첨단 AI 개발 일시 중단 요구와 전력·용수 소비 문제, 엔비디아의 주가 하락 등이 맞물리며 반도체 섹터의 변동성이 확대되고 있습니다.",
+      "headline": "필라델피아 반도체지수 4분기 26% 급락…AI 과열 경고 확산",
+      "summary": "필라델피아 반도체 지수(SOX)가 지난해 31.9% 상승했으나 4분기에는 AI 투자 지속성에 대한 우려로 26% 급락했습니다. 미 정치권의 첨단 AI 개발 속도조절론과 막대한 전력·용수 소비 문제까지 맞물리며 반도체 업종 전반에 주가 부담이 심화되고 있습니다.",
       "impact_tag": "반도체",
       "source_title": "美 반도체 지수 지난해 31.9% 상승…4분기엔 26% 급락",
       "url": "https://www.kjdaily.com/article.php?aid=1798796409696875276",
@@ -84,23 +84,23 @@
       "session": "장전"
     },
     {
-      "headline": "비트코인 ETF, 연간 72억 9천만 달러 첫 순유출 기록",
-      "summary": "비트코인 ETF가 연초 유입분을 모두 소진하며 연간 72억 9,000만 달러 규모의 첫 순유출을 기록했습니다. 미 증시 휴장과 연말 주요 지수 하락 속에서 가상자산 시장으로의 자금 유입세가 둔화되고 암호화폐 시장 전반의 변동성 및 관망세가 지속되고 있습니다.",
-      "impact_tag": "수급",
+      "headline": "美 M7 지난해 평균 0.1% 상승…엔비디아·애플 극과 극 차별화",
+      "summary": "뉴욕증시 상승을 주도하던 매그니피센트7(M7) 종목의 지난해 평균 상승률이 0.1%에 그치며 종목별 차별화가 뚜렷해졌습니다. 애플과 아마존이 상대적 강세를 보인 반면 AI 대장주인 엔비디아는 20% 이상 하락하는 등 밸류에이션 부담에 따른 선별 장세가 진행 중입니다.",
+      "impact_tag": "특징주",
+      "source_title": "美 M7 지난해 평균 0.1% 상승…애플 웃고 엔비디아 울었다",
+      "url": "https://www.kjdaily.com/article.php?aid=1798816556696877276",
+      "press": "kjdaily.com",
+      "published_at": "2027-01-02T00:18:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "비트코인 ETF 연간 72.9억 달러 순유출…연초 유입분 모두 반납",
+      "summary": "비트코인 ETF가 연초 유입분을 모두 지우며 연간 72억 9,000만 달러의 첫 순유출을 기록했습니다. 뉴욕증시 약세 및 글로벌 통화 긴축 기조 속에서 가상자산 시장 역시 위험자산 선호 심리 위축의 영향을 직격으로 받았습니다.",
+      "impact_tag": "거시경제",
       "source_title": "비트코인 ETF, 첫 연간 순유출 72억 9,000만 달러…연초 유입분 모두 지...",
       "url": "https://www.wikitree.co.kr/articles/1188371",
       "press": "wikitree.co.kr",
       "published_at": "2027-01-02T02:12:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "지정학적 불확실성 심화 속 국제유가 80달러선 기록",
-      "summary": "중동 지역의 지정학적 불확실성과 트럼프의 이란 관련 정책 행보 속에 국제유가가 배럴당 80달러를 기록했습니다. 유가 상승과 관세 우려가 물가 상방 압력으로 작용하면서 연말 휴장 전 코스피가 1.16% 하락하는 등 국내외 증시에 부담을 더하고 있습니다.",
-      "impact_tag": "원자재",
-      "source_title": "트럼프 이란 공습 결정 안 했다… 국제유가 80달러·뉴욕증시 하락",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089625",
-      "press": "newsclaim.co.kr",
-      "published_at": "2027-01-01T16:20:00+09:00",
       "session": "장전"
     }
   ],
@@ -510,6 +510,36 @@
         "stage_badge": "장전",
         "ai_summary": "미국 증시가 4일 연속 하락하며 2026년 거래를 부진하게 마감했다. 연말 마지막 거래일까지 약세 흐름이 꺾이지 않으면서 투자심리 위축이 확인됐다. 나흘간 이어진 주가 하락세가 연말 장세의 악재로 작용했다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "opinionnews.co.kr",
+        "title": "[위클리 PICK 3] 삼성SDI 美 배터리합작사 인수부터 2026년 코스피 '43%' ...",
+        "description": "(현지시간) 뉴욕증시 에서 반도체 주가 일제히 약세를 보였습니다. AI 칩 대장주인 엔비디아는 직전 거래일보다 2.5% 내린 136.7달러에 마감하며 시장의 경계심을 반영했습니다. 미국 의회 상·하원을 만장일치로 통과한...",
+        "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149153",
+        "original_url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149153",
+        "published_at": "2027-01-02T09:06:00+09:00",
+        "id": "url:171ba0be7cc726467b3a",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "뉴욕증시에서 반도체 종목들이 약세를 보인 가운데 AI 칩 대장주 엔비디아는 직전 거래일 대비 2.5% 내린 136.7달러로 마감하며 시장의 경계심을 반영했습니다. 이번 주 주요 이슈로는 삼성SDI의 미국 배터리 합작사 인수 소식과 2026년 코스피 43% 상승 전망 등이 함께 주목받고 있습니다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "google_news",
+        "source": "The Motley Fool",
+        "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941 - The Motley Fool",
+        "description": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941 The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5",
+        "original_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5",
+        "published_at": "2027-01-02T04:52:24+09:00",
+        "id": "url:8de8f19ca4ca83d86910",
+        "stage": "pre_market",
+        "stage_badge": "장전",
+        "ai_summary": "S&P 500 지수가 4개월 연속 하락하며 한 해를 마무리했습니다. 연말 기준 4개월 연속 지수가 내린 것은 1941년 이후 처음 발생한 이례적인 현상으로, 거시경제 및 증시 장기 흐름 측면에서 투자자들의 주의가 요구됩니다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "midday": [],
@@ -524,5 +554,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2027-01-02T08:31:34+09:00"
+  "news_synced_at": "2027-01-02T09:50:31+09:00"
 }
