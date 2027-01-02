@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T13:45:10+09:00",
+  "updated_at": "2027-01-02T23:09:32+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -763,7 +763,26 @@
     "midday": [],
     "regular_close": [],
     "after_market_diff": [],
-    "final_diff": []
+    "final_diff": [
+      {
+        "kind": "youtube",
+        "channel_type": "youtube",
+        "source": "오선의 미국 증시",
+        "title": "[특별 방송] 트럼프 대통령 ‘이란 군사작전’ 기자회견 ｜ - 오선의 미국 증시 라이브",
+        "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!? 이제 투자의 모든 소식, 이제 한곳 에서!! - 빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서! - 웹사이트: https://saveticker.com/ - 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540 - 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+        "transcript_used": false,
+        "transcript_unavailable": true,
+        "url": "https://www.youtube.com/watch?v=5TGjaWhFaeU",
+        "published_at": "2027-01-02T22:39:49+09:00",
+        "id": "yt:5TGjaWhFaeU",
+        "stage": "final_close",
+        "stage_badge": "장후 신규",
+        "ai_summary": "본 특별 방송은 트럼프 대통령의 이란 군사작전 기자회견 관련 라이브 소식을 다룹니다. 원문 자막 미제공으로 세부 기자회견 내용은 포함되어 있지 않으며, 채널의 투자 정보 웹·앱 'SAVE' 출시 안내가 함께 포함되어 있습니다.",
+        "overview_summary": "본 특별 방송은 트럼프 대통령의 이란 군사작전 기자회견 관련 라이브 소식을 다룹니다. 원문 자막 미제공으로 세부 기자회견 내용은 포함되어 있지 않으며, 채널의 투자 정보 웹·앱 'SAVE' 출시 안내가 함께 포함되어 있습니다.",
+        "detailed_summary": "### 1. 시장·거시 흐름\n- **트럼프 미국 대통령 이란 군사작전 관련 기자회견** 라이브 방송 (상세 자막 미제공으로 구체적 발언 수치 및 시장 반응은 원문에 언급 없음)\n\n### 4. 작성자/채널 핵심 뷰 및 대응 전략\n- 투자 서비스 플랫폼 **'SAVE'** 웹/앱 출시 안내\n  - 빠른 투자 속보, 맞춤 알림, 경제지표 캘린더 기능 100% 무료 제공",
+        "summary_mode": "gemini_single_deep"
+      }
+    ]
   },
-  "news_synced_at": "2027-01-02T13:45:10+09:00"
+  "news_synced_at": "2027-01-02T23:09:32+09:00"
 }
