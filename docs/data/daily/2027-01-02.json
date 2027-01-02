@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T11:45:11+09:00",
+  "updated_at": "2027-01-02T12:43:55+09:00",
   "stages": {
     "pre_market": {
       "completed": false,
@@ -54,28 +54,28 @@
   },
   "key_news": [
     {
-      "headline": "美 이란 공격 우려에 유가·국채금리 급등…월가 '블랙 먼데이' 경고",
-      "summary": "미국의 이란 공격 우려로 국제유가와 미 국채금리가 동반 급등하면서 글로벌 증시의 경계감이 극에 달하고 있습니다. 중동의 지정학적 리스크 확산은 미 10년물 국채금리를 자극해 대형 기술주의 밸류에이션 부담을 높이고 있습니다. 반도체 비중이 높은 국내 증시 역시 개장을 앞두고 하락 압력이 커질 전망입니다.",
-      "impact_tag": "거시경제",
-      "source_title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경...",
-      "url": "https://www.newspim.com/news/view/20270102000036",
-      "press": "newspim.com",
-      "published_at": "2027-01-02T10:24:00+09:00",
-      "session": "장전"
-    },
-    {
-      "headline": "S&P500, 연말 4개월 연속 하락…1941년 이후 85년 만의 이례적 약세",
-      "summary": "뉴욕증시 S&P 500 지수가 4개월 연속 하락하며 2026년 거래를 부진하게 마감했습니다. 연말 4개월 연속 하락은 1941년 이후 85년 만에 일어난 이례적 현상으로, 기술주 중심의 매도세가 지수 발목을 잡았습니다. 장기 상승 추세 훼손 우려 속에 새해 첫 정규장 향방에 투자자들의 관심이 쏠립니다.",
+      "headline": "뉴욕증시, 연말 삼중고에 나흘 연속 하락 마감",
+      "summary": "2026년 마지막 거래일 뉴욕증시는 이란 리스크와 관세 우려, 금리 인상 부담 등 삼중고 속에 3대 지수가 일제히 하락했다. S&P500과 나스닥이 4거래일 연속 약세를 보이며 연말 산타랠리가 실종되었으며, 미 증시 부진이 연초 국내 증시에도 하방 압력으로 작용할 전망이다.",
       "impact_tag": "미국증시",
-      "source_title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5",
-      "press": "The Motley Fool",
-      "published_at": "2027-01-02T04:52:24+09:00",
+      "source_title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체·금리 4대...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690",
+      "press": "newsclaim.co.kr",
+      "published_at": "2027-01-02T07:34:00+09:00",
       "session": "장전"
     },
     {
-      "headline": "美 반도체 지수, 지난해 연간 상승세에도 4분기 26% 급락",
-      "summary": "필라델피아 반도체 지수(SOX)가 지난해 연간 31.9% 상승했으나 AI 투자 지속성 의구심으로 4분기에만 26% 급락했습니다. 엔비디아 등 핵심 AI 반도체 종목의 가격 조정이 깊어지면서 고점 대비 하락 폭이 확대되는 양상입니다. AI 칩 수출 통제와 수익성 불확실성이 중첩되어 당분간 업종 변동성이 이어질 전망입니다.",
+      "headline": "연준 추가 긴축 우려 속 3월 금리 인상 확률 급등",
+      "summary": "매파적 12월 FOMC 의사록 공개 이후 연준의 추가 금리 인상 전망이 확산되며 시장 참여자들의 긴장감이 고조되고 있다. 3월 추가 금리 인상 확률이 급등한 가운데, 향후 발표될 미국 고용보고서와 소비자물가지수(CPI)가 통화정책의 향방을 가를 주요 분기점이 될 것이다.",
+      "impact_tag": "거시경제",
+      "source_title": "[ 금리 ·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
+      "url": "http://coinreaders.com/282454",
+      "press": "coinreaders.com",
+      "published_at": "2027-01-01T13:32:00+09:00",
+      "session": "장전"
+    },
+    {
+      "headline": "필라델피아 반도체 지수 4분기 급락…AI 거품론 대두",
+      "summary": "필라델피아 반도체 지수가 연간으로는 상승했으나 4분기 들어 AI 투자 지속성에 대한 불확실성으로 26% 급락했다. AI 칩 대장주인 엔비디아의 조정을 비롯해 빅테크 주가 차별화가 심화되면서 국내 반도체 업종에도 투자 심리 위축과 밸류에이션 부담이 커지고 있다.",
       "impact_tag": "반도체",
       "source_title": "美 반도체 지수 지난해 31.9% 상승…4분기엔 26% 급락",
       "url": "https://www.kjdaily.com/article.php?aid=1798796409696875276",
@@ -84,24 +84,24 @@
       "session": "장전"
     },
     {
-      "headline": "매파적 FOMC 의사록 공개…연준 3월 추가 금리 인상론 급부상",
-      "summary": "12월 연준 FOMC 의사록 공개 이후 3월 기준금리 추가 인상 전망 확률이 75%까지 급등했습니다. 긴축 기조 재확인으로 달러 강세가 11년 만에 최고 수준을 나타내며 외환 시장과 안전자산 가격을 자극하고 있습니다. 고금리 장기화 우려가 성장주 할인율을 높여 국내외 증시의 상단을 제한할 것으로 보입니다.",
-      "impact_tag": "정책",
-      "source_title": "[ 금리 ·물가 예측] 연준 3월 ‘또 인상’ 75%…의사록 뒤 하루 12%p 뛰었...",
-      "url": "http://coinreaders.com/282454",
-      "press": "coinreaders.com",
-      "published_at": "2027-01-01T13:32:00+09:00",
-      "session": "장전"
+      "headline": "연준 긴축 장기화에 강달러 지속…국내 수급 변동성 확대",
+      "summary": "미 연준의 추가 긴축 기조에 힘입어 강달러 현상이 지속되는 가운데 연초 수급과 미국 경제지표가 환율 변동성을 좌우하고 있다. 외국인의 포트폴리오 재조정과 대규모 자금 유출입 가능성이 국내 증시의 주요 리스크 요인으로 작용하며 투자자들의 선별 대응이 요구된다.",
+      "impact_tag": "수급",
+      "source_title": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급 ·美 경제지...",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=295026",
+      "press": "goodkyung.com",
+      "published_at": "2027-01-02T12:14:00+09:00",
+      "session": "장중"
     },
     {
-      "headline": "2026년 국내 증시 외국인 230조 원 이탈…2027년 수급 복귀 가늠길",
-      "summary": "지난 한 해 동안 국내 증시에서 유출된 외국인 증권투자자금이 230조 원을 넘어서며 심각한 수급 이탈을 보였습니다. 개인 매수세가 한계에 다다른 상황에서 2027년 코스피 향방은 외국인의 복귀 여부에 전적으로 달렸습니다. 미 통화정책 기조와 반도체 기업 실적 회복 여부가 외국인 자금 유입의 핵심 변수로 꼽힙니다.",
-      "impact_tag": "수급",
-      "source_title": "[김이코의 시장분석]2027년 증시 엔 ' 외국인 ' 돌아올까",
-      "url": "https://www.mediapen.com/news/view/1148482",
-      "press": "mediapen.com",
-      "published_at": "2027-01-02T09:12:00+09:00",
-      "session": "장중"
+      "headline": "미국 이란 공습 재개 우려…유가·국채금리 동반 급등",
+      "summary": "미국의 이란 공격 우려와 지정학적 리스크가 재부각되면서 국제유가와 미 국채금리가 동반 급등했다. 지정학적 불안이 글로벌 자산가격 변동성을 키우고 성장주 할인율 부담을 높임에 따라 국내외 증시 전반에 걸쳐 투자 심리가 크게 냉각되는 모습이다.",
+      "impact_tag": "거시경제",
+      "source_title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채금리 동반 급등 경...",
+      "url": "https://www.newspim.com/news/view/20270102000036",
+      "press": "newspim.com",
+      "published_at": "2027-01-02T10:24:00+09:00",
+      "session": "장전"
     }
   ],
   "news": {
@@ -707,6 +707,36 @@
         "stage_badge": "장중",
         "ai_summary": "증시 내 외국인이 232조 5,597억 원을 순매도하고 기관과 기타법인이 각각 54조 원, 89조 원대를 매수했으나 개인 매수세는 한계에 다다랐다. 2027년 코스피의 향방은 결국 외국인의 복귀 여부에 달려 있다. 증권가는 외국인 유입을 결정짓는 주요 변수로 미국의 통화정책과 반도체 기업의 실적 지속성을 꼽고 있다.",
         "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "goodkyung.com",
+        "title": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급 ·美 경제지...",
+        "description": "연말 결산을 마친 금융 기관 의 거래가 재개되고 외국인 투자자들이 연초 포트폴리오 재조정에 나서면서 국내 증시 의 외국인 자금 유출입도 환율 방향에 영향을 미칠 것으로 보인다. 일본 외환당국의 시장 개입...",
+        "url": "https://www.goodkyung.com/news/articleView.html?idxno=295026",
+        "original_url": "https://www.goodkyung.com/news/articleView.html?idxno=295026",
+        "published_at": "2027-01-02T12:14:00+09:00",
+        "id": "url:5912c441d3cc0b832dd4",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "미국 연준의 추가 긴축 기조로 강달러 현상이 지속되는 가운데 연초 수급과 미국 경제지표가 환율 변동성을 좌우할 전망이다. 금융기관 거래 재개와 외국인의 연초 포트폴리오 재조정에 따른 국내 증시 자금 유출입이 주요 변수로 꼽힌다. 더불어 일본 외환당국의 시장 개입 여부도 외환 시장의 주요 관전 포인트다.",
+        "summary_mode": "gemini_batch"
+      },
+      {
+        "kind": "news",
+        "channel_type": "naver_news",
+        "source": "ppss.kr",
+        "title": "[PPSS 기획특집] 외국인 은 262조 팔고 국민연금 적립금은 넉 달 새 275조...",
+        "description": "2026년 한국 증시 가 남긴 것은 코스피 5000 공약 달성이라는 성적표만이 아니었다. 외국인 투자자가... 증시 급등으로 국내 주식 평가액이 커지자 기존 기준에 따른 대규모 주식 매도가 시장에 충격을 줄 수 있다는 판단이...",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=329609",
+        "original_url": "https://www.ppss.kr/news/articleView.html?idxno=329609",
+        "published_at": "2027-01-02T11:43:00+09:00",
+        "id": "url:bd9ad3237d8f013eb091",
+        "stage": "midday",
+        "stage_badge": "장중",
+        "ai_summary": "외국인 투자자가 262조 원을 매도하고 국민연금 적립금이 넉 달 새 275조 원 변동하는 등 2026년 한국 증시는 코스피 5000 달성과 함께 큰 수급 변화를 겪었다. 증시 급등으로 국내 주식 평가액이 크게 커짐에 따라 기계적인 대규모 주식 매도가 시장에 충격을 줄 수 있다는 우려가 제기되었다.",
+        "summary_mode": "gemini_batch"
       }
     ],
     "regular_close": [],
@@ -720,5 +750,5 @@
     "after_market_diff": [],
     "final_diff": []
   },
-  "news_synced_at": "2027-01-02T11:45:11+09:00"
+  "news_synced_at": "2027-01-02T12:43:55+09:00"
 }
